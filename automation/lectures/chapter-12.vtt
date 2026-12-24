@@ -1,0 +1,376 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.143
+Welcome to chapter twelve, control centers and distribution automation.
+
+00:00:05.723 --> 00:00:08.347
+A single station knows only itself.
+
+00:00:08.587 --> 00:00:12.171
+The control center sees the whole network, and it looks ahead.
+
+00:00:12.411 --> 00:00:14.950
+What would happen if the next line failed now?
+
+00:00:15.530 --> 00:00:18.986
+These are sections twelve point one to twelve point eight.
+
+00:00:20.326 --> 00:00:22.886
+SCADA collects the values and shows them.
+
+00:00:23.126 --> 00:00:27.030
+The energy management system judges the transmission network.
+
+00:00:27.270 --> 00:00:30.790
+The distribution management system operates the feeders.
+
+00:00:31.370 --> 00:00:33.973
+The historian stores everything for years.
+
+00:00:34.213 --> 00:00:37.669
+And in the simulator, operators practice the rare case.
+
+00:00:38.249 --> 00:00:42.579
+Everything exists twice, and there is a second center at another place.
+
+00:00:42.819 --> 00:00:44.974
+The change to it must be practiced.
+
+00:00:45.554 --> 00:00:51.207
+The protocol ICCP exchanges values with neighboring control centers.
+
+00:00:51.447 --> 00:00:54.583
+Each side decides which values the other may see.
+
+00:00:55.923 --> 00:00:58.334
+Measured values contradict each other.
+
+00:00:58.574 --> 00:01:03.523
+State estimation finds the state of the network that fits all measurements best.
+
+00:01:04.103 --> 00:01:07.751
+It makes the sum of the squared errors as small as possible.
+
+00:01:07.991 --> 00:01:11.725
+Each error is divided by the uncertainty of the instrument.
+
+00:01:11.965 --> 00:01:14.226
+So accurate instruments count more.
+
+00:01:14.806 --> 00:01:16.001
+An example.
+
+00:01:16.241 --> 00:01:20.123
+Two good meters show one hundred and one hundred two megawatts.
+
+00:01:20.363 --> 00:01:22.475
+A poorer one shows ninety-five.
+
+00:01:22.715 --> 00:01:25.446
+The estimate is one hundred point three three.
+
+00:01:26.026 --> 00:01:27.775
+Now look at the residuals.
+
+00:01:28.015 --> 00:01:30.405
+The third meter is the most suspicious.
+
+00:01:30.645 --> 00:01:32.906
+Without it, we get one hundred one.
+
+00:01:33.486 --> 00:01:35.683
+But be careful with breaker positions.
+
+00:01:35.923 --> 00:01:40.446
+If one is wrong, the calculation uses a network that does not exist.
+
+00:01:41.786 --> 00:01:44.837
+Transmission follows the N minus one rule.
+
+00:01:45.077 --> 00:01:48.831
+The loss of any single element must not overload another.
+
+00:01:49.071 --> 00:01:52.677
+The computer checks thousands of cases every few minutes.
+
+00:01:53.257 --> 00:01:57.609
+Line A carries two hundred megawatts, and line B one hundred fifty.
+
+00:01:57.849 --> 00:02:00.430
+The limit of B is two hundred fifty.
+
+00:02:01.010 --> 00:02:04.317
+If A trips, sixty percent of its flow moves to B.
+
+00:02:04.557 --> 00:02:06.349
+That makes two hundred seventy.
+
+00:02:06.589 --> 00:02:07.485
+Too much.
+
+00:02:08.065 --> 00:02:10.347
+Right now, no line is overloaded.
+
+00:02:10.587 --> 00:02:14.065
+But the operator must act now, before anything happens.
+
+00:02:15.405 --> 00:02:20.973
+In August two thousand three, about fifty million people in North America lost power.
+
+00:02:21.553 --> 00:02:23.174
+There were several causes.
+
+00:02:23.414 --> 00:02:28.619
+One was that the alarm program in a control center had failed, and nobody noticed.
+
+00:02:29.199 --> 00:02:33.829
+Another was that a state estimator gave no usable result for hours.
+
+00:02:34.409 --> 00:02:36.990
+So the operators believed that all was well.
+
+00:02:37.570 --> 00:02:40.002
+The lesson is to monitor the monitoring.
+
+00:02:40.242 --> 00:02:43.591
+A screen without alarms must prove that it is alive.
+
+00:02:44.931 --> 00:02:48.131
+Generation and load must agree at every moment.
+
+00:02:48.371 --> 00:02:53.299
+When a generator is lost, governors stop the fall of the frequency in seconds.
+
+00:02:53.539 --> 00:02:57.358
+Automatic generation control corrects the rest in minutes.
+
+00:02:57.938 --> 00:03:01.138
+Each area calculates its area control error.
+
+00:03:01.378 --> 00:03:06.839
+That is the error of its interchange, corrected for the help that it owes at this frequency.
+
+00:03:07.419 --> 00:03:10.747
+An area exports thirty megawatts more than planned.
+
+00:03:10.987 --> 00:03:13.057
+The frequency is a little low.
+
+00:03:13.297 --> 00:03:17.435
+The bias is minus forty-five megawatts per tenth of a hertz.
+
+00:03:18.015 --> 00:03:21.791
+Thirteen point five megawatts are welcome help for the others.
+
+00:03:22.031 --> 00:03:24.954
+The remaining sixteen point five are too much.
+
+00:03:25.194 --> 00:03:27.541
+So the area lowers its generation.
+
+00:03:28.121 --> 00:03:31.662
+The standard asks for new data at least every six seconds.
+
+00:03:31.902 --> 00:03:34.590
+Here, slow telemetry is a violation.
+
+00:03:35.930 --> 00:03:40.581
+Voltage is controlled by transformer taps, capacitors, and inverters.
+
+00:03:40.821 --> 00:03:43.999
+Volt VAR control lets them work together.
+
+00:03:44.579 --> 00:03:47.054
+A solar plant can turn the picture around.
+
+00:03:47.294 --> 00:03:51.710
+Power flows back, and the voltage rises toward the end of the feeder.
+
+00:03:52.290 --> 00:03:56.739
+Four megawatts through zero point eight ohms raise the voltage
+
+00:03:56.739 --> 00:04:00.973
+by two hundred fifty-seven volts, or two point one percent.
+
+00:04:01.553 --> 00:04:06.886
+If the inverter absorbs one megavar, the rise is only one point three percent.
+
+00:04:07.466 --> 00:04:12.472
+The standard IEEE 1547 requires that inverters can do
+
+00:04:12.472 --> 00:04:17.855
+this, and that they have an open communication interface.
+
+00:04:19.195 --> 00:04:22.097
+Many loads take less power at a lower voltage.
+
+00:04:22.337 --> 00:04:24.811
+The CVR factor says how much.
+
+00:04:25.391 --> 00:04:30.874
+Ten megawatts, a factor of zero point eight, and two and a half percent less voltage.
+
+00:04:31.114 --> 00:04:33.183
+That saves two hundred kilowatts.
+
+00:04:33.763 --> 00:04:36.793
+But the last customer must still have enough voltage.
+
+00:04:37.033 --> 00:04:39.721
+So we need a measurement at the end of the feeder.
+
+00:04:41.061 --> 00:04:42.426
+Now to the feeder.
+
+00:04:42.666 --> 00:04:46.421
+A recloser is a breaker on a pole, with its own relay.
+
+00:04:46.661 --> 00:04:51.738
+It trips and closes again, because most faults on overhead lines are temporary.
+
+00:04:52.318 --> 00:04:54.601
+Motor-operated switches are cheaper.
+
+00:04:54.841 --> 00:04:59.193
+They cannot interrupt a fault, so they open only when the line is dead.
+
+00:04:59.773 --> 00:05:03.421
+A fault indicator remembers that fault current went past it.
+
+00:05:04.001 --> 00:05:06.497
+And the tie switch is normally open.
+
+00:05:06.737 --> 00:05:09.019
+It is the way to the neighboring feeder.
+
+00:05:10.359 --> 00:05:12.429
+A tree falls on section two.
+
+00:05:12.669 --> 00:05:15.485
+The breaker trips, and four sections are dark.
+
+00:05:16.065 --> 00:05:17.281
+First, locate.
+
+00:05:17.521 --> 00:05:21.211
+The first switch has seen fault current, and the second has not.
+
+00:05:21.451 --> 00:05:23.158
+So the fault is between them.
+
+00:05:23.738 --> 00:05:25.125
+Second, isolate.
+
+00:05:25.365 --> 00:05:26.773
+Both switches open.
+
+00:05:27.353 --> 00:05:28.675
+Third, restore.
+
+00:05:28.915 --> 00:05:34.099
+The breaker closes for section one, and the tie closes for sections three and four.
+
+00:05:34.339 --> 00:05:37.198
+Only section two must wait for the crew.
+
+00:05:38.538 --> 00:05:43.231
+Each section has five hundred customers, and the repair takes ninety minutes.
+
+00:05:43.811 --> 00:05:47.054
+Without automation, two thousand customers wait.
+
+00:05:47.294 --> 00:05:50.409
+That is one hundred eighty thousand customer-minutes.
+
+00:05:50.989 --> 00:05:53.847
+With automation, only five hundred wait.
+
+00:05:54.087 --> 00:05:56.050
+That is forty-five thousand.
+
+00:05:56.630 --> 00:06:02.326
+Divided by all fifty thousand customers of the utility, this is the index SAIDI.
+
+00:06:02.566 --> 00:06:06.193
+It falls from three point six minutes to zero point nine.
+
+00:06:07.533 --> 00:06:10.690
+Before the tie closes, there is an important check.
+
+00:06:10.930 --> 00:06:15.986
+The neighbor carries three hundred forty amperes, and may carry four hundred eighty.
+
+00:06:16.226 --> 00:06:18.466
+So one hundred forty are free.
+
+00:06:19.046 --> 00:06:23.697
+Sections three and four need ninety amperes each, together one hundred eighty.
+
+00:06:23.937 --> 00:06:25.174
+That is too much.
+
+00:06:25.754 --> 00:06:28.591
+So the scheme restores only section four.
+
+00:06:29.171 --> 00:06:35.017
+In one storm night, the load value was twenty-five minutes old, because a radio had failed.
+
+00:06:35.257 --> 00:06:40.291
+The tie closed, the neighbor tripped, and twenty-six hundred more customers were dark.
+
+00:06:40.871 --> 00:06:44.477
+Remember that a value without its age is only a rumor.
+
+00:06:45.817 --> 00:06:47.843
+Smart meters do more than billing.
+
+00:06:48.083 --> 00:06:52.883
+When the voltage is lost, they send a last message with their remaining energy.
+
+00:06:53.463 --> 00:06:57.666
+One hundred thousand meters send about one gigabyte per day.
+
+00:06:57.906 --> 00:07:01.789
+On average, that is only eighty-nine kilobits per second.
+
+00:07:02.369 --> 00:07:07.937
+But when twenty thousand report an outage in the same second, the radio network is flooded.
+
+00:07:08.177 --> 00:07:10.545
+So they wait for a random time first.
+
+00:07:11.125 --> 00:07:15.370
+Solar plants, batteries, and chargers can now be controlled too.
+
+00:07:15.610 --> 00:07:20.111
+For the control center, those are thousands of new partners on the network.
+
+00:07:21.451 --> 00:07:22.667
+Let us sum up.
+
+00:07:22.907 --> 00:07:26.491
+State estimation needs more measurements than unknowns.
+
+00:07:26.731 --> 00:07:28.758
+Only then can it find errors.
+
+00:07:29.338 --> 00:07:33.199
+With the N minus one rule, we act before the line trips.
+
+00:07:33.779 --> 00:07:36.937
+The area control error says who is out of balance.
+
+00:07:37.517 --> 00:07:42.082
+A feeder heals itself in three steps: locate, isolate, restore.
+
+00:07:42.322 --> 00:07:44.477
+But first check the reserve of the neighbor.
+
+00:07:45.057 --> 00:07:47.190
+And know the age of every value.
+
+00:07:47.430 --> 00:07:51.270
+In chapter thirteen, we protect all of this against attacks.
+
+00:07:51.510 --> 00:07:53.003
+Thank you for watching.

@@ -1,6 +1,8 @@
 // Video slots, chapter exams and chapter progress (kept only in this browser).
 (() => {
-  const key = 'psp-finished';
+  // Each course keeps its own list. The protection course has no data-course.
+  const course = document.querySelector('main')?.dataset.course;
+  const key = course ? `${course}-finished` : 'psp-finished';
   let done = [];
   try { done = JSON.parse(localStorage.getItem(key)) || []; } catch { /* storage may be off */ }
   const save = () => { try { localStorage.setItem(key, JSON.stringify(done)); } catch { /* storage may be off */ } };
@@ -100,9 +102,16 @@
 
   const resume = document.getElementById('resume');
   if (resume && done.length) {
-    document.querySelectorAll('li[data-chapter]').forEach((li) => li.classList.toggle('finished', done.includes(Number(li.dataset.chapter))));
-    const next = Array.from({ length: 17 }, (_, i) => i + 1).find((n) => !done.includes(n));
-    resume.textContent = next ? `Continue with chapter ${next}` : 'Take the final exam';
-    resume.href = next ? `../chapters/${String(next).padStart(2, '0')}.html` : '../exam/index.html';
+    const items = [...document.querySelectorAll('li[data-chapter]')];
+    items.forEach((li) => li.classList.toggle('finished', done.includes(Number(li.dataset.chapter))));
+    const next = items.find((li) => !done.includes(Number(li.dataset.chapter)));
+    const exam = document.querySelector('#chapters a[href$="exam/index.html"]');
+    if (next) {
+      resume.textContent = `Continue with chapter ${next.dataset.chapter}`;
+      resume.href = next.querySelector('a').href;
+    } else if (exam) {
+      resume.textContent = 'Take the final exam';
+      resume.href = exam.href;
+    } else resume.textContent = 'All chapters finished. Read again from chapter 1';
   }
 })();

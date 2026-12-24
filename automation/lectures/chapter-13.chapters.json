@@ -1,0 +1,106 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 16.8,
+  "title": "What really happened",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 59.31,
+  "title": "Goals in a different order",
+  "sections": [
+   "13.2"
+  ]
+ },
+ {
+  "t": 97.19,
+  "title": "Zones and layers",
+  "sections": [
+   "13.3"
+  ]
+ },
+ {
+  "t": 126.06,
+  "title": "Example: the rules of a firewall",
+  "sections": [
+   "13.3"
+  ]
+ },
+ {
+  "t": 155.89,
+  "title": "Cryptography in three tools",
+  "sections": [
+   "13.4"
+  ]
+ },
+ {
+  "t": 185.58,
+  "title": "Example: a signature in small numbers",
+  "sections": [
+   "13.4"
+  ]
+ },
+ {
+  "t": 226.57,
+  "title": "A genuine trip command",
+  "sections": [
+   "13.5"
+  ]
+ },
+ {
+  "t": 266.49,
+  "title": "Remote access",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 294.11,
+  "title": "Example: length wins",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 318.51,
+  "title": "Find the stranger",
+  "sections": [
+   "13.7"
+  ]
+ },
+ {
+  "t": 355.76,
+  "title": "The rules: NERC CIP",
+  "sections": [
+   "13.8"
+  ]
+ },
+ {
+  "t": 391.8,
+  "title": "When it happens anyway",
+  "sections": [
+   "13.9"
+  ]
+ },
+ {
+  "t": 431.0,
+  "title": "Summary",
+  "sections": [
+   "13.1",
+   "13.2",
+   "13.3",
+   "13.4",
+   "13.5",
+   "13.6",
+   "13.7",
+   "13.8",
+   "13.9"
+  ]
+ }
+]

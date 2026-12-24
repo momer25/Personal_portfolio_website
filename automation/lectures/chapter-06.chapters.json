@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 27.56,
+  "title": "One idea, three services",
+  "sections": [
+   "6.1"
+  ]
+ },
+ {
+  "t": 70.81,
+  "title": "Names that explain themselves",
+  "sections": [
+   "6.2"
+  ]
+ },
+ {
+  "t": 108.49,
+  "title": "Logical nodes: the vocabulary",
+  "sections": [
+   "6.2"
+  ]
+ },
+ {
+  "t": 145.31,
+  "title": "Reports and commands",
+  "sections": [
+   "6.3"
+  ]
+ },
+ {
+  "t": 179.67,
+  "title": "GOOSE: a message instead of a wire",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 221.11,
+  "title": "Two counters",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 263.1,
+  "title": "Which is faster, wire or message?",
+  "sections": [
+   "6.5"
+  ]
+ },
+ {
+  "t": 291.78,
+  "title": "The time classes",
+  "sections": [
+   "6.5"
+  ]
+ },
+ {
+  "t": 318.34,
+  "title": "The process bus",
+  "sections": [
+   "6.6"
+  ]
+ },
+ {
+  "t": 350.25,
+  "title": "The new dependence: time",
+  "sections": [
+   "6.6"
+  ]
+ },
+ {
+  "t": 382.45,
+  "title": "The whole station in one file",
+  "sections": [
+   "6.7"
+  ]
+ },
+ {
+  "t": 420.86,
+  "title": "Testing without test switches",
+  "sections": [
+   "6.8"
+  ]
+ },
+ {
+  "t": 444.82,
+  "title": "Story: the test that tripped a bus",
+  "sections": [
+   "6.8"
+  ]
+ },
+ {
+  "t": 483.58,
+  "title": "Summary",
+  "sections": [
+   "6.1",
+   "6.2",
+   "6.3",
+   "6.4",
+   "6.5",
+   "6.6",
+   "6.7",
+   "6.8"
+  ]
+ }
+]

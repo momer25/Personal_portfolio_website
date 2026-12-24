@@ -1,0 +1,313 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.162
+Welcome to chapter fourteen, power, design, and testing.
+
+00:00:04.742 --> 00:00:09.649
+We begin with the simplest component, the battery, and end with a complete station.
+
+00:00:09.889 --> 00:00:12.811
+Everything from this course is used once more.
+
+00:00:13.391 --> 00:00:17.103
+These are sections fourteen point one to fourteen point eight.
+
+00:00:18.443 --> 00:00:25.526
+During a fault, the station may lose its AC supply, exactly when protection and communication are needed.
+
+00:00:26.106 --> 00:00:28.410
+So the battery is always connected.
+
+00:00:28.650 --> 00:00:31.487
+When AC fails, nothing has to switch over.
+
+00:00:32.067 --> 00:00:35.993
+Relays and breakers use one hundred twenty-five volts.
+
+00:00:36.233 --> 00:00:38.899
+This system is not solidly grounded.
+
+00:00:39.139 --> 00:00:44.494
+A first ground fault does no harm, but it must be found before the second one comes.
+
+00:00:45.074 --> 00:00:49.533
+Telecom uses forty-eight volts, with the positive pole grounded.
+
+00:00:50.873 --> 00:00:55.203
+A telecom cabinet takes eight hundred fifty watts for eight hours.
+
+00:00:55.443 --> 00:01:00.734
+That is seventeen point seven amperes, or one hundred forty-two ampere-hours.
+
+00:01:01.314 --> 00:01:07.906
+An old battery has only eighty percent of its capacity, so we multiply by one point two five.
+
+00:01:08.146 --> 00:01:12.733
+A cold room costs eleven percent, and we want ten percent of reserve.
+
+00:01:13.313 --> 00:01:18.475
+Together we need two hundred sixteen ampere-hours, and choose the next size above.
+
+00:01:19.055 --> 00:01:23.386
+The charger must carry the load, and fill the battery in twelve hours.
+
+00:01:23.626 --> 00:01:25.738
+That is thirty point seven amperes.
+
+00:01:26.318 --> 00:01:27.683
+And check the cable.
+
+00:01:27.923 --> 00:01:33.982
+Twenty amperes over thirty meters of sixteen square millimeters drop one point three volts.
+
+00:01:34.222 --> 00:01:37.593
+A thin cable would switch the equipment off too early.
+
+00:01:38.933 --> 00:01:41.237
+A station is no computer room.
+
+00:01:41.477 --> 00:01:45.381
+Switching operations produce kilovolts in the control wires.
+
+00:01:45.961 --> 00:01:51.849
+So use equipment that was tested for stations, with surges, radio fields, and heat.
+
+00:01:52.089 --> 00:01:53.795
+Office switches were not.
+
+00:01:54.375 --> 00:01:57.426
+Use fiber wherever a cable leaves the building.
+
+00:01:58.006 --> 00:02:04.171
+And the antenna cable gets a surge arrester at the entry of the building, connected to the station ground.
+
+00:02:05.511 --> 00:02:07.602
+How much redundancy is enough?
+
+00:02:07.842 --> 00:02:09.954
+One path passes five devices.
+
+00:02:10.194 --> 00:02:14.162
+Each fails once in fifty years, and the repair takes a day.
+
+00:02:14.402 --> 00:02:17.303
+The path is down two point four hours per year.
+
+00:02:17.883 --> 00:02:22.534
+With two independent paths, both are down for only two seconds per year.
+
+00:02:23.114 --> 00:02:28.149
+But if only five percent of the failures strike both at once, we get seven minutes.
+
+00:02:28.389 --> 00:02:30.245
+That is two hundred times more.
+
+00:02:30.825 --> 00:02:35.475
+So before you buy a third path, ask what the first two have in common.
+
+00:02:35.715 --> 00:02:38.190
+A trench, a battery, a wrong setting?
+
+00:02:39.530 --> 00:02:41.066
+Begin with the functions.
+
+00:02:41.306 --> 00:02:42.949
+Then write the point list.
+
+00:02:43.189 --> 00:02:47.925
+It is the contract between protection, automation, and the control center.
+
+00:02:48.505 --> 00:02:52.174
+Then come traffic, network, time, security, and power.
+
+00:02:52.754 --> 00:02:55.314
+And write the tests now, not at the end.
+
+00:02:55.894 --> 00:02:57.494
+Fast is only a wish.
+
+00:02:57.734 --> 00:03:01.672
+Three milliseconds, at eighty percent network load, in one
+
+00:03:01.672 --> 00:03:05.542
+thousand of one thousand attempts, that is a requirement.
+
+00:03:06.882 --> 00:03:10.146
+The factory test checks the whole system in the workshop.
+
+00:03:10.386 --> 00:03:13.842
+The site test checks the wiring and the real connections.
+
+00:03:14.422 --> 00:03:19.137
+Test each point from the real contact to the screen in the control center.
+
+00:03:19.717 --> 00:03:26.885
+In the end-to-end test, both stations inject the same fault at the same moment, started by GPS.
+
+00:03:27.125 --> 00:03:30.026
+This tests relays, channel, and time together.
+
+00:03:30.606 --> 00:03:33.102
+Then do it again on the reserve route.
+
+00:03:33.682 --> 00:03:37.245
+Eight hundred points at three minutes each take forty hours.
+
+00:03:37.485 --> 00:03:39.341
+Plan this week from the beginning.
+
+00:03:40.681 --> 00:03:44.883
+Put the supervision into service first, then control, and trips last.
+
+00:03:45.463 --> 00:03:50.093
+Each open test switch is on a list, and it is closed again by the list.
+
+00:03:50.673 --> 00:03:54.875
+Each change has a reason, a backup, a test, and a document.
+
+00:03:55.455 --> 00:03:57.375
+And plan for different lives.
+
+00:03:57.615 --> 00:04:03.183
+Breakers live for forty years, relays for twenty, computers for seven to ten.
+
+00:04:03.423 --> 00:04:07.327
+With clear interfaces, you can replace one without the others.
+
+00:04:08.667 --> 00:04:10.566
+Now we put it all together.
+
+00:04:10.806 --> 00:04:14.753
+The new station Lakeside has eight lines and two transformers.
+
+00:04:14.993 --> 00:04:16.315
+That is ten bays.
+
+00:04:16.895 --> 00:04:22.143
+Each bay has sixty status points, twelve analog values, and eight controls.
+
+00:04:22.383 --> 00:04:24.197
+Together, eight hundred points.
+
+00:04:24.777 --> 00:04:30.025
+On the process bus, ten streams of samples need fifty-six megabits per second.
+
+00:04:30.265 --> 00:04:33.571
+That is too much for comfort on a hundred megabit line.
+
+00:04:33.811 --> 00:04:35.689
+So the trunk gets one gigabit.
+
+00:04:36.269 --> 00:04:39.533
+Two GPS clocks give the time by PTP.
+
+00:04:39.773 --> 00:04:44.807
+Over four switches, the error stays below four hundred fifty nanoseconds.
+
+00:04:45.387 --> 00:04:49.675
+And there are two networks, two batteries, and two ways out of the station.
+
+00:04:51.015 --> 00:04:53.298
+What goes over the wide-area network?
+
+00:04:53.538 --> 00:04:57.570
+Four differential relays need about three megabits per second.
+
+00:04:58.150 --> 00:05:01.990
+Phasors, SCADA, and telephone need only zero point three.
+
+00:05:02.570 --> 00:05:05.045
+Video and engineering access take six.
+
+00:05:05.285 --> 00:05:07.162
+The total is nine point four.
+
+00:05:07.402 --> 00:05:09.023
+For fiber, that is easy.
+
+00:05:09.603 --> 00:05:11.523
+The reserve route is a radio.
+
+00:05:11.763 --> 00:05:16.115
+It must carry only the first two groups, three point four megabits.
+
+00:05:16.355 --> 00:05:17.635
+Video can wait.
+
+00:05:17.875 --> 00:05:20.201
+That is why we have classes of service.
+
+00:05:21.541 --> 00:05:23.589
+How long does a remote trip take?
+
+00:05:23.829 --> 00:05:28.842
+The relay needs twelve milliseconds to decide, and the channel five point four.
+
+00:05:29.422 --> 00:05:33.817
+The output contact needs four, and a two-cycle breaker thirty-three.
+
+00:05:34.397 --> 00:05:37.597
+Together, that is fifty-four point four milliseconds.
+
+00:05:37.837 --> 00:05:40.162
+The largest part is still the breaker.
+
+00:05:41.502 --> 00:05:42.931
+One last story.
+
+00:05:43.171 --> 00:05:45.411
+All functions at Lakeside had passed.
+
+00:05:45.651 --> 00:05:48.467
+Then an old technician asked for one more test.
+
+00:05:48.707 --> 00:05:52.803
+Switch off the AC on Friday evening, and come back on Monday.
+
+00:05:53.383 --> 00:05:57.799
+After five hours, not eight, the station disappeared from the screens.
+
+00:05:58.379 --> 00:06:03.841
+One charger had never been connected, and the battery was half full since its delivery.
+
+00:06:04.421 --> 00:06:10.031
+There was no alarm, because the alarm contact of the charger was not in the point list.
+
+00:06:10.611 --> 00:06:14.110
+So test the system as it will fail, not as it was sold.
+
+00:06:15.450 --> 00:06:16.666
+Let us sum up.
+
+00:06:16.906 --> 00:06:20.021
+Size the battery with aging, cold, and reserve.
+
+00:06:20.601 --> 00:06:24.419
+Two paths are worth only as much as their common part allows.
+
+00:06:24.999 --> 00:06:28.989
+The point list is the contract, and the test comes with the design.
+
+00:06:29.569 --> 00:06:32.363
+Test end to end, and in the broken state.
+
+00:06:32.943 --> 00:06:36.335
+The devices will change, but four questions remain.
+
+00:06:36.575 --> 00:06:37.663
+How fast?
+
+00:06:37.903 --> 00:06:38.906
+How sure?
+
+00:06:39.146 --> 00:06:40.405
+What if it fails?
+
+00:06:40.645 --> 00:06:41.967
+And who will notice?
+
+00:06:42.207 --> 00:06:43.807
+This completes the course.
+
+00:06:44.047 --> 00:06:45.541
+Thank you for watching.

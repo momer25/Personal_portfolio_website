@@ -1,0 +1,442 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.290
+Welcome to chapter seven, substation automation schemes.
+
+00:00:04.870 --> 00:00:06.833
+Now we put the parts together.
+
+00:00:07.073 --> 00:00:08.971
+Interlocks prevent mistakes.
+
+00:00:09.211 --> 00:00:12.497
+Transfer schemes restore power before the phone rings.
+
+00:00:12.737 --> 00:00:16.619
+Voltage control works all night, without anyone watching.
+
+00:00:16.859 --> 00:00:22.747
+Each scheme is a few lines of logic, and a long list of questions that begin with: what if?
+
+00:00:23.327 --> 00:00:27.103
+These are sections seven point one to seven point seven.
+
+00:00:28.443 --> 00:00:32.070
+All automatic schemes are made from the same few elements.
+
+00:00:32.310 --> 00:00:34.401
+The first are and, or, and not.
+
+00:00:34.981 --> 00:00:39.183
+A pickup timer passes a signal only if it lasts long enough.
+
+00:00:39.423 --> 00:00:41.450
+It filters short disturbances.
+
+00:00:42.030 --> 00:00:46.190
+A dropout timer holds a signal for a while after it has ended.
+
+00:00:46.770 --> 00:00:48.199
+A latch remembers.
+
+00:00:48.439 --> 00:00:51.191
+One signal sets it, another resets it.
+
+00:00:51.431 --> 00:00:55.911
+If both arrive together, one must win, and the designer must say which.
+
+00:00:57.251 --> 00:01:00.238
+Three rules apply to every automatic scheme.
+
+00:01:00.478 --> 00:01:06.451
+First, it can be turned off, by a switch that is visible in the station and at the control center.
+
+00:01:07.031 --> 00:01:08.631
+Second, it has a lockout.
+
+00:01:08.871 --> 00:01:14.418
+After it has acted once, or has tried and failed, it stops and waits for a person.
+
+00:01:14.998 --> 00:01:17.579
+Third, it knows the quality of its inputs.
+
+00:01:17.819 --> 00:01:22.598
+If an input is bad, the usual answer is to do nothing, and give an alarm.
+
+00:01:23.938 --> 00:01:27.117
+A disconnect switch cannot interrupt load current.
+
+00:01:27.357 --> 00:01:31.111
+Opened under load, it draws an arc that does not go out.
+
+00:01:31.351 --> 00:01:38.029
+So the interlock allows the disconnects, eighty-nine, to move only when the breaker, fifty-two, is open.
+
+00:01:38.609 --> 00:01:44.731
+The ground switch may close only if the line disconnect is open and the line has no voltage.
+
+00:01:45.311 --> 00:01:49.045
+The breaker may close only if both disconnects are fully closed.
+
+00:01:49.625 --> 00:01:51.353
+And be careful with words.
+
+00:01:51.593 --> 00:01:54.067
+Not closed is not the same as open.
+
+00:01:54.307 --> 00:01:56.227
+A blade can be stuck halfway.
+
+00:01:56.467 --> 00:01:59.198
+So we require the confirmed open position.
+
+00:02:00.538 --> 00:02:03.546
+Here is the release for the ground switch as logic.
+
+00:02:03.786 --> 00:02:06.410
+The line disconnect is confirmed open.
+
+00:02:06.990 --> 00:02:09.017
+The line voltage is absent.
+
+00:02:09.597 --> 00:02:13.415
+But a VT with a blown fuse also shows no voltage.
+
+00:02:13.655 --> 00:02:15.490
+That would be a dangerous lie.
+
+00:02:15.730 --> 00:02:18.973
+So we need a healthy fuse as a third condition.
+
+00:02:19.553 --> 00:02:21.217
+All of these must be true.
+
+00:02:21.457 --> 00:02:24.337
+If one message is missing, there is no release.
+
+00:02:25.677 --> 00:02:29.346
+This is the best known transfer scheme, main tie main.
+
+00:02:29.586 --> 00:02:31.869
+Two transformers feed two buses.
+
+00:02:32.109 --> 00:02:35.266
+The tie breaker between them is normally open.
+
+00:02:35.846 --> 00:02:37.489
+Now source one fails.
+
+00:02:37.729 --> 00:02:40.587
+Bus one is dead, and its customers are dark.
+
+00:02:41.167 --> 00:02:43.365
+The scheme opens main breaker one.
+
+00:02:43.945 --> 00:02:45.502
+Then it closes the tie.
+
+00:02:45.742 --> 00:02:49.091
+Bus one is alive again, fed from transformer two.
+
+00:02:50.431 --> 00:02:51.989
+Let us look at the times.
+
+00:02:52.229 --> 00:02:53.445
+First, detect.
+
+00:02:53.685 --> 00:02:57.205
+The voltage must be below seventy percent for one second.
+
+00:02:57.445 --> 00:03:02.415
+This is longer than a fault on some other line, which only causes a short dip.
+
+00:03:02.995 --> 00:03:04.105
+Second, check.
+
+00:03:04.345 --> 00:03:05.902
+Is source two healthy?
+
+00:03:06.142 --> 00:03:08.275
+And is there no fault on bus one?
+
+00:03:08.515 --> 00:03:12.419
+If the lockout relay has operated, we must not transfer.
+
+00:03:12.659 --> 00:03:15.667
+We would close onto the fault and lose both buses.
+
+00:03:16.247 --> 00:03:20.642
+Third, open main one, and wait until its contact confirms it.
+
+00:03:21.222 --> 00:03:22.374
+Fourth, wait.
+
+00:03:22.614 --> 00:03:25.494
+Running motors keep up a voltage for a moment.
+
+00:03:25.734 --> 00:03:28.849
+If we connect them out of phase, their shafts suffer.
+
+00:03:29.089 --> 00:03:31.094
+Below thirty percent it is safe.
+
+00:03:31.674 --> 00:03:33.786
+Then close the tie, and lock out.
+
+00:03:34.026 --> 00:03:36.245
+All this takes less than two seconds.
+
+00:03:37.585 --> 00:03:40.059
+Can one transformer carry both buses?
+
+00:03:40.299 --> 00:03:44.886
+Each has twenty MVA, and may carry twenty-six for a few hours.
+
+00:03:45.466 --> 00:03:48.175
+In spring, the loads are fourteen and twelve.
+
+00:03:48.415 --> 00:03:49.759
+Together twenty-six.
+
+00:03:49.999 --> 00:03:51.237
+It just fits.
+
+00:03:51.817 --> 00:03:55.486
+In summer they are seventeen and fourteen, thirty-one together.
+
+00:03:55.726 --> 00:03:58.137
+We must shed at least five MVA.
+
+00:03:58.717 --> 00:04:04.711
+The two least important feeders carry two point one and three point four, together five and a half.
+
+00:04:04.951 --> 00:04:07.170
+They are opened before the tie closes.
+
+00:04:07.750 --> 00:04:12.593
+The controller calculates this list every few seconds, before anything happens.
+
+00:04:12.833 --> 00:04:15.734
+When the transformer trips, the answer is ready.
+
+00:04:17.074 --> 00:04:21.526
+A load tap changer usually has thirty-two steps of five eighths
+
+00:04:21.526 --> 00:04:24.989
+of a percent, from minus ten to plus ten percent.
+
+00:04:25.569 --> 00:04:32.609
+The control has a setpoint, for example one hundred twenty-two volts, and a bandwidth, for example two volts.
+
+00:04:32.849 --> 00:04:37.841
+So the voltage may move between one hundred twenty-one and one hundred twenty-three.
+
+00:04:38.421 --> 00:04:44.181
+If it leaves the band for longer than the delay, thirty seconds here, the control makes a step.
+
+00:04:44.761 --> 00:04:45.785
+Example.
+
+00:04:46.025 --> 00:04:48.798
+The voltage is one hundred twenty point two.
+
+00:04:49.038 --> 00:04:51.641
+Each step adds zero point seven five.
+
+00:04:51.881 --> 00:04:54.185
+After one step it is still too low.
+
+00:04:54.425 --> 00:04:58.371
+After two steps it is one hundred twenty-one point seven.
+
+00:04:58.611 --> 00:05:01.641
+That is inside the band, and the control stops.
+
+00:05:02.221 --> 00:05:07.682
+If the band is narrower than about two steps, the control goes back and forth all day.
+
+00:05:07.922 --> 00:05:09.159
+We call it hunting.
+
+00:05:10.499 --> 00:05:13.870
+A capacitor bank raises the voltage in one jump.
+
+00:05:14.110 --> 00:05:18.995
+Roughly, the jump is the size of the bank divided by the short-circuit power.
+
+00:05:19.235 --> 00:05:24.569
+Here, seven point two megavars and two hundred forty MVA give three percent.
+
+00:05:25.149 --> 00:05:27.730
+Three percent is three point six volts.
+
+00:05:27.970 --> 00:05:31.234
+But the band of the tap changer is only two volts.
+
+00:05:31.814 --> 00:05:37.638
+So the bank switches on, the tap changer steps down, then the bank switches off, and so on.
+
+00:05:37.878 --> 00:05:39.499
+The two controls fight.
+
+00:05:40.079 --> 00:05:42.106
+The cure is to divide the work.
+
+00:05:42.346 --> 00:05:45.077
+The bank follows the reactive power, slowly.
+
+00:05:45.317 --> 00:05:47.749
+The tap changer follows the voltage.
+
+00:05:49.089 --> 00:05:52.822
+When a large generator is lost, the frequency falls.
+
+00:05:53.402 --> 00:05:59.002
+Underfrequency relays then disconnect load in steps, for example at fifty-nine
+
+00:05:59.002 --> 00:06:03.813
+point five, fifty-nine point two, and fifty-eight point nine hertz.
+
+00:06:04.053 --> 00:06:07.082
+Your regional plan gives the actual values.
+
+00:06:07.322 --> 00:06:10.842
+The relays do this alone, without any communication.
+
+00:06:11.422 --> 00:06:13.363
+Automation has another role.
+
+00:06:13.603 --> 00:06:17.059
+It checks that behind each step there is enough load today.
+
+00:06:17.639 --> 00:06:19.346
+And it looks at the direction.
+
+00:06:19.586 --> 00:06:23.682
+A feeder with much solar power may deliver energy at noon.
+
+00:06:23.922 --> 00:06:26.802
+Opening it would make things worse, so it is skipped.
+
+00:06:28.142 --> 00:06:30.126
+Now to the operator's screen.
+
+00:06:30.366 --> 00:06:33.182
+Its quality shows on the worst day of the year.
+
+00:06:33.422 --> 00:06:38.158
+Use quiet colors for the normal state, and strong colors only for trouble.
+
+00:06:38.738 --> 00:06:41.981
+Show the state of a breaker by form and by color.
+
+00:06:42.221 --> 00:06:46.189
+About one man in twelve has difficulty with red and green.
+
+00:06:46.769 --> 00:06:49.243
+Bad quality must be visible at first sight.
+
+00:06:50.583 --> 00:06:51.970
+What is an alarm?
+
+00:06:52.210 --> 00:06:54.706
+It is a message that needs an action.
+
+00:06:54.946 --> 00:06:57.847
+Everything else is only an event for the list.
+
+00:06:58.427 --> 00:07:02.502
+About one alarm in ten minutes is comfortable for an operator.
+
+00:07:02.742 --> 00:07:05.046
+More than ten in ten minutes is a flood.
+
+00:07:05.626 --> 00:07:08.527
+At one station, a battery charger failed.
+
+00:07:08.767 --> 00:07:13.845
+Ninety minutes later the DC voltage dropped, and all devices complained.
+
+00:07:14.085 --> 00:07:16.666
+Four hundred twelve alarms in six minutes.
+
+00:07:17.246 --> 00:07:19.785
+The one alarm that mattered had come in time.
+
+00:07:20.025 --> 00:07:24.334
+But it had a low priority, and it stood between two door contacts.
+
+00:07:24.914 --> 00:07:28.839
+So give it a high priority, and a text that says what to do.
+
+00:07:29.079 --> 00:07:30.359
+Charger failed.
+
+00:07:30.599 --> 00:07:32.925
+The battery lasts about eight hours.
+
+00:07:33.165 --> 00:07:34.594
+Send a technician.
+
+00:07:35.934 --> 00:07:39.475
+A scheme is not tested when the normal sequence works.
+
+00:07:39.715 --> 00:07:40.931
+Ask: what if?
+
+00:07:41.511 --> 00:07:43.922
+What if the source sags for half a second?
+
+00:07:44.162 --> 00:07:45.250
+No action.
+
+00:07:45.830 --> 00:07:47.750
+What if a VT fuse blows?
+
+00:07:47.990 --> 00:07:49.931
+No transfer, but an alarm.
+
+00:07:50.511 --> 00:07:52.325
+What if the bus has a fault?
+
+00:07:52.565 --> 00:07:53.781
+No transfer.
+
+00:07:54.361 --> 00:07:56.707
+What if the main breaker does not open?
+
+00:07:56.947 --> 00:07:58.867
+Then the tie must stay open.
+
+00:07:59.447 --> 00:08:02.455
+And what if the controller restarts in the middle of it all?
+
+00:08:02.695 --> 00:08:04.829
+It must come back in a safe state.
+
+00:08:05.069 --> 00:08:07.842
+Write down the expected answer before the test.
+
+00:08:09.182 --> 00:08:10.398
+Let us sum up.
+
+00:08:10.638 --> 00:08:15.886
+Every scheme has an off switch, a lockout, and knows the quality of its inputs.
+
+00:08:16.466 --> 00:08:18.663
+Interlocks need confirmed positions.
+
+00:08:19.243 --> 00:08:24.150
+A transfer means detect, check, open, wait, shed if necessary, and close.
+
+00:08:24.730 --> 00:08:27.951
+Two controls on one bus must divide the work.
+
+00:08:28.531 --> 00:08:31.987
+An alarm needs an action, and a test needs a what if.
+
+00:08:32.227 --> 00:08:35.833
+In chapter eight we leave the station, on optical fiber.
+
+00:08:36.073 --> 00:08:37.566
+Thank you for watching.

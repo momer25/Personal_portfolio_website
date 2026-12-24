@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 21.57,
+  "title": "Microwave: more than a line of sight",
+  "sections": [
+   "9.1"
+  ]
+ },
+ {
+  "t": 53.71,
+  "title": "Example: how high must the towers be?",
+  "sections": [
+   "9.1"
+  ]
+ },
+ {
+  "t": 82.85,
+  "title": "The radio budget",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 129.75,
+  "title": "Fading: the summer night",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 158.4,
+  "title": "Example: minutes per year",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 190.03,
+  "title": "Radio for thousands of small devices",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 240.75,
+  "title": "Power line carrier: the line as a cable",
+  "sections": [
+   "9.5"
+  ]
+ },
+ {
+  "t": 278.87,
+  "title": "Example: one capacitor, two worlds",
+  "sections": [
+   "9.5"
+  ]
+ },
+ {
+  "t": 304.87,
+  "title": "The carrier budget",
+  "sections": [
+   "9.6"
+  ]
+ },
+ {
+  "t": 348.45,
+  "title": "Carrier for protection: blocking",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 391.8,
+  "title": "Carrier for protection: guard and trip",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 423.01,
+  "title": "Choosing a medium",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 458.71,
+  "title": "Story: always in July, always at night",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 491.17,
+  "title": "Summary",
+  "sections": [
+   "9.1",
+   "9.2",
+   "9.3",
+   "9.4",
+   "9.5",
+   "9.6",
+   "9.7",
+   "9.8"
+  ]
+ }
+]

@@ -1,0 +1,430 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.141
+Welcome to chapter nine, radio and power line carrier.
+
+00:00:04.721 --> 00:00:10.822
+Where no cable goes, waves travel through the air, or along the high-voltage line itself.
+
+00:00:11.062 --> 00:00:13.110
+Both ways are older than fiber.
+
+00:00:13.350 --> 00:00:14.971
+Both are still being built.
+
+00:00:15.211 --> 00:00:16.918
+And both have their own weather.
+
+00:00:17.498 --> 00:00:20.677
+These are sections nine point one to nine point eight.
+
+00:00:22.017 --> 00:00:29.099
+Microwave links connect mountain tops, stations, and control centers, over ten to sixty kilometers.
+
+00:00:29.339 --> 00:00:30.833
+They need a free path.
+
+00:00:31.073 --> 00:00:33.035
+But free means more than visible.
+
+00:00:33.615 --> 00:00:35.279
+First, the earth is curved.
+
+00:00:35.519 --> 00:00:38.399
+Between the towers, the ground bulges upward.
+
+00:00:38.979 --> 00:00:41.475
+Second, a radio beam is not a line.
+
+00:00:41.715 --> 00:00:45.363
+It is shaped like a long cigar, called the Fresnel zone.
+
+00:00:45.603 --> 00:00:49.059
+At least sixty percent of its radius must stay free.
+
+00:00:49.639 --> 00:00:51.261
+And third, there are trees.
+
+00:00:51.501 --> 00:00:52.823
+And trees grow.
+
+00:00:54.163 --> 00:00:55.358
+An example.
+
+00:00:55.598 --> 00:01:00.313
+The path is forty-two kilometers long, at six point seven gigahertz.
+
+00:01:00.553 --> 00:01:04.435
+In the middle, the earth bulges by twenty-five point nine meters.
+
+00:01:05.015 --> 00:01:09.303
+The Fresnel zone has a radius of twenty-one point seven meters.
+
+00:01:09.543 --> 00:01:11.783
+Sixty percent of that is thirteen.
+
+00:01:12.363 --> 00:01:14.689
+The trees are fifteen meters high.
+
+00:01:15.269 --> 00:01:18.277
+Together that is fifty-four meters, at both ends.
+
+00:01:18.517 --> 00:01:20.031
+That is a high tower.
+
+00:01:20.271 --> 00:01:21.957
+So we build them on hills.
+
+00:01:23.297 --> 00:01:24.811
+Now the link budget.
+
+00:01:25.051 --> 00:01:29.911
+The loss in free space is ninety-two point four five, plus twenty log
+
+00:01:29.911 --> 00:01:35.334
+of the frequency in gigahertz, plus twenty log of the distance in kilometers.
+
+00:01:35.574 --> 00:01:39.201
+For our path, that is one hundred forty-one decibels.
+
+00:01:39.441 --> 00:01:40.763
+This looks hopeless.
+
+00:01:41.343 --> 00:01:43.221
+But the antennas help twice.
+
+00:01:43.461 --> 00:01:49.370
+Each one gives almost thirty-nine decibels, because it collects the power into a narrow beam.
+
+00:01:49.610 --> 00:01:52.895
+We receive minus thirty-eight point eight dBm.
+
+00:01:53.475 --> 00:01:55.971
+The receiver needs minus seventy-six.
+
+00:01:56.211 --> 00:01:58.451
+So thirty-seven decibels are left.
+
+00:01:58.691 --> 00:02:00.590
+This is called the fade margin.
+
+00:02:01.170 --> 00:02:04.839
+Notice that twice the distance costs only six decibels.
+
+00:02:05.079 --> 00:02:08.855
+In fiber, twice the length doubles the loss in decibels.
+
+00:02:10.195 --> 00:02:12.435
+Why do we need so much margin?
+
+00:02:12.675 --> 00:02:15.747
+On calm, humid nights, the air forms layers.
+
+00:02:16.327 --> 00:02:19.186
+The beam then arrives on two ways at once.
+
+00:02:19.426 --> 00:02:22.221
+At some moments, the two cancel each other.
+
+00:02:22.801 --> 00:02:28.134
+For some seconds, the level can drop by twenty, thirty, or even forty decibels.
+
+00:02:28.714 --> 00:02:32.938
+A second antenna, ten to fifteen meters lower, helps very much.
+
+00:02:33.178 --> 00:02:35.482
+Both rarely fade at the same moment.
+
+00:02:35.722 --> 00:02:37.514
+This is space diversity.
+
+00:02:38.854 --> 00:02:40.753
+We can estimate the outage.
+
+00:02:40.993 --> 00:02:45.131
+It grows with the frequency, and with the third power of the distance.
+
+00:02:45.371 --> 00:02:47.185
+And it falls with the margin.
+
+00:02:47.765 --> 00:02:51.263
+For our path, we get about seven and a half minutes per year.
+
+00:02:51.503 --> 00:02:56.175
+This is an availability of ninety-nine point nine nine eight six percent.
+
+00:02:56.755 --> 00:02:59.593
+Twice the distance means eight times the outage.
+
+00:02:59.833 --> 00:03:02.883
+Ten decibels more margin reduce it to a tenth.
+
+00:03:03.463 --> 00:03:06.877
+Above about ten gigahertz, rain becomes the problem.
+
+00:03:07.117 --> 00:03:09.143
+There, only shorter paths help.
+
+00:03:10.483 --> 00:03:16.670
+In distribution, there are thousands of switches and reclosers, each with a few bytes per minute.
+
+00:03:16.910 --> 00:03:22.073
+A classic solution is narrowband radio, with one master and many remotes.
+
+00:03:22.653 --> 00:03:26.557
+In a mesh, each device passes on the messages of its neighbors.
+
+00:03:26.797 --> 00:03:28.567
+This is popular for meters.
+
+00:03:28.807 --> 00:03:30.343
+But the delay varies.
+
+00:03:30.923 --> 00:03:33.995
+Public cellular is easy and almost everywhere.
+
+00:03:34.235 --> 00:03:35.878
+But ask one question.
+
+00:03:36.118 --> 00:03:38.913
+What happens after eight hours without power?
+
+00:03:39.153 --> 00:03:41.435
+That is when the utility needs it most.
+
+00:03:42.015 --> 00:03:45.429
+So many utilities build their own LTE network.
+
+00:03:45.669 --> 00:03:49.940
+In the United States, the FCC opened three plus three megahertz
+
+00:03:49.940 --> 00:03:54.415
+at nine hundred megahertz for this purpose in two thousand twenty.
+
+00:03:54.655 --> 00:03:59.861
+Since two thousand twenty-six, five plus five megahertz are also possible.
+
+00:04:01.201 --> 00:04:03.099
+Now to a very different idea.
+
+00:04:03.339 --> 00:04:06.472
+Power line carrier sends a signal of thirty to
+
+00:04:06.472 --> 00:04:10.763
+five hundred kilohertz along the high-voltage conductor itself.
+
+00:04:11.343 --> 00:04:15.845
+How do we connect a small transmitter to two hundred thirty thousand volts?
+
+00:04:16.085 --> 00:04:17.813
+Through a coupling capacitor.
+
+00:04:18.053 --> 00:04:20.719
+It blocks sixty hertz and passes the carrier.
+
+00:04:21.299 --> 00:04:23.881
+The tuner cancels the remaining reactance.
+
+00:04:24.121 --> 00:04:28.025
+The drain coil leads the small sixty hertz current to ground.
+
+00:04:28.605 --> 00:04:32.850
+And the line trap carries the full load current, but blocks the carrier.
+
+00:04:33.090 --> 00:04:37.975
+Without it, the signal would flow into the bus and get lost in the other lines.
+
+00:04:39.315 --> 00:04:41.299
+Let us calculate the capacitor.
+
+00:04:41.539 --> 00:04:44.121
+The reactance is one over two pi f C.
+
+00:04:44.701 --> 00:04:49.543
+Five nanofarads at sixty hertz are five hundred thirty thousand ohms.
+
+00:04:49.783 --> 00:04:52.834
+So only a quarter of an ampere flows to ground.
+
+00:04:53.414 --> 00:04:58.875
+At two hundred kilohertz, the same capacitor has only one hundred fifty-nine ohms.
+
+00:04:59.455 --> 00:05:03.978
+And the tuner cancels these with one hundred twenty-seven microhenries.
+
+00:05:05.318 --> 00:05:08.177
+The carrier budget for ninety-six kilometers.
+
+00:05:08.417 --> 00:05:12.001
+We send ten watts, which is plus forty dBm.
+
+00:05:12.241 --> 00:05:16.913
+The two ends lose six decibels, the coupling three, and the line about six.
+
+00:05:17.153 --> 00:05:19.819
+We receive plus twenty-five dBm.
+
+00:05:20.399 --> 00:05:23.237
+But a high-voltage line is a loud place.
+
+00:05:23.477 --> 00:05:28.746
+Corona and small arcs make a noise of minus eight dBm in this example.
+
+00:05:28.986 --> 00:05:31.930
+Our signal is thirty-three decibels above it.
+
+00:05:32.510 --> 00:05:36.947
+If the receiver needs fifteen, we have a margin of eighteen decibels.
+
+00:05:37.527 --> 00:05:40.365
+The worst enemy is frost on the conductors.
+
+00:05:40.605 --> 00:05:44.850
+It increases the loss strongly, and more so at high frequencies.
+
+00:05:45.090 --> 00:05:47.565
+So long lines use low frequencies.
+
+00:05:48.905 --> 00:05:50.889
+How do relays use the carrier?
+
+00:05:51.129 --> 00:05:54.457
+The classic scheme is blocking, with an on-off carrier.
+
+00:05:54.697 --> 00:05:56.318
+At rest it is silent.
+
+00:05:56.898 --> 00:06:00.290
+For a fault outside the line, one end sends a block.
+
+00:06:00.530 --> 00:06:05.010
+The line itself is healthy, so the signal arrives, and nobody trips.
+
+00:06:05.590 --> 00:06:08.470
+For a fault on the line, no signal is needed.
+
+00:06:08.710 --> 00:06:12.550
+Both ends see the fault, no block arrives, and both trip.
+
+00:06:12.790 --> 00:06:14.433
+That is the elegance of it.
+
+00:06:14.673 --> 00:06:17.873
+The fault cannot destroy a signal that nobody needs.
+
+00:06:18.453 --> 00:06:20.437
+The weak side is security.
+
+00:06:20.677 --> 00:06:24.431
+If the block is missing, the line trips for a fault outside.
+
+00:06:24.671 --> 00:06:28.149
+And a silent channel does not tell you that it is broken.
+
+00:06:28.389 --> 00:06:30.906
+So test it automatically, every day.
+
+00:06:32.246 --> 00:06:34.465
+The other way is frequency-shift keying.
+
+00:06:34.705 --> 00:06:36.859
+The transmitter is always on the air.
+
+00:06:37.099 --> 00:06:42.475
+At rest it sends the guard frequency, and on command it shifts to the trip frequency.
+
+00:06:43.055 --> 00:06:46.149
+So the guard supervises the channel all the time.
+
+00:06:46.729 --> 00:06:49.054
+But what if the fault swallows the signal?
+
+00:06:49.294 --> 00:06:53.121
+Then the unblocking logic allows a trip for a short window,
+
+00:06:53.121 --> 00:06:57.337
+typically one hundred fifty milliseconds after the guard is lost.
+
+00:06:57.917 --> 00:07:02.119
+After this window the channel is locked, until the guard returns.
+
+00:07:03.459 --> 00:07:05.337
+Which medium should we choose?
+
+00:07:05.917 --> 00:07:08.626
+Fiber has almost unlimited capacity.
+
+00:07:08.866 --> 00:07:13.517
+Carrier has only a few kilobits per second, which is enough for a relay.
+
+00:07:14.097 --> 00:07:15.889
+They fail for different reasons.
+
+00:07:16.129 --> 00:07:21.846
+Fiber with a cable cut, microwave with fading, carrier with a line fault or frost.
+
+00:07:22.426 --> 00:07:24.837
+The cost of fiber depends on the length.
+
+00:07:25.077 --> 00:07:30.218
+The cost of microwave depends on the towers, and that of carrier on the terminals.
+
+00:07:30.798 --> 00:07:33.507
+Real redundancy comes from different media.
+
+00:07:33.747 --> 00:07:37.822
+Relay A on fiber, and relay B on microwave or carrier.
+
+00:07:39.162 --> 00:07:40.677
+A story to finish.
+
+00:07:40.917 --> 00:07:46.101
+A microwave path across a lake lost its signal for about a minute at a time.
+
+00:07:46.341 --> 00:07:50.693
+Always between two and five in the morning, and always in July.
+
+00:07:51.273 --> 00:07:53.534
+Technicians changed the radio twice.
+
+00:07:53.774 --> 00:07:56.419
+During the day, of course, when everything worked.
+
+00:07:56.999 --> 00:07:59.602
+Then someone compared the times with the weather.
+
+00:07:59.842 --> 00:08:01.805
+They were calm and humid nights.
+
+00:08:02.385 --> 00:08:06.054
+A second antenna, twelve meters lower, ended the problem.
+
+00:08:06.294 --> 00:08:10.283
+If a fault has a time of day, ask what the time of day changes.
+
+00:08:11.623 --> 00:08:12.839
+Let us sum up.
+
+00:08:13.079 --> 00:08:18.903
+For a microwave path, add the bulge, sixty percent of the Fresnel zone, and the trees.
+
+00:08:19.483 --> 00:08:23.942
+The fade margin buys availability, and diversity is even better.
+
+00:08:24.522 --> 00:08:29.237
+Ask for every public service what happens after eight hours without power.
+
+00:08:29.817 --> 00:08:34.915
+A carrier needs a coupling capacitor, a tuner, a drain coil, and a trap.
+
+00:08:35.495 --> 00:08:38.418
+Blocking needs no signal for an internal fault.
+
+00:08:38.658 --> 00:08:41.495
+And different media give real redundancy.
+
+00:08:41.735 --> 00:08:45.319
+In chapter ten we join all these links to a network.
+
+00:08:45.559 --> 00:08:47.053
+Thank you for watching.

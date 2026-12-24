@@ -1,0 +1,98 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 17.99,
+  "title": "Power when the lights go out",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 50.42,
+  "title": "Example: sizing the battery",
+  "sections": [
+   "14.2"
+  ]
+ },
+ {
+  "t": 98.48,
+  "title": "A hostile environment",
+  "sections": [
+   "14.3"
+  ]
+ },
+ {
+  "t": 125.06,
+  "title": "Example: the hidden link",
+  "sections": [
+   "14.4"
+  ]
+ },
+ {
+  "t": 159.08,
+  "title": "From need to design",
+  "sections": [
+   "14.5"
+  ]
+ },
+ {
+  "t": 186.43,
+  "title": "Testing in steps",
+  "sections": [
+   "14.6"
+  ]
+ },
+ {
+  "t": 220.23,
+  "title": "Commissioning and the years after",
+  "sections": [
+   "14.7"
+  ]
+ },
+ {
+  "t": 248.22,
+  "title": "The complete station: Lakeside",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 290.57,
+  "title": "How much goes over the wide-area network?",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 321.09,
+  "title": "How fast is a remote trip?",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 341.05,
+  "title": "Story: the last test",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 375.0,
+  "title": "Summary",
+  "sections": [
+   "14.1",
+   "14.2",
+   "14.3",
+   "14.4",
+   "14.5",
+   "14.6",
+   "14.7",
+   "14.8"
+  ]
+ }
+]

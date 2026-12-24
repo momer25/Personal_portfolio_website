@@ -1,0 +1,451 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.738
+Welcome to chapter two, field signals and intelligent devices.
+
+00:00:05.318 --> 00:00:09.889
+Every number on a screen, and every command to a breaker, begins
+
+00:00:09.889 --> 00:00:13.531
+or ends as a voltage or a current on a copper wire.
+
+00:00:13.771 --> 00:00:17.398
+If the signal is wrong here, no protocol can repair it.
+
+00:00:17.978 --> 00:00:21.114
+These are sections two point one to two point seven.
+
+00:00:22.454 --> 00:00:26.870
+A station has thousands of signals, but only four basic kinds.
+
+00:00:27.110 --> 00:00:31.377
+A status, or digital input, tells you that something is on or off.
+
+00:00:31.957 --> 00:00:37.717
+An analog input is a measured value, such as amperes, kilovolts, or oil temperature.
+
+00:00:38.297 --> 00:00:41.582
+A control, or digital output, goes the other way.
+
+00:00:41.822 --> 00:00:44.254
+It trips, closes, raises, or lowers.
+
+00:00:44.834 --> 00:00:49.719
+And a setpoint, or analog output, tells a controller which value we want.
+
+00:00:50.299 --> 00:00:55.889
+The list of all signals, with their names, scaling, and addresses, is called the points list.
+
+00:00:56.129 --> 00:01:00.118
+It is the most important document in an automation project.
+
+00:01:00.358 --> 00:01:03.857
+Most trouble in commissioning can be traced to an error in it.
+
+00:01:05.197 --> 00:01:07.543
+A status input asks one question.
+
+00:01:07.783 --> 00:01:09.895
+Is there voltage at my terminals?
+
+00:01:10.135 --> 00:01:12.546
+The voltage comes from the station battery.
+
+00:01:12.786 --> 00:01:18.759
+Follow the loop: positive, fuse, the contact in the yard, the input, and back to negative.
+
+00:01:19.339 --> 00:01:22.049
+This voltage is called the wetting voltage.
+
+00:01:22.629 --> 00:01:24.826
+Here we use a fifty-two a contact.
+
+00:01:25.066 --> 00:01:27.306
+It is closed when the breaker is closed.
+
+00:01:27.886 --> 00:01:30.745
+The fifty-two b contact is the opposite.
+
+00:01:30.985 --> 00:01:33.289
+It is closed when the breaker is open.
+
+00:01:34.629 --> 00:01:37.103
+At which voltage should the input respond?
+
+00:01:37.343 --> 00:01:44.597
+For a battery of one hundred twenty-five volts, set the threshold near one hundred volts, not near fifty.
+
+00:01:45.177 --> 00:01:48.547
+The reason is that station batteries are not grounded.
+
+00:01:48.787 --> 00:01:50.131
+Both poles float.
+
+00:01:50.711 --> 00:01:54.877
+When one wire touches ground by accident, about half the battery
+
+00:01:54.877 --> 00:01:58.327
+voltage can appear on an input whose contact is open.
+
+00:01:58.567 --> 00:02:00.253
+That is sixty-two volts.
+
+00:02:00.833 --> 00:02:06.422
+An input with a low threshold then reports a breaker operation that never happened.
+
+00:02:07.762 --> 00:02:09.362
+There is one more effect.
+
+00:02:09.602 --> 00:02:12.674
+A mechanical contact bounces when it closes.
+
+00:02:12.914 --> 00:02:16.093
+For a few milliseconds the signal goes on and off.
+
+00:02:16.673 --> 00:02:21.430
+The input waits until the signal is steady, typically two to ten milliseconds.
+
+00:02:21.670 --> 00:02:23.249
+This is called debouncing.
+
+00:02:23.829 --> 00:02:30.293
+But a careful device stamps the event with the time of the first edge, not with the end of the waiting time.
+
+00:02:31.633 --> 00:02:36.305
+One contact cannot distinguish an open breaker from a broken wire.
+
+00:02:36.545 --> 00:02:40.129
+So for important devices we connect both contacts.
+
+00:02:40.369 --> 00:02:44.145
+If only fifty-two b is closed, the breaker is open.
+
+00:02:44.725 --> 00:02:48.245
+If only fifty-two a is closed, the breaker is closed.
+
+00:02:48.825 --> 00:02:51.939
+If neither is closed, the breaker is just moving.
+
+00:02:52.179 --> 00:02:54.270
+Or the wetting voltage is lost.
+
+00:02:54.510 --> 00:02:57.817
+So we wait for the travel time, and then give an alarm.
+
+00:02:58.397 --> 00:03:03.154
+And if both are closed, something is wrong with the wiring or with a contact.
+
+00:03:04.494 --> 00:03:06.243
+Now think about alarms.
+
+00:03:06.483 --> 00:03:09.257
+Suppose the contact closes when there is trouble.
+
+00:03:09.497 --> 00:03:14.297
+If someone cuts the cable, the alarm can never arrive, and nobody knows.
+
+00:03:14.877 --> 00:03:19.485
+Now let the contact be closed in normal service and open on trouble.
+
+00:03:19.725 --> 00:03:22.221
+A cut cable looks exactly like trouble.
+
+00:03:22.461 --> 00:03:25.021
+The alarm comes, and someone will look.
+
+00:03:25.601 --> 00:03:29.803
+So wire the alarms such that a broken wire causes the alarm.
+
+00:03:31.143 --> 00:03:33.063
+Measurements enter in two ways.
+
+00:03:33.303 --> 00:03:40.791
+Mostly the relay or meter samples the CT and VT secondaries directly, and calculates everything itself.
+
+00:03:41.371 --> 00:03:45.126
+Or a transducer turns a quantity, such as a temperature,
+
+00:03:45.126 --> 00:03:48.881
+into a small direct current of four to twenty milliamps.
+
+00:03:49.121 --> 00:03:53.771
+A current is the same at each point of the loop, however long the wire is.
+
+00:03:54.351 --> 00:03:56.357
+The scaling is a straight line.
+
+00:03:56.597 --> 00:04:00.351
+The span of sixteen milliamps corresponds to the full range.
+
+00:04:00.931 --> 00:04:07.353
+And because the lowest value is four milliamps, zero milliamps can only mean that the loop is broken.
+
+00:04:08.693 --> 00:04:09.887
+An example.
+
+00:04:10.127 --> 00:04:15.503
+A transducer is scaled from minus five hundred to plus five hundred megawatts.
+
+00:04:15.743 --> 00:04:18.687
+The loop current is fourteen point four milliamps.
+
+00:04:19.267 --> 00:04:23.598
+Ten point four sixteenths of one thousand is six hundred fifty.
+
+00:04:23.838 --> 00:04:27.443
+Minus five hundred gives plus one hundred fifty megawatts.
+
+00:04:28.023 --> 00:04:29.559
+Notice where zero is.
+
+00:04:29.799 --> 00:04:32.786
+Zero power is twelve milliamps, in the middle.
+
+00:04:33.026 --> 00:04:38.167
+If you inject four milliamps and expect zero, you will see minus five hundred.
+
+00:04:39.507 --> 00:04:43.923
+Many protocols send a measurement as a whole number of sixteen bits.
+
+00:04:44.163 --> 00:04:48.259
+The largest is thirty-two thousand seven hundred sixty-seven.
+
+00:04:48.499 --> 00:04:55.582
+If we choose six hundred megawatts as full scale, one count is about zero point zero one eight megawatts.
+
+00:04:56.162 --> 00:05:01.922
+So one hundred fifty megawatts is sent as the number eight thousand one hundred ninety-two.
+
+00:05:02.502 --> 00:05:07.046
+Now the control center uses five hundred as full scale, by mistake.
+
+00:05:07.286 --> 00:05:10.081
+It shows one hundred twenty-five megawatts.
+
+00:05:10.661 --> 00:05:12.325
+That value is believable.
+
+00:05:12.565 --> 00:05:14.101
+It moves with the load.
+
+00:05:14.341 --> 00:05:16.453
+And it is wrong by seventeen percent.
+
+00:05:17.033 --> 00:05:20.467
+So test every analog point at two values at least.
+
+00:05:20.707 --> 00:05:24.761
+Never only at zero, because zero is right in both scalings.
+
+00:05:26.101 --> 00:05:28.874
+A measurement changes a little all the time.
+
+00:05:29.114 --> 00:05:32.890
+If we sent every change, the channel would be full of noise.
+
+00:05:33.130 --> 00:05:39.381
+So the device reports only if the value differs from the last reported one by more than a deadband.
+
+00:05:39.961 --> 00:05:42.691
+A deadband that is too small floods the channel.
+
+00:05:43.271 --> 00:05:46.109
+One that is too large hides real changes.
+
+00:05:46.689 --> 00:05:50.699
+For example, five percent of twelve hundred amps is sixty amps.
+
+00:05:50.939 --> 00:05:56.699
+The current rises from three hundred to three hundred fifty-eight amps, and nothing is reported.
+
+00:05:57.279 --> 00:06:00.479
+Half a percent to two percent of full scale is usual.
+
+00:06:01.819 --> 00:06:04.422
+How accurate is the value on the screen?
+
+00:06:04.662 --> 00:06:06.731
+The error has several sources.
+
+00:06:06.971 --> 00:06:11.923
+Say, zero point six percent from the CT, zero point six from the
+
+00:06:11.923 --> 00:06:17.339
+VT, zero point two from the device, and one percent from the deadband.
+
+00:06:17.919 --> 00:06:22.079
+If they are independent, we take the root of the sum of the squares.
+
+00:06:22.319 --> 00:06:24.751
+The result is one point three three percent.
+
+00:06:25.331 --> 00:06:27.870
+A better relay would change almost nothing.
+
+00:06:28.110 --> 00:06:31.694
+A smaller deadband helps at once, and it costs nothing.
+
+00:06:33.034 --> 00:06:35.082
+Now the other direction, commands.
+
+00:06:35.322 --> 00:06:39.631
+A command moves real equipment, and somebody may be working on it.
+
+00:06:39.871 --> 00:06:42.069
+So there are several barriers in series.
+
+00:06:42.309 --> 00:06:45.573
+First, the local remote switch, device forty-three.
+
+00:06:45.813 --> 00:06:48.757
+In local, no command from outside gets through.
+
+00:06:49.337 --> 00:06:50.702
+Then the interlocks.
+
+00:06:50.942 --> 00:06:53.075
+Is the synchronism check fulfilled?
+
+00:06:53.315 --> 00:06:55.065
+Is the ground switch open?
+
+00:06:55.305 --> 00:06:57.075
+Is no lockout active?
+
+00:06:57.655 --> 00:07:02.178
+Only then does the output contact close, and the coil is energized.
+
+00:07:02.418 --> 00:07:06.343
+The breaker moves, and its auxiliary contact reports back.
+
+00:07:06.923 --> 00:07:11.510
+Remember, the output device knows only that its own contact closed.
+
+00:07:11.750 --> 00:07:15.697
+Only the status input tells you that the breaker really moved.
+
+00:07:17.037 --> 00:07:21.922
+There is also a barrier in the message itself, called select before operate.
+
+00:07:22.162 --> 00:07:24.871
+First, the control center selects one point.
+
+00:07:25.451 --> 00:07:28.673
+The station answers with the point that it has understood.
+
+00:07:29.253 --> 00:07:33.647
+Only if the answer is right does the control center send execute.
+
+00:07:33.887 --> 00:07:37.706
+And it must come within a time limit, for example ten seconds.
+
+00:07:38.286 --> 00:07:42.105
+Then the breaker operates, and the change of status confirms it.
+
+00:07:42.345 --> 00:07:45.950
+In this way, one wrong bit cannot operate the wrong breaker.
+
+00:07:47.290 --> 00:07:48.997
+A story from commissioning.
+
+00:07:49.237 --> 00:07:52.223
+The operator opened breaker eleven forty-two.
+
+00:07:52.463 --> 00:07:55.109
+In the yard, eleven forty-four opened.
+
+00:07:55.689 --> 00:07:59.721
+Someone had sorted the points list after the station was programmed.
+
+00:07:59.961 --> 00:08:01.902
+Two rows had changed places.
+
+00:08:02.482 --> 00:08:04.850
+The status points were wrong in the same way.
+
+00:08:05.090 --> 00:08:08.354
+So the screen showed that eleven forty-two was open.
+
+00:08:08.594 --> 00:08:10.727
+On the screen, the test had passed.
+
+00:08:11.307 --> 00:08:13.611
+Only the person in the yard noticed.
+
+00:08:13.851 --> 00:08:19.739
+So test every control point to the device itself, with someone who watches the mechanism.
+
+00:08:21.079 --> 00:08:25.367
+After a disturbance, the first question is always: what came first?
+
+00:08:25.607 --> 00:08:28.573
+The sequence of events record gives the answer.
+
+00:08:29.153 --> 00:08:33.121
+It lists all changes with a resolution of one millisecond.
+
+00:08:33.361 --> 00:08:37.051
+But this works only if all devices share a common clock.
+
+00:08:37.631 --> 00:08:39.914
+Resolution is not accuracy.
+
+00:08:40.154 --> 00:08:46.085
+If one clock is three hundred milliseconds wrong, you get a beautiful list, in the wrong order.
+
+00:08:47.425 --> 00:08:50.774
+A substation is a hostile place for electronics.
+
+00:08:51.014 --> 00:08:54.525
+When a disconnect switch opens a short piece of bus,
+
+00:08:54.525 --> 00:08:58.779
+the arc couples megahertz oscillations into every cable nearby.
+
+00:08:59.359 --> 00:09:02.730
+So we use shielded cables and isolated inputs.
+
+00:09:02.970 --> 00:09:07.343
+And the going and the returning wire always belong in the same cable.
+
+00:09:07.923 --> 00:09:15.027
+During a ground fault, the whole ground mat can rise by thousands of volts, compared with the world outside.
+
+00:09:15.607 --> 00:09:21.047
+Therefore, whatever leaves the building or crosses the fence goes on optical fiber.
+
+00:09:21.287 --> 00:09:22.973
+Glass does not conduct.
+
+00:09:24.313 --> 00:09:25.529
+Let us sum up.
+
+00:09:25.769 --> 00:09:28.051
+A status input is a complete loop.
+
+00:09:28.291 --> 00:09:31.513
+Its threshold lies above half the battery voltage.
+
+00:09:31.753 --> 00:09:36.062
+It is debounced, and important devices report with two contacts.
+
+00:09:36.642 --> 00:09:40.375
+For analogs, four milliamps is the bottom of the scale.
+
+00:09:40.615 --> 00:09:42.109
+Test at two values.
+
+00:09:42.689 --> 00:09:47.830
+The deadband is often the largest error, and the one that you can remove for free.
+
+00:09:48.410 --> 00:09:52.570
+Commands pass several barriers, and the status confirms the result.
+
+00:09:53.150 --> 00:09:55.049
+And events need a good clock.
+
+00:09:55.289 --> 00:09:58.937
+In chapter three, the signals become digital messages.
+
+00:09:59.177 --> 00:10:00.670
+Thank you for watching.

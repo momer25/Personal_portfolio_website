@@ -1,0 +1,132 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 22.0,
+  "title": "Four kinds of signals",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 64.75,
+  "title": "A status input is a complete circuit",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 94.18,
+  "title": "How much voltage is a \"one\"?",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 127.31,
+  "title": "Contacts bounce",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 151.18,
+  "title": "Two contacts tell four stories",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 184.04,
+  "title": "Which way should an alarm fail?",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 210.69,
+  "title": "Measurements: 4 to 20 milliamperes",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 248.24,
+  "title": "Example: from milliamperes to megawatts",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 279.06,
+  "title": "Example: counts on the wire",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 325.65,
+  "title": "Deadband: when to report",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 361.37,
+  "title": "How errors add",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 392.58,
+  "title": "The way of a command",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 436.59,
+  "title": "Select before operate",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 466.84,
+  "title": "Story: the right command, the wrong breaker",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 500.63,
+  "title": "Sequence of events",
+  "sections": [
+   "2.6"
+  ]
+ },
+ {
+  "t": 526.97,
+  "title": "A hostile place for electronics",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 563.86,
+  "title": "Summary",
+  "sections": [
+   "2.1",
+   "2.2",
+   "2.3",
+   "2.4",
+   "2.5",
+   "2.6",
+   "2.7"
+  ]
+ }
+]

@@ -1,0 +1,1710 @@
+{
+ "01": [
+  {
+   "q": "Where should an automatic decision be made?",
+   "options": [
+    "Always in the relay",
+    "At the lowest level that has all the information it needs",
+    "Always in the control center",
+    "At the level with the fastest computer"
+   ],
+   "answer": 1,
+   "why": "A lower level is faster and depends on fewer links. A higher level is needed only when information from several places is required.",
+   "section": "1.1"
+  },
+  {
+   "q": "Which device normally collects the data of a station and passes them to the control center?",
+   "options": [
+    "The gateway or RTU",
+    "The circuit switcher",
+    "The power transformer",
+    "The merging unit"
+   ],
+   "answer": 0,
+   "why": "The gateway or RTU stands between the station level and the control center. A merging unit only digitizes currents and voltages in the yard.",
+   "section": "1.2"
+  },
+  {
+   "q": "The relay needs 0.1 s, the gateway polls every 1 s, the center polls every 4 s, transmission takes 0.4 s and the screen refreshes every 1 s. How old can the value on the screen be?",
+   "options": [
+    "4.0 s",
+    "1.4 s",
+    "6.5 s",
+    "3.5 s"
+   ],
+   "answer": 2,
+   "why": "In the worst case all waits add in full: 0.1 + 1.0 + 4.0 + 0.4 + 1.0 = 6.5 s.",
+   "section": "1.3"
+  },
+  {
+   "q": "For the same path, what is the typical age of the value?",
+   "options": [
+    "0.5 s",
+    "3.5 s",
+    "5.0 s",
+    "6.5 s"
+   ],
+   "answer": 1,
+   "why": "On average, half of each waiting time passes: 0.1 + 0.5 + 2.0 + 0.4 + 0.5 = 3.5 s.",
+   "section": "1.3"
+  },
+  {
+   "q": "Why are events time-stamped in the relay and not on arrival in the control center?",
+   "options": [
+    "The delay of the path is unknown and variable",
+    "Relays store no other data",
+    "It saves bandwidth",
+    "The control center has no clock"
+   ],
+   "answer": 0,
+   "why": "Only a stamp at the source shows the true order of events.",
+   "section": "1.3"
+  },
+  {
+   "q": "Which function tolerates the least delay?",
+   "options": [
+    "A measurement for SCADA",
+    "A line current differential relay",
+    "The upload of a fault record",
+    "An operator command"
+   ],
+   "answer": 1,
+   "why": "A differential relay needs its data within about 5 ms and with a steady delay.",
+   "section": "1.4"
+  },
+  {
+   "q": "A network has an average delay of 2 ms, but sometimes 200 ms. For which use is it unsuitable?",
+   "options": [
+    "E-mail",
+    "Upload of fault records",
+    "Line differential protection",
+    "File transfer"
+   ],
+   "answer": 2,
+   "why": "Protection needs a delay that is nearly the same each time. This is called determinism.",
+   "section": "1.4"
+  },
+  {
+   "q": "Two devices, each with an availability of 0.99, are both needed. What is the availability of the chain?",
+   "options": [
+    "0.990",
+    "0.9999",
+    "0.995",
+    "0.980"
+   ],
+   "answer": 3,
+   "why": "In series, availabilities multiply: 0.99 × 0.99 = 0.9801.",
+   "section": "1.5"
+  },
+  {
+   "q": "Two independent paths each have an availability of 0.99. One is enough. What is the total availability?",
+   "options": [
+    "0.995",
+    "0.99",
+    "0.9801",
+    "0.9999"
+   ],
+   "answer": 3,
+   "why": "In parallel, unavailabilities multiply: 0.01 × 0.01 = 0.0001.",
+   "section": "1.5"
+  },
+  {
+   "q": "A device fails once in 8760 hours on average, and repair takes 8.76 hours. About how long is it down per year?",
+   "options": [
+    "88 hours",
+    "5 minutes",
+    "8.8 hours",
+    "53 minutes"
+   ],
+   "answer": 2,
+   "why": "The unavailability is about 8.76/8769 = 0.001, and 0.1% of a year is 8.8 hours.",
+   "section": "1.5"
+  }
+ ],
+ "02": [
+  {
+   "q": "A breaker position is what kind of signal?",
+   "options": [
+    "A setpoint",
+    "A control output",
+    "An analog input",
+    "A status or digital input"
+   ],
+   "answer": 3,
+   "why": "The position is open or closed, so it is a two-state input from the yard.",
+   "section": "2.1"
+  },
+  {
+   "q": "The 52a and 52b contacts both report 0 for ten seconds. What does this mean?",
+   "options": [
+    "The breaker is tripping normally",
+    "The breaker is closed",
+    "The breaker is open",
+    "The breaker is stuck between positions, or the wetting voltage is lost"
+   ],
+   "answer": 3,
+   "why": "Both contacts are open only briefly during normal travel. If the state lasts, something is wrong.",
+   "section": "2.2"
+  },
+  {
+   "q": "Why does a status input have a debounce filter?",
+   "options": [
+    "To change the voltage to DC",
+    "Contacts bounce for some milliseconds and would report many changes",
+    "To amplify the signal",
+    "To encrypt the state"
+   ],
+   "answer": 1,
+   "why": "Without a filter one movement of the contact would create a burst of events.",
+   "section": "2.2"
+  },
+  {
+   "q": "A 4 to 20 mA transducer covers 0 to 400 A. What current does 12 mA mean?",
+   "options": [
+    "300 A",
+    "200 A",
+    "240 A",
+    "150 A"
+   ],
+   "answer": 1,
+   "why": "(12 − 4)/16 = 0.5, and half of 400 A is 200 A.",
+   "section": "2.3"
+  },
+  {
+   "q": "What does a reading of 0 mA mean in a 4 to 20 mA loop?",
+   "options": [
+    "The value is at its maximum",
+    "The value is zero",
+    "A broken wire or lost supply",
+    "The value is negative"
+   ],
+   "answer": 2,
+   "why": "The live zero at 4 mA makes it possible to distinguish a fault from a true zero.",
+   "section": "2.3"
+  },
+  {
+   "q": "A signed 16-bit value has 32,767 counts for 600 MW. What is one count worth?",
+   "options": [
+    "0.18 MW",
+    "0.0018 MW",
+    "0.018 MW",
+    "1.8 MW"
+   ],
+   "answer": 2,
+   "why": "600/32,767 = 0.0183 MW.",
+   "section": "2.3"
+  },
+  {
+   "q": "A feeder is reported with a deadband of 2% of 1000 A. The last report was 300 A and the current is now 315 A. What does the control center show?",
+   "options": [
+    "315 A",
+    "320 A",
+    "307 A",
+    "300 A"
+   ],
+   "answer": 3,
+   "why": "The deadband is 20 A. The change of 15 A is not reported.",
+   "section": "2.4"
+  },
+  {
+   "q": "What is the purpose of select before operate?",
+   "options": [
+    "The station confirms the chosen point before anything moves",
+    "It makes commands faster",
+    "It saves energy in the trip coil",
+    "It replaces local interlocks"
+   ],
+   "answer": 0,
+   "why": "The first step only checks that the right point was understood. The second step executes it.",
+   "section": "2.5"
+  },
+  {
+   "q": "Which time resolution is usual for a sequence of events in a station?",
+   "options": [
+    "1 ms",
+    "1 s",
+    "100 ms",
+    "1 minute"
+   ],
+   "answer": 0,
+   "why": "Relays and breakers act within milliseconds. A coarser stamp would hide the order.",
+   "section": "2.6"
+  },
+  {
+   "q": "The two wires of a control circuit run in different cables. Why is this wrong?",
+   "options": [
+    "The color code is violated",
+    "The circuit becomes too slow",
+    "They form a large loop in which switching induces voltage",
+    "The resistance doubles"
+   ],
+   "answer": 2,
+   "why": "Both conductors of a circuit belong in the same cable, so that the induced voltages cancel.",
+   "section": "2.7"
+  }
+ ],
+ "03": [
+  {
+   "q": "What is hexadecimal 2F in decimal?",
+   "options": [
+    "42",
+    "47",
+    "215",
+    "32"
+   ],
+   "answer": 1,
+   "why": "2 × 16 + 15 = 47.",
+   "section": "3.1"
+  },
+  {
+   "q": "A serial link uses 1 start bit, 8 data bits, no parity and 1 stop bit at 9600 bit/s. How long does one character take?",
+   "options": [
+    "0.10 ms",
+    "9.6 ms",
+    "0.83 ms",
+    "1.04 ms"
+   ],
+   "answer": 3,
+   "why": "Ten bits at 9600 bit/s take 10/9600 = 1.04 ms.",
+   "section": "3.2"
+  },
+  {
+   "q": "How long does a message of 292 characters take on that link?",
+   "options": [
+    "3.0 s",
+    "243 ms",
+    "30 ms",
+    "304 ms"
+   ],
+   "answer": 3,
+   "why": "292 × 10 / 9600 = 0.304 s.",
+   "section": "3.2"
+  },
+  {
+   "q": "Which statement about RS-485 is correct?",
+   "options": [
+    "It is a differential bus for several devices with a terminating resistor at each end",
+    "It is an optical interface",
+    "It connects exactly two devices",
+    "It needs no termination at any length"
+   ],
+   "answer": 0,
+   "why": "RS-485 allows many devices on a pair of wires. Resistors at both ends prevent reflections.",
+   "section": "3.3"
+  },
+  {
+   "q": "A master polls 20 stations, and each takes 0.25 s. How old can a value become because of polling?",
+   "options": [
+    "2.5 s",
+    "5 s",
+    "0.25 s",
+    "20 s"
+   ],
+   "answer": 1,
+   "why": "One round takes 20 × 0.25 = 5 s.",
+   "section": "3.4"
+  },
+  {
+   "q": "What does a CRC protect against?",
+   "options": [
+    "Accidental errors in transmission",
+    "An attacker who forges a message",
+    "Loss of power",
+    "Wrong scaling"
+   ],
+   "answer": 0,
+   "why": "An attacker can compute a new CRC. Protection against intent needs cryptography.",
+   "section": "3.5"
+  },
+  {
+   "q": "A receiver finds an error in the CRC of a DNP3 frame. What does it do?",
+   "options": [
+    "It corrects the bit",
+    "It opens the breaker",
+    "It discards the frame",
+    "It accepts the frame with a warning"
+   ],
+   "answer": 2,
+   "why": "The CRC only detects errors. The sender must repeat the message.",
+   "section": "3.5"
+  },
+  {
+   "q": "Which OSI layer forwards packets by IP address?",
+   "options": [
+    "The physical layer, 1",
+    "The data link layer, 2",
+    "The application layer, 7",
+    "The network layer, 3"
+   ],
+   "answer": 3,
+   "why": "IP addresses belong to layer 3. Switches work with MAC addresses on layer 2.",
+   "section": "3.6"
+  },
+  {
+   "q": "How long does light need for 200 km of fiber at 4.9 µs per km?",
+   "options": [
+    "0.98 ms",
+    "0.098 ms",
+    "9.8 ms",
+    "0.67 ms"
+   ],
+   "answer": 0,
+   "why": "200 × 4.9 µs = 980 µs.",
+   "section": "3.7"
+  },
+  {
+   "q": "A channel has 3 kHz bandwidth and a signal-to-noise ratio of 1023. What is its theoretical limit?",
+   "options": [
+    "10 kbit/s",
+    "3 Mbit/s",
+    "30 kbit/s",
+    "3 kbit/s"
+   ],
+   "answer": 2,
+   "why": "C = 3000 × log2(1 + 1023) = 3000 × 10 = 30,000 bit/s.",
+   "section": "3.8"
+  }
+ ],
+ "04": [
+  {
+   "q": "A switch receives a frame for a MAC address that it does not know. What does it do?",
+   "options": [
+    "It discards the frame",
+    "It returns the frame to the sender",
+    "It sends the frame out of all other ports",
+    "It asks a router"
+   ],
+   "answer": 2,
+   "why": "Unknown addresses are flooded. The answer teaches the switch where the device is.",
+   "section": "4.1"
+  },
+  {
+   "q": "A frame with gap has 1538 bytes. How long does it occupy a 100 Mbit/s port?",
+   "options": [
+    "1.23 ms",
+    "123 µs",
+    "15.4 µs",
+    "12.3 µs"
+   ],
+   "answer": 1,
+   "why": "1538 × 8 / 100,000,000 = 123 µs.",
+   "section": "4.2"
+  },
+  {
+   "q": "What can delay a trip message that has the highest priority in a switch?",
+   "options": [
+    "A frame whose transmission has already begun",
+    "Only frames of the same VLAN",
+    "All frames that are waiting",
+    "Nothing at all"
+   ],
+   "answer": 0,
+   "why": "Priority changes the order of the queue. It does not interrupt a frame that is being sent.",
+   "section": "4.2"
+  },
+  {
+   "q": "What does a VLAN do?",
+   "options": [
+    "It increases the speed of a port",
+    "It encrypts frames",
+    "It replaces a firewall",
+    "It divides one physical network into separate logical ones"
+   ],
+   "answer": 3,
+   "why": "A VLAN limits where broadcasts and multicasts go. It is not a security barrier by itself.",
+   "section": "4.3"
+  },
+  {
+   "q": "Someone connects two free ports of a switch with a cable, and there is no spanning tree. What happens?",
+   "options": [
+    "The switch assigns a new VLAN",
+    "Nothing",
+    "Broadcast frames circulate without end",
+    "The speed doubles"
+   ],
+   "answer": 2,
+   "why": "Ethernet frames have no hop limit, so a loop causes a broadcast storm.",
+   "section": "4.4"
+  },
+  {
+   "q": "What is the recovery time of PRP when one network fails?",
+   "options": [
+    "One poll cycle",
+    "Zero",
+    "About 2 s",
+    "About 50 ms"
+   ],
+   "answer": 1,
+   "why": "Every frame is sent on both networks at once. The second copy is already on its way.",
+   "section": "4.5"
+  },
+  {
+   "q": "What is the main danger of PRP in operation?",
+   "options": [
+    "Nobody notices that one network has failed",
+    "The delay doubles",
+    "It needs GPS",
+    "Both copies are executed as two commands"
+   ],
+   "answer": 0,
+   "why": "Everything continues to work, so the loss must be supervised and alarmed.",
+   "section": "4.5"
+  },
+  {
+   "q": "How many device addresses are usable in a /26 subnet?",
+   "options": [
+    "64",
+    "62",
+    "30",
+    "126"
+   ],
+   "answer": 1,
+   "why": "Six bits give 64 addresses. The first and the last are reserved.",
+   "section": "4.6"
+  },
+  {
+   "q": "Relay .20 and gateway .70 are in the block 10.20.30.0, divided into /26 subnets. What do they need to communicate?",
+   "options": [
+    "Nothing more",
+    "A longer cable",
+    "The same MAC address",
+    "A router"
+   ],
+   "answer": 3,
+   "why": ".20 is in the subnet .0 to .63, and .70 in .64 to .127. Different subnets need a router.",
+   "section": "4.6"
+  },
+  {
+   "q": "One stream of sampled values uses 5.6 Mbit/s. A 100 Mbit/s port may be loaded to 60%. How many streams fit?",
+   "options": [
+    "10",
+    "56",
+    "6",
+    "17"
+   ],
+   "answer": 0,
+   "why": "60/5.6 = 10.7, so ten streams fit.",
+   "section": "4.7"
+  }
+ ],
+ "05": [
+  {
+   "q": "Why does a SCADA protocol transmit a quality flag with every value?",
+   "options": [
+    "To compress the value",
+    "So that the operator knows whether the value can be trusted",
+    "To encrypt the value",
+    "To identify the vendor"
+   ],
+   "answer": 1,
+   "why": "A frozen or invalid value looks normal without such a mark.",
+   "section": "5.1"
+  },
+  {
+   "q": "Which Modbus function code reads holding registers?",
+   "options": [
+    "06",
+    "16",
+    "03",
+    "01"
+   ],
+   "answer": 2,
+   "why": "Code 03 reads holding registers, 06 writes one, and 16 writes several.",
+   "section": "5.2"
+  },
+  {
+   "q": "Which of these does basic Modbus not provide?",
+   "options": [
+    "Writing of bits",
+    "Several devices on one line",
+    "Time-stamped events",
+    "Reading of registers"
+   ],
+   "answer": 2,
+   "why": "Modbus only answers what the present value is. A short change between two polls is lost.",
+   "section": "5.2"
+  },
+  {
+   "q": "In DNP3, what is class 0?",
+   "options": [
+    "Time synchronization",
+    "Commands",
+    "The most urgent events",
+    "The present values of all points"
+   ],
+   "answer": 3,
+   "why": "Classes 1 to 3 hold events. Class 0 is the static data.",
+   "section": "5.3"
+  },
+  {
+   "q": "How are CRC bytes placed in a DNP3 link frame?",
+   "options": [
+    "Two bytes after the header and after every 16 bytes of data",
+    "One byte after each character",
+    "Two bytes at the end only",
+    "There is none"
+   ],
+   "answer": 0,
+   "why": "Frequent checks make DNP3 robust on noisy lines, at the price of overhead.",
+   "section": "5.4"
+  },
+  {
+   "q": "What does unsolicited reporting mean?",
+   "options": [
+    "The station sends events without being asked",
+    "Events are deleted after an hour",
+    "The operator must log in",
+    "The master polls faster"
+   ],
+   "answer": 0,
+   "why": "This saves the waiting time for the next poll.",
+   "section": "5.5"
+  },
+  {
+   "q": "The link was down for ten minutes. What does DNP3 do afterward?",
+   "options": [
+    "It sends only the last event",
+    "All events are lost",
+    "The station still delivers the stored events with their time stamps",
+    "It opens the breakers"
+   ],
+   "answer": 2,
+   "why": "Events stay in the buffer until the master confirms them.",
+   "section": "5.5"
+  },
+  {
+   "q": "Which DNP3 function codes belong to select before operate?",
+   "options": [
+    "5 and 6",
+    "3 and 4",
+    "129 and 130",
+    "1 and 2"
+   ],
+   "answer": 1,
+   "why": "Code 3 selects and code 4 operates. Code 5 is direct operate.",
+   "section": "5.6"
+  },
+  {
+   "q": "Which TCP port does IEC 60870-5-104 use?",
+   "options": [
+    "502",
+    "2404",
+    "443",
+    "20000"
+   ],
+   "answer": 1,
+   "why": "20000 belongs to DNP3 and 502 to Modbus.",
+   "section": "5.7"
+  },
+  {
+   "q": "What is ICCP used for?",
+   "options": [
+    "Tripping a breaker",
+    "Synchronizing clocks",
+    "Reading of meters by radio",
+    "Exchange of data between control centers"
+   ],
+   "answer": 3,
+   "why": "Each side defines in a table which values the other one may see.",
+   "section": "5.8"
+  }
+ ],
+ "06": [
+  {
+   "q": "Which service carries a trip signal between relays in the station?",
+   "options": [
+    "MMS",
+    "GOOSE",
+    "NTP",
+    "SCL"
+   ],
+   "answer": 1,
+   "why": "GOOSE is a fast multicast message. MMS is for reports and commands to and from clients.",
+   "section": "6.1"
+  },
+  {
+   "q": "What does the logical node name XCBR stand for?",
+   "options": [
+    "A measurement unit",
+    "A circuit breaker",
+    "A distance relay",
+    "A current transformer"
+   ],
+   "answer": 1,
+   "why": "X stands for switchgear. XCBR is the breaker and XSWI a disconnect.",
+   "section": "6.2"
+  },
+  {
+   "q": "Which logical node represents distance protection?",
+   "options": [
+    "PTOC",
+    "MMXU",
+    "XSWI",
+    "PDIS"
+   ],
+   "answer": 3,
+   "why": "P stands for protection, DIS for distance. PTOC is time overcurrent.",
+   "section": "6.2"
+  },
+  {
+   "q": "What is an advantage of a buffered report?",
+   "options": [
+    "It needs no client",
+    "It carries sampled values",
+    "Events are kept if the connection is interrupted",
+    "It is faster than GOOSE"
+   ],
+   "answer": 2,
+   "why": "After reconnection the client gets what it has missed.",
+   "section": "6.3"
+  },
+  {
+   "q": "How does GOOSE cope with a lost frame, although nobody confirms it?",
+   "options": [
+    "It repeats the message several times, at first quickly",
+    "It uses TCP",
+    "It sends an e-mail",
+    "It asks the receiver"
+   ],
+   "answer": 0,
+   "why": "After a change the message is repeated within milliseconds, then at growing intervals.",
+   "section": "6.4"
+  },
+  {
+   "q": "How does a subscriber notice that the GOOSE publisher has failed?",
+   "options": [
+    "It receives a CRC error",
+    "The breaker trips",
+    "The message does not arrive within its allowed time to live",
+    "The status number rises"
+   ],
+   "answer": 2,
+   "why": "Even without a change a message arrives regularly. Its absence is an alarm.",
+   "section": "6.4"
+  },
+  {
+   "q": "Why can GOOSE be faster than a hard-wired trip signal?",
+   "options": [
+    "Copper has no priority",
+    "The breaker opens faster",
+    "No output relay has to close and no input has to be filtered",
+    "Electricity is slower than light in air"
+   ],
+   "answer": 2,
+   "why": "The contact and the debounce filter take several milliseconds.",
+   "section": "6.5"
+  },
+  {
+   "q": "How many samples per second does the usual process bus stream carry at 60 Hz with 80 samples per cycle?",
+   "options": [
+    "4800",
+    "4000",
+    "80",
+    "60"
+   ],
+   "answer": 0,
+   "why": "80 × 60 = 4800.",
+   "section": "6.6"
+  },
+  {
+   "q": "Which file describes the complete station with all devices and their communication?",
+   "options": [
+    "CID",
+    "SSD",
+    "ICD",
+    "SCD"
+   ],
+   "answer": 3,
+   "why": "ICD describes one device's capabilities, CID the configuration of one device, and SCD the whole station.",
+   "section": "6.7"
+  },
+  {
+   "q": "What must be done to test one relay while the station is in service?",
+   "options": [
+    "Switch off the clock",
+    "Pull all network cables",
+    "Delete the SCD file",
+    "Set test mode, so that the others do not act on its messages"
+   ],
+   "answer": 3,
+   "why": "Messages with the test mark are processed only by devices that are also in test.",
+   "section": "6.8"
+  }
+ ],
+ "07": [
+  {
+   "q": "What does a seal-in, or latch, do in a control circuit?",
+   "options": [
+    "It counts operations",
+    "It keeps the output active after the triggering signal has ended",
+    "It inverts the signal",
+    "It delays the output"
+   ],
+   "answer": 1,
+   "why": "The output holds itself until a reset condition appears.",
+   "section": "7.1"
+  },
+  {
+   "q": "Why must the disconnect not be opened under load?",
+   "options": [
+    "It would be too slow",
+    "The relay would lose its time",
+    "It cannot interrupt the current, and an arc would remain",
+    "The breaker would close"
+   ],
+   "answer": 2,
+   "why": "Only the breaker can interrupt load current. Therefore the interlock demands that it is open.",
+   "section": "7.2"
+  },
+  {
+   "q": "Which condition belongs to closing the line ground switch 89G?",
+   "options": [
+    "Bus tie closed",
+    "Line disconnect open and no voltage on the line",
+    "Breaker closed",
+    "Line loaded"
+   ],
+   "answer": 1,
+   "why": "A ground switch on a live line would be a direct short circuit.",
+   "section": "7.2"
+  },
+  {
+   "q": "The position of a disconnect is reported as bad quality. What should the interlock do?",
+   "options": [
+    "Block the operation",
+    "Assume the last value",
+    "Assume it is open",
+    "Allow the operation"
+   ],
+   "answer": 0,
+   "why": "An unknown condition is treated as not fulfilled.",
+   "section": "7.2"
+  },
+  {
+   "q": "In a main-tie-main transfer, why must a bus fault block the closing of the tie?",
+   "options": [
+    "The tie breaker would be too slow",
+    "The load would be metered twice",
+    "The healthy source would feed the fault",
+    "The voltage would be too high"
+   ],
+   "answer": 2,
+   "why": "A transfer is for the loss of a source, not for a fault on the bus.",
+   "section": "7.3"
+  },
+  {
+   "q": "Which sequence is an open transition?",
+   "options": [
+    "Close the tie, then open the main breaker",
+    "Open the tie, then open the main breaker",
+    "Close both at once",
+    "Open the main breaker, then close the tie"
+   ],
+   "answer": 3,
+   "why": "In an open transition both sources are never connected. The load sees a short interruption.",
+   "section": "7.3"
+  },
+  {
+   "q": "A 5 Mvar capacitor bank is switched on at a bus with 250 MVA short-circuit capacity. By how much does the voltage rise?",
+   "options": [
+    "5%",
+    "20%",
+    "0.5%",
+    "2%"
+   ],
+   "answer": 3,
+   "why": "ΔV/V ≈ Q/S = 5/250 = 2%.",
+   "section": "7.4"
+  },
+  {
+   "q": "A tap changer and a capacitor control operate against each other all the time. What is a sensible cure?",
+   "options": [
+    "Wider bandwidths and different time delays, or one common control",
+    "Removing the VT",
+    "A larger capacitor",
+    "Shorter time delays for both"
+   ],
+   "answer": 0,
+   "why": "If one step of the bank moves the voltage across the band of the other, the two will hunt.",
+   "section": "7.4"
+  },
+  {
+   "q": "A station must shed at least 24 MW within its scheme. Feeders carry 9, 7, 6 and 5 MW. Which is the smallest sufficient choice?",
+   "options": [
+    "All four, 27 MW",
+    "9 + 7 + 6 MW",
+    "9 + 7 MW",
+    "9 + 6 + 5 MW"
+   ],
+   "answer": 0,
+   "why": "9 + 7 + 6 is only 22 MW, so all four are necessary.",
+   "section": "7.5"
+  },
+  {
+   "q": "One fault creates 400 alarms in a minute. What helps the operator most?",
+   "options": [
+    "Automatic deletion of all alarms",
+    "A louder signal",
+    "A second screen with the same list",
+    "Grouping and priorities, so that the cause is on top"
+   ],
+   "answer": 3,
+   "why": "The operator needs the cause and the action, not a list of consequences.",
+   "section": "7.6"
+  }
+ ],
+ "08": [
+  {
+   "q": "What is the greatest advantage of fiber in a substation?",
+   "options": [
+    "It carries power for the relay",
+    "It is easier to repair than copper",
+    "It needs no connectors",
+    "It does not conduct, so ground potential and noise have no effect"
+   ],
+   "answer": 3,
+   "why": "Glass carries no current between two grounding systems.",
+   "section": "8.1"
+  },
+  {
+   "q": "What keeps the light inside the core?",
+   "options": [
+    "A metal coating",
+    "The black cable jacket",
+    "Total reflection at the cladding, which has a lower index",
+    "A magnetic field"
+   ],
+   "answer": 2,
+   "why": "Light that meets the cladding at a flat angle is reflected completely.",
+   "section": "8.2"
+  },
+  {
+   "q": "Which fiber is suitable for a 60 km link?",
+   "options": [
+    "Multimode OM3",
+    "Single-mode",
+    "Plastic fiber",
+    "Any multimode"
+   ],
+   "answer": 1,
+   "why": "In multimode fiber the paths differ in length, and the pulse is smeared after a few hundred meters to kilometers.",
+   "section": "8.2"
+  },
+  {
+   "q": "A signal loses 3 dB. Which part of the power remains?",
+   "options": [
+    "97%",
+    "50%",
+    "30%",
+    "33%"
+   ],
+   "answer": 1,
+   "why": "A loss of 3 dB is a factor of 2.",
+   "section": "8.3"
+  },
+  {
+   "q": "A transmitter sends 0 dBm and the link has a loss of 20 dB. What arrives?",
+   "options": [
+    "0.05 mW",
+    "0.01 mW",
+    "20 mW",
+    "0.1 mW"
+   ],
+   "answer": 1,
+   "why": "−20 dBm corresponds to 0.01 mW.",
+   "section": "8.3"
+  },
+  {
+   "q": "A 50 km link has 0.25 dB/km, 10 splices of 0.1 dB and 2 connectors of 0.5 dB. What is the loss?",
+   "options": [
+    "13.5 dB",
+    "12.5 dB",
+    "14.5 dB",
+    "18.5 dB"
+   ],
+   "answer": 2,
+   "why": "12.5 + 1.0 + 1.0 = 14.5 dB.",
+   "section": "8.4"
+  },
+  {
+   "q": "The transmitter sends −3 dBm, the receiver needs −34 dBm, and the link loses 20 dB. What is the margin?",
+   "options": [
+    "11 dB",
+    "17 dB",
+    "31 dB",
+    "14 dB"
+   ],
+   "answer": 0,
+   "why": "The available budget is 31 dB, and 31 − 20 = 11 dB.",
+   "section": "8.4"
+  },
+  {
+   "q": "What is OPGW?",
+   "options": [
+    "A type of connector",
+    "An underwater cable",
+    "A cable hung below the conductors without metal",
+    "A ground wire of the line with fibers inside"
+   ],
+   "answer": 3,
+   "why": "The optical ground wire protects against lightning and carries the fibers. ADSS is the cable without metal.",
+   "section": "8.5"
+  },
+  {
+   "q": "An OTDR shows a reflection 100 µs after the pulse. Light travels 0.204 km per µs in the glass. How far is the break?",
+   "options": [
+    "10.2 km",
+    "5.1 km",
+    "20.4 km",
+    "102 km"
+   ],
+   "answer": 0,
+   "why": "The light travels there and back: 100 × 0.204 / 2 = 10.2 km.",
+   "section": "8.6"
+  },
+  {
+   "q": "What does wavelength multiplexing do?",
+   "options": [
+    "It sends several signals in different colors through one fiber",
+    "It removes the need for splices",
+    "It doubles the number of fibers",
+    "It increases the power of the laser"
+   ],
+   "answer": 0,
+   "why": "Each wavelength is a separate channel.",
+   "section": "8.7"
+  }
+ ],
+ "09": [
+  {
+   "q": "Why do microwave antennas stand on high towers?",
+   "options": [
+    "Air is thinner there",
+    "The path needs a free line of sight, including part of the Fresnel zone",
+    "To avoid licensing",
+    "To shorten the feeder cable"
+   ],
+   "answer": 1,
+   "why": "Obstacles near the direct line and the curvature of the earth reduce the signal.",
+   "section": "9.1"
+  },
+  {
+   "q": "The distance of a radio link doubles. How does the free-space loss change?",
+   "options": [
+    "It stays the same",
+    "It rises by 3 dB",
+    "It rises by 6 dB",
+    "It doubles in dB"
+   ],
+   "answer": 2,
+   "why": "20 log 2 = 6 dB.",
+   "section": "9.2"
+  },
+  {
+   "q": "A link transmits 30 dBm, has two antennas with 38 dB each, and a path loss of 141 dB. What is received?",
+   "options": [
+    "−35 dBm",
+    "−111 dBm",
+    "35 dBm",
+    "−73 dBm"
+   ],
+   "answer": 0,
+   "why": "30 + 38 + 38 − 141 = −35 dBm.",
+   "section": "9.2"
+  },
+  {
+   "q": "A link has an availability of 99.99%. How long may it be out per year?",
+   "options": [
+    "5 hours",
+    "5 minutes",
+    "53 minutes",
+    "8.8 hours"
+   ],
+   "answer": 2,
+   "why": "0.0001 × 525,600 min = 52.6 min.",
+   "section": "9.3"
+  },
+  {
+   "q": "What does space diversity do against fading?",
+   "options": [
+    "Two antennas at different heights, of which the better signal is used",
+    "It repeats each message three times",
+    "It uses a longer path",
+    "It doubles the power"
+   ],
+   "answer": 0,
+   "why": "Multipath fading rarely hits both antennas at the same moment.",
+   "section": "9.3"
+  },
+  {
+   "q": "What is the main reason to use a licensed frequency for critical control?",
+   "options": [
+    "It is free of charge",
+    "Its range is unlimited",
+    "It needs no antenna",
+    "Protection against interference by other users"
+   ],
+   "answer": 3,
+   "why": "In unlicensed bands one has no right to an undisturbed channel.",
+   "section": "9.4"
+  },
+  {
+   "q": "What does the line trap do in power line carrier?",
+   "options": [
+    "It amplifies the carrier",
+    "It blocks 60 Hz",
+    "It measures the current",
+    "It blocks the carrier but lets 60 Hz current pass"
+   ],
+   "answer": 3,
+   "why": "The parallel resonant circuit has a high impedance at the carrier frequency only.",
+   "section": "9.5"
+  },
+  {
+   "q": "What does the coupling capacitor do?",
+   "options": [
+    "It improves the power factor",
+    "It passes the carrier and blocks 60 Hz voltage",
+    "It grounds the line",
+    "It stores energy for tripping"
+   ],
+   "answer": 1,
+   "why": "At 200 kHz its impedance is 3333 times lower than at 60 Hz.",
+   "section": "9.5"
+  },
+  {
+   "q": "A carrier channel transmits 40 dBm, loses 18 dB, and the noise is −10 dBm. What is the signal-to-noise ratio?",
+   "options": [
+    "12 dB",
+    "32 dB",
+    "22 dB",
+    "50 dB"
+   ],
+   "answer": 1,
+   "why": "40 − 18 = 22 dBm at the receiver, and 22 − (−10) = 32 dB.",
+   "section": "9.6"
+  },
+  {
+   "q": "A blocking scheme by carrier fails in transmission during an external fault. What is the consequence?",
+   "options": [
+    "Nothing",
+    "The line can never be tripped",
+    "A false trip is possible",
+    "The carrier trips the bus"
+   ],
+   "answer": 2,
+   "why": "In a blocking scheme the missing signal permits tripping. It is dependable, but less secure.",
+   "section": "9.7"
+  }
+ ],
+ "10": [
+  {
+   "q": "Why is a TDM channel liked for protection?",
+   "options": [
+    "It is the cheapest",
+    "It needs no clock",
+    "It has unlimited capacity",
+    "Each channel has its own slot, so the delay is constant"
+   ],
+   "answer": 3,
+   "why": "The slot is reserved, whether or not there are data to send.",
+   "section": "10.1"
+  },
+  {
+   "q": "What is the rate of a T1 line with 24 channels of 8 bits and one framing bit, 8000 times per second?",
+   "options": [
+    "1.536 Mbit/s",
+    "2.048 Mbit/s",
+    "155 Mbit/s",
+    "1.544 Mbit/s"
+   ],
+   "answer": 3,
+   "why": "(24 × 8 + 1) × 8000 = 1.544 Mbit/s.",
+   "section": "10.1"
+  },
+  {
+   "q": "What do the routers inside an MPLS network look at to forward a packet?",
+   "options": [
+    "The content of the message",
+    "The MAC address of the relay",
+    "The label",
+    "The time stamp"
+   ],
+   "answer": 2,
+   "why": "The first router attaches the label. The others follow the prepared path.",
+   "section": "10.2"
+  },
+  {
+   "q": "Packing takes 1.0 ms, the jitter buffer 2.0 ms, 100 km of fiber 0.49 ms and nodes 0.3 ms. What is the delay?",
+   "options": [
+    "3.3 ms",
+    "2.8 ms",
+    "3.8 ms",
+    "1.8 ms"
+   ],
+   "answer": 2,
+   "why": "1.0 + 2.0 + 0.49 + 0.3 = 3.79 ms.",
+   "section": "10.2"
+  },
+  {
+   "q": "Why must direct transfer trip be more secure than a permissive signal?",
+   "options": [
+    "A false direct trip opens the breaker without any other condition",
+    "Its channel is longer",
+    "It carries more data",
+    "It is used more often"
+   ],
+   "answer": 0,
+   "why": "For a permissive signal, the local relay also has to see a fault.",
+   "section": "10.3"
+  },
+  {
+   "q": "A ping-pong relay sends at 0 ms and gets the answer at 11 ms. The other relay held the message for 3 ms. What delay does it assume for one direction?",
+   "options": [
+    "5.5 ms",
+    "8 ms",
+    "4 ms",
+    "7 ms"
+   ],
+   "answer": 2,
+   "why": "(11 − 3)/2 = 4 ms.",
+   "section": "10.4"
+  },
+  {
+   "q": "The channel needs 2 ms in one direction and 4 ms in the other. What is the angle error at 60 Hz?",
+   "options": [
+    "10.8°",
+    "43.2°",
+    "5.4°",
+    "21.6°"
+   ],
+   "answer": 3,
+   "why": "The time error is half of the 2 ms difference, 1 ms, and 1 ms is 21.6°.",
+   "section": "10.4"
+  },
+  {
+   "q": "What does IEEE C37.94 define?",
+   "options": [
+    "A time code",
+    "An optical interface between relay and multiplexer",
+    "A pilot scheme",
+    "A battery test"
+   ],
+   "answer": 1,
+   "why": "It replaces the copper cable in the station by multimode fiber.",
+   "section": "10.5"
+  },
+  {
+   "q": "A differential relay reports occasional channel errors, although the fiber is perfect. What should be checked first?",
+   "options": [
+    "The CT ratio",
+    "The clock setting: is there only one source of timing?",
+    "The color of the cable",
+    "The zone 2 delay"
+   ],
+   "answer": 1,
+   "why": "Two independent clocks cause slips, which appear as sporadic errors.",
+   "section": "10.5"
+  },
+  {
+   "q": "What should be tested on a protection channel besides its healthy state?",
+   "options": [
+    "Its behavior with a broken path, including asymmetry",
+    "Only its average load",
+    "Its voltage to ground",
+    "Its color code"
+   ],
+   "answer": 0,
+   "why": "The network may switch only one direction. This appears only when a path is broken.",
+   "section": "10.7"
+  }
+ ],
+ "11": [
+  {
+   "q": "A clock error of 100 µs corresponds to which angle at 60 Hz?",
+   "options": [
+    "0.022°",
+    "2.16°",
+    "21.6°",
+    "0.216°"
+   ],
+   "answer": 1,
+   "why": "21.6° per ms × 0.1 ms = 2.16°.",
+   "section": "11.1"
+  },
+  {
+   "q": "Why does a GPS receiver need four satellites?",
+   "options": [
+    "To measure the temperature",
+    "It has four unknowns: three coordinates and its own time error",
+    "Each covers a quarter of the sky",
+    "One is a reserve"
+   ],
+   "answer": 1,
+   "why": "Four unknowns need four equations.",
+   "section": "11.2"
+  },
+  {
+   "q": "An oscillator has an error of 5 × 10⁻¹⁰. After how long is the clock wrong by 1 µs in holdover?",
+   "options": [
+    "3.3 minutes",
+    "17 minutes",
+    "5.6 hours",
+    "33 minutes"
+   ],
+   "answer": 3,
+   "why": "1 µs / 5 × 10⁻¹⁰ = 2000 s, about 33 minutes.",
+   "section": "11.2"
+  },
+  {
+   "q": "Which method usually reaches only milliseconds?",
+   "options": [
+    "PTP with suitable switches",
+    "Unmodulated IRIG-B",
+    "NTP",
+    "A GPS receiver on site"
+   ],
+   "answer": 2,
+   "why": "NTP suffers from uneven delays in ordinary networks.",
+   "section": "11.3"
+  },
+  {
+   "q": "t1 = 0, t2 = 300, t3 = 900, t4 = 1000 µs. What is the offset of the device clock?",
+   "options": [
+    "+200 µs",
+    "−100 µs",
+    "+100 µs",
+    "+400 µs"
+   ],
+   "answer": 2,
+   "why": "((300 − 0) − (1000 − 900))/2 = 100 µs.",
+   "section": "11.4"
+  },
+  {
+   "q": "The reference clock may be wrong by 250 ns and each switch by 50 ns. What is the limit after 7 switches?",
+   "options": [
+    "600 ns",
+    "1000 ns",
+    "300 ns",
+    "350 ns"
+   ],
+   "answer": 0,
+   "why": "250 + 7 × 50 = 600 ns.",
+   "section": "11.4"
+  },
+  {
+   "q": "GPS fails, but all devices of a station still follow the same clock. Which function must be blocked?",
+   "options": [
+    "Bus protection on the process bus",
+    "Interlocking",
+    "Local sequence of events",
+    "A differential relay that uses GPS time from two stations"
+   ],
+   "answer": 3,
+   "why": "Inside the station a common time is enough. Between stations global time is needed.",
+   "section": "11.4"
+  },
+  {
+   "q": "What is the reference for the angle of a synchrophasor?",
+   "options": [
+    "A cosine of nominal frequency with its maximum at the full UTC second",
+    "The voltage of the nearest generator",
+    "The zero crossing of phase A",
+    "The first PMU that was installed"
+   ],
+   "answer": 0,
+   "why": "This reference is the same everywhere, so angles can be compared.",
+   "section": "11.6"
+  },
+  {
+   "q": "What is the limit of the total vector error in steady state?",
+   "options": [
+    "1%",
+    "5%",
+    "0.1%",
+    "10%"
+   ],
+   "answer": 0,
+   "why": "An angle error alone of 0.573° already uses up this 1%.",
+   "section": "11.6"
+  },
+  {
+   "q": "Two 230 kV buses are connected through 60 Ω, and the angle is 10°. How much power flows?",
+   "options": [
+    "15 MW",
+    "882 MW",
+    "868 MW",
+    "153 MW"
+   ],
+   "answer": 3,
+   "why": "230² / 60 × sin 10° = 881.7 × 0.1736 = 153 MW.",
+   "section": "11.8"
+  }
+ ],
+ "12": [
+  {
+   "q": "Two meters with equal accuracy show 80 and 84 MW. What does weighted least squares give?",
+   "options": [
+    "82 MW",
+    "81 MW",
+    "84 MW",
+    "80 MW"
+   ],
+   "answer": 0,
+   "why": "With equal weights the estimate is the mean.",
+   "section": "12.2"
+  },
+  {
+   "q": "Why does state estimation need more measurements than unknowns?",
+   "options": [
+    "To save bandwidth",
+    "The computer needs work",
+    "Only the surplus can reveal an error",
+    "To calculate the frequency"
+   ],
+   "answer": 2,
+   "why": "If there is no surplus, every wrong value fits perfectly.",
+   "section": "12.2"
+  },
+  {
+   "q": "Line A carries 180 MW, line B 100 MW with a limit of 200 MW. If A trips, 50% of its flow moves to B. What is the result?",
+   "options": [
+    "280 MW, not permitted",
+    "190 MW, permitted",
+    "190 MW, not permitted",
+    "150 MW, permitted"
+   ],
+   "answer": 1,
+   "why": "100 + 0.5 × 180 = 190 MW, below 200 MW.",
+   "section": "12.3"
+  },
+  {
+   "q": "What is the area control error for 520 MW actual and 500 MW scheduled export at 60.00 Hz?",
+   "options": [
+    "−20 MW",
+    "+1020 MW",
+    "0",
+    "+20 MW"
+   ],
+   "answer": 3,
+   "why": "At nominal frequency only the difference of the interchange remains.",
+   "section": "12.4"
+  },
+  {
+   "q": "Which control stops the fall of frequency within seconds after a generator trips?",
+   "options": [
+    "The market",
+    "The governors",
+    "State estimation",
+    "Automatic generation control"
+   ],
+   "answer": 1,
+   "why": "Primary control acts locally and at once. AGC then corrects the rest within minutes.",
+   "section": "12.4"
+  },
+  {
+   "q": "What happens to the voltage at the end of a feeder when a large solar plant there feeds back?",
+   "options": [
+    "It stays exactly the same",
+    "It becomes zero",
+    "It falls",
+    "It rises"
+   ],
+   "answer": 3,
+   "why": "The current flows in the opposite direction, so the voltage drop changes its sign.",
+   "section": "12.5"
+  },
+  {
+   "q": "Which device can interrupt a fault on the feeder?",
+   "options": [
+    "A sectionalizer",
+    "A motor-operated switch",
+    "A recloser",
+    "A fault indicator"
+   ],
+   "answer": 2,
+   "why": "The others have no breaking capacity for fault current, or only show it.",
+   "section": "12.6"
+  },
+  {
+   "q": "What is the right order of FLISR?",
+   "options": [
+    "Locate, isolate, restore",
+    "Locate, restore, isolate",
+    "Isolate, restore, locate",
+    "Restore, locate, isolate"
+   ],
+   "answer": 0,
+   "why": "The healthy parts may be connected only when the fault is isolated on both sides.",
+   "section": "12.7"
+  },
+  {
+   "q": "A fault interrupts 800 customers for 60 minutes. The utility serves 40,000 customers. How much does SAIDI rise?",
+   "options": [
+    "0.02 minutes",
+    "1.2 minutes",
+    "60 minutes",
+    "12 minutes"
+   ],
+   "answer": 1,
+   "why": "800 × 60 / 40,000 = 1.2 minutes.",
+   "section": "12.7"
+  },
+  {
+   "q": "The neighboring feeder carries 300 A of 400 A. The section to be restored needs 120 A. What should the scheme do?",
+   "options": [
+    "Not close the tie",
+    "Open the station breaker",
+    "Close the tie and wait",
+    "Close the tie"
+   ],
+   "answer": 0,
+   "why": "300 + 120 = 420 A exceeds the limit. The neighbor would trip as well.",
+   "section": "12.7"
+  }
+ ],
+ "13": [
+  {
+   "q": "How did the attackers open breakers in Ukraine in 2015?",
+   "options": [
+    "By breaking the encryption of the relays",
+    "By cutting cables",
+    "With stolen access and the normal operator screens",
+    "Through the GPS signal"
+   ],
+   "answer": 2,
+   "why": "No protocol had to be broken. Commands from a valid session were accepted.",
+   "section": "13.1"
+  },
+  {
+   "q": "Which goal comes first in a protection and control network?",
+   "options": [
+    "Low cost",
+    "Availability",
+    "Confidentiality",
+    "Compression"
+   ],
+   "answer": 1,
+   "why": "The function must be there when it is needed. The order is the reverse of an office.",
+   "section": "13.2"
+  },
+  {
+   "q": "A threat has probability 3 and consequence 4, another has 2 and 5. Which comes first?",
+   "options": [
+    "The second, with 7",
+    "The second, with 10",
+    "Both are equal",
+    "The first, with 12"
+   ],
+   "answer": 3,
+   "why": "Risk is probability times consequence.",
+   "section": "13.2"
+  },
+  {
+   "q": "What is the last rule of a good firewall?",
+   "options": [
+    "Restart the firewall",
+    "Deny and log everything else",
+    "Allow everything else",
+    "Allow the office network"
+   ],
+   "answer": 1,
+   "why": "What is not expressly permitted is forbidden, and the attempt is recorded.",
+   "section": "13.3"
+  },
+  {
+   "q": "What is special about a data diode?",
+   "options": [
+    "Data can physically flow in one direction only",
+    "It encrypts with two keys",
+    "It filters viruses",
+    "It rectifies the supply voltage"
+   ],
+   "answer": 0,
+   "why": "One side has only a transmitter and the other only a receiver.",
+   "section": "13.3"
+  },
+  {
+   "q": "With n = 33 and d = 7, what is the signature of the fingerprint m = 2?",
+   "options": [
+    "32",
+    "14",
+    "4",
+    "29"
+   ],
+   "answer": 3,
+   "why": "2⁷ = 128, and 128 mod 33 = 29. Check: 29³ mod 33 = 2.",
+   "section": "13.4"
+  },
+  {
+   "q": "Someone records a genuine, signed trip message and sends it again an hour later. What stops it?",
+   "options": [
+    "The CRC",
+    "The encryption",
+    "The sequence number or time in the message",
+    "The VLAN"
+   ],
+   "answer": 2,
+   "why": "The signature is still valid, but the number is old.",
+   "section": "13.5"
+  },
+  {
+   "q": "Where should a remote access session of a supplier end?",
+   "options": [
+    "At a jump host in the DMZ, with two factors",
+    "At the engineering port of the switch",
+    "Directly at the relay",
+    "At the office printer"
+   ],
+   "answer": 0,
+   "why": "No connection from outside should reach a device directly.",
+   "section": "13.6"
+  },
+  {
+   "q": "Why is it easier to find a stranger in a station network than in an office?",
+   "options": [
+    "The network is slower",
+    "The normal traffic hardly changes",
+    "Relays have virus scanners",
+    "It has fewer cables"
+   ],
+   "answer": 1,
+   "why": "Every new conversation deviates from the baseline.",
+   "section": "13.7"
+  },
+  {
+   "q": "What must a station be able to do when it is disconnected from the network during an incident?",
+   "options": [
+    "Open all breakers",
+    "Delete its settings",
+    "Protect and be operated locally as an island",
+    "Send its data by e-mail"
+   ],
+   "answer": 2,
+   "why": "Protection must never depend on the link to the outside.",
+   "section": "13.9"
+  }
+ ],
+ "14": [
+  {
+   "q": "Why does the DC supply not switch over when the AC supply fails?",
+   "options": [
+    "The relays do not need any supply",
+    "The switch is too fast to notice",
+    "The charger has its own generator",
+    "The battery is always connected in parallel with the charger"
+   ],
+   "answer": 3,
+   "why": "Nothing has to operate, so nothing can fail at this moment.",
+   "section": "14.1"
+  },
+  {
+   "q": "Why must a first ground fault on the 125 V DC system be found, although nothing trips?",
+   "options": [
+    "The clock loses its time",
+    "The voltage doubles",
+    "A second one can bypass a contact and trip a breaker",
+    "The battery explodes"
+   ],
+   "answer": 2,
+   "why": "The system is not solidly grounded. The first fault is harmless and is only an alarm.",
+   "section": "14.1"
+  },
+  {
+   "q": "A load takes 480 W at 48 V. What charge does it need for 10 hours, without corrections?",
+   "options": [
+    "48 Ah",
+    "100 Ah",
+    "10 Ah",
+    "480 Ah"
+   ],
+   "answer": 1,
+   "why": "480/48 = 10 A, times 10 h = 100 Ah.",
+   "section": "14.2"
+  },
+  {
+   "q": "Why is the battery size multiplied by 1.25?",
+   "options": [
+    "The charger loses 25%",
+    "To allow for a second station",
+    "At the end of its life it has only 80% of its capacity",
+    "The voltage falls by 25%"
+   ],
+   "answer": 2,
+   "why": "1/0.8 = 1.25.",
+   "section": "14.2"
+  },
+  {
+   "q": "15 A flow over 20 m of copper with 10 mm² (0.0175 Ω·mm²/m). What is the voltage drop there and back?",
+   "options": [
+    "1.05 V",
+    "0.11 V",
+    "2.1 V",
+    "0.53 V"
+   ],
+   "answer": 0,
+   "why": "R = 2 × 20 × 0.0175/10 = 0.07 Ω, times 15 A = 1.05 V.",
+   "section": "14.2"
+  },
+  {
+   "q": "Two redundant links have an unavailability of 10⁻³ each, but 10% of failures strike both. What is the total, approximately?",
+   "options": [
+    "2 × 10⁻³",
+    "10⁻⁴",
+    "10⁻⁶",
+    "10⁻³"
+   ],
+   "answer": 1,
+   "why": "The common part is 0.1 × 10⁻³ = 10⁻⁴. The independent part of 10⁻⁶ hardly matters.",
+   "section": "14.4"
+  },
+  {
+   "q": "Which of these is a requirement that can be tested?",
+   "options": [
+    "The network shall be fast",
+    "The system shall be modern",
+    "The operators shall be satisfied",
+    "GOOSE from A to B within 3 ms at 80% load in 1000 of 1000 attempts"
+   ],
+   "answer": 3,
+   "why": "It has a value, a condition, and a count.",
+   "section": "14.5"
+  },
+  {
+   "q": "What is special about an end-to-end test?",
+   "options": [
+    "It is done without a channel",
+    "It tests only the battery",
+    "Both ends inject the same fault at the same moment, started by GPS",
+    "It is done in the factory"
+   ],
+   "answer": 2,
+   "why": "Relays, channel, and time are tested together.",
+   "section": "14.6"
+  },
+  {
+   "q": "In which order should functions be put into service?",
+   "options": [
+    "Supervision, control, trips",
+    "Trips, control, supervision",
+    "Control, trips, supervision",
+    "All at the same moment"
+   ],
+   "answer": 0,
+   "why": "First one wants to see what happens, before anything can act.",
+   "section": "14.7"
+  },
+  {
+   "q": "A relay needs 10 ms, the channel 6 ms, the output 4 ms and a two-cycle breaker 33 ms. When is the remote end cleared?",
+   "options": [
+    "20 ms",
+    "33 ms",
+    "43 ms",
+    "53 ms"
+   ],
+   "answer": 3,
+   "why": "10 + 6 + 4 + 33 = 53 ms.",
+   "section": "14.8"
+  }
+ ]
+}

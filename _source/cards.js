@@ -18,6 +18,6 @@ export default [
     text: 'The full theory: faults, relay inputs, and the protection of generators, transformers, buses, motors and lines, with an exam for every subject.' },
   { id: 'practical', url: '', art: practical, title: 'Practical Protection Applications', meta: '8 lessons, 230 and 115 kV',
     text: 'How real stations are protected: single-line, AC, DC and control drawings and settings for lines, buses, banks and generators, with System A and System B relays.' },
-  { id: 'automation', url: '', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters',
+  { id: 'automation', url: 'automation/index.html', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters, 14 lectures, 54 worked examples',
     text: 'How a grid is measured, controlled and connected: station networks, DNP3 and IEC 61850, fiber, radio and carrier channels, precise time, control centers and security.' },
 ];

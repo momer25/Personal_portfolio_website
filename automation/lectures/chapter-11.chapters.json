@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 22.24,
+  "title": "Who needs what?",
+  "sections": [
+   "11.1"
+  ]
+ },
+ {
+  "t": 54.13,
+  "title": "Time comes from the sky",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 81.51,
+  "title": "Holdover: living without the sky",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 114.71,
+  "title": "Three ways to distribute time",
+  "sections": [
+   "11.3"
+  ]
+ },
+ {
+  "t": 155.75,
+  "title": "PTP: four time stamps",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 197.13,
+  "title": "The time budget",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 226.37,
+  "title": "Global time or common time?",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 256.67,
+  "title": "Traps of the calendar",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 295.63,
+  "title": "What is a synchrophasor?",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 326.63,
+  "title": "Total vector error",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 366.98,
+  "title": "From the PMU to the control center",
+  "sections": [
+   "11.7"
+  ]
+ },
+ {
+  "t": 395.3,
+  "title": "Example: the angle tells the power",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 426.73,
+  "title": "Seeing what SCADA cannot see",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 451.28,
+  "title": "Summary",
+  "sections": [
+   "11.1",
+   "11.2",
+   "11.3",
+   "11.4",
+   "11.5",
+   "11.6",
+   "11.7",
+   "11.8"
+  ]
+ }
+]

@@ -1,0 +1,118 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 22.93,
+  "title": "Why glass?",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 51.56,
+  "title": "How light stays inside",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 86.99,
+  "title": "Two kinds of fiber",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 121.98,
+  "title": "Decibels: adding instead of multiplying",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 152.07,
+  "title": "Which color of light?",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 185.46,
+  "title": "The link budget",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 229.54,
+  "title": "Too much light is also wrong",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 260.17,
+  "title": "Dispersion: pulses that spread",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 304.86,
+  "title": "Cables on the tower",
+  "sections": [
+   "8.5"
+  ]
+ },
+ {
+  "t": 345.86,
+  "title": "Splices and connectors",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 377.59,
+  "title": "The OTDR shows where",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 398.26,
+  "title": "Example: finding a break",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 431.9,
+  "title": "Many colors, or your own fiber?",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 467.84,
+  "title": "Story: redundant, in the same cable",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 495.31,
+  "title": "Summary",
+  "sections": [
+   "8.1",
+   "8.2",
+   "8.3",
+   "8.4",
+   "8.5",
+   "8.6",
+   "8.7"
+  ]
+ }
+]

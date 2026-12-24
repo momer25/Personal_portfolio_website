@@ -1,0 +1,412 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.223
+Welcome to chapter eight, optical fiber.
+
+00:00:03.803 --> 00:00:09.670
+A hair of glass can carry more information than all the copper cables of a utility together.
+
+00:00:09.910 --> 00:00:12.043
+And lightning does not interest it.
+
+00:00:12.283 --> 00:00:18.107
+Whether a link works is decided by adding a few decibels, before anyone climbs a tower.
+
+00:00:18.687 --> 00:00:22.037
+These are sections eight point one to eight point seven.
+
+00:00:23.377 --> 00:00:27.238
+Why has fiber become the backbone of utility communication?
+
+00:00:27.478 --> 00:00:29.483
+First, glass is an insulator.
+
+00:00:29.723 --> 00:00:33.627
+No ground potential rise and no surge travels along it.
+
+00:00:34.207 --> 00:00:35.999
+Second, the losses are small.
+
+00:00:36.239 --> 00:00:40.442
+After fifty kilometers, almost a tenth of the light is still there.
+
+00:00:41.022 --> 00:00:44.670
+Third, its capacity is greater than all our needs in sight.
+
+00:00:45.250 --> 00:00:50.669
+And fourth, a utility already owns the best route: its own transmission lines.
+
+00:00:52.009 --> 00:00:54.035
+How does the light stay inside?
+
+00:00:54.275 --> 00:00:56.153
+The fiber has a core of glass.
+
+00:00:56.393 --> 00:01:01.961
+Around it is a cladding, also of glass, with a slightly smaller refractive index.
+
+00:01:02.541 --> 00:01:06.765
+Light that meets the boundary at a flat angle is totally reflected.
+
+00:01:07.005 --> 00:01:08.541
+It stays in the core.
+
+00:01:09.121 --> 00:01:12.299
+The two indexes differ by only a third of a percent.
+
+00:01:12.539 --> 00:01:17.062
+That is enough to guide all light within about five degrees of the axis.
+
+00:01:17.642 --> 00:01:23.402
+If you bend the fiber too tightly, the light meets the boundary too steeply and leaves the core.
+
+00:01:23.642 --> 00:01:26.095
+So respect the minimum bending radius.
+
+00:01:27.435 --> 00:01:28.822
+There are two kinds.
+
+00:01:29.062 --> 00:01:31.579
+The multimode fiber has a wide core.
+
+00:01:31.819 --> 00:01:36.577
+The light takes many paths of different length, so a short pulse becomes long.
+
+00:01:36.817 --> 00:01:40.529
+It is good for about two kilometers, inside the station.
+
+00:01:41.109 --> 00:01:45.269
+The single mode fiber has a core of only nine micrometers.
+
+00:01:45.509 --> 00:01:47.066
+There is only one path.
+
+00:01:47.306 --> 00:01:50.037
+It reaches a hundred kilometers and more.
+
+00:01:50.277 --> 00:01:52.367
+It is used between stations.
+
+00:01:52.947 --> 00:01:54.675
+Never connect the two kinds.
+
+00:01:54.915 --> 00:01:58.414
+Light from the wide core does not fit into the narrow one.
+
+00:01:58.654 --> 00:02:01.086
+More than fifteen decibels can be lost.
+
+00:02:02.426 --> 00:02:05.285
+Engineers calculate losses in decibels.
+
+00:02:05.525 --> 00:02:09.023
+It is ten times the logarithm of the power ratio.
+
+00:02:09.263 --> 00:02:12.997
+The advantage is that we can add instead of multiply.
+
+00:02:13.577 --> 00:02:16.691
+Three decibels means that half of the power is left.
+
+00:02:16.931 --> 00:02:19.598
+Ten means a tenth, and twenty a hundredth.
+
+00:02:20.178 --> 00:02:25.639
+Absolute power is given in dBm, which means relative to one milliwatt.
+
+00:02:25.879 --> 00:02:28.503
+Zero dBm is one milliwatt.
+
+00:02:28.743 --> 00:02:31.175
+Minus thirty is one microwatt.
+
+00:02:32.515 --> 00:02:34.563
+The loss depends on the wavelength.
+
+00:02:34.803 --> 00:02:36.937
+Short waves are scattered in the glass.
+
+00:02:37.177 --> 00:02:38.798
+Long waves are absorbed.
+
+00:02:39.378 --> 00:02:46.077
+At thirteen hundred ten nanometers, the loss is about zero point three six decibels per kilometer.
+
+00:02:46.657 --> 00:02:51.478
+At fifteen hundred fifty nanometers, it is about zero point two two.
+
+00:02:51.718 --> 00:02:54.726
+This is the minimum, and the choice for long links.
+
+00:02:55.306 --> 00:03:02.090
+At eight hundred fifty nanometers, in multimode fiber, it is about three decibels per kilometer.
+
+00:03:02.330 --> 00:03:04.570
+That is fine for a few hundred meters.
+
+00:03:05.910 --> 00:03:09.430
+Now the most important calculation, the link budget.
+
+00:03:09.670 --> 00:03:12.102
+We have a link of sixty-two kilometers.
+
+00:03:12.342 --> 00:03:15.542
+The weakest transmitter sends minus three dBm.
+
+00:03:15.782 --> 00:03:18.257
+The receiver needs minus thirty-one.
+
+00:03:18.497 --> 00:03:21.270
+So we can afford to lose twenty-eight decibels.
+
+00:03:21.850 --> 00:03:27.439
+The fiber takes sixty-two times zero point two two, which is thirteen point six four.
+
+00:03:28.019 --> 00:03:33.118
+Fourteen splices take zero point seven, and four connectors two decibels.
+
+00:03:33.698 --> 00:03:35.874
+In total sixteen point three four.
+
+00:03:36.114 --> 00:03:39.015
+The margin is eleven point seven decibels.
+
+00:03:39.595 --> 00:03:45.206
+We keep three decibels for aging and repairs, because each cable cut adds splices.
+
+00:03:45.446 --> 00:03:47.110
+Eight point seven remain.
+
+00:03:47.350 --> 00:03:48.651
+The link is good.
+
+00:03:49.991 --> 00:03:52.338
+A receiver also has an upper limit.
+
+00:03:52.578 --> 00:03:55.202
+In this example minus eight dBm.
+
+00:03:55.782 --> 00:04:00.390
+On our long link, the strongest transmitter gives minus fourteen point three.
+
+00:04:00.630 --> 00:04:02.209
+That is inside the range.
+
+00:04:02.789 --> 00:04:06.266
+But take the same equipment for a link of three kilometers.
+
+00:04:06.506 --> 00:04:09.706
+The receiver gets about minus one dBm.
+
+00:04:09.946 --> 00:04:12.805
+It is blinded, and the link does not work.
+
+00:04:13.385 --> 00:04:16.585
+The solution is an attenuator of ten decibels.
+
+00:04:16.825 --> 00:04:19.278
+So always check both ends of the range.
+
+00:04:20.618 --> 00:04:22.197
+There is a second limit.
+
+00:04:22.437 --> 00:04:27.343
+No laser has exactly one color, and each color travels at its own speed.
+
+00:04:27.583 --> 00:04:29.930
+So the pulse becomes wider on its way.
+
+00:04:30.510 --> 00:04:35.481
+The fiber has eighteen picoseconds for each nanometer and each kilometer.
+
+00:04:35.721 --> 00:04:42.483
+With a good laser of zero point one nanometers, the pulse spreads by one hundred twelve picoseconds.
+
+00:04:43.063 --> 00:04:48.397
+At two and a half gigabits per second, one bit lasts four hundred two picoseconds.
+
+00:04:48.637 --> 00:04:50.279
+So this is acceptable.
+
+00:04:50.859 --> 00:04:57.387
+With a simple laser of one nanometer it would be ten times more, and three bits would run together.
+
+00:04:57.627 --> 00:05:00.486
+For a slow relay channel this does not matter.
+
+00:05:00.726 --> 00:05:03.969
+For a fast backbone it decides which laser you buy.
+
+00:05:05.309 --> 00:05:07.677
+How does the fiber get onto the line?
+
+00:05:07.917 --> 00:05:14.274
+The optical ground wire, OPGW, replaces the shield wire on top of the tower.
+
+00:05:14.514 --> 00:05:16.562
+The fibers are in a tube inside.
+
+00:05:16.802 --> 00:05:18.999
+This is the most reliable way.
+
+00:05:19.579 --> 00:05:21.435
+But it is still a ground wire.
+
+00:05:21.675 --> 00:05:24.363
+It must carry fault current and survive lightning.
+
+00:05:24.943 --> 00:05:28.058
+ADSS is a cable without any metal.
+
+00:05:28.298 --> 00:05:33.695
+It hangs below the conductors, and can often be installed while the line is in service.
+
+00:05:34.275 --> 00:05:41.529
+On higher voltages, the electric field causes small arcs on the wet and dirty jacket, and they eat into it.
+
+00:05:41.769 --> 00:05:44.969
+So the right place on the tower must be calculated.
+
+00:05:46.309 --> 00:05:49.039
+Two fibers are joined by a fusion splice.
+
+00:05:49.279 --> 00:05:54.058
+They are melted together, and lose only about five hundredths of a decibel.
+
+00:05:54.638 --> 00:05:56.665
+A connector can be opened again.
+
+00:05:56.905 --> 00:06:00.233
+It loses zero point two to zero point five.
+
+00:06:00.813 --> 00:06:04.397
+And the most common fault in fiber networks is simply dirt.
+
+00:06:04.637 --> 00:06:07.133
+A grain of dust can cover the whole core.
+
+00:06:07.713 --> 00:06:11.019
+So inspect, clean, inspect again, and then connect.
+
+00:06:11.259 --> 00:06:13.179
+And never look into a fiber.
+
+00:06:13.419 --> 00:06:16.705
+The light is invisible, and it can damage your eye.
+
+00:06:18.045 --> 00:06:21.245
+The OTDR sends a light pulse and records the echo.
+
+00:06:21.485 --> 00:06:24.045
+The straight slope is the loss of the glass.
+
+00:06:24.625 --> 00:06:28.635
+A step without a peak is a splice, or a bend that is too tight.
+
+00:06:29.215 --> 00:06:32.970
+A step with a peak is a connector, because its surface reflects.
+
+00:06:33.550 --> 00:06:37.369
+And where only noise remains, there is the end, or a break.
+
+00:06:38.709 --> 00:06:40.031
+Where is the break?
+
+00:06:40.271 --> 00:06:46.458
+The distance is the speed of light times the time, divided by two times the refractive index.
+
+00:06:46.698 --> 00:06:49.663
+The two is there, because the light goes there and back.
+
+00:06:50.243 --> 00:06:54.100
+On a cable of sixty-two kilometers, the last echo comes
+
+00:06:54.100 --> 00:06:59.289
+after one hundred eighty-seven microseconds, instead of six hundred seven.
+
+00:06:59.869 --> 00:07:02.365
+That gives nineteen point one kilometers.
+
+00:07:02.605 --> 00:07:04.311
+The crew knows where to go.
+
+00:07:04.891 --> 00:07:11.014
+But remember that the cable is one to three percent longer than the line, because of sag and stored slack.
+
+00:07:12.354 --> 00:07:17.751
+When all fibers of a cable are in use, we can send several colors through one fiber.
+
+00:07:17.991 --> 00:07:20.722
+This is wavelength division multiplexing.
+
+00:07:21.302 --> 00:07:26.209
+Protection engineers often want their own fiber, straight from relay to relay.
+
+00:07:26.449 --> 00:07:29.009
+It is the simplest and fastest channel.
+
+00:07:29.249 --> 00:07:33.601
+Sixty-two kilometers take only about three hundred microseconds.
+
+00:07:34.181 --> 00:07:37.082
+But if the cable is cut, this channel is gone.
+
+00:07:37.322 --> 00:07:39.370
+A network can find another way.
+
+00:07:39.950 --> 00:07:41.977
+So a good solution uses both.
+
+00:07:42.217 --> 00:07:46.953
+Relay A on its own fiber, and relay B through the network, on another route.
+
+00:07:48.293 --> 00:07:49.722
+One last story.
+
+00:07:49.962 --> 00:07:52.223
+A line had two differential relays.
+
+00:07:52.463 --> 00:07:56.325
+One used fibers one and two, the other fibers three and four.
+
+00:07:56.905 --> 00:07:59.571
+A crane tore the optical ground wire.
+
+00:07:59.811 --> 00:08:02.798
+Both relays lost their channel in the same moment.
+
+00:08:03.378 --> 00:08:05.447
+The drawing had said: redundant.
+
+00:08:06.027 --> 00:08:10.699
+But two fibers in one cable are only one channel, with two connectors.
+
+00:08:10.939 --> 00:08:14.417
+Fortunately, the distance elements remained as a backup.
+
+00:08:15.757 --> 00:08:16.973
+Let us sum up.
+
+00:08:17.213 --> 00:08:21.138
+Use single mode between stations, and multimode inside.
+
+00:08:21.718 --> 00:08:26.923
+For the budget, add fiber, splices, connectors, and three decibels of reserve.
+
+00:08:27.163 --> 00:08:28.806
+And check for overload.
+
+00:08:29.386 --> 00:08:34.762
+OPGW is on top of the tower, ADSS below the conductors.
+
+00:08:35.342 --> 00:08:39.715
+The OTDR shows where the trouble is, and dirt is the usual suspect.
+
+00:08:40.295 --> 00:08:42.407
+And redundant means another route.
+
+00:08:42.647 --> 00:08:47.959
+In chapter nine we do without a cable, on radio and on the power line itself.
+
+00:08:48.199 --> 00:08:49.693
+Thank you for watching.

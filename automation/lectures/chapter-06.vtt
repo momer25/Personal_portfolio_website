@@ -1,0 +1,406 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.631
+Welcome to chapter six, IEC 61850.
+
+00:00:05.211 --> 00:00:10.289
+Older protocols carry numbers, and their meaning is written in a list on paper.
+
+00:00:10.529 --> 00:00:16.865
+IEC 61850 gives every piece of data a name that explains itself.
+
+00:00:17.105 --> 00:00:19.665
+It replaces trip wires by messages.
+
+00:00:19.905 --> 00:00:22.870
+And it describes the whole station in one file.
+
+00:00:23.450 --> 00:00:26.671
+These are sections six point one to six point eight.
+
+00:00:28.011 --> 00:00:29.782
+The central idea is this.
+
+00:00:30.022 --> 00:00:34.395
+Describe the functions of a substation in a common language first.
+
+00:00:34.635 --> 00:00:38.241
+Then transport them over whatever network we have today.
+
+00:00:38.821 --> 00:00:40.421
+There are three services.
+
+00:00:40.661 --> 00:00:46.079
+Client and server is the normal conversation, with reports, commands, and files.
+
+00:00:46.319 --> 00:00:48.666
+It takes tens of milliseconds or more.
+
+00:00:49.246 --> 00:00:52.958
+GOOSE goes from one relay to many, directly on Ethernet.
+
+00:00:53.198 --> 00:00:55.993
+It is used for trips, blocks, and interlocks.
+
+00:00:56.573 --> 00:01:02.269
+And sampled values carry the currents and voltages from the yard, as a constant stream.
+
+00:01:02.849 --> 00:01:06.262
+The network above the relays is called the station bus.
+
+00:01:06.502 --> 00:01:09.915
+The one below them, to the yard, is the process bus.
+
+00:01:11.255 --> 00:01:15.842
+In DNP3, the breaker position may be binary input seven.
+
+00:01:16.082 --> 00:01:17.533
+What does seven mean?
+
+00:01:17.773 --> 00:01:19.394
+You have to look at a list.
+
+00:01:19.974 --> 00:01:24.390
+In IEC 61850, the name itself tells you.
+
+00:01:24.630 --> 00:01:26.358
+Read it from left to right.
+
+00:01:26.938 --> 00:01:29.519
+X C B R is a circuit breaker.
+
+00:01:29.759 --> 00:01:33.514
+This is a logical node, the building block of the standard.
+
+00:01:33.754 --> 00:01:35.589
+It stands for one function.
+
+00:01:36.169 --> 00:01:37.747
+Pos is its position.
+
+00:01:38.327 --> 00:01:40.866
+And each data object has attributes.
+
+00:01:41.106 --> 00:01:43.133
+The value, the quality, and the time.
+
+00:01:43.373 --> 00:01:47.597
+This name is the same in every relay of every manufacturer.
+
+00:01:48.937 --> 00:01:52.478
+The first letter of a logical node tells you the group.
+
+00:01:53.058 --> 00:01:54.423
+P is protection.
+
+00:01:54.663 --> 00:01:59.783
+P D I S is a distance element, P T O C is time overcurrent.
+
+00:02:00.363 --> 00:02:04.971
+R is related to protection, such as reclosing and breaker failure.
+
+00:02:05.551 --> 00:02:06.895
+C is control.
+
+00:02:07.135 --> 00:02:09.311
+C I L O is interlocking.
+
+00:02:09.891 --> 00:02:11.342
+M is measurement.
+
+00:02:11.922 --> 00:02:14.653
+X is switchgear, breakers and disconnects.
+
+00:02:15.233 --> 00:02:16.918
+And G is generic.
+
+00:02:17.158 --> 00:02:19.419
+Avoid it when a real class exists.
+
+00:02:19.659 --> 00:02:24.417
+Otherwise the names explain nothing, and the best part of the standard is lost.
+
+00:02:25.757 --> 00:02:28.423
+The operator screen does not have to poll.
+
+00:02:28.663 --> 00:02:30.882
+It subscribes to a report once.
+
+00:02:31.122 --> 00:02:34.514
+After that, the relay reports each change by itself.
+
+00:02:35.094 --> 00:02:38.891
+An unbuffered report is lost when the connection is broken.
+
+00:02:39.131 --> 00:02:41.222
+For measurements that is acceptable.
+
+00:02:41.802 --> 00:02:46.922
+A buffered report is kept by the relay and delivered when the connection returns.
+
+00:02:47.162 --> 00:02:48.677
+Use this for events.
+
+00:02:49.257 --> 00:02:51.625
+Commands can have enhanced security.
+
+00:02:51.865 --> 00:02:55.231
+Then the relay watches the breaker until the end, and it
+
+00:02:55.231 --> 00:02:58.777
+reports if the breaker has really reached the new position.
+
+00:03:00.117 --> 00:03:02.698
+GOOSE replaces a wire between relays.
+
+00:03:02.938 --> 00:03:08.719
+One relay publishes a message to a multicast address, and any number of relays listen.
+
+00:03:08.959 --> 00:03:12.586
+There is no acknowledgment, because there is no time for it.
+
+00:03:13.166 --> 00:03:14.979
+How can that be reliable?
+
+00:03:15.219 --> 00:03:16.478
+By repetition.
+
+00:03:16.718 --> 00:03:21.283
+At rest, the message is repeated slowly, for example once per second.
+
+00:03:21.523 --> 00:03:23.123
+This is a sign of life.
+
+00:03:23.703 --> 00:03:28.759
+When a value changes, the message is sent at once, and then repeated quickly.
+
+00:03:28.999 --> 00:03:35.485
+After four, eight, sixteen, thirty-two milliseconds, and so on, until the slow rhythm returns.
+
+00:03:36.065 --> 00:03:40.225
+If one frame is lost, the next one comes four milliseconds later.
+
+00:03:41.565 --> 00:03:44.039
+Two counters travel with each message.
+
+00:03:44.279 --> 00:03:47.693
+The state number rises with every change of the data.
+
+00:03:48.273 --> 00:03:51.494
+The sequence number rises with each repetition.
+
+00:03:51.734 --> 00:03:54.294
+After a change it starts again at zero.
+
+00:03:54.534 --> 00:03:59.355
+So a receiver sees immediately whether something is new or only repeated.
+
+00:03:59.935 --> 00:04:03.071
+Each message also says how long it is valid.
+
+00:04:03.311 --> 00:04:08.346
+If no new one arrives in this time, the receiver knows that the wire is broken.
+
+00:04:08.586 --> 00:04:12.021
+It gives an alarm and uses a safe default value.
+
+00:04:12.601 --> 00:04:15.993
+A broken copper wire may stay unnoticed for years.
+
+00:04:16.233 --> 00:04:19.518
+A broken GOOSE is noticed within about two seconds.
+
+00:04:19.758 --> 00:04:22.211
+It is a wire that supervises itself.
+
+00:04:23.551 --> 00:04:24.789
+Let us compare.
+
+00:04:25.029 --> 00:04:27.887
+Relay one tells relay two that it has tripped.
+
+00:04:28.127 --> 00:04:35.338
+By wire, the output contact needs about four milliseconds to close, and the input four more to debounce.
+
+00:04:35.578 --> 00:04:36.943
+Eight milliseconds.
+
+00:04:37.523 --> 00:04:43.774
+By GOOSE, the message is built in one millisecond, travels for a tenth, and is read in one more.
+
+00:04:44.014 --> 00:04:45.635
+About two milliseconds.
+
+00:04:46.215 --> 00:04:50.887
+The network is faster, because no metal has to move, and nothing bounces.
+
+00:04:52.227 --> 00:04:55.321
+The standard defines classes for the transfer time.
+
+00:04:55.561 --> 00:04:59.081
+The strictest is three milliseconds, for trips and blocks.
+
+00:04:59.661 --> 00:05:04.354
+It counts from the application in the sender to the application in the receiver.
+
+00:05:04.594 --> 00:05:07.559
+So both devices and the network are included.
+
+00:05:08.139 --> 00:05:10.913
+Ten milliseconds are allowed for releases.
+
+00:05:11.153 --> 00:05:13.841
+Twenty and one hundred for automation.
+
+00:05:14.421 --> 00:05:17.450
+And half a second for commands of an operator.
+
+00:05:18.790 --> 00:05:24.529
+In a digital substation, a merging unit in the yard samples the currents and voltages.
+
+00:05:25.109 --> 00:05:29.897
+It takes four thousand eight hundred samples per second at sixty hertz, and
+
+00:05:29.897 --> 00:05:33.599
+each sample has a number that is tied to the exact second.
+
+00:05:34.179 --> 00:05:37.934
+One pair of fibers replaces dozens of copper wires.
+
+00:05:38.174 --> 00:05:43.827
+No CT circuit enters the control house, so nobody can open one by mistake.
+
+00:05:44.407 --> 00:05:49.357
+The trip goes back the same way, as a GOOSE to an electronic unit at the breaker.
+
+00:05:50.697 --> 00:05:52.510
+But there is a new dependence.
+
+00:05:52.750 --> 00:05:57.166
+A differential relay compares the samples of several merging units.
+
+00:05:57.406 --> 00:05:59.561
+They must be taken at the same instant.
+
+00:06:00.141 --> 00:06:03.895
+Suppose one clock is one hundred microseconds wrong.
+
+00:06:04.135 --> 00:06:08.423
+At sixty hertz, that is an angle error of two point two degrees.
+
+00:06:09.003 --> 00:06:15.105
+The relay then sees a difference current of three point eight percent of the load, although nothing is wrong.
+
+00:06:15.685 --> 00:06:18.927
+The usual requirement is one microsecond.
+
+00:06:19.167 --> 00:06:21.557
+Chapter eleven shows how to reach it.
+
+00:06:22.897 --> 00:06:25.158
+All of this is described in files.
+
+00:06:25.398 --> 00:06:31.158
+The manufacturer delivers an I C D file, which says what a type of device can do.
+
+00:06:31.738 --> 00:06:37.839
+The utility describes the one-line diagram and the wanted functions in the S S D file.
+
+00:06:38.419 --> 00:06:43.305
+The system tool combines them into the S C D file, the complete station.
+
+00:06:43.545 --> 00:06:45.507
+It says who sends what to whom.
+
+00:06:45.747 --> 00:06:47.817
+This is the new wiring diagram.
+
+00:06:48.397 --> 00:06:52.557
+From it, each device receives its own part, the C I D file.
+
+00:06:53.137 --> 00:06:57.083
+And never change a relay directly, past the S C D file.
+
+00:06:57.323 --> 00:06:59.969
+Otherwise your wiring diagram is wrong.
+
+00:07:01.309 --> 00:07:04.701
+How do you test a relay when there is no wire to open?
+
+00:07:04.941 --> 00:07:07.095
+The standard offers a test mode.
+
+00:07:07.675 --> 00:07:11.857
+A relay in test mode sends its messages with a test mark.
+
+00:07:12.437 --> 00:07:15.253
+A receiver in normal mode ignores them.
+
+00:07:15.493 --> 00:07:17.349
+Its breaker does not move.
+
+00:07:17.929 --> 00:07:21.449
+A receiver that is also in test mode acts on them.
+
+00:07:21.689 --> 00:07:23.929
+So you can test the complete function.
+
+00:07:25.269 --> 00:07:27.082
+A story as a warning.
+
+00:07:27.322 --> 00:07:31.354
+A technician tested the breaker failure function of relay one.
+
+00:07:31.594 --> 00:07:35.327
+The relay sent its message, correctly marked as a test.
+
+00:07:35.907 --> 00:07:37.529
+Relay seven was older.
+
+00:07:37.769 --> 00:07:42.334
+It followed the first edition of the standard, and did not look at the mark.
+
+00:07:42.914 --> 00:07:44.450
+The whole bus tripped.
+
+00:07:44.690 --> 00:07:47.677
+And all devices were compliant with the standard.
+
+00:07:48.257 --> 00:07:53.739
+So before testing, look in the S C D file for all subscribers of your messages.
+
+00:07:53.979 --> 00:07:57.414
+Test the isolation itself before you rely on it.
+
+00:07:57.654 --> 00:08:02.689
+And many utilities keep one visible test switch in the trip circuit at the breaker.
+
+00:08:04.029 --> 00:08:05.245
+Let us sum up.
+
+00:08:05.485 --> 00:08:10.199
+IEC 61850 uses names instead of numbers.
+
+00:08:10.779 --> 00:08:15.473
+Reports serve people, GOOSE serves relays, and samples come from the yard.
+
+00:08:16.053 --> 00:08:20.362
+GOOSE is reliable by repetition, and it supervises itself.
+
+00:08:20.942 --> 00:08:23.246
+Trip messages have three milliseconds.
+
+00:08:23.486 --> 00:08:26.409
+Samples need clocks within one microsecond.
+
+00:08:26.989 --> 00:08:30.125
+And the S C D file is the wiring diagram.
+
+00:08:30.365 --> 00:08:31.559
+Guard it well.
+
+00:08:31.799 --> 00:08:36.173
+In chapter seven, we build automation schemes from all these parts.
+
+00:08:36.413 --> 00:08:37.906
+Thank you for watching.

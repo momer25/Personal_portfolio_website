@@ -1,0 +1,112 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.74,
+  "title": "What a switch does",
+  "sections": [
+   "4.1"
+  ]
+ },
+ {
+  "t": 58.05,
+  "title": "The Ethernet frame",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 82.67,
+  "title": "Example: waiting behind a long frame",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 118.41,
+  "title": "VLANs and priority",
+  "sections": [
+   "4.3"
+  ]
+ },
+ {
+  "t": 157.89,
+  "title": "A ring needs a gap",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 199.57,
+  "title": "Story: the helpful technician",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 240.73,
+  "title": "PRP: two networks at the same time",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 279.84,
+  "title": "HSR: both ways around the ring",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 306.02,
+  "title": "Which one to choose?",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 346.52,
+  "title": "IP addresses have two parts",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 387.01,
+  "title": "Finding the way out",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 419.3,
+  "title": "Example: how many sample streams?",
+  "sections": [
+   "4.7"
+  ]
+ },
+ {
+  "t": 458.91,
+  "title": "Practice for station networks",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 494.96,
+  "title": "Summary",
+  "sections": [
+   "4.1",
+   "4.2",
+   "4.3",
+   "4.4",
+   "4.5",
+   "4.6",
+   "4.7",
+   "4.8"
+  ]
+ }
+]

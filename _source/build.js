@@ -4,17 +4,24 @@ import fs from 'node:fs';
 import path from 'node:path';
 import temml from 'temml';
 import cards from './cards.js';
+import courses from './courses.js';
 
 const src = import.meta.dirname;
 const out = path.dirname(src);
-const figures = {};
-for (const f of fs.readdirSync(path.join(src, 'figures')).filter((f) => /^\d+\.js$/.test(f))) {
-  for (const [k, v] of Object.entries((await import(`./figures/${f}`)).default)) {
-    if (figures[k]) throw new Error(`Two figures are named ${k}`);
-    figures[k] = v;
+async function loadFigures(dir) {
+  const all = {};
+  for (const f of fs.readdirSync(path.join(src, dir)).filter((f) => /^\d+\.js$/.test(f))) {
+    for (const [k, v] of Object.entries((await import(`./${dir}/${f}`)).default)) {
+      if (all[k]) throw new Error(`Two figures are named ${k} in ${dir}`);
+      all[k] = v;
+    }
   }
+  return all;
 }
-const used = new Set();
+// The figures of the course being built. Each course has its own names.
+let figures = await loadFigures('figures');
+let used = new Set();
+const reportUnused = () => { for (const f of Object.keys(figures)) if (!used.has(f)) console.log(`Unused figure ${f}`); };
 const figure = (name) => {
   if (!figures[name]) throw new Error(`No figure ${name}`);
   used.add(name);
@@ -63,8 +70,8 @@ function blocks(text) {
   return html.join('\n');
 }
 
-function chapter(n) {
-  const raw = read(`chapters/${pad(n)}.md`);
+function chapter(n, dir = '') {
+  const raw = read(`${dir}chapters/${pad(n)}.md`);
   const [head, ...rest] = raw.split(/^## /m);
   const meta = Object.fromEntries(head.trim().split('\n').map((l) => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()]));
   const sections = rest.map((s) => {
@@ -75,7 +82,7 @@ function chapter(n) {
   return { n, ...meta, sections };
 }
 
-const page = ({ title, desc, root, body, cls = '' }) => `<!DOCTYPE html>
+const page = ({ title, desc, root, body, cls = '', nav = [['protection/index.html', 'Protection chapters'], ['exam/index.html', 'Final exam']] }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -90,7 +97,7 @@ const page = ({ title, desc, root, body, cls = '' }) => `<!DOCTYPE html>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="${root}index.html">Power System Courses</a>
-${cls === 'landing' ? '' : `<nav aria-label="Main"><a href="${root}index.html">All courses</a><a href="${root}protection/index.html">Protection chapters</a><a href="${root}exam/index.html">Final exam</a></nav>`}</header>
+${cls === 'landing' ? '' : `<nav aria-label="Main"><a href="${root}index.html">All courses</a>${nav.map(([h, n]) => `<a href="${root}${h}">${n}</a>`).join('')}</nav>`}</header>
 ${body}
 <footer class="foot"><p>For study only. Do not use it to set relays in service.</p>${cls === 'landing' ? '<p>Looking for the Mini Gharo dictionary? It is now at <a href="dictionary.html">momer25.com/dictionary.html</a>.</p>' : ''}</footer>
 </body>
@@ -105,11 +112,12 @@ const refText = (refs) => {
 
 const chapters = Array.from({ length: 17 }, (_, i) => chapter(i + 1));
 const quizzes = JSON.parse(read('quizzes.json'));
+const quizForm = (list) => `<form>${list.map((q, i) => `<fieldset data-answer="${q.answer}"><legend><span class="qn">${i + 1}</span> ${inline(q.q)}</legend>${q.options.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> <span>${inline(o)}</span></label>`).join('')}<p class="why" hidden><strong></strong> ${inline(q.why)} <span class="ref">Section ${esc(q.section)}</span></p></fieldset>`).join('')}
+<p class="files"><button class="btn" type="submit">Check answers</button> <button class="btn quiet" type="reset" hidden>Try again</button></p><p class="score" role="status"></p></form>`;
 const chapterExam = (n) => `<section id="exam" class="quiz"><h2>Chapter exam</h2>
 <p>Part 1 is ten multiple-choice questions, which you can answer here. Part 2 is worked problems, which are in the PDF together with part 1. The full exam is 50 points in 75 minutes, open book.</p>
 <p class="files"><a class="btn" href="../exam/chapter-${pad(n)}-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="../exam/chapter-${pad(n)}-solutions.pdf">Open the solutions (PDF)</a></p>
-<form>${quizzes[pad(n)].map((q, i) => `<fieldset data-answer="${q.answer}"><legend><span class="qn">${i + 1}</span> ${inline(q.q)}</legend>${q.options.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> <span>${inline(o)}</span></label>`).join('')}<p class="why" hidden><strong></strong> ${inline(q.why)} <span class="ref">Section ${esc(q.section)}</span></p></fieldset>`).join('')}
-<p class="files"><button class="btn" type="submit">Check answers</button> <button class="btn quiet" type="reset" hidden>Try again</button></p><p class="score" role="status"></p></form></section>`;
+${quizForm(quizzes[pad(n)])}</section>`;
 // Chapters with a solved-problems video, lectures/problems-NN.mp4.
 const solved = [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16];
 const url = (n) => `chapters/${pad(n)}.html`;
@@ -170,5 +178,49 @@ write('exam/index.html', page({
 }));
 
 write('404.html', page({ title: 'Page not found | Power System Protection', desc: 'Page not found', root: '/', body: '<main id="main"><div class="intro"><h1>Page not found</h1><p class="lead">This address does not lead anywhere. <a href="/index.html">Go to the home page.</a></p></div></main>' }));
-for (const f of Object.keys(figures)) if (!used.has(f)) console.log(`Unused figure ${f}`);
+reportUnused();
+
+// The other courses: _source/courses/ID/ holds chapters, figures and quizzes.json. Pages go to ID/index.html and ID/chapters/, videos are in ID/lectures/.
+async function buildCourse(course) {
+  const dir = `courses/${course.id}/`;
+  figures = await loadFigures(`${dir}figures`);
+  used = new Set();
+  const list = Array.from({ length: course.chapters }, (_, i) => chapter(i + 1, dir));
+  const questions = JSON.parse(read(`${dir}quizzes.json`));
+  const nav = [[`${course.id}/index.html`, course.navName]];
+  for (const c of list) {
+    const body = c.sections.map((s, i) => {
+      const at = s.body.search(/^\? /m);
+      const text = at < 0 ? s.body : s.body.slice(0, at);
+      return `<section id="s${i + 1}"><h2>${esc(s.title)}</h2><p class="ref">${refText(s.refs)}</p>
+${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself</h2>${blocks(s.body.slice(at))}</div>`}`;
+    }).join('\n');
+    const prev = list[c.n - 2], next = list[c.n];
+    write(`${course.id}/chapters/${pad(c.n)}.html`, page({
+      title: `Chapter ${c.n}: ${c.title} | ${course.title}`, desc: c.lead, root: '../../', cls: 'chapter', nav,
+      body: `<main id="main" data-course="${course.id}" data-chapter="${c.n}">
+<div class="intro"><p class="kicker">Chapter ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
+<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>This video could not be loaded. The notes below cover the same topics.</p></div>
+<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}<li><a href="#exam">Chapter exam</a></li></ol></nav>
+<article>${body}<section id="exam" class="quiz"><h2>Chapter exam</h2>
+<p>Ten multiple-choice questions, two points each. Select your answers, then check them to see the reasons.</p>
+${quizForm(questions[pad(c.n)])}</section>
+<p class="done"><button type="button" aria-pressed="false">Mark chapter as finished</button></p>
+</article></div>
+<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="${pad(prev.n)}.html"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="${pad(next.n)}.html"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../index.html"><span>End of the course</span>All chapters</a>'}</nav>
+</main>`,
+    }));
+  }
+  write(`${course.id}/index.html`, page({
+    title: `${course.title}: a complete course`, desc: course.desc, root: '../', cls: 'home', nav,
+    body: `<main id="main" data-course="${course.id}">
+<div class="hero"><h1>${esc(course.title)}</h1><p class="lead">${esc(course.lead)}</p>
+<p><a class="btn" id="resume" href="chapters/01.html">Start with chapter 1</a></p></div>
+<div id="chapters">${[...new Set(list.map((c) => c.part))].map((p) => `<section class="part"><h2>${esc(p)}</h2><ol>${list.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="chapters/${pad(c.n)}.html"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}</div>
+</main>`,
+  }));
+  reportUnused();
+  console.log(`Built ${course.id}: ${list.length} chapters.`);
+}
+for (const course of courses) await buildCourse(course);
 console.log(`Built ${chapters.length} chapters, landing page, course page, exam and 404.`);

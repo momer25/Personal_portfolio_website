@@ -1,0 +1,105 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 19.88,
+  "title": "Inside the control center",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 55.47,
+  "title": "State estimation: three meters, one truth",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 101.34,
+  "title": "What if the next line trips?",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 134.95,
+  "title": "Story: the silent alarm system",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 164.48,
+  "title": "Balance: who has to act?",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 215.48,
+  "title": "Voltage: solar turns it around",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 258.75,
+  "title": "Example: less voltage, less energy",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 280.61,
+  "title": "Devices along the feeder",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 309.91,
+  "title": "FLISR: the feeder heals itself",
+  "sections": [
+   "12.7"
+  ]
+ },
+ {
+  "t": 338.09,
+  "title": "Example: what the customer notices",
+  "sections": [
+   "12.7"
+  ]
+ },
+ {
+  "t": 367.08,
+  "title": "May the neighbor help?",
+  "sections": [
+   "12.7"
+  ]
+ },
+ {
+  "t": 405.37,
+  "title": "Meters and small power plants",
+  "sections": [
+   "12.8"
+  ]
+ },
+ {
+  "t": 441.0,
+  "title": "Summary",
+  "sections": [
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.5",
+   "12.6",
+   "12.7",
+   "12.8"
+  ]
+ }
+]
