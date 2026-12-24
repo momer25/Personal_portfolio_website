@@ -24,7 +24,7 @@ export const rad = (d) => d * Math.PI / 180;
 export const xf = (x, y, k = 14) => c(x - k * 0.6, y, k, 'box') + c(x + k * 0.6, y, k, 'box') + c(x - k * 0.6, y, k, 'nofill');
 export const xfv = (x, y, k = 14) => c(x, y - k * 0.6, k, 'box') + c(x, y + k * 0.6, k, 'box') + c(x, y - k * 0.6, k, 'nofill');
 export const gen = (x, y, s = 'G', k = 18) => c(x, y, k, 'box') + t(x, y + 5, s);
-export const dev = (x, y, s, k = 19) => c(x, y, k, 'relay') + t(x, y + 5, s, s.length > 3 ? 'small z1x' : 'z1x');
+export const dev = (x, y, s, k = 19) => c(x, y, k, 'relay') + t(x, y + 5, s, s.length > 3 ? 'small relx' : 'relx');
 // CTs touch the conductor. Secondary leads (class sec) start at the feet, (x ± 10, y + 5), or at the middle, (x, y + 5), in a one-line view.
 export const ct = (x, y) => p(`M${x - 10} ${y + 5}a5 5 0 0 1 10 0a5 5 0 0 1 10 0`);
 // The same opening upward, for relays drawn above the line: feet at (x ± 10, y − 5), middle at (x, y − 5).

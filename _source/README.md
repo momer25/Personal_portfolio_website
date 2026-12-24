@@ -11,3 +11,6 @@ GitHub Pages publishes the repository root at momer25.com. Folders whose names s
 - `_previous-site/`: copy of the files before the course replaced them (kept locally, not committed).
 
 Rebuild after editing: `cd _source && npm install && npm run build`. The build overwrites `index.html`, `protection/index.html`, `404.html`, `exam/index.html` and `chapters/`.
+
+## Drawing colours
+The same as in the lecture videos, set on `svg` in `course/course.css`: relays orange (`--rel`, text `--relt`, classes `relay` and `relx`), secondary wiring and zones blue (`--z1`), faults, fault current and trip red (`--hot`), load and the second quantity green (`--z2`), a third quantity purple (`--z3`), primary equipment in ink.

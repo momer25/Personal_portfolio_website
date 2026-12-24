@@ -10,7 +10,7 @@ export default {
   acdc: ['Left, the AC side: a CT and a VT feed the relay. Right, the DC side: the relay contact, the trip coil and the breaker auxiliary contact in series across the station battery.', () => svg(720, 350, 'AC and DC connections of a protective relay',
     l(40, 50, 330, 50, 'bus') + t(60, 36, 'Bus') + arrow(120, 50, 120, 320) + brk(120, 100) + t(104, 105, '52', '', 'end') + t(134, 318, 'line', '', 'start') +
     ctv(120, 170) + t(108, 175, 'CT', '', 'end') + p('M125 160H215M125 180H215', 'sec') + l(180, 180, 180, 210, 'sec') + gnd(180, 210) +
-    l(290, 50, 290, 80) + c(290, 92, 12, 'box') + c(290, 107, 12, 'box') + c(290, 92, 12, 'nofill') + t(309, 104, 'VT', '', 'start') + l(290, 119, 290, 145, 'sec') + boxt(215, 145, 110, 50, ['relay'], 'zone') + t(180, 262, 'AC circuit', 'big') +
+    l(290, 50, 290, 80) + c(290, 92, 12, 'box') + c(290, 107, 12, 'box') + c(290, 92, 12, 'nofill') + t(309, 104, 'VT', '', 'start') + l(290, 119, 290, 145, 'sec') + boxt(215, 145, 110, 50, ['relay'], 'relay') + t(180, 262, 'AC circuit', 'big') +
     l(420, 40, 690, 40, 'bus') + t(405, 46, '+', 'big', 'end') + l(420, 310, 690, 310, 'bus') + t(405, 316, '−', 'big', 'end') + t(690, 180, '125 V', '', 'end') +
     l(530, 40, 530, 85) + l(519, 85, 541, 85) + l(519, 94, 541, 94) + l(530, 94, 530, 140) + t(510, 94, 'relay contact', '', 'end') +
     p('M530 62H600V85M600 94V122H530') + l(589, 85, 611, 85) + l(589, 94, 611, 94) + t(618, 94, 'CS seal-in', '', 'start') + c(530, 62, 3, 'dot') + c(530, 122, 3, 'dot') + boxt(505, 140, 50, 28, ['CS']) + l(530, 168, 530, 195) + boxt(500, 195, 60, 32, ['52T'], 'hotc') + t(570, 216, 'trip coil', 'hotx', 'start') +
