@@ -1,0 +1,1408 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.053
+Chapter four: symmetrical components.
+
+00:00:03.293 --> 00:00:08.093
+This is the longest theory lecture of the course, and the one that repays you most.
+
+00:00:08.673 --> 00:00:13.207
+We will define the three sequence sets, build the three networks, connect
+
+00:00:13.207 --> 00:00:17.803
+them for each kind of fault, and work through complete numerical examples.
+
+00:00:18.043 --> 00:00:24.379
+The five appendices at the end cover short circuit M V A, transformers and overhead lines.
+
+00:00:24.619 --> 00:00:25.665
+Take breaks.
+
+00:00:25.905 --> 00:00:29.681
+This lecture is built so that you can stop after any section.
+
+00:00:31.021 --> 00:00:32.877
+A balanced system is easy.
+
+00:00:33.117 --> 00:00:38.813
+Solve one phase, and the other two are the same, shifted by one hundred twenty degrees.
+
+00:00:39.053 --> 00:00:41.399
+Most faults, however, are not balanced.
+
+00:00:41.979 --> 00:00:46.618
+In 1918, Charles Fortescue showed that any set of unbalanced
+
+00:00:46.618 --> 00:00:50.406
+phasors can be written as a sum of balanced sets.
+
+00:00:50.646 --> 00:00:55.297
+For three phases there are three: positive, negative and zero sequence.
+
+00:00:55.877 --> 00:00:59.333
+Each balanced set can be solved with a one-phase circuit.
+
+00:00:59.573 --> 00:01:03.500
+The three circuits are independent everywhere except at the point
+
+00:01:03.500 --> 00:01:06.399
+of unbalance, and that is where we connect them.
+
+00:01:06.979 --> 00:01:08.921
+For protection there is a bonus.
+
+00:01:09.161 --> 00:01:16.414
+Negative and zero sequence are almost absent in normal operation, so when they appear, something is wrong.
+
+00:01:16.654 --> 00:01:18.659
+That makes them excellent signals.
+
+00:01:19.239 --> 00:01:24.163
+One convention: here, currents are always line currents, and voltages
+
+00:01:24.163 --> 00:01:27.517
+are always line to neutral, never line to line.
+
+00:01:28.857 --> 00:01:34.546
+The positive sequence set is what generators produce: three equal phasors, one
+
+00:01:34.546 --> 00:01:38.777
+hundred twenty degrees apart, in the normal order a, b, c.
+
+00:01:39.357 --> 00:01:45.735
+To write it compactly, we define the operator a, a unit phasor at one hundred twenty degrees.
+
+00:01:45.975 --> 00:01:49.986
+Multiplying by a turns a phasor a third of a revolution.
+
+00:01:50.226 --> 00:01:52.786
+And one plus a plus a squared is zero.
+
+00:01:53.366 --> 00:01:58.443
+So phase b is a squared times phase a, and phase c is a times phase a.
+
+00:01:59.023 --> 00:02:01.263
+Here is the convenient notation.
+
+00:02:01.503 --> 00:02:06.602
+We drop the letter and write I one, which always means the phase a member of the set.
+
+00:02:06.842 --> 00:02:09.146
+But never forget that the other two exist.
+
+00:02:09.386 --> 00:02:12.949
+A sequence set is never present in one phase alone.
+
+00:02:14.289 --> 00:02:19.430
+The negative sequence set is also balanced, but in reverse order: a, c, b.
+
+00:02:19.670 --> 00:02:24.598
+Now phase b is a times I two, and phase c is a squared times I two.
+
+00:02:25.178 --> 00:02:27.610
+The phasors still turn counterclockwise.
+
+00:02:27.850 --> 00:02:31.434
+What is reversed is the order in which the phases arrive.
+
+00:02:31.674 --> 00:02:36.197
+In a motor, it produces a field that turns backward, against the rotor.
+
+00:02:36.437 --> 00:02:37.781
+That causes heating.
+
+00:02:38.361 --> 00:02:42.649
+The zero sequence set has three equal phasors with the same angle.
+
+00:02:42.889 --> 00:02:45.811
+They do not cancel at a neutral, they add up.
+
+00:02:46.391 --> 00:02:52.813
+Three I zero must return by some path: a neutral conductor, a ground wire, or the earth.
+
+00:02:53.053 --> 00:02:57.383
+If no such path exists, zero-sequence current cannot flow.
+
+00:02:57.623 --> 00:02:59.181
+Remember that sentence.
+
+00:02:59.421 --> 00:03:01.938
+It explains most of ground protection.
+
+00:03:03.278 --> 00:03:04.707
+Put the sets together.
+
+00:03:04.947 --> 00:03:06.995
+Phase a is the sum of the three.
+
+00:03:07.235 --> 00:03:11.011
+Phase b and phase c are the same with their operators.
+
+00:03:11.251 --> 00:03:15.027
+The same equations are true for line-to-neutral voltages.
+
+00:03:15.607 --> 00:03:16.887
+Solve backward.
+
+00:03:17.127 --> 00:03:21.053
+Zero sequence is one third of the sum of the phase currents.
+
+00:03:21.293 --> 00:03:26.861
+This is easy to measure: join three CTs, and the residual is three I zero.
+
+00:03:27.441 --> 00:03:33.585
+For positive sequence, turn b and c so that the normal set lines up, then average.
+
+00:03:34.165 --> 00:03:37.066
+For negative sequence, turn them the other way.
+
+00:03:37.306 --> 00:03:41.338
+A digital relay does these three calculations all the time.
+
+00:03:41.918 --> 00:03:43.369
+A simple example.
+
+00:03:43.609 --> 00:03:48.601
+Only phase a carries current, nine amps, as in a radial ground fault.
+
+00:03:48.841 --> 00:03:53.107
+Then all three sequence currents are three amps, equal and in phase.
+
+00:03:53.347 --> 00:03:57.891
+Check phase b: three times a squared plus a plus one, which is zero.
+
+00:03:58.131 --> 00:04:02.270
+It works, although each sequence set does have a current in phase b.
+
+00:04:03.610 --> 00:04:07.647
+Let us try a more general set: ten amps at zero, eight
+
+00:04:07.647 --> 00:04:12.207
+at minus one hundred ten, nine at one hundred thirty degrees.
+
+00:04:12.787 --> 00:04:16.286
+Add the three and divide by three for zero sequence.
+
+00:04:16.866 --> 00:04:19.618
+Turn and average for positive sequence.
+
+00:04:19.858 --> 00:04:25.362
+It comes out close to the average of the three, as you should expect in a mild unbalance.
+
+00:04:25.942 --> 00:04:32.150
+The negative and zero sequence components are about eleven and six percent of the positive.
+
+00:04:32.390 --> 00:04:36.765
+That is a modest unbalance for a line, but for a generator, eleven
+
+00:04:36.765 --> 00:04:42.929
+percent negative sequence would already be more than many large machines accept continuously.
+
+00:04:43.509 --> 00:04:48.607
+To check yourself, add the components and see that you get the original phasors back.
+
+00:04:49.947 --> 00:04:52.166
+Why does all of this make life easier?
+
+00:04:52.406 --> 00:04:56.673
+Because in a balanced part of the system, the sequences do not interact.
+
+00:04:56.913 --> 00:05:03.249
+Positive sequence current produces only positive sequence voltage drops, and so on.
+
+00:05:03.829 --> 00:05:07.626
+So each sequence has its own impedance and its own circuit.
+
+00:05:08.206 --> 00:05:11.939
+The three circuits touch only where the system is unbalanced.
+
+00:05:12.179 --> 00:05:16.425
+Our whole method is to draw three networks and connect them at the fault.
+
+00:05:17.005 --> 00:05:19.458
+We assume that equipment is symmetrical.
+
+00:05:19.698 --> 00:05:25.567
+An untransposed line has slight coupling between sequences, which we normally neglect,
+
+00:05:25.567 --> 00:05:30.002
+though it does put a small false signal in very sensitive relays.
+
+00:05:31.342 --> 00:05:37.913
+A fault study begins with a one-line diagram that has impedances, connections and neutral grounding.
+
+00:05:38.153 --> 00:05:39.902
+Then represent the sources.
+
+00:05:40.482 --> 00:05:45.815
+Sources are generators, synchronous motors, and equivalents for the outside system.
+
+00:05:46.055 --> 00:05:50.464
+For protection, we normally use the subtransient reactance, because it
+
+00:05:50.464 --> 00:05:53.991
+gives the current at the moment when fast relays decide.
+
+00:05:54.231 --> 00:05:57.666
+Induction motors contribute for only a few cycles.
+
+00:05:58.246 --> 00:06:02.045
+Far from generators, the fault current hardly decays,
+
+00:06:02.045 --> 00:06:06.203
+since fixed impedances of lines and transformers dominate.
+
+00:06:06.783 --> 00:06:13.674
+Close to generators it does decay, from subtransient, through transient, toward synchronous reactance.
+
+00:06:13.914 --> 00:06:18.757
+A time-delay relay set from the subtransient value may never operate.
+
+00:06:18.997 --> 00:06:22.943
+That is why generator backup relays need special designs.
+
+00:06:24.283 --> 00:06:29.467
+Now we build the networks for a small system that we will use for all examples.
+
+00:06:29.707 --> 00:06:36.150
+A generator with its delta-wye transformer is at bus G, one hundred thirty-eight kV.
+
+00:06:36.390 --> 00:06:40.785
+A line goes to bus H, where the rest of the system is connected.
+
+00:06:41.365 --> 00:06:45.909
+The positive sequence network is the ordinary one-phase diagram.
+
+00:06:46.149 --> 00:06:50.885
+Voltage sources sit behind the generator and system reactances.
+
+00:06:51.125 --> 00:06:56.842
+Load is usually omitted, because fault current is much larger and at a different angle.
+
+00:06:57.422 --> 00:07:02.905
+If you must include load, its impedance is kV squared over load M V A.
+
+00:07:03.145 --> 00:07:08.606
+Then you also need the voltage before the fault at the fault point, which becomes your source.
+
+00:07:09.186 --> 00:07:13.110
+At any point, the positive sequence voltage is the source
+
+00:07:13.110 --> 00:07:16.759
+voltage minus the drops along the path to that point.
+
+00:07:18.099 --> 00:07:22.857
+The negative sequence network has the same layout, with the sources removed.
+
+00:07:23.097 --> 00:07:29.283
+Generators produce only positive sequence, so negative sequence voltage comes from the fault.
+
+00:07:29.863 --> 00:07:35.090
+For static equipment, such as lines and transformers, Z two equals Z one.
+
+00:07:35.330 --> 00:07:37.549
+They do not care about phase order.
+
+00:07:38.129 --> 00:07:44.827
+For rotating machines, X two is approximately the average of the two subtransient reactances.
+
+00:07:45.067 --> 00:07:49.830
+For round rotor machines, that is nearly the direct axis value, so
+
+00:07:49.830 --> 00:07:53.366
+we commonly take X two equal to X double prime d.
+
+00:07:53.946 --> 00:07:57.701
+Negative sequence voltage is zero minus the drops.
+
+00:07:57.941 --> 00:07:59.839
+So it is highest at the fault.
+
+00:08:01.179 --> 00:08:04.571
+The zero-sequence network needs thought every time.
+
+00:08:04.811 --> 00:08:11.062
+The question at each transformer is: can equal currents flow in all three phases on this side?
+
+00:08:11.642 --> 00:08:16.466
+In a wye-grounded, delta bank, zero-sequence current flows on the wye
+
+00:08:16.466 --> 00:08:20.730
+side, balanced by a current that circulates inside the delta.
+
+00:08:20.970 --> 00:08:23.359
+The lines on the delta side carry none.
+
+00:08:23.599 --> 00:08:27.822
+So in the diagram, the wye side connects through the transformer
+
+00:08:27.822 --> 00:08:31.450
+impedance to the reference, and the delta side is open.
+
+00:08:32.030 --> 00:08:38.473
+A wye-grounded, wye-grounded bank passes it through, provided that both systems offer a path.
+
+00:08:39.053 --> 00:08:42.722
+An ungrounded wye or a delta blocks it on that side.
+
+00:08:43.302 --> 00:08:49.062
+And an impedance in the neutral carries three I zero, but our diagram carries I zero.
+
+00:08:49.302 --> 00:08:53.569
+To get the correct voltage drop, we enter it as three times Z N.
+
+00:08:54.909 --> 00:08:58.880
+For our system: the generator is behind the delta winding, so
+
+00:08:58.880 --> 00:09:02.461
+it does not appear in the zero-sequence network at all.
+
+00:09:02.701 --> 00:09:07.394
+Its neutral grounding does not matter for faults on the high-voltage side.
+
+00:09:07.974 --> 00:09:13.457
+The unit transformer connects from bus G, through its reactance, straight to the reference.
+
+00:09:14.037 --> 00:09:18.462
+The line has a zero-sequence impedance that is about two to three and
+
+00:09:18.462 --> 00:09:24.106
+a half times its positive sequence impedance, because the current returns through earth.
+
+00:09:24.346 --> 00:09:27.439
+Here it is one hundred ten ohms against thirty-six.
+
+00:09:28.019 --> 00:09:32.137
+For transformers, X zero is often equal to X one.
+
+00:09:32.377 --> 00:09:39.787
+In three-phase core-type units, the zero-sequence flux has to leave the core and return through the tank,
+
+00:09:39.787 --> 00:09:45.433
+so X zero is lower, typically zero point eight five to zero point nine of X one.
+
+00:09:46.013 --> 00:09:52.711
+And zero-sequence voltage, like negative, is highest at the fault and falls to zero at the reference.
+
+00:09:54.051 --> 00:09:58.211
+We choose a fault at bus G and work on one hundred M V A.
+
+00:09:58.451 --> 00:10:03.581
+On the left, the generator is zero point two, and the transformer zero
+
+00:10:03.581 --> 00:10:08.051
+point one two five, for a total of zero point three two five.
+
+00:10:08.631 --> 00:10:13.576
+On the right, the line is zero point one eight nine and the system
+
+00:10:13.576 --> 00:10:18.295
+zero point zero five, for a total of zero point two three nine.
+
+00:10:18.875 --> 00:10:22.097
+The two paths are in parallel as seen from the fault.
+
+00:10:22.337 --> 00:10:27.094
+The product over the sum gives zero point one three seven seven per unit.
+
+00:10:27.674 --> 00:10:33.413
+For zero sequence, the left is only the transformer, zero point one two five.
+
+00:10:33.653 --> 00:10:37.663
+The right is the line and system, zero point six four four.
+
+00:10:37.903 --> 00:10:41.359
+In parallel: zero point one zero four seven.
+
+00:10:41.939 --> 00:10:43.923
+Keep the distribution factors.
+
+00:10:44.163 --> 00:10:46.723
+They tell us how the fault current divides.
+
+00:10:46.963 --> 00:10:50.249
+Each pair must add up to one, which is a quick check.
+
+00:10:51.589 --> 00:10:53.509
+We have three reduced networks.
+
+00:10:53.749 --> 00:10:56.266
+Each fault type connects them in its own way.
+
+00:10:56.506 --> 00:10:59.151
+But first, what is the fault itself made of?
+
+00:10:59.731 --> 00:11:01.374
+Many faults are arcs.
+
+00:11:01.614 --> 00:11:05.219
+The voltage across an arc hardly depends on current.
+
+00:11:05.459 --> 00:11:11.475
+A classic figure is four hundred forty volts per foot, or about fourteen hundred per meter.
+
+00:11:12.055 --> 00:11:18.285
+So arc resistance is about four hundred forty times the length in feet, divided by the current.
+
+00:11:18.525 --> 00:11:22.269
+Three feet at five thousand amps is about a quarter of an
+
+00:11:22.269 --> 00:11:26.802
+ohm: negligible in a transmission fault, but not if current is small.
+
+00:11:27.042 --> 00:11:30.647
+An arc also stretches with time, especially in wind.
+
+00:11:31.227 --> 00:11:35.878
+In ground faults, tower footing resistance and earth resistance are added.
+
+00:11:36.118 --> 00:11:40.470
+They range from less than one ohm to several hundred in rocky ground.
+
+00:11:40.710 --> 00:11:44.998
+In sequence networks, they appear as three times the actual value.
+
+00:11:45.578 --> 00:11:49.247
+The usual practice is to calculate solid faults first.
+
+00:11:49.487 --> 00:11:51.258
+That gives maximum current.
+
+00:11:51.498 --> 00:11:55.509
+Then check how sensitive your relays are when there is resistance.
+
+00:11:56.849 --> 00:12:02.225
+A three-phase fault is balanced, so only the positive sequence network is used.
+
+00:12:02.465 --> 00:12:05.409
+Whether ground is involved makes no difference.
+
+00:12:05.989 --> 00:12:09.039
+Current equals the source voltage over Z one.
+
+00:12:09.619 --> 00:12:13.715
+If there is impedance in each phase of the fault, add it to Z one.
+
+00:12:15.055 --> 00:12:21.007
+For phase a to ground, two facts are given: V a is zero, and I b and I c are zero.
+
+00:12:21.247 --> 00:12:25.493
+From the general equations, the three sequence currents must be equal.
+
+00:12:25.733 --> 00:12:27.610
+Equal current means series.
+
+00:12:27.850 --> 00:12:30.239
+So connect the three networks in series.
+
+00:12:30.819 --> 00:12:35.427
+I one equals V over the sum of Z one, Z two and Z zero.
+
+00:12:36.007 --> 00:12:38.269
+And the fault current is three times that.
+
+00:12:38.509 --> 00:12:42.754
+With resistance to ground, add three Z F to the denominator.
+
+00:12:43.334 --> 00:12:45.361
+Compare it with the three-phase case.
+
+00:12:45.601 --> 00:12:52.150
+If Z zero is smaller than Z one, the ground fault current is larger than the three-phase current.
+
+00:12:52.390 --> 00:12:55.441
+That is common near large grounded transformers.
+
+00:12:56.781 --> 00:13:03.693
+For a phase to phase fault, we choose b to c, because it keeps the equations symmetrical around phase a.
+
+00:13:03.933 --> 00:13:07.538
+Ground is not involved, so zero sequence is absent.
+
+00:13:08.118 --> 00:13:13.114
+Positive and negative networks are connected in parallel at the fault,
+
+00:13:13.114 --> 00:13:15.969
+so I one equals V over Z one plus Z two.
+
+00:13:16.549 --> 00:13:19.898
+Phase current is minus j root three times I one.
+
+00:13:20.478 --> 00:13:24.497
+When Z one equals Z two, as is usual, the phase to phase
+
+00:13:24.497 --> 00:13:30.526
+current is root three over two, or eighty-seven percent, of the three-phase current.
+
+00:13:30.766 --> 00:13:34.115
+You do not need a separate study for phase to phase faults.
+
+00:13:35.455 --> 00:13:40.469
+For two phases to ground, the three sequence voltages at the fault are equal.
+
+00:13:40.709 --> 00:13:43.034
+So all three networks are in parallel.
+
+00:13:43.614 --> 00:13:49.587
+I one is V over Z one plus the parallel combination of Z two and Z zero.
+
+00:13:50.167 --> 00:13:56.247
+I one then divides between Z two and Z zero like current in any parallel circuit.
+
+00:13:56.827 --> 00:14:03.718
+Resistance from the common point to ground goes in the zero-sequence branch, as three times its value.
+
+00:14:04.298 --> 00:14:09.212
+The same method covers other shunt conditions, for example a single-phase
+
+00:14:09.212 --> 00:14:13.386
+load, two-phase loads, or a different impedance in each phase.
+
+00:14:13.626 --> 00:14:19.343
+A load between two phases is just a phase to phase fault with a large impedance.
+
+00:14:20.683 --> 00:14:22.603
+Now numbers for our system.
+
+00:14:22.843 --> 00:14:25.958
+X one is zero point one three seven seven.
+
+00:14:26.198 --> 00:14:28.843
+Base current is four hundred eighteen amps.
+
+00:14:29.423 --> 00:14:34.991
+One over that is seven point two six per unit, or three thousand thirty-eight amps.
+
+00:14:35.571 --> 00:14:37.747
+The distribution factors divide it.
+
+00:14:37.987 --> 00:14:43.683
+The generator side supplies forty-two percent, about twelve hundred eighty-seven amps.
+
+00:14:44.263 --> 00:14:47.741
+The line supplies the remaining seventeen hundred fifty.
+
+00:14:47.981 --> 00:14:52.087
+That is the current a phase relay on the line at bus G measures,
+
+00:14:52.087 --> 00:14:56.514
+but flowing toward the bus, so for that relay the fault is behind it.
+
+00:14:57.854 --> 00:15:01.182
+For phase a to ground, connect all three in series.
+
+00:15:01.422 --> 00:15:06.670
+The sum is zero point three eight, so I zero is two point six three per unit.
+
+00:15:07.250 --> 00:15:14.162
+The fault current is three times that: seven point eight nine per unit, or thirty-three hundred two amps.
+
+00:15:14.402 --> 00:15:20.162
+That is nine percent more than the three-phase fault, because X zero is smaller than X one.
+
+00:15:20.742 --> 00:15:24.700
+Three I zero from the transformer neutral is eighty-four
+
+00:15:24.700 --> 00:15:28.870
+percent of the total: twenty-seven hundred sixty-five amps.
+
+00:15:29.450 --> 00:15:32.679
+In the line, three I zero is only five hundred
+
+00:15:32.679 --> 00:15:37.663
+thirty-six amps, although phase a carries fourteen hundred forty-seven.
+
+00:15:37.903 --> 00:15:42.042
+The sequences divide differently, because their networks are different.
+
+00:15:42.622 --> 00:15:44.371
+And here is a surprise.
+
+00:15:44.611 --> 00:15:49.091
+The healthy phases of the line carry four hundred fifty-five amps each.
+
+00:15:49.331 --> 00:15:51.422
+At the fault, b and c are zero.
+
+00:15:51.662 --> 00:15:57.806
+The generator side supplies the opposite four hundred fifty-five, so they cancel at the bus.
+
+00:15:58.046 --> 00:16:01.203
+We come back to this in section four point sixteen.
+
+00:16:02.543 --> 00:16:06.575
+Autotransformers join high and extra high voltage systems.
+
+00:16:06.815 --> 00:16:11.722
+H and M share a common winding, and there is usually a delta tertiary.
+
+00:16:11.962 --> 00:16:16.357
+The nameplate gives three impedances, each between a pair of windings.
+
+00:16:16.937 --> 00:16:19.091
+Convert these to an equivalent star.
+
+00:16:19.331 --> 00:16:22.358
+For each branch, take half of the sum of the two
+
+00:16:22.358 --> 00:16:26.521
+impedances that include that winding, minus the one that does not.
+
+00:16:26.761 --> 00:16:31.710
+For H: half of four plus thirty-eight minus twenty-eight, or seven percent.
+
+00:16:32.290 --> 00:16:37.730
+For M: half of four plus twenty-eight minus thirty-eight, or minus three percent.
+
+00:16:37.970 --> 00:16:39.165
+Yes, negative.
+
+00:16:39.405 --> 00:16:41.154
+It is not a capacitor.
+
+00:16:41.394 --> 00:16:46.386
+The star is a mathematical model, and a negative branch is quite normal.
+
+00:16:46.966 --> 00:16:49.483
+And for the tertiary, thirty-one percent.
+
+00:16:49.723 --> 00:16:52.411
+Check: H plus M gives four, as it should.
+
+00:16:52.991 --> 00:16:58.665
+In the zero-sequence network, solid neutral grounding lets current pass between H and
+
+00:16:58.665 --> 00:17:03.338
+M, and the closed delta connects the tertiary branch to the reference.
+
+00:17:04.678 --> 00:17:08.817
+Connect a source on each side with the reactances shown, and put
+
+00:17:08.817 --> 00:17:12.827
+a phase to ground fault at the two hundred thirty kV terminal.
+
+00:17:13.407 --> 00:17:17.937
+Reducing the networks gives an I zero of twelve point three seven per
+
+00:17:17.937 --> 00:17:22.730
+unit, so three I zero is ninety-three hundred eighteen amps at the fault.
+
+00:17:23.310 --> 00:17:31.033
+The autotransformer supplies twenty-eight hundred fifty-seven amps of three I zero at two hundred thirty kV.
+
+00:17:31.273 --> 00:17:36.670
+On the one hundred fifteen kV side, forty-nine hundred twenty-one amps enter.
+
+00:17:37.250 --> 00:17:44.880
+Now the neutral. **Convert to amps before you subtract**, because the common winding carries
+
+00:17:44.880 --> 00:17:50.519
+current from two voltage levels and has no per-unit base of its own.
+
+00:17:50.759 --> 00:17:54.514
+Up the neutral flows the H current minus the M current.
+
+00:17:54.754 --> 00:17:57.527
+That is minus two thousand sixty-four amps.
+
+00:17:58.107 --> 00:18:04.635
+It is negative: current flows down the neutral into the ground, although this is a fault on the high side.
+
+00:18:04.875 --> 00:18:07.371
+With other source strengths, it would flow up.
+
+00:18:07.611 --> 00:18:10.747
+That is the case I warned you about in chapter three.
+
+00:18:10.987 --> 00:18:15.873
+The neutral of an autotransformer is not a reliable direction reference.
+
+00:18:16.113 --> 00:18:20.037
+The current in the tertiary is usually better, but it too must be
+
+00:18:20.037 --> 00:18:24.625
+checked, because a negative branch with a very strong source can reverse it.
+
+00:18:25.205 --> 00:18:28.831
+You can check the direction in each winding with ampere-turns.
+
+00:18:29.071 --> 00:18:32.783
+The sum of the ampere-turns on each core leg must be zero.
+
+00:18:33.023 --> 00:18:36.415
+If they do not balance, one of your directions is wrong.
+
+00:18:37.755 --> 00:18:39.313
+Next, series faults.
+
+00:18:39.553 --> 00:18:42.646
+A conductor opens and does not touch the ground.
+
+00:18:42.886 --> 00:18:46.513
+Now phase a current is zero, with b and c intact.
+
+00:18:47.093 --> 00:18:50.762
+The networks are now connected at the two sides of the opening.
+
+00:18:51.002 --> 00:18:55.259
+The connection is like a two phase to ground fault: negative and
+
+00:18:55.259 --> 00:19:00.047
+zero in parallel, inserted in the path of the positive sequence current.
+
+00:19:00.627 --> 00:19:08.158
+In our system, the total loop impedances are zero point five six four and zero point seven six nine.
+
+00:19:08.398 --> 00:19:11.939
+Before the opening, the load current is one half per unit.
+
+00:19:12.179 --> 00:19:14.718
+A series unbalance needs load current.
+
+00:19:14.958 --> 00:19:16.963
+Without it, nothing would flow.
+
+00:19:17.543 --> 00:19:24.434
+The impedance of the loop has increased, so positive sequence current drops to zero point three one seven.
+
+00:19:25.014 --> 00:19:29.482
+Negative and zero sequence share the return: minus zero point
+
+00:19:29.482 --> 00:19:33.291
+one eight three and minus zero point one three four.
+
+00:19:33.531 --> 00:19:37.414
+Their sum with I one is zero, so phase a is indeed zero.
+
+00:19:37.654 --> 00:19:42.518
+Phases b and c carry zero point four eight, slightly less than before.
+
+00:19:43.098 --> 00:19:44.421
+Look at the result.
+
+00:19:44.661 --> 00:19:46.623
+No current is higher than load.
+
+00:19:46.863 --> 00:19:49.530
+An overcurrent relay sees nothing at all.
+
+00:19:49.770 --> 00:19:55.871
+But there is a clear negative and zero sequence current, and that is how sensitive relays detect it.
+
+00:19:57.211 --> 00:20:00.561
+In real life, the broken conductor often falls.
+
+00:20:00.801 --> 00:20:04.747
+Then we have an open phase and a ground fault at the same place.
+
+00:20:04.987 --> 00:20:08.924
+Two connections must be made at once, which is easiest with
+
+00:20:08.924 --> 00:20:13.329
+a computer, although ideal transformers can represent it on paper.
+
+00:20:13.909 --> 00:20:20.543
+I solved both cases for our system with the broken point next to bus H, first ignoring load.
+
+00:20:21.123 --> 00:20:26.734
+If the line side falls, the fault is fed only from bus G, through the whole line.
+
+00:20:26.974 --> 00:20:29.449
+Phase a carries seven hundred forty amps.
+
+00:20:30.029 --> 00:20:36.877
+If the bus side falls, the strong system at H feeds it directly with over seventy-five hundred amps.
+
+00:20:37.117 --> 00:20:44.157
+But the line relay at G sees almost nothing: phase a is open, and b and c carry about sixty.
+
+00:20:44.737 --> 00:20:49.039
+When I include the load, the healthy phases change noticeably, to
+
+00:20:49.039 --> 00:20:53.142
+values between one hundred fifty and two hundred seventy amps.
+
+00:20:53.382 --> 00:20:56.689
+The fault current itself moves by less than one percent.
+
+00:20:56.929 --> 00:21:02.305
+So neglecting load is reasonable for the faulted phase, but not for the sound ones.
+
+00:21:02.545 --> 00:21:07.537
+The lesson for relaying: one event, two very different views from the two ends.
+
+00:21:08.877 --> 00:21:14.000
+Other series unbalances are a blown fuse, one breaker pole that fails to
+
+00:21:14.000 --> 00:21:19.693
+open or close, and the deliberate one phase open period of single-pole tripping.
+
+00:21:20.273 --> 00:21:25.158
+Unequal series impedances in the three phases belong here as well.
+
+00:21:25.738 --> 00:21:30.311
+Simultaneous faults are two separate events, for example a phase a
+
+00:21:30.311 --> 00:21:33.845
+fault on one feeder and a phase b fault on another.
+
+00:21:34.085 --> 00:21:39.014
+This happens especially on ungrounded systems, where the first ground fault
+
+00:21:39.014 --> 00:21:43.023
+stresses the healthy phases, as we will see in chapter seven.
+
+00:21:43.603 --> 00:21:48.299
+By hand, you connect the networks through ideal transformers with ratios
+
+00:21:48.299 --> 00:21:51.625
+one, a and a squared, to keep the circuits correct.
+
+00:21:51.865 --> 00:21:57.945
+In practice, use a fault program, but estimate the result first so you can notice a wrong input.
+
+00:21:59.285 --> 00:22:01.418
+Let us step back and look at patterns.
+
+00:22:01.658 --> 00:22:08.207
+In a three-phase fault, all three voltages collapse at the fault, and the currents are high and balanced.
+
+00:22:08.787 --> 00:22:15.379
+In a b to c fault, V b and V c come together, to half the normal value, opposite V a.
+
+00:22:15.619 --> 00:22:18.243
+The two currents are equal and opposite.
+
+00:22:18.823 --> 00:22:22.646
+With two phases to ground, both faulted voltages collapse,
+
+00:22:22.646 --> 00:22:26.205
+and the currents have a ground component between them.
+
+00:22:26.785 --> 00:22:33.227
+In a phase to ground fault, one voltage collapses, and the current in that phase is high and lags.
+
+00:22:33.467 --> 00:22:38.353
+If you can recognize these four pictures, you can read most event reports.
+
+00:22:39.693 --> 00:22:47.437
+Here is a comparison, taking the three-phase fault as one per unit, for different ratios of X zero to X one.
+
+00:22:48.017 --> 00:22:53.211
+When the ratio is below one, near solidly grounded transformers, phase to
+
+00:22:53.211 --> 00:22:57.979
+ground and two phase to ground faults exceed the three-phase value.
+
+00:22:58.559 --> 00:23:00.586
+When it is one, they are equal.
+
+00:23:01.166 --> 00:23:05.753
+As X zero grows, phase to ground current shrinks toward zero.
+
+00:23:05.993 --> 00:23:09.769
+That is exactly what neutral impedance grounding tries to do.
+
+00:23:10.009 --> 00:23:13.635
+Phase to phase stays at zero point eight six six throughout.
+
+00:23:14.975 --> 00:23:16.533
+Where should a relay look?
+
+00:23:16.773 --> 00:23:22.341
+Positive sequence voltage is highest at the generators and drops toward the fault.
+
+00:23:22.921 --> 00:23:26.654
+Negative and zero sequence voltages do the opposite.
+
+00:23:26.894 --> 00:23:32.419
+They are created at the fault, and fall to zero toward the machines and the grounded neutrals.
+
+00:23:32.999 --> 00:23:38.631
+For a solid phase to phase fault, V one and V two are both one half at the fault.
+
+00:23:38.871 --> 00:23:41.559
+For phase to ground, the three add to zero.
+
+00:23:42.139 --> 00:23:47.385
+The practical consequence: a directional relay near a strong source may see
+
+00:23:47.385 --> 00:23:50.673
+very little V two or V zero for a remote fault.
+
+00:23:50.913 --> 00:23:55.435
+A long line with a strong source behind the relay is the difficult case.
+
+00:23:56.775 --> 00:23:58.269
+Back to our surprise.
+
+00:23:58.509 --> 00:24:05.634
+In a network with more than one path, I one and I two divide in one proportion, and I zero in another.
+
+00:24:06.214 --> 00:24:10.950
+For phase b in a given line, the sum a squared plus a is minus one.
+
+00:24:11.190 --> 00:24:14.989
+So what is left is the difference between the zero-sequence
+
+00:24:14.989 --> 00:24:18.337
+share and the positive sequence share, times I zero.
+
+00:24:18.917 --> 00:24:25.786
+For our line, it is zero point one six two minus zero point five seven six, times I zero.
+
+00:24:26.026 --> 00:24:29.909
+That gives minus four hundred fifty-five amps, as we saw.
+
+00:24:30.489 --> 00:24:34.302
+Only in a radial system, with the source and the grounded
+
+00:24:34.302 --> 00:24:37.849
+neutral at the same end, are the healthy phases zero.
+
+00:24:38.429 --> 00:24:43.762
+So a relay cannot assume that high phase current identifies the faulted phase.
+
+00:24:44.002 --> 00:24:48.077
+Digital relays compare the angles between I two and I zero.
+
+00:24:49.417 --> 00:24:52.809
+We derived everything with phase a as the special phase.
+
+00:24:53.049 --> 00:24:58.681
+For other phases, the same solution holds, but turned by one hundred twenty degrees.
+
+00:24:59.261 --> 00:25:03.015
+Take phase to ground faults, seen from phase a quantities.
+
+00:25:03.255 --> 00:25:07.309
+For a fault on phase a, I a two and I zero are in phase.
+
+00:25:07.549 --> 00:25:12.861
+For a fault on phase b, I a two lags I zero by one hundred twenty degrees.
+
+00:25:13.101 --> 00:25:16.365
+For phase c, it leads by one hundred twenty.
+
+00:25:16.945 --> 00:25:23.494
+Two phase to ground faults repeat the pattern: b c to ground looks like a to ground in this comparison.
+
+00:25:23.734 --> 00:25:27.614
+So relays need one more check, such as the magnitudes of
+
+00:25:27.614 --> 00:25:32.118
+the phase currents or impedances, to tell the two families apart.
+
+00:25:32.698 --> 00:25:36.475
+In all cases, V a one stays where it is, while V a two
+
+00:25:36.475 --> 00:25:41.722
+turns by one hundred twenty degrees as the fault moves from phase to phase.
+
+00:25:41.962 --> 00:25:44.458
+This is how faulted phase selection works.
+
+00:25:45.798 --> 00:25:51.089
+People often ask whether sequence quantities are real or only mathematics.
+
+00:25:51.329 --> 00:25:57.323
+Zero sequence is easy: put an ammeter in a grounded neutral, and read three I zero.
+
+00:25:57.903 --> 00:26:02.559
+Negative sequence shows itself by heating the rotor of a machine, or by
+
+00:26:02.559 --> 00:26:06.821
+turning a motor backward if you connect the phases in that order.
+
+00:26:07.401 --> 00:26:09.662
+And positive sequence does the work.
+
+00:26:09.902 --> 00:26:14.083
+So the best answer is that they are as real as the phase quantities.
+
+00:26:14.323 --> 00:26:17.353
+They are a different way of looking at the same currents.
+
+00:26:17.933 --> 00:26:22.989
+To remember: series for phase to ground, parallel for faults between phases.
+
+00:26:23.229 --> 00:26:24.829
+The appendices follow.
+
+00:26:25.069 --> 00:26:27.586
+They contain data you will need often.
+
+00:26:28.926 --> 00:26:34.046
+Utilities often describe their system at a bus with short circuit M V A.
+
+00:26:34.286 --> 00:26:40.046
+For a three-phase fault it is root three times current times kV, over one thousand.
+
+00:26:40.286 --> 00:26:45.598
+In per unit, the reactance is simply base M V A over short circuit M V A.
+
+00:26:46.178 --> 00:26:52.087
+The phase to ground value is defined in the same way, with the phase to ground fault current.
+
+00:26:52.667 --> 00:26:58.342
+Because that fault current is three over the sum of the three reactances, we get a factor of three.
+
+00:26:58.582 --> 00:27:02.358
+Subtract X one and X two, and X zero remains.
+
+00:27:02.938 --> 00:27:05.861
+This is how the equivalent at bus H was made.
+
+00:27:06.101 --> 00:27:13.013
+Suppose the utility gives two thousand M V A for three-phase, and eighteen hundred for phase to ground.
+
+00:27:13.593 --> 00:27:18.499
+X one is one hundred over two thousand, or zero point zero five.
+
+00:27:18.739 --> 00:27:26.761
+X zero is three hundred over eighteen hundred, minus zero point one, which is zero point zero six six seven.
+
+00:27:27.001 --> 00:27:29.582
+A common mistake is to forget the three.
+
+00:27:29.822 --> 00:27:34.601
+And if you have the X over R ratio, use it to include resistance.
+
+00:27:35.941 --> 00:27:43.301
+A two-winding transformer is a series leakage impedance, with a very large exciting impedance to neutral.
+
+00:27:43.541 --> 00:27:45.653
+In fault work we neglect the latter.
+
+00:27:46.233 --> 00:27:52.995
+It is measured by shorting one winding and raising voltage on the other until rated current flows.
+
+00:27:53.235 --> 00:27:58.419
+That voltage, as a fraction of rated voltage, is the per-unit impedance.
+
+00:27:58.999 --> 00:28:05.058
+When several ratings are given, the impedance normally refers to the lowest, self-cooled rating.
+
+00:28:05.298 --> 00:28:06.749
+Read the nameplate.
+
+00:28:07.329 --> 00:28:11.748
+For a bank of three single-phase units, the per-unit impedance on
+
+00:28:11.748 --> 00:28:15.691
+the three-phase rating equals that of one unit on its own.
+
+00:28:16.271 --> 00:28:17.061
+Check it.
+
+00:28:17.301 --> 00:28:23.637
+Three units of twenty M V A, with a thirteen point eight kV winding and ten percent.
+
+00:28:23.877 --> 00:28:27.269
+One winding is zero point nine five two ohms.
+
+00:28:27.509 --> 00:28:33.930
+Connected in delta, the equivalent wye is one third, zero point three one seven ohms.
+
+00:28:34.170 --> 00:28:42.255
+And ten percent on sixty M V A at thirteen point eight kV gives the same: zero point three one seven.
+
+00:28:43.595 --> 00:28:46.774
+Here are the zero-sequence connections in one table.
+
+00:28:47.014 --> 00:28:50.449
+Positive and negative sequence always pass straight through.
+
+00:28:51.029 --> 00:28:54.037
+Wye-grounded on both sides: passes through.
+
+00:28:54.617 --> 00:28:59.545
+Wye-grounded, delta: from the wye side, through the transformer to the reference.
+
+00:28:59.785 --> 00:29:01.619
+From the delta side, open.
+
+00:29:02.199 --> 00:29:09.389
+Wye-grounded with an ungrounded wye: open, because the other winding cannot balance the ampere-turns.
+
+00:29:09.969 --> 00:29:14.747
+Delta-delta: open on both sides, although current can circulate inside.
+
+00:29:15.327 --> 00:29:18.271
+With a delta tertiary, use the star model.
+
+00:29:18.511 --> 00:29:20.901
+The tertiary branch goes to the reference.
+
+00:29:21.141 --> 00:29:25.109
+This holds for three-winding banks and for autotransformers.
+
+00:29:25.689 --> 00:29:32.601
+And repeat the star rule to yourself: half of the two that include the winding, minus the one that does not.
+
+00:29:32.841 --> 00:29:37.427
+Before you do this, put all three impedances on the same M V A base.
+
+00:29:37.667 --> 00:29:39.822
+They are often given on different ones.
+
+00:29:41.162 --> 00:29:47.775
+When currents pass through a wye-delta bank, positive and negative sequence shift in opposite directions.
+
+00:29:48.015 --> 00:29:52.401
+For the standard American connection, the positive sequence on the
+
+00:29:52.401 --> 00:29:55.525
+high side leads the low side by thirty degrees.
+
+00:29:56.105 --> 00:30:00.030
+Negative sequence on the high side lags by thirty degrees.
+
+00:30:00.610 --> 00:30:02.807
+And zero sequence does not pass.
+
+00:30:03.387 --> 00:30:06.737
+An example shows how strongly this changes the picture.
+
+00:30:06.977 --> 00:30:12.438
+Take a ground fault on the wye side of a radial bank, with three per unit in phase a.
+
+00:30:12.678 --> 00:30:14.705
+All sequence currents are one.
+
+00:30:15.285 --> 00:30:21.386
+On the delta side, positive and negative are shifted apart, and zero sequence is gone.
+
+00:30:21.626 --> 00:30:26.490
+Two phases carry one point seven three per unit, and the third is zero.
+
+00:30:26.730 --> 00:30:32.554
+A phase to ground fault on the wye side looks like a phase to phase fault on the delta side.
+
+00:30:32.794 --> 00:30:38.063
+A fuse or relay there sees only fifty-eight percent of the per-unit fault current.
+
+00:30:38.643 --> 00:30:42.249
+When you only need sequence magnitudes, ignore the shift.
+
+00:30:42.489 --> 00:30:47.161
+When you combine them into phase currents on the other side, you must include it.
+
+00:30:48.501 --> 00:30:51.957
+Appendix four point four derives line impedance.
+
+00:30:52.197 --> 00:30:54.138
+Resistance comes from tables.
+
+00:30:54.378 --> 00:31:00.778
+It depends on material, area and temperature, and is slightly higher for AC because of skin effect.
+
+00:31:01.358 --> 00:31:03.470
+Reactance comes from flux linkage.
+
+00:31:03.710 --> 00:31:08.521
+If the earth were a perfect conductor, the return current would act like an
+
+00:31:08.521 --> 00:31:13.011
+image conductor, as far below the surface as the real one is above it.
+
+00:31:13.591 --> 00:31:18.482
+Self reactance at sixty hertz is zero point one two one three
+
+00:31:18.482 --> 00:31:23.213
+times the natural logarithm of twice the height over G M R.
+
+00:31:23.453 --> 00:31:29.511
+In metric units, the constant is zero point zero seven five four ohms per kilometer.
+
+00:31:30.091 --> 00:31:36.129
+G M R, the geometric mean radius, accounts for flux inside the conductor.
+
+00:31:36.369 --> 00:31:41.126
+For a solid round wire, it is about seventy-eight percent of the radius.
+
+00:31:41.366 --> 00:31:43.606
+For stranded conductor, look it up.
+
+00:31:44.186 --> 00:31:48.354
+For a conductor ten meters high with a G M R of eleven
+
+00:31:48.354 --> 00:31:53.679
+point four millimeters, it is zero point five six ohms per kilometer.
+
+00:31:55.019 --> 00:31:59.179
+Current in conductor b induces voltage in conductor a.
+
+00:31:59.419 --> 00:32:06.779
+The mutual reactance uses the ratio of two distances: from a to the image of b, over from a to b.
+
+00:32:07.359 --> 00:32:09.407
+Its effect depends on the currents.
+
+00:32:09.647 --> 00:32:14.938
+When they return in the other phases, mutual coupling reduces the voltage drop.
+
+00:32:15.178 --> 00:32:18.890
+When all three flow in the same direction, it increases it.
+
+00:32:19.470 --> 00:32:22.009
+Together they form a three by three matrix.
+
+00:32:22.249 --> 00:32:24.510
+That is the full description of a line.
+
+00:32:25.090 --> 00:32:27.842
+Transform the matrix to sequence quantities.
+
+00:32:28.082 --> 00:32:32.562
+For a transposed line, we get three separate numbers on the diagonal.
+
+00:32:33.142 --> 00:32:37.963
+Positive and negative sequence impedance is self minus mutual.
+
+00:32:38.203 --> 00:32:41.553
+Zero sequence is self plus two times mutual.
+
+00:32:41.793 --> 00:32:48.235
+There, in one line, is the reason why line zero-sequence impedance is higher than positive.
+
+00:32:49.575 --> 00:32:54.418
+For positive sequence, height cancels out, and we have a simple formula.
+
+00:32:54.658 --> 00:32:58.775
+G M D is the geometric mean of the three spacings.
+
+00:32:59.355 --> 00:33:03.645
+Older tables split it in two: X a for the conductor, out to a
+
+00:33:03.645 --> 00:33:07.654
+spacing of one foot, and X d for the rest of the spacing.
+
+00:33:08.234 --> 00:33:16.191
+For flat spacing of five meters, the distances are five, five and ten, so G M D is six point three meters.
+
+00:33:16.771 --> 00:33:23.577
+Then X one is zero point four eight ohms per kilometer, or zero point seven seven per mile.
+
+00:33:23.817 --> 00:33:26.633
+This agrees with the rule of thumb in chapter two.
+
+00:33:27.213 --> 00:33:33.506
+Zero-sequence reactance, in contrast, keeps the height terms, because the return is through earth.
+
+00:33:33.746 --> 00:33:39.122
+It is far less certain, which is why zero-sequence reach settings need more margin.
+
+00:33:40.462 --> 00:33:43.129
+Real earth is not a perfect conductor.
+
+00:33:43.369 --> 00:33:49.747
+The return current spreads out and acts as if it were flowing at a depth D e, given by Carson's work.
+
+00:33:49.987 --> 00:33:53.593
+It depends on earth resistivity and on frequency.
+
+00:33:54.173 --> 00:33:59.506
+With one hundred ohm-meters at sixty hertz, that is eight hundred fifty meters down.
+
+00:34:00.086 --> 00:34:06.011
+Without ground wires, zero-sequence impedance has zero point one seven eight ohms
+
+00:34:06.011 --> 00:34:10.838
+per kilometer of added earth resistance, and a reactance with D e.
+
+00:34:11.418 --> 00:34:18.607
+For our line, X zero is one point five nine ohms per kilometer, three point three times X one.
+
+00:34:19.187 --> 00:34:22.195
+Ground wires provide a parallel return path.
+
+00:34:22.435 --> 00:34:27.001
+They lower X zero, change the resistance, and hardly affect Z one.
+
+00:34:27.241 --> 00:34:32.702
+Steel wires do little, and aluminum clad or A C S R wires do much more.
+
+00:34:32.942 --> 00:34:36.654
+A good ground wire can bring the ratio down to about two.
+
+00:34:37.234 --> 00:34:42.589
+Finally, two lines on the same towers are strongly coupled in zero sequence.
+
+00:34:42.829 --> 00:34:46.157
+The mutual impedance can be over half of Z zero.
+
+00:34:46.397 --> 00:34:50.919
+It can mislead ground relays, and we return to it in chapter twelve.
+
+00:34:52.259 --> 00:34:57.934
+The last appendix is about how the zero-sequence impedance of a transformer is measured.
+
+00:34:58.174 --> 00:35:05.406
+For three-phase core-type units, the tank behaves like a hidden delta winding, so assumptions can be wrong.
+
+00:35:05.986 --> 00:35:09.595
+The test connects the three terminals of one side together
+
+00:35:09.595 --> 00:35:13.453
+and applies single-phase voltage between them and the neutral.
+
+00:35:13.693 --> 00:35:20.157
+The meter reads three I zero, so impedance per phase is three times voltage over total current.
+
+00:35:20.737 --> 00:35:24.363
+With a closed delta tertiary, four tests are possible.
+
+00:35:24.943 --> 00:35:29.914
+Feed the high side with the low side open: you measure Z H plus Z T.
+
+00:35:30.494 --> 00:35:36.894
+Feed the high side with the low side shorted: Z H plus the parallel of Z L and Z T.
+
+00:35:37.474 --> 00:35:41.570
+Feed the low side, high side open: Z L plus Z T.
+
+00:35:42.150 --> 00:35:44.625
+And the low side with the high side shorted.
+
+00:35:45.205 --> 00:35:49.727
+There are three unknowns, so three tests are enough, and the fourth is a check.
+
+00:35:49.967 --> 00:35:53.444
+Combining the first three gives Z T as the square root
+
+00:35:53.444 --> 00:35:57.050
+of test three times the difference of tests one and two.
+
+00:35:57.290 --> 00:35:59.338
+The others follow by subtraction.
+
+00:36:00.678 --> 00:36:02.107
+We have covered a lot.
+
+00:36:02.347 --> 00:36:03.990
+Hold on to these points.
+
+00:36:04.230 --> 00:36:09.110
+Positive sequence comes from generators, negative from any unbalance,
+
+00:36:09.110 --> 00:36:12.081
+and zero only when there is a ground path.
+
+00:36:12.661 --> 00:36:17.141
+Transformer connections decide the shape of the zero-sequence network.
+
+00:36:17.721 --> 00:36:22.619
+And three formulas solve most problems: three-phase, phase to ground,
+
+00:36:22.619 --> 00:36:26.382
+and the eighty-seven percent rule for phase to phase.
+
+00:36:26.962 --> 00:36:30.738
+For practice, repeat the example with the fault at bus H.
+
+00:36:30.978 --> 00:36:37.143
+The answers are nine point two kiloamps for three-phase, and eight point three for phase to ground.
+
+00:36:37.383 --> 00:36:42.482
+In chapter five, we look at the devices that bring all these currents to the relay.
