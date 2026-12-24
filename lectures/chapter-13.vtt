@@ -1,0 +1,1411 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.458
+Welcome to chapter thirteen, pilot protection.
+
+00:00:03.698 --> 00:00:07.069
+The word pilot here has nothing to do with airplanes.
+
+00:00:07.309 --> 00:00:11.063
+It means a communication channel between the ends of a line.
+
+00:00:11.643 --> 00:00:17.723
+With this channel, a fault anywhere on the line is cleared from all ends at once, without delay.
+
+00:00:17.963 --> 00:00:21.974
+We will see three families of schemes, their channels, and the traps.
+
+00:00:22.554 --> 00:00:29.551
+It covers sections thirteen point one to thirteen point nineteen, and the appendix on wire line protection.
+
+00:00:30.891 --> 00:00:32.662
+Remember the distance relay.
+
+00:00:32.902 --> 00:00:35.505
+Zone one covers about eighty-five percent.
+
+00:00:35.745 --> 00:00:41.016
+A fault in the last fifteen percent near bus H is seen in zone one by
+
+00:00:41.016 --> 00:00:45.601
+the relay at H, but the relay at G sees it only in zone two.
+
+00:00:45.841 --> 00:00:50.534
+It cannot know if the fault is just before or just after bus H.
+
+00:00:51.114 --> 00:00:56.490
+Fifteen percent at each end: thirty percent of all line faults are cleared slowly.
+
+00:00:57.070 --> 00:01:02.382
+That is dangerous for stability, more damaging, and it prevents fast reclosing.
+
+00:01:02.962 --> 00:01:04.647
+The cure is information.
+
+00:01:04.887 --> 00:01:10.733
+If the relay at H says: I see it in front of me also, then the fault must be on the line.
+
+00:01:10.973 --> 00:01:13.042
+One bit of information is enough.
+
+00:01:13.622 --> 00:01:18.499
+The result is ideal primary protection: one hundred percent of the
+
+00:01:18.499 --> 00:01:22.859
+line, simultaneously from all ends, in one to three cycles.
+
+00:01:24.199 --> 00:01:27.207
+Pilot systems are classified in two ways.
+
+00:01:27.447 --> 00:01:29.325
+First, what does the channel say?
+
+00:01:29.565 --> 00:01:32.445
+In a blocking scheme it says: do not trip.
+
+00:01:32.685 --> 00:01:36.738
+In a transfer trip scheme it says: you may trip, or even: trip.
+
+00:01:37.318 --> 00:01:40.689
+So in a blocking scheme a trip works without the channel.
+
+00:01:40.929 --> 00:01:44.363
+In a transfer trip scheme, no channel means no trip.
+
+00:01:44.943 --> 00:01:46.415
+Second, what is compared?
+
+00:01:46.655 --> 00:01:52.671
+Direction of the fault, the phase angle of the currents, the traveling waves, or the complete currents.
+
+00:01:53.251 --> 00:02:00.315
+Directional comparison has four versions with four abbreviations, which you hear every day
+
+00:02:00.315 --> 00:02:03.769
+in a utility: D C B, D C U B, POTT and PUTT.
+
+00:02:04.009 --> 00:02:05.865
+We take them one at a time.
+
+00:02:07.205 --> 00:02:08.826
+Which channels exist?
+
+00:02:09.066 --> 00:02:14.805
+Pilot wires: a pair of telephone wires, for power frequency or audio tones.
+
+00:02:15.385 --> 00:02:20.057
+Power-line carrier: a high-frequency signal on the power line itself.
+
+00:02:20.637 --> 00:02:23.090
+Microwave radio between towers.
+
+00:02:23.670 --> 00:02:27.723
+And optical fiber, often inside the ground wire of the line.
+
+00:02:27.963 --> 00:02:31.057
+Digital fiber channels are the standard today.
+
+00:02:31.637 --> 00:02:36.970
+The most important question is: does the channel survive a fault on the protected line?
+
+00:02:37.210 --> 00:02:40.410
+The carrier signal travels on the faulted conductor.
+
+00:02:40.650 --> 00:02:43.573
+It may be short-circuited exactly when you need it.
+
+00:02:43.813 --> 00:02:46.074
+Fiber and microwave do not care.
+
+00:02:47.414 --> 00:02:53.857
+The oldest scheme, from the nineteen-thirties, and still very popular: directional comparison blocking.
+
+00:02:54.097 --> 00:03:00.603
+Each end has a forward detector which reaches beyond the far end, and a reverse or start detector.
+
+00:03:01.183 --> 00:03:03.210
+A fault outside, behind H.
+
+00:03:03.450 --> 00:03:08.186
+The relay at H sees it behind itself, and transmits a blocking signal.
+
+00:03:08.426 --> 00:03:14.122
+The relay at G sees the fault in front and wants to trip, but the block signal stops it.
+
+00:03:14.702 --> 00:03:19.289
+A fault on the line: neither end sees it behind, so no signal is sent.
+
+00:03:19.529 --> 00:03:26.035
+Both ends wait a few milliseconds, to give a possible block signal the time to arrive, and trip.
+
+00:03:26.615 --> 00:03:28.237
+And here is the beauty.
+
+00:03:28.477 --> 00:03:31.997
+The signal has to travel only when the line is healthy.
+
+00:03:32.237 --> 00:03:34.839
+So power-line carrier is perfect for it.
+
+00:03:36.179 --> 00:03:37.459
+Now the details.
+
+00:03:37.699 --> 00:03:43.566
+The detector that sends the block must be more sensitive than the forward detector at the other end.
+
+00:03:43.806 --> 00:03:50.889
+Otherwise G sees an external fault that H does not see, no block is sent, and G trips falsely.
+
+00:03:51.469 --> 00:03:56.546
+From chapter twelve: zone two reaches seven and a half ohms beyond bus H.
+
+00:03:56.786 --> 00:03:59.709
+The reverse zone at H should reach at least eleven.
+
+00:04:00.289 --> 00:04:06.006
+The waiting time is the sum of the channel time, the difference in relay speeds and a margin.
+
+00:04:06.586 --> 00:04:10.170
+If the channel is lost, internal faults are still tripped.
+
+00:04:10.410 --> 00:04:14.271
+But an external fault within reach is tripped falsely as well.
+
+00:04:14.511 --> 00:04:17.861
+Blocking means high dependability, less security.
+
+00:04:18.441 --> 00:04:23.347
+If one end is weak or its breaker is open, the strong end trips anyway.
+
+00:04:23.587 --> 00:04:27.790
+That is why blocking is the favorite for lines with several terminals.
+
+00:04:28.370 --> 00:04:32.850
+Since the channel is normally silent, nobody notices when it fails.
+
+00:04:33.090 --> 00:04:36.738
+So it must be tested automatically, at least once a day.
+
+00:04:38.078 --> 00:04:40.958
+The second version removes this hidden failure.
+
+00:04:41.198 --> 00:04:44.291
+In unblocking, a signal is sent all the time.
+
+00:04:44.531 --> 00:04:46.643
+Normally on the block frequency.
+
+00:04:46.883 --> 00:04:51.875
+When the forward detector operates, the transmitter shifts to the unblock frequency.
+
+00:04:52.455 --> 00:04:57.209
+In normal operation both ends receive the block frequency, so nothing
+
+00:04:57.209 --> 00:05:00.861
+can trip, and the channel is supervised all the time.
+
+00:05:01.441 --> 00:05:07.457
+To trip, a relay needs its own forward detector and the unblock signal from the other end.
+
+00:05:07.697 --> 00:05:09.318
+But there is one addition.
+
+00:05:09.898 --> 00:05:12.607
+A fault on the line can short-circuit the carrier.
+
+00:05:12.847 --> 00:05:14.810
+Then neither frequency arrives.
+
+00:05:15.050 --> 00:05:20.150
+So when the signal disappears, the receiver opens a window of about one hundred
+
+00:05:20.150 --> 00:05:24.991
+fifty milliseconds in which the relay may trip on its own forward detector.
+
+00:05:26.331 --> 00:05:27.590
+Three cases.
+
+00:05:27.830 --> 00:05:30.731
+First, the channel fails while there is no fault.
+
+00:05:30.971 --> 00:05:34.491
+Nothing trips, since no fault detector has operated.
+
+00:05:34.731 --> 00:05:39.659
+After one hundred fifty milliseconds the scheme is locked out and gives an alarm.
+
+00:05:40.239 --> 00:05:43.311
+When the signal comes back, it is released again.
+
+00:05:43.891 --> 00:05:46.302
+Second, an external fault behind G.
+
+00:05:46.542 --> 00:05:51.982
+The forward detector at G does not operate, so G continues to send block.
+
+00:05:52.222 --> 00:05:54.611
+H sees the fault, but receives block.
+
+00:05:54.851 --> 00:05:55.875
+No trip.
+
+00:05:56.455 --> 00:05:58.311
+Third, an internal fault.
+
+00:05:58.551 --> 00:06:02.711
+Both detectors operate, both shift to unblock, and both trip.
+
+00:06:02.951 --> 00:06:06.450
+If the fault kills the signal, both trip within the window.
+
+00:06:07.030 --> 00:06:11.275
+The scheme is more secure than blocking, and nearly as dependable.
+
+00:06:12.615 --> 00:06:16.797
+The third scheme is permissive overreaching transfer trip, POTT.
+
+00:06:17.037 --> 00:06:20.343
+Each forward detector reaches beyond the far bus.
+
+00:06:20.583 --> 00:06:22.887
+When it operates, it sends a permission.
+
+00:06:23.127 --> 00:06:27.629
+A relay trips if it sees the fault itself, and has received permission.
+
+00:06:28.209 --> 00:06:33.521
+An external fault behind G: relay G does not look there, so it sends nothing.
+
+00:06:33.761 --> 00:06:36.790
+Relay H sees the fault, but has no permission.
+
+00:06:37.030 --> 00:06:38.054
+No trip.
+
+00:06:38.634 --> 00:06:42.410
+An internal fault: both send, both receive, both trip.
+
+00:06:42.990 --> 00:06:45.870
+The channel has to work during an internal fault.
+
+00:06:46.110 --> 00:06:51.187
+So use fiber, microwave or audio tones, not the power line itself.
+
+00:06:51.767 --> 00:06:54.946
+If the channel is lost, there is no pilot trip.
+
+00:06:55.186 --> 00:06:57.831
+High security, less dependability.
+
+00:06:58.071 --> 00:07:00.802
+The normal distance zones remain as backup.
+
+00:07:01.382 --> 00:07:05.332
+In time: sixteen milliseconds for the relay and eight for the
+
+00:07:05.332 --> 00:07:08.699
+channel: a trip command after one and a half cycles.
+
+00:07:10.039 --> 00:07:13.922
+The fourth scheme uses the underreaching zone one to send.
+
+00:07:14.162 --> 00:07:16.509
+Zone one never sees beyond the line.
+
+00:07:16.749 --> 00:07:21.058
+So if zone one at any end operates, the fault is certainly internal.
+
+00:07:21.638 --> 00:07:27.825
+The zones from both ends must overlap, otherwise a fault in the middle would be seen by nobody.
+
+00:07:28.405 --> 00:07:32.693
+In the direct version, a received signal trips without any question.
+
+00:07:32.933 --> 00:07:36.922
+It is fast, but a noise burst in the channel would open the line.
+
+00:07:37.502 --> 00:07:41.555
+So the permissive version asks for a local fault detector as well.
+
+00:07:41.795 --> 00:07:42.883
+That is PUTT.
+
+00:07:43.463 --> 00:07:46.023
+Zone acceleration is a variation.
+
+00:07:46.263 --> 00:07:49.165
+The received signal does not trip directly.
+
+00:07:49.405 --> 00:07:54.055
+It bypasses the zone two timer, or extends the reach of zone one.
+
+00:07:54.295 --> 00:07:56.237
+A bit slower and very secure.
+
+00:07:56.817 --> 00:08:02.257
+A weakness: a fault with high resistance may not be seen by zone one at either end.
+
+00:08:02.497 --> 00:08:05.910
+POTT with sensitive ground directional elements is better.
+
+00:08:07.250 --> 00:08:09.831
+Let us put the four schemes side by side.
+
+00:08:10.411 --> 00:08:12.843
+Blocking sends when the fault is behind.
+
+00:08:13.083 --> 00:08:18.374
+Without channel it still trips internal faults, and may overtrip for external ones.
+
+00:08:18.954 --> 00:08:22.346
+Unblocking sends always and shifts for a forward fault.
+
+00:08:22.586 --> 00:08:26.575
+If the channel is lost because of the fault, it trips in the window.
+
+00:08:27.155 --> 00:08:29.907
+POTT sends when zone two sees the fault ahead.
+
+00:08:30.147 --> 00:08:34.179
+Without channel there is no pilot trip, but nothing false either.
+
+00:08:34.759 --> 00:08:36.658
+PUTT sends when zone one sees it.
+
+00:08:36.898 --> 00:08:41.570
+Without channel, the near end trips in zone one, the other one in zone two.
+
+00:08:42.910 --> 00:08:47.710
+We leave directional comparison and come to schemes which use only currents.
+
+00:08:47.950 --> 00:08:51.747
+The first is from the nineteen-thirties: pilot wire relaying.
+
+00:08:51.987 --> 00:08:54.846
+For short lines, with just one pair of wires.
+
+00:08:55.086 --> 00:08:59.737
+The question was: how do you represent three phase currents with one signal?
+
+00:09:00.317 --> 00:09:03.895
+The answer: a sequence network that makes one voltage
+
+00:09:03.895 --> 00:09:07.677
+from positive, negative and zero sequence, with weights.
+
+00:09:07.917 --> 00:09:13.463
+Every type of fault produces a voltage, and one voltage from each end can be compared.
+
+00:09:14.043 --> 00:09:18.309
+In load and external faults, the voltages of both ends drive a
+
+00:09:18.309 --> 00:09:22.918
+current that circulates in the pilot wires and the restraint coils.
+
+00:09:23.158 --> 00:09:25.035
+The operating coils get nothing.
+
+00:09:25.615 --> 00:09:30.586
+In an internal fault the current is forced through the operating coils at both ends.
+
+00:09:30.826 --> 00:09:33.813
+Both trip, even with a source at only one end.
+
+00:09:34.393 --> 00:09:37.273
+If a wire breaks, the relay may trip on load.
+
+00:09:37.513 --> 00:09:40.777
+If the wires are shorted, it cannot trip at all.
+
+00:09:41.017 --> 00:09:47.523
+So a small DC current supervises the pair, and the same DC can be used for a transfer trip.
+
+00:09:48.103 --> 00:09:50.706
+It is limited to about twenty kilometers.
+
+00:09:50.946 --> 00:09:56.919
+Today these relays are replaced by fiber differential relays, but the principle is the same.
+
+00:09:58.259 --> 00:10:02.846
+For longer lines the complete waveform could not be sent in those days.
+
+00:10:03.086 --> 00:10:05.049
+But its zero crossings could.
+
+00:10:05.289 --> 00:10:10.323
+Phase comparison converts the voltage into square waves and compares them.
+
+00:10:10.903 --> 00:10:17.111
+The local signal must be delayed by the channel time, so that both waves describe the same moment.
+
+00:10:17.691 --> 00:10:19.334
+Two fault detectors help.
+
+00:10:19.574 --> 00:10:22.091
+A sensitive one starts the comparison.
+
+00:10:22.331 --> 00:10:24.742
+A less sensitive one permits the trip.
+
+00:10:25.322 --> 00:10:28.738
+If both waves are positive at the same time for more
+
+00:10:28.738 --> 00:10:32.810
+than four milliseconds, a quarter of a cycle, the relay trips.
+
+00:10:33.390 --> 00:10:37.825
+And because only currents are used, there is no problem with
+
+00:10:37.825 --> 00:10:42.777
+blown VT fuses, power swings, mutual coupling or series capacitors.
+
+00:10:44.117 --> 00:10:45.397
+Look at the waves.
+
+00:10:45.637 --> 00:10:51.013
+In load or an external fault, the current enters at one end and leaves at the other.
+
+00:10:51.253 --> 00:10:54.581
+The waves are opposite, and there is no coincidence.
+
+00:10:55.161 --> 00:10:58.595
+In an internal fault, both currents flow into the line.
+
+00:10:58.835 --> 00:11:03.571
+The waves are nearly in phase, and the coincidence is up to a half cycle.
+
+00:11:04.151 --> 00:11:07.927
+The limit of four milliseconds corresponds to ninety degrees.
+
+00:11:08.167 --> 00:11:13.100
+So the scheme tolerates up to ninety degrees difference between the currents in
+
+00:11:13.100 --> 00:11:17.533
+an internal fault, and also ninety degrees of error in an external one.
+
+00:11:18.113 --> 00:11:22.699
+The errors in an external fault: ten degrees from charging current,
+
+00:11:22.699 --> 00:11:27.286
+ten from the CTs, twenty-two from one millisecond of channel error.
+
+00:11:27.526 --> 00:11:30.790
+Forty-two degrees altogether: far from ninety.
+
+00:11:31.370 --> 00:11:37.791
+A half-wave scheme compares only the positive half cycles, so the trip may wait nearly a cycle.
+
+00:11:38.031 --> 00:11:40.421
+Full wave compares both and is faster.
+
+00:11:40.661 --> 00:11:44.650
+With on-off power-line carrier, it works as a blocking scheme.
+
+00:11:45.990 --> 00:11:48.806
+The single composite voltage has a weakness.
+
+00:11:49.046 --> 00:11:53.274
+On lines with series capacitors, there are strong harmonics and
+
+00:11:53.274 --> 00:11:57.771
+unusual transients, and the sequence network may not work properly.
+
+00:11:58.351 --> 00:12:01.445
+The solution is to compare each phase by itself.
+
+00:12:01.685 --> 00:12:08.319
+Either with the difference of two phase currents and the ground current, or with all three phases and ground.
+
+00:12:08.899 --> 00:12:13.614
+This needs more channels, which is no problem with digital communication.
+
+00:12:13.854 --> 00:12:16.457
+And it shows at once which phase is faulted.
+
+00:12:17.037 --> 00:12:22.946
+If the capacitor in one phase is bypassed and the others are not, the line is unbalanced.
+
+00:12:23.186 --> 00:12:26.343
+A relay that treats each phase alone does not care.
+
+00:12:27.683 --> 00:12:31.907
+Most faults on high-voltage lines are single-phase, from lightning.
+
+00:12:32.147 --> 00:12:33.833
+Why open three phases?
+
+00:12:34.073 --> 00:12:37.955
+Open only the faulted one, for half a second or one second.
+
+00:12:38.535 --> 00:12:42.247
+The two other phases still transmit more than half of the power.
+
+00:12:42.487 --> 00:12:45.239
+The two parts of the system remain together.
+
+00:12:45.479 --> 00:12:49.554
+That is a great advantage if there is only one line between them.
+
+00:12:50.134 --> 00:12:52.523
+The relay must select the correct phase.
+
+00:12:52.763 --> 00:12:55.665
+If more phases are involved, trip all three.
+
+00:12:56.245 --> 00:13:01.791
+While one pole is open, there is unbalance: negative and zero-sequence currents.
+
+00:13:02.031 --> 00:13:07.578
+The ground relays in the neighborhood must tolerate that, and nearby generators feel it.
+
+00:13:08.158 --> 00:13:13.171
+And the arc may continue to burn, fed by coupling from the two healthy phases.
+
+00:13:13.411 --> 00:13:18.489
+On long lines, special reactors with a neutral reactor help to extinguish it.
+
+00:13:19.069 --> 00:13:24.466
+An extension, selective pole tripping, opens exactly the phases involved.
+
+00:13:24.706 --> 00:13:26.178
+It is seldom used.
+
+00:13:27.518 --> 00:13:32.032
+A completely different idea: when a fault starts, it sends traveling
+
+00:13:32.032 --> 00:13:35.817
+waves in both directions, with almost the speed of light.
+
+00:13:36.057 --> 00:13:40.046
+Two hundred kilometers take zero point seven milliseconds.
+
+00:13:40.626 --> 00:13:45.234
+If the fault is on the line, both ends see a wave arriving from the line.
+
+00:13:45.474 --> 00:13:49.101
+If it is outside, one end sees it coming from behind.
+
+00:13:49.681 --> 00:13:52.881
+The direction comes from the sign of the sudden changes.
+
+00:13:53.121 --> 00:13:58.049
+If voltage and current changes have opposite signs, the fault is in front.
+
+00:13:58.289 --> 00:14:01.083
+If they have the same sign, it is behind.
+
+00:14:01.663 --> 00:14:05.625
+The decision falls in two to five milliseconds, before
+
+00:14:05.625 --> 00:14:10.026
+CTs saturate, and independent of load and series capacitors.
+
+00:14:10.606 --> 00:14:15.278
+Its weakness: a fault starting at voltage zero sends hardly any wave.
+
+00:14:15.518 --> 00:14:18.419
+So conventional protection must stand beside it.
+
+00:14:18.659 --> 00:14:23.310
+Modern relays use the same waves for very exact fault location.
+
+00:14:24.650 --> 00:14:26.271
+Now digital channels.
+
+00:14:26.511 --> 00:14:29.690
+They are so fast that we no longer send one bit.
+
+00:14:29.930 --> 00:14:34.709
+We send the measured currents of all three phases, many times per cycle.
+
+00:14:35.289 --> 00:14:41.817
+Then every end can calculate the differential for each phase, as in a transformer or bus relay.
+
+00:14:42.397 --> 00:14:45.277
+A related method is charge comparison.
+
+00:14:45.517 --> 00:14:49.527
+It integrates the current of each half cycle and sends the area.
+
+00:14:49.767 --> 00:14:52.242
+It tolerates larger timing errors.
+
+00:14:52.822 --> 00:14:57.197
+It is very sensitive, selects the phases without effort, and is
+
+00:14:57.197 --> 00:15:02.891
+excellent for short lines, lines with three terminals and series-compensated ones.
+
+00:15:04.231 --> 00:15:07.047
+Schemes need some enhancements for real life.
+
+00:15:07.287 --> 00:15:08.973
+First, current reversal.
+
+00:15:09.213 --> 00:15:10.791
+Two parallel lines.
+
+00:15:11.031 --> 00:15:13.229
+The fault is on line one, near H.
+
+00:15:13.469 --> 00:15:18.759
+In the healthy line two, current first flows from G to H, towards the fault.
+
+00:15:19.339 --> 00:15:24.651
+So on line two, the relay at G sees the fault in front, and sends permission.
+
+00:15:24.891 --> 00:15:26.875
+The relay at H sees reverse.
+
+00:15:27.115 --> 00:15:28.630
+Everything is correct.
+
+00:15:29.210 --> 00:15:31.663
+Then the breaker near the fault opens first.
+
+00:15:31.903 --> 00:15:34.314
+Now the current in line two reverses.
+
+00:15:34.554 --> 00:15:40.378
+Suddenly the relay at H sees forward, while the permission from G has not yet disappeared.
+
+00:15:40.618 --> 00:15:43.391
+Forward plus permission: line two trips.
+
+00:15:43.631 --> 00:15:45.061
+Both lines are lost.
+
+00:15:45.641 --> 00:15:47.753
+The remedy is transient blocking.
+
+00:15:47.993 --> 00:15:52.900
+If a relay has seen the fault as external for longer than about twenty-five
+
+00:15:52.900 --> 00:15:58.723
+milliseconds, it delays the pilot trip for another fifty, until all signals have settled.
+
+00:16:00.063 --> 00:16:02.175
+Second: a weak source at one end.
+
+00:16:02.415 --> 00:16:08.602
+For an internal fault there is not enough current, the detector does not pick up, and no permission is sent.
+
+00:16:08.842 --> 00:16:13.301
+In POTT, the strong end gets no permission and must wait for zone two.
+
+00:16:13.881 --> 00:16:15.865
+The remedy is echo logic.
+
+00:16:16.105 --> 00:16:18.195
+The weak end receives the permission.
+
+00:16:18.435 --> 00:16:22.702
+It has not seen a reverse fault, so it simply sends the permission back.
+
+00:16:22.942 --> 00:16:24.670
+Now the strong end trips.
+
+00:16:25.250 --> 00:16:32.034
+If the weak end also measures low voltage or zero-sequence voltage, it trips its own breaker too.
+
+00:16:32.614 --> 00:16:35.345
+A similar case: one breaker is open.
+
+00:16:35.585 --> 00:16:38.017
+There the relay sees no current at all.
+
+00:16:38.257 --> 00:16:44.934
+So an auxiliary contact of the open breaker sends permission constantly, or enables the echo.
+
+00:16:45.174 --> 00:16:48.609
+Then a fault on the line is tripped at once at the closed end.
+
+00:16:49.949 --> 00:16:55.408
+Transfer trip is also used without any comparison: when a local relay detects
+
+00:16:55.408 --> 00:16:59.805
+a fault, but the breaker that must open is in another station.
+
+00:17:00.385 --> 00:17:05.704
+Examples: a transformer connected to a line without its own breaker, a line
+
+00:17:05.704 --> 00:17:11.094
+reactor, breaker failure in a ring station, or disconnection of a generator.
+
+00:17:11.674 --> 00:17:14.383
+There is no local check at the receiving end.
+
+00:17:14.623 --> 00:17:16.885
+So a false signal would open a breaker.
+
+00:17:17.125 --> 00:17:21.597
+Therefore direct transfer trip uses two separate tones or coded
+
+00:17:21.597 --> 00:17:25.146
+messages, and both must change from guard to trip.
+
+00:17:25.726 --> 00:17:28.051
+It takes ten to twenty milliseconds.
+
+00:17:28.291 --> 00:17:31.577
+The alternative was the fault switch from chapter nine.
+
+00:17:32.917 --> 00:17:34.943
+Now some details on channels.
+
+00:17:35.183 --> 00:17:36.634
+Power-line carrier.
+
+00:17:36.874 --> 00:17:40.754
+A transmitter sends about ten watts at some ten to hundreds
+
+00:17:40.754 --> 00:17:44.831
+of kilohertz over a coupling capacitor to one phase conductor.
+
+00:17:45.411 --> 00:17:48.761
+A line tuner cancels the reactance of the capacitor.
+
+00:17:49.001 --> 00:17:54.718
+A drain coil gives a path to ground for sixty hertz, but not for the radio frequency.
+
+00:17:55.298 --> 00:18:00.034
+A wave trap in the line prevents the signal from escaping into the station.
+
+00:18:00.274 --> 00:18:02.557
+It must carry the full line current.
+
+00:18:03.137 --> 00:18:07.275
+A calculation: ten watts are forty decibel milliwatts.
+
+00:18:07.515 --> 00:18:10.267
+Coupling costs three at each end, the line six.
+
+00:18:10.507 --> 00:18:12.150
+We receive twenty-eight.
+
+00:18:12.390 --> 00:18:16.593
+With noise of minus ten, the margin is thirty-eight decibels.
+
+00:18:16.833 --> 00:18:20.779
+Frost, rain and a fault on the line will need a good part of it.
+
+00:18:21.359 --> 00:18:25.562
+On cables, carrier is very difficult, because losses are high.
+
+00:18:26.902 --> 00:18:33.430
+Audio tones of one to three kilohertz can be sent over any telephone circuit, private or leased.
+
+00:18:34.010 --> 00:18:38.137
+But a telephone company sometimes reroutes, switches or tests a
+
+00:18:38.137 --> 00:18:41.413
+circuit, without knowing that a relay hangs on it.
+
+00:18:41.993 --> 00:18:47.198
+And the noise is largest during a ground fault, exactly when the channel is needed.
+
+00:18:47.778 --> 00:18:54.093
+The pair for sixty hertz should be of strong wire, twisted and shielded, and not shared with anyone.
+
+00:18:55.433 --> 00:18:56.798
+Digital channels.
+
+00:18:57.038 --> 00:19:02.947
+The best is dark fiber: a dedicated pair from relay to relay, with nothing between.
+
+00:19:03.187 --> 00:19:06.707
+Its delay is only five microseconds per kilometer.
+
+00:19:07.287 --> 00:19:10.487
+Multiplexed channels share a communication network.
+
+00:19:10.727 --> 00:19:13.671
+It is economical, but the delay is longer.
+
+00:19:13.911 --> 00:19:18.967
+And when the ring network switches over after a failure, the path suddenly changes.
+
+00:19:19.547 --> 00:19:23.771
+For example, one hundred kilometers directly: half a millisecond.
+
+00:19:24.011 --> 00:19:26.964
+After switching to the other side of the ring,
+
+00:19:26.964 --> 00:19:31.201
+nine hundred kilometers plus equipment: six to eight milliseconds.
+
+00:19:31.781 --> 00:19:33.893
+Each message has an error check.
+
+00:19:34.133 --> 00:19:36.287
+A damaged message is discarded.
+
+00:19:36.527 --> 00:19:39.919
+It costs some milliseconds, but gives no false trip.
+
+00:19:40.499 --> 00:19:44.275
+Digital radio and older data lines are possible too.
+
+00:19:44.515 --> 00:19:46.883
+Check the availability and the delay.
+
+00:19:47.123 --> 00:19:53.545
+The digital message can also carry other information, such as breaker status and transfer trip bits.
+
+00:19:54.885 --> 00:20:01.157
+Now the scheme which has become the favorite: digital line current differential, eighty-seven L.
+
+00:20:01.397 --> 00:20:05.749
+Each end samples the currents and sends values with a time stamp.
+
+00:20:06.329 --> 00:20:11.683
+In the master-master version, each end gets all currents, calculates and trips.
+
+00:20:11.923 --> 00:20:17.001
+In the master-remote version, one calculates and sends trip commands to the others.
+
+00:20:17.581 --> 00:20:20.845
+The operating current is the magnitude of the sum.
+
+00:20:21.085 --> 00:20:26.930
+The restraint is the sum of magnitudes, or the maximum, depending on the manufacturer.
+
+00:20:27.510 --> 00:20:29.323
+No voltage is required.
+
+00:20:29.563 --> 00:20:33.958
+So there is no trouble with VT fuses, power swings, or load.
+
+00:20:34.538 --> 00:20:37.290
+But without channel there is no protection.
+
+00:20:37.530 --> 00:20:42.607
+So the distance elements in the same box take over, or better, a second system.
+
+00:20:43.947 --> 00:20:48.086
+The principle is simple, but over a long distance it has problems.
+
+00:20:48.326 --> 00:20:49.499
+First: time.
+
+00:20:49.739 --> 00:20:52.406
+Both currents must belong to the same instant.
+
+00:20:52.646 --> 00:20:56.401
+One millisecond of error is twenty-one point six degrees.
+
+00:20:56.981 --> 00:21:00.477
+With one thousand amperes of load and one millisecond
+
+00:21:00.477 --> 00:21:04.831
+error, the false difference is three hundred seventy-five amperes.
+
+00:21:05.071 --> 00:21:06.671
+From nothing at all.
+
+00:21:07.251 --> 00:21:08.894
+How is the delay measured?
+
+00:21:09.134 --> 00:21:12.441
+The relay sends a message, the other end returns it.
+
+00:21:12.681 --> 00:21:15.539
+Half of the round trip is the one-way delay.
+
+00:21:15.779 --> 00:21:17.337
+This is called ping-pong.
+
+00:21:17.917 --> 00:21:21.501
+But that is true only if both directions are equally long.
+
+00:21:21.741 --> 00:21:26.521
+If a ring network uses different paths, say twelve milliseconds there and
+
+00:21:26.521 --> 00:21:31.170
+eight back, the relay calculates ten, and is wrong by two milliseconds.
+
+00:21:31.410 --> 00:21:32.839
+Forty-three degrees.
+
+00:21:33.419 --> 00:21:37.089
+That gives a false difference of seventy-four percent of the load.
+
+00:21:37.329 --> 00:21:41.105
+So ask the communication department for symmetrical paths.
+
+00:21:42.445 --> 00:21:45.175
+Second problem: CT saturation.
+
+00:21:45.415 --> 00:21:47.954
+Consider a station with breaker and a half.
+
+00:21:48.194 --> 00:21:53.719
+A fault close by drives twenty kilo-amperes through one breaker and nineteen through the other.
+
+00:21:53.959 --> 00:21:56.221
+The line itself carries only one.
+
+00:21:56.801 --> 00:22:03.329
+If the two CTs are connected in parallel, the relay knows only the sum: one kilo-ampere.
+
+00:22:03.569 --> 00:22:11.142
+If one CT makes an error of ten percent, we have two kilo-amperes of false current and nearly no restraint.
+
+00:22:11.382 --> 00:22:12.449
+False trip!
+
+00:22:13.029 --> 00:22:15.546
+So connect each CT to its own input.
+
+00:22:15.786 --> 00:22:20.479
+Now the restraint is the sum of all magnitudes: forty kilo-amperes.
+
+00:22:20.719 --> 00:22:22.725
+Two in forty is five percent.
+
+00:22:22.965 --> 00:22:23.711
+Safe.
+
+00:22:25.051 --> 00:22:28.315
+Third: a fault with high resistance during heavy load.
+
+00:22:28.555 --> 00:22:30.859
+The line carries two thousand amperes.
+
+00:22:31.099 --> 00:22:35.571
+A tree touches the conductor, and one thousand amperes flow to
+
+00:22:35.571 --> 00:22:39.249
+ground: six hundred from G and four hundred from H.
+
+00:22:39.829 --> 00:22:43.349
+At G we measure two thousand six hundred into the line.
+
+00:22:43.589 --> 00:22:46.170
+At H, sixteen hundred out of the line.
+
+00:22:46.410 --> 00:22:48.095
+The load covers the fault.
+
+00:22:48.675 --> 00:22:53.198
+The difference is one thousand, but the restraint is four thousand two hundred.
+
+00:22:53.438 --> 00:22:54.931
+Twenty-four percent.
+
+00:22:55.171 --> 00:22:58.414
+A relay with a slope of forty does not trip.
+
+00:22:58.994 --> 00:23:01.469
+This fault does not endanger the system.
+
+00:23:01.709 --> 00:23:04.994
+But it can start a forest fire, or kill somebody.
+
+00:23:05.234 --> 00:23:06.535
+It must be cleared.
+
+00:23:07.875 --> 00:23:09.625
+Fourth: charging current.
+
+00:23:09.865 --> 00:23:14.430
+The capacitance of the line takes a current which enters and never leaves.
+
+00:23:14.670 --> 00:23:16.569
+To the relay it is a difference.
+
+00:23:17.149 --> 00:23:23.826
+On a five hundred kilovolt line of two hundred kilometers it is about four hundred forty amperes.
+
+00:23:24.066 --> 00:23:30.338
+In a cable, the capacitance is much larger: three hundred amperes for only twenty kilometers.
+
+00:23:30.918 --> 00:23:36.678
+At energization, all of it comes from one end, together with high-frequency transients.
+
+00:23:37.258 --> 00:23:42.698
+The simple remedy is a pickup above the charging current, with a loss of sensitivity.
+
+00:23:44.038 --> 00:23:45.382
+Now the remedies.
+
+00:23:45.622 --> 00:23:49.227
+To find high-resistance faults, use the sequence currents.
+
+00:23:49.467 --> 00:23:51.345
+Load is positive sequence.
+
+00:23:51.585 --> 00:23:54.827
+In negative and zero sequence it does not appear.
+
+00:23:55.407 --> 00:23:56.837
+Take our tree again.
+
+00:23:57.077 --> 00:24:03.306
+In zero sequence: six hundred from G, four hundred from H, both flowing into the line.
+
+00:24:03.546 --> 00:24:08.090
+The operating current is one thousand and the restraint is one thousand.
+
+00:24:08.330 --> 00:24:11.317
+One hundred percent: a perfect trip signal.
+
+00:24:11.897 --> 00:24:15.065
+The phase elements are then needed only for balanced
+
+00:24:15.065 --> 00:24:18.659
+three-phase faults, which hardly ever have high resistance.
+
+00:24:18.899 --> 00:24:21.075
+So they may be set less sensitively.
+
+00:24:21.655 --> 00:24:25.815
+The danger: saturated CTs create false sequence currents.
+
+00:24:26.055 --> 00:24:30.642
+So during a heavy external fault, these elements are blocked or delayed.
+
+00:24:31.982 --> 00:24:35.715
+Against time errors, use satellite clocks at both ends.
+
+00:24:35.955 --> 00:24:38.643
+Then asymmetrical channels do no harm.
+
+00:24:38.883 --> 00:24:42.184
+But the relay must know what to do when the satellite
+
+00:24:42.184 --> 00:24:45.859
+signal is lost: go back to ping-pong with less sensitivity.
+
+00:24:46.439 --> 00:24:49.170
+A jump in the measured delay gives an alarm.
+
+00:24:49.750 --> 00:24:55.830
+Against saturation, use an external fault detector as in the bus relay of chapter ten.
+
+00:24:56.070 --> 00:25:00.158
+If the restraint rises first and the difference comes later, then
+
+00:25:00.158 --> 00:25:03.302
+the fault is outside: raise the slope for a while.
+
+00:25:03.882 --> 00:25:07.978
+And give the relay good CTs of similar quality at both ends.
+
+00:25:09.318 --> 00:25:13.272
+Against charging current: if the relay has a voltage input,
+
+00:25:13.272 --> 00:25:16.891
+it can calculate the charging current and subtract it.
+
+00:25:17.131 --> 00:25:18.859
+Each end takes one half.
+
+00:25:19.439 --> 00:25:22.938
+In our example, two hundred twenty amperes per end.
+
+00:25:23.178 --> 00:25:26.988
+The remaining error is perhaps ten percent, so the pickup can
+
+00:25:26.988 --> 00:25:30.922
+fall from almost nine hundred to less than two hundred amperes.
+
+00:25:31.502 --> 00:25:37.497
+In normal operation the charging current is balanced, so the sequence elements do not see it.
+
+00:25:38.077 --> 00:25:42.450
+If there are shunt reactors on the line, they already compensate a part.
+
+00:25:42.690 --> 00:25:43.863
+Include them.
+
+00:25:44.103 --> 00:25:49.117
+And if the voltage signal fails, switch compensation off and raise the pickup.
+
+00:25:50.457 --> 00:25:55.043
+A different way to look at the same currents: instead of adding them, divide them.
+
+00:25:55.283 --> 00:26:02.345
+The ratio of remote to local current is a complex number, and we plot it in a plane, called the alpha plane.
+
+00:26:02.925 --> 00:26:07.063
+In load and external faults the currents are equal and opposite.
+
+00:26:07.303 --> 00:26:10.439
+The ratio is one at one hundred eighty degrees.
+
+00:26:10.679 --> 00:26:14.626
+Always the same point, no matter how large the current is.
+
+00:26:15.206 --> 00:26:19.174
+Internal faults are on the right side, around zero degrees.
+
+00:26:19.414 --> 00:26:23.425
+If only one end feeds, the ratio is zero or infinite.
+
+00:26:24.005 --> 00:26:28.359
+Now draw a restraint region around the point: typically from one
+
+00:26:28.359 --> 00:26:32.645
+sixth to six, with an angle of one hundred ninety-five degrees.
+
+00:26:32.885 --> 00:26:34.933
+Everything outside of it trips.
+
+00:26:35.513 --> 00:26:40.078
+The angle allows an error of about ninety-seven degrees on each side.
+
+00:26:40.318 --> 00:26:43.134
+That is four and a half milliseconds of time error.
+
+00:26:43.374 --> 00:26:46.083
+Percentage differential would long have tripped.
+
+00:26:46.663 --> 00:26:50.313
+Our tree again: the phase currents give zero point six
+
+00:26:50.313 --> 00:26:54.301
+two at one hundred eighty degrees: in the restraint region.
+
+00:26:54.541 --> 00:27:00.045
+But the zero-sequence currents give zero point six seven at zero degrees: trip.
+
+00:27:00.285 --> 00:27:03.975
+So sequence elements are the partners of the alpha plane.
+
+00:27:05.315 --> 00:27:07.513
+Where should you use line differential?
+
+00:27:07.753 --> 00:27:14.558
+For short lines, cables, three-terminal lines, series compensation, parallel lines and weak ends.
+
+00:27:14.798 --> 00:27:17.550
+All of these are difficult for distance relays.
+
+00:27:18.130 --> 00:27:21.803
+If there is a tapped load in the zone, set the pickup above
+
+00:27:21.803 --> 00:27:26.535
+its low-side fault current and inrush, or bring its current into the scheme.
+
+00:27:27.115 --> 00:27:33.281
+Typical settings: the phase element around the CT's rated current, above charging current.
+
+00:27:33.521 --> 00:27:38.854
+The ground and negative-sequence elements at about ten percent of the CT rating.
+
+00:27:39.434 --> 00:27:43.466
+All ends need the same relay type and compatible firmware.
+
+00:27:43.706 --> 00:27:48.933
+Before commissioning, test end to end, with test sets synchronized by satellite.
+
+00:27:49.513 --> 00:27:53.289
+And have distance and ground overcurrent elements as backup.
+
+00:27:54.629 --> 00:27:56.357
+What does experience teach?
+
+00:27:56.597 --> 00:27:58.965
+Speed and security fight each other.
+
+00:27:59.205 --> 00:28:03.023
+The faster a scheme decides, the easier it makes a mistake.
+
+00:28:03.603 --> 00:28:08.256
+Most false operations of pilot schemes come from the channel: old
+
+00:28:08.256 --> 00:28:13.481
+coaxial cables, detuned line tuners, wrong timer settings, missing tests.
+
+00:28:13.721 --> 00:28:19.118
+Above all in blocking schemes with carrier, because a missing block gives a false trip.
+
+00:28:19.698 --> 00:28:25.330
+The remedy: maintenance, automatic check-back tests, and monitoring of the signal level.
+
+00:28:25.570 --> 00:28:31.842
+Some utilities reduced their false trips drastically just by replacing old carrier equipment.
+
+00:28:32.422 --> 00:28:36.219
+And relay engineers must talk with communication engineers.
+
+00:28:36.459 --> 00:28:42.155
+A network that switches paths within fifty milliseconds is excellent for telephone calls.
+
+00:28:42.395 --> 00:28:46.769
+For a differential relay it may be a disaster, if nobody mentioned it.
+
+00:28:48.109 --> 00:28:49.623
+To summarize the choice.
+
+00:28:49.863 --> 00:28:51.783
+Blocking schemes are dependable.
+
+00:28:52.023 --> 00:28:54.711
+If the channel fails, they may trip too much.
+
+00:28:54.951 --> 00:28:57.106
+Transfer trip schemes are secure.
+
+00:28:57.346 --> 00:28:59.949
+If the channel fails, they may not trip.
+
+00:29:00.529 --> 00:29:04.731
+Blocking with power-line carrier, for lines with several terminals.
+
+00:29:04.971 --> 00:29:07.105
+POTT with fiber or microwave.
+
+00:29:07.345 --> 00:29:11.953
+Unblocking when only carrier is available, but supervision is wanted.
+
+00:29:12.533 --> 00:29:16.949
+Current-only systems for short, compensated and complex lines.
+
+00:29:17.529 --> 00:29:21.278
+At extra high voltage: two independent pilot systems, if
+
+00:29:21.278 --> 00:29:26.233
+possible with different principles, and certainly with different channels.
+
+00:29:26.813 --> 00:29:32.957
+And always keep the normal distance and overcurrent elements in service, independent of any channel.
+
+00:29:34.297 --> 00:29:39.246
+The appendix treats a danger for everything made of copper that enters a station.
+
+00:29:39.486 --> 00:29:40.851
+First: induction.
+
+00:29:41.091 --> 00:29:44.313
+A pilot cable runs parallel to a power line.
+
+00:29:44.553 --> 00:29:48.819
+During a ground fault, a high voltage is induced along the cable.
+
+00:29:49.399 --> 00:29:54.784
+Five thousand amperes of ground current, a mutual impedance of zero point
+
+00:29:54.784 --> 00:30:00.685
+three ohm per kilometer, and five kilometers: seven thousand five hundred volts.
+
+00:30:00.925 --> 00:30:05.255
+A shield grounded at both ends reduces it by about one half.
+
+00:30:05.835 --> 00:30:09.995
+The pair is twisted, so both wires receive the same voltage.
+
+00:30:10.235 --> 00:30:13.329
+Between them there is nothing, so the signal is fine.
+
+00:30:13.569 --> 00:30:18.305
+But against ground, the voltage is high, and the insulation is in danger.
+
+00:30:18.885 --> 00:30:20.933
+Protective gaps limit the voltage.
+
+00:30:21.173 --> 00:30:24.881
+But if one gap fires and the other does not, suddenly the
+
+00:30:24.881 --> 00:30:28.981
+full voltage appears between the wires, and the relay may trip.
+
+00:30:29.221 --> 00:30:33.125
+A mutual drainage reactor forces both to fire together.
+
+00:30:34.465 --> 00:30:37.067
+Second: station ground potential rise.
+
+00:30:37.307 --> 00:30:41.361
+In a ground fault, current flows from the ground mat into the earth.
+
+00:30:41.601 --> 00:30:46.209
+The entire station is lifted to a high voltage against remote earth.
+
+00:30:46.789 --> 00:30:50.650
+Eight thousand amperes and half an ohm: four thousand volts.
+
+00:30:50.890 --> 00:30:56.245
+Everything in the station, including you, is at this potential, so you do not feel it.
+
+00:30:56.825 --> 00:31:03.651
+But a telephone cable from outside brings the potential of remote earth, zero volts, into the building.
+
+00:31:03.891 --> 00:31:09.459
+So on one terminal block there may be four thousand volts between two neighboring terminals.
+
+00:31:09.699 --> 00:31:10.873
+This is deadly.
+
+00:31:11.453 --> 00:31:16.239
+The remedies: a neutralizing transformer adds the ground rise in series
+
+00:31:16.239 --> 00:31:20.285
+with the wires, so that they follow the station's potential.
+
+00:31:20.525 --> 00:31:23.831
+Or an isolating transformer with high insulation.
+
+00:31:24.071 --> 00:31:30.343
+Separate the areas that belong to station ground from those which belong to remote ground, and mark them.
+
+00:31:30.923 --> 00:31:33.718
+Or the modern answer: optical fiber.
+
+00:31:33.958 --> 00:31:37.734
+Glass does not conduct, and the entire problem is gone.
+
+00:31:39.074 --> 00:31:40.226
+What to remember.
+
+00:31:40.466 --> 00:31:46.269
+Pilot protection clears one hundred percent of the line from all ends in one to three cycles.
+
+00:31:46.849 --> 00:31:49.281
+Blocking sends when the fault is behind.
+
+00:31:49.521 --> 00:31:51.206
+POTT sends when it is ahead.
+
+00:31:51.786 --> 00:31:55.583
+Watch for current reversal, weak ends and open breakers.
+
+00:31:56.163 --> 00:32:00.857
+In line differential, one millisecond is twenty-one point six degrees.
+
+00:32:01.097 --> 00:32:04.531
+And sequence elements find the high-resistance faults.
+
+00:32:05.111 --> 00:32:07.223
+The channel is the weakest link.
+
+00:32:07.463 --> 00:32:08.338
+Test it.
+
+00:32:08.918 --> 00:32:09.814
+Practice.
+
+00:32:10.054 --> 00:32:14.491
+The channel takes nine milliseconds in one direction and six in the other.
+
+00:32:14.731 --> 00:32:16.971
+The load is fifteen hundred amperes.
+
+00:32:17.211 --> 00:32:21.521
+How large is the alignment error, and the false differential current?
+
+00:32:21.761 --> 00:32:24.918
+The round trip is fifteen, half is seven and a half.
+
+00:32:25.158 --> 00:32:28.870
+The error is one and a half milliseconds, thirty-two degrees.
+
+00:32:29.110 --> 00:32:36.278
+Two times fifteen hundred times the sine of sixteen point two degrees: about eight hundred forty amperes.
+
+00:32:36.518 --> 00:32:39.633
+In the next chapter: what happens after the trip.
+
+00:32:39.873 --> 00:32:42.241
+Reclosing, stability and load shedding.

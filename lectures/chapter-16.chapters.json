@@ -1,0 +1,215 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 26.68,
+  "title": "You can only improve what you measure",
+  "sections": [
+   "16.1"
+  ]
+ },
+ {
+  "t": 68.69,
+  "title": "Measuring: the numbers",
+  "sections": [
+   "16.2"
+  ]
+ },
+ {
+  "t": 126.08,
+  "title": "What is a wrong operation?",
+  "sections": [
+   "16.3"
+  ]
+ },
+ {
+  "t": 168.66,
+  "title": "The whole chain counts",
+  "sections": [
+   "16.3.1"
+  ]
+ },
+ {
+  "t": 217.92,
+  "title": "From good habit to law: PRC-004",
+  "sections": [
+   "16.3.2",
+   "16.4"
+  ]
+ },
+ {
+  "t": 259.91,
+  "title": "Putting it into practice",
+  "sections": [
+   "16.5"
+  ]
+ },
+ {
+  "t": 297.9,
+  "title": "Three eyes with three speeds",
+  "sections": [
+   "16.6"
+  ]
+ },
+ {
+  "t": 332.19,
+  "title": "Fault recorder: read the picture",
+  "sections": [
+   "16.6.1"
+  ]
+ },
+ {
+  "t": 375.35,
+  "title": "Disturbance recorders and phasor measurement",
+  "sections": [
+   "16.6.2"
+  ]
+ },
+ {
+  "t": 421.73,
+  "title": "Sequence of events: a small crime story",
+  "sections": [
+   "16.6.3"
+  ]
+ },
+ {
+  "t": 463.85,
+  "title": "1965: the load reached the relay",
+  "sections": [
+   "16.7",
+   "16.7.1"
+  ]
+ },
+ {
+  "t": 519.31,
+  "title": "1996: a tree, and a second line",
+  "sections": [
+   "16.7.2"
+  ]
+ },
+ {
+  "t": 568.54,
+  "title": "2003: many small failures",
+  "sections": [
+   "16.7.3"
+  ]
+ },
+ {
+  "t": 634.52,
+  "title": "2008 and 2011",
+  "sections": [
+   "16.7.4",
+   "16.7.5"
+  ]
+ },
+ {
+  "t": 699.77,
+  "title": "What do they have in common?",
+  "sections": [
+   "16.7.6"
+  ]
+ },
+ {
+  "t": 732.36,
+  "title": "Why settings become so long: three terminals",
+  "sections": [
+   "16.8",
+   "16.8.1"
+  ]
+ },
+ {
+  "t": 769.24,
+  "title": "Second reason: remote backup",
+  "sections": [
+   "16.8.2"
+  ]
+ },
+ {
+  "t": 815.04,
+  "title": "The loadability check of PRC-023",
+  "sections": [
+   "16.9",
+   "16.9.1"
+  ]
+ },
+ {
+  "t": 879.11,
+  "title": "What to do if it fails",
+  "sections": [
+   "16.9.1"
+  ]
+ },
+ {
+  "t": 940.74,
+  "title": "Transformers under overload",
+  "sections": [
+   "16.9.2"
+  ]
+ },
+ {
+  "t": 992.51,
+  "title": "Pilot schemes and load",
+  "sections": [
+   "16.9.3",
+   "16.9.3.1",
+   "16.9.3.2"
+  ]
+ },
+ {
+  "t": 1040.53,
+  "title": "Switch onto fault",
+  "sections": [
+   "16.9.4"
+  ]
+ },
+ {
+  "t": 1093.25,
+  "title": "Loadability on lower voltages",
+  "sections": [
+   "16.10"
+  ]
+ },
+ {
+  "t": 1145.26,
+  "title": "Generators that leave too early",
+  "sections": [
+   "16.11"
+  ]
+ },
+ {
+  "t": 1196.71,
+  "title": "Maintenance: the quiet insurance",
+  "sections": [
+   "16.12"
+  ]
+ },
+ {
+  "t": 1249.37,
+  "title": "Grid automation: the feeder heals itself",
+  "sections": [
+   "16.13"
+  ]
+ },
+ {
+  "t": 1299.92,
+  "title": "New sources, new questions",
+  "sections": [
+   "16.13"
+  ]
+ },
+ {
+  "t": 1350.1,
+  "title": "Summary: learning never ends",
+  "sections": [
+   "16.14"
+  ]
+ },
+ {
+  "t": 1379.83,
+  "title": "What to remember from chapter 16, and from the course",
+  "sections": []
+ }
+]

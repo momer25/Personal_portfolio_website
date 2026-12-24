@@ -1,0 +1,193 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.8,
+  "title": "One technology changed everything",
+  "sections": [
+   "15.1"
+  ]
+ },
+ {
+  "t": 72.47,
+  "title": "Inside the box",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 121.81,
+  "title": "Sampling, and why we filter first",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 170.03,
+  "title": "From samples to a phasor",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 221.38,
+  "title": "Programmable logic controllers",
+  "sections": [
+   "15.3"
+  ]
+ },
+ {
+  "t": 265.23,
+  "title": "Learning to live with them",
+  "sections": [
+   "15.4"
+  ]
+ },
+ {
+  "t": 318.97,
+  "title": "Programming: OR, AND, NOT",
+  "sections": [
+   "15.5",
+   "15.5.1"
+  ]
+ },
+ {
+  "t": 360.04,
+  "title": "Rules that make logic simple",
+  "sections": [
+   "15.5.1"
+  ]
+ },
+ {
+  "t": 397.07,
+  "title": "Example: two out of three",
+  "sections": [
+   "15.5.1"
+  ]
+ },
+ {
+  "t": 448.58,
+  "title": "Building blocks inside the relay",
+  "sections": [
+   "15.5.2",
+   "15.5.3"
+  ]
+ },
+ {
+  "t": 499.2,
+  "title": "Analog values, mathematics, settings",
+  "sections": [
+   "15.5.4",
+   "15.5.5",
+   "15.5.6"
+  ]
+ },
+ {
+  "t": 550.08,
+  "title": "Why everyone changed",
+  "sections": [
+   "15.6"
+  ]
+ },
+ {
+  "t": 601.41,
+  "title": "Better protection for feeders",
+  "sections": [
+   "15.7",
+   "15.7.1"
+  ]
+ },
+ {
+  "t": 659.35,
+  "title": "More on distribution: setting groups, cold load, fuses",
+  "sections": [
+   "15.7.1"
+  ]
+ },
+ {
+  "t": 706.51,
+  "title": "Better protection for transmission",
+  "sections": [
+   "15.7.2"
+  ]
+ },
+ {
+  "t": 752.65,
+  "title": "All eggs in one basket?",
+  "sections": [
+   "15.8"
+  ]
+ },
+ {
+  "t": 804.04,
+  "title": "Less wire",
+  "sections": [
+   "15.9"
+  ]
+ },
+ {
+  "t": 856.72,
+  "title": "Event reports: the relay's diary",
+  "sections": [
+   "15.10",
+   "15.10.1"
+  ]
+ },
+ {
+  "t": 917.89,
+  "title": "Reading a report: three detective stories",
+  "sections": [
+   "15.10"
+  ]
+ },
+ {
+  "t": 963.96,
+  "title": "Commissioning and testing",
+  "sections": [
+   "15.11"
+  ]
+ },
+ {
+  "t": 1035.41,
+  "title": "Settings on paper: keep control",
+  "sections": [
+   "15.12"
+  ]
+ },
+ {
+  "t": 1080.61,
+  "title": "Fault location: how it works",
+  "sections": [
+   "15.13"
+  ]
+ },
+ {
+  "t": 1137.9,
+  "title": "Better ways to find the fault",
+  "sections": [
+   "15.13"
+  ]
+ },
+ {
+  "t": 1190.7,
+  "title": "Substation automation",
+  "sections": [
+   "15.14"
+  ]
+ },
+ {
+  "t": 1245.16,
+  "title": "Observations from practice",
+  "sections": [
+   "15.15"
+  ]
+ },
+ {
+  "t": 1287.91,
+  "title": "What to remember from chapter 15",
+  "sections": []
+ }
+]

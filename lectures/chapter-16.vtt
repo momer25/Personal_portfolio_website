@@ -1,0 +1,1072 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.290
+Welcome to chapter sixteen, the last lecture of this course.
+
+00:00:04.530 --> 00:00:06.877
+We have learned to design protection.
+
+00:00:07.117 --> 00:00:10.231
+Now we learn how to make it better, year after year.
+
+00:00:10.811 --> 00:00:12.838
+We measure how well relays do.
+
+00:00:13.078 --> 00:00:15.275
+We read the evidence after an event.
+
+00:00:15.515 --> 00:00:17.478
+We learn from the great blackouts.
+
+00:00:17.718 --> 00:00:21.046
+And we make sure that our settings do not stop the load.
+
+00:00:21.626 --> 00:00:25.786
+These are sections sixteen point one to sixteen point fourteen.
+
+00:00:27.126 --> 00:00:29.494
+A protection system works in secret.
+
+00:00:29.734 --> 00:00:34.662
+For years nothing happens, and then it has a tenth of a second to prove itself.
+
+00:00:34.902 --> 00:00:39.809
+So after every event we ask: did each relay do what it should, and nothing else?
+
+00:00:40.389 --> 00:00:41.519
+That is a loop.
+
+00:00:41.759 --> 00:00:43.551
+Analyze the operation.
+
+00:00:43.791 --> 00:00:45.818
+Find the cause of every error.
+
+00:00:46.058 --> 00:00:48.874
+Correct it, also in all similar stations.
+
+00:00:49.114 --> 00:00:51.333
+Then measure whether it became better.
+
+00:00:51.913 --> 00:00:56.265
+You can look broadly: which kind of equipment causes the most outages?
+
+00:00:56.505 --> 00:00:59.299
+Or narrowly: how good is our protection?
+
+00:00:59.879 --> 00:01:02.695
+Comparing one year with the last is useful.
+
+00:01:02.935 --> 00:01:07.799
+Comparing two companies is difficult, because each one counts in its own way.
+
+00:01:09.139 --> 00:01:17.246
+The simplest number is the share of correct operations: one minus wrong operations divided by all operations.
+
+00:01:17.826 --> 00:01:22.391
+For example, two hundred forty operations in a year, twelve of them wrong.
+
+00:01:22.631 --> 00:01:24.722
+Ninety-five percent were correct.
+
+00:01:25.302 --> 00:01:26.582
+Now split them.
+
+00:01:26.822 --> 00:01:30.321
+Ten were unnecessary trips, two were failures to trip.
+
+00:01:30.561 --> 00:01:33.227
+There were two hundred twenty-eight correct trips.
+
+00:01:33.467 --> 00:01:39.803
+So dependability is two hundred twenty-eight out of two hundred thirty, ninety-nine point one percent.
+
+00:01:40.043 --> 00:01:44.630
+And of all trips that did happen, ninety-five point eight percent were right.
+
+00:01:45.210 --> 00:01:47.279
+But define first what you count.
+
+00:01:47.519 --> 00:01:50.229
+A line trips three times for the same fault.
+
+00:01:50.469 --> 00:01:52.623
+Is that one operation or three?
+
+00:01:52.863 --> 00:01:56.341
+Both are possible, but it has to be the same every year.
+
+00:01:56.921 --> 00:01:58.990
+The numbers show a typical picture.
+
+00:01:59.230 --> 00:02:01.897
+Protection leans towards dependability.
+
+00:02:02.137 --> 00:02:05.187
+It would rather trip once too often than not at all.
+
+00:02:06.527 --> 00:02:08.533
+What counts as a misoperation?
+
+00:02:09.113 --> 00:02:13.315
+A failure to trip: there is a fault in the zone, and nothing happens.
+
+00:02:13.895 --> 00:02:17.735
+A slow trip: it did clear, but much later than designed.
+
+00:02:18.315 --> 00:02:23.521
+An unnecessary trip during a fault: a relay trips for a fault in another zone.
+
+00:02:23.761 --> 00:02:27.921
+That is dangerous, because two elements are lost at the same time.
+
+00:02:28.501 --> 00:02:35.498
+And an unnecessary trip without any fault: on load, on a stable swing, or because a fuse has blown.
+
+00:02:36.078 --> 00:02:43.139
+If a person trips the breaker by mistake during a test, that is a human accident, not a misoperation.
+
+00:02:43.379 --> 00:02:47.774
+But if a wrong setting from two years ago causes a trip today, it is one.
+
+00:02:49.114 --> 00:02:51.290
+What belongs to the protective system?
+
+00:02:51.530 --> 00:02:55.797
+The instrument transformers, the relay, the communication channel, the
+
+00:02:55.797 --> 00:02:58.783
+battery, the control circuit up to the trip coil.
+
+00:02:59.363 --> 00:03:03.162
+If every link of the chain works with ninety-nine point nine
+
+00:03:03.162 --> 00:03:07.214
+percent, six of them together reach only ninety-nine point four.
+
+00:03:07.794 --> 00:03:09.693
+Sort the causes into classes.
+
+00:03:09.933 --> 00:03:11.895
+Settings, logic and design.
+
+00:03:12.135 --> 00:03:13.458
+Relay hardware.
+
+00:03:13.698 --> 00:03:14.530
+Channel.
+
+00:03:14.770 --> 00:03:16.498
+Instrument transformers.
+
+00:03:16.738 --> 00:03:17.655
+Wiring.
+
+00:03:17.895 --> 00:03:19.218
+DC supply.
+
+00:03:19.458 --> 00:03:20.439
+Unknown.
+
+00:03:21.019 --> 00:03:25.371
+In most statistics, wrong settings and logic are the largest group.
+
+00:03:25.611 --> 00:03:28.897
+Then come failures of relays, and communication.
+
+00:03:29.477 --> 00:03:32.378
+The class unknown should become smaller every year.
+
+00:03:32.618 --> 00:03:37.034
+If it does not, you need more recorders, or more time to analyze.
+
+00:03:38.374 --> 00:03:40.507
+Good companies have always done this.
+
+00:03:40.747 --> 00:03:46.038
+After the great blackout of two thousand three it became law in the United States.
+
+00:03:46.618 --> 00:03:50.266
+The reliability corporation, NERC, writes the standards.
+
+00:03:50.506 --> 00:03:55.391
+The federal commission, FERC, approves them, and violations can be expensive.
+
+00:03:55.971 --> 00:04:00.784
+The standard PRC zero zero four says: on the bulk electric system,
+
+00:04:00.784 --> 00:04:06.910
+which is generally one hundred kilovolts and above, analyze every misoperation, make
+
+00:04:06.910 --> 00:04:11.139
+a plan to correct it, carry it out, and keep the evidence.
+
+00:04:11.719 --> 00:04:15.464
+It applies to owners of transmission lines and generators,
+
+00:04:15.464 --> 00:04:19.015
+and to distribution companies that own such protection.
+
+00:04:20.355 --> 00:04:22.105
+How does a company do that?
+
+00:04:22.345 --> 00:04:27.998
+First, collect: which breakers opened, which targets were up, which event files exist.
+
+00:04:28.578 --> 00:04:33.997
+Second, compare it with what should have happened, using the short circuit program and the settings.
+
+00:04:34.577 --> 00:04:40.721
+Third, if the cause is found, correct it here, and look for the same error in similar stations.
+
+00:04:41.301 --> 00:04:45.695
+Fourth, report it in time, and follow the action until it is finished.
+
+00:04:46.275 --> 00:04:48.835
+The third step has the largest effect.
+
+00:04:49.075 --> 00:04:52.382
+If a wrong setting comes from a template which was
+
+00:04:52.382 --> 00:04:57.011
+used in forty relays, one analysis prevents thirty-nine future errors.
+
+00:04:58.351 --> 00:05:00.101
+Which tools do we have?
+
+00:05:00.341 --> 00:05:02.090
+Three, with different speeds.
+
+00:05:02.330 --> 00:05:06.575
+The fault recorder shows waveforms: milliseconds, for a few seconds.
+
+00:05:07.155 --> 00:05:09.182
+The disturbance recorder is slower.
+
+00:05:09.422 --> 00:05:15.737
+It stores phasors, frequency and power over minutes and hours, and shows how the system swings.
+
+00:05:16.317 --> 00:05:23.079
+And the sequence of events recorder writes only what happened and when: each contact, to one millisecond.
+
+00:05:23.659 --> 00:05:25.643
+All three need the same clock.
+
+00:05:25.883 --> 00:05:31.302
+In the great blackouts it took weeks to put records with wrong clocks into the correct order.
+
+00:05:32.642 --> 00:05:34.477
+Let us read a fault record.
+
+00:05:34.717 --> 00:05:41.671
+The current in phase c rises, the voltage of phase c sags, and a zero sequence current appears.
+
+00:05:41.911 --> 00:05:44.343
+The other two phases keep their voltage.
+
+00:05:44.583 --> 00:05:47.079
+So this is a fault from phase c to ground.
+
+00:05:47.659 --> 00:05:53.377
+From the start to the current zero there are five and a half cycles: ninety-two milliseconds.
+
+00:05:53.957 --> 00:05:58.991
+Of these, two and a half belong to the relay and the channel, and three to the breaker.
+
+00:05:59.231 --> 00:06:00.490
+That is normal.
+
+00:06:01.070 --> 00:06:03.694
+We also see the DC offset at the start.
+
+00:06:03.934 --> 00:06:08.862
+And the trace of the carrier signal shows if the pilot scheme behaved correctly.
+
+00:06:09.442 --> 00:06:14.455
+For important stations and large generators, such recorders are required.
+
+00:06:15.795 --> 00:06:19.251
+The disturbance recorder shows the time after the fault.
+
+00:06:19.491 --> 00:06:21.817
+The power swings between two regions.
+
+00:06:22.057 --> 00:06:24.553
+The question is: do the swings die out?
+
+00:06:25.133 --> 00:06:28.439
+A period of four seconds is a quarter of a hertz.
+
+00:06:28.679 --> 00:06:32.199
+Typical for two large regions swinging against each other.
+
+00:06:32.439 --> 00:06:35.191
+A single machine swings at one to two hertz.
+
+00:06:35.771 --> 00:06:42.811
+Phasor measurement units send voltage and angle, thirty to sixty times per second, with satellite time.
+
+00:06:43.391 --> 00:06:48.127
+The difference of the angles between two places shows how stressed the system is.
+
+00:06:48.367 --> 00:06:51.183
+If it grows, warn the operator in time.
+
+00:06:51.763 --> 00:06:56.691
+Yesterday thirty-five degrees, today sixty, and the limit is seventy-five.
+
+00:06:56.931 --> 00:07:00.835
+Now is the time to act, not after the next line has tripped.
+
+00:07:02.175 --> 00:07:04.991
+Here is an example of a sequence of events.
+
+00:07:05.231 --> 00:07:07.429
+A line has tripped and recloses.
+
+00:07:08.009 --> 00:07:11.209
+At zero, the reclosing relay closes the breaker.
+
+00:07:11.789 --> 00:07:15.181
+Thirty-seven milliseconds later, zone two picks up.
+
+00:07:15.421 --> 00:07:16.807
+The fault is still there.
+
+00:07:17.047 --> 00:07:18.391
+It is permanent.
+
+00:07:18.971 --> 00:07:23.110
+Two milliseconds later zone one, and at the same moment the trip.
+
+00:07:23.690 --> 00:07:28.405
+Twenty-five milliseconds after the trip, the auxiliary contact opens.
+
+00:07:28.645 --> 00:07:30.287
+The mechanism is fast.
+
+00:07:30.867 --> 00:07:34.067
+At eighty-one milliseconds, the current is zero.
+
+00:07:34.307 --> 00:07:37.507
+The fault lasted forty-four milliseconds: excellent.
+
+00:07:38.087 --> 00:07:41.181
+And the reclosing is locked out after the second trip.
+
+00:07:41.421 --> 00:07:42.957
+Everything was correct.
+
+00:07:44.297 --> 00:07:46.110
+And now the great blackouts.
+
+00:07:46.350 --> 00:07:48.398
+Not to blame anyone, but to learn.
+
+00:07:48.638 --> 00:07:52.051
+November ninth, nineteen sixty-five, in the evening.
+
+00:07:52.291 --> 00:07:57.710
+Much power flows from a hydro plant at Niagara to Toronto on five lines.
+
+00:07:58.290 --> 00:08:01.853
+One of these lines has a backup relay with a long reach.
+
+00:08:02.093 --> 00:08:04.951
+It was set years earlier, for much less load.
+
+00:08:05.191 --> 00:08:07.602
+On that evening the load reached the setting.
+
+00:08:07.842 --> 00:08:09.101
+The relay tripped.
+
+00:08:09.341 --> 00:08:11.090
+There was no fault at all.
+
+00:08:11.670 --> 00:08:17.430
+The load moved to the four other lines, and their relays tripped as well, within a few seconds.
+
+00:08:18.010 --> 00:08:21.871
+The power suddenly pushed in the other direction, into New York.
+
+00:08:22.111 --> 00:08:23.797
+The system broke apart.
+
+00:08:24.037 --> 00:08:27.941
+Thirty million people were in the dark, some for thirteen hours.
+
+00:08:28.521 --> 00:08:33.385
+The lesson: compare settings with today's load, not with that of ten years ago.
+
+00:08:33.625 --> 00:08:38.425
+This event led to the founding of the reliability council that became NERC.
+
+00:08:39.765 --> 00:08:43.029
+July second, nineteen ninety-six, in the west.
+
+00:08:43.269 --> 00:08:47.279
+A hot day, with high power transfers over long distances.
+
+00:08:47.859 --> 00:08:50.995
+A heavily loaded line sags and touches a tree.
+
+00:08:51.235 --> 00:08:52.601
+It trips correctly.
+
+00:08:52.841 --> 00:08:57.299
+But the parallel line is tripped too, by a relay that misoperates.
+
+00:08:57.879 --> 00:09:01.591
+A special protection scheme trips generators, as planned.
+
+00:09:01.831 --> 00:09:07.015
+But now the voltage in the region sinks, because there is not enough reactive power.
+
+00:09:07.595 --> 00:09:12.310
+More lines trip, because low voltage and high current look like a fault.
+
+00:09:12.550 --> 00:09:17.649
+The western system splits into islands, and more than two million people lose power.
+
+00:09:18.229 --> 00:09:21.749
+The lesson: the system could stand the loss of one line.
+
+00:09:21.989 --> 00:09:25.253
+One correct trip plus one wrong trip was too much.
+
+00:09:25.493 --> 00:09:27.647
+So every misoperation matters.
+
+00:09:28.987 --> 00:09:31.995
+August fourteenth, two thousand three, in Ohio.
+
+00:09:32.235 --> 00:09:35.073
+The voltage is low, a generator trips.
+
+00:09:35.313 --> 00:09:40.497
+And the alarm system in the control room has stopped, without anybody noticing.
+
+00:09:41.077 --> 00:09:45.898
+In the next hour, three important lines touch trees that had grown too high.
+
+00:09:46.138 --> 00:09:47.930
+The operators do not see it.
+
+00:09:48.510 --> 00:09:53.609
+Shortly after four o'clock, an important line trips by its zone three relay.
+
+00:09:53.849 --> 00:09:58.691
+High current and low voltage: to the relay it looks like a distant fault.
+
+00:09:58.931 --> 00:10:01.257
+From here on nobody could stop it.
+
+00:10:01.837 --> 00:10:06.018
+Within seven minutes, more than two hundred sixty power plants stop.
+
+00:10:06.258 --> 00:10:10.930
+Fifty million people in the United States and Canada are without power.
+
+00:10:11.510 --> 00:10:13.558
+Why does a distance relay see that?
+
+00:10:13.798 --> 00:10:20.433
+Twice the current and eighty-five percent voltage: the impedance falls to forty-three percent of normal.
+
+00:10:20.673 --> 00:10:22.635
+It walks right into zone three.
+
+00:10:23.215 --> 00:10:29.146
+The consequences: rules for the loadability of relays, which we calculate in a moment.
+
+00:10:29.386 --> 00:10:33.631
+Rules for trees, for alarms, and for the training of operators.
+
+00:10:34.971 --> 00:10:36.742
+Florida, two thousand eight.
+
+00:10:36.982 --> 00:10:41.633
+A technician looks for the problem in a one hundred thirty-eight kilovolt switch.
+
+00:10:41.873 --> 00:10:45.670
+For this, the main and the backup protection were both switched off.
+
+00:10:46.250 --> 00:10:47.722
+Then the switch fails.
+
+00:10:47.962 --> 00:10:49.199
+Nobody trips.
+
+00:10:49.439 --> 00:10:54.133
+The fault stays for one point seven seconds, until remote relays open.
+
+00:10:54.373 --> 00:10:59.663
+Twenty-two lines and four thousand three hundred megawatts of generation are lost.
+
+00:11:00.243 --> 00:11:01.673
+The lesson is simple.
+
+00:11:01.913 --> 00:11:05.667
+Never switch off both systems while the equipment is alive.
+
+00:11:06.247 --> 00:11:09.853
+Two thousand eleven, Arizona and Southern California.
+
+00:11:10.093 --> 00:11:14.018
+A five hundred kilovolt line opens during switching work.
+
+00:11:14.258 --> 00:11:17.138
+Its power moves to weaker lines in parallel.
+
+00:11:17.718 --> 00:11:21.729
+Transformers and lines trip one after another on overload.
+
+00:11:21.969 --> 00:11:25.403
+Their relays were set only slightly above the rating.
+
+00:11:25.643 --> 00:11:27.542
+The operators had no time.
+
+00:11:27.782 --> 00:11:30.747
+After eleven minutes San Diego was dark.
+
+00:11:31.327 --> 00:11:35.423
+The lesson: overload protection must leave time to the operator.
+
+00:11:35.663 --> 00:11:38.885
+And everyone has to watch the lines of the neighbor too.
+
+00:11:40.225 --> 00:11:42.422
+What do these events have in common?
+
+00:11:42.662 --> 00:11:44.987
+The system was already under stress.
+
+00:11:45.567 --> 00:11:48.021
+Relays tripped on load, not on faults.
+
+00:11:48.601 --> 00:11:52.035
+The voltage was low, and reactive power was missing.
+
+00:11:52.615 --> 00:11:55.538
+The operators did not know what was going on.
+
+00:11:56.118 --> 00:12:00.427
+And generators separated too early, before load shedding could help.
+
+00:12:01.007 --> 00:12:03.333
+It is not an American problem.
+
+00:12:03.573 --> 00:12:08.821
+In India, in two thousand twelve, more than six hundred million people were affected.
+
+00:12:09.061 --> 00:12:11.471
+It can happen in any large system.
+
+00:12:12.811 --> 00:12:15.819
+Why do relays reach so far that they see load?
+
+00:12:16.059 --> 00:12:19.046
+The first reason: lines with three terminals.
+
+00:12:19.626 --> 00:12:22.741
+The current from the third terminal lifts the voltage.
+
+00:12:22.981 --> 00:12:25.818
+The relay at A sees more impedance than there is.
+
+00:12:26.058 --> 00:12:27.573
+We know this as infeed.
+
+00:12:28.153 --> 00:12:31.267
+Twelve ohms to the tap, fifteen from there to B.
+
+00:12:31.507 --> 00:12:34.899
+Two thousand amps from A, three thousand from C.
+
+00:12:35.139 --> 00:12:41.219
+The relay sees forty-nine and a half ohms, although the line is only twenty-seven ohms long.
+
+00:12:41.799 --> 00:12:48.349
+With twenty-five percent margin, zone two has to be sixty-two ohms: more than twice the line.
+
+00:12:49.689 --> 00:12:52.035
+The second reason: remote backup.
+
+00:12:52.275 --> 00:12:58.547
+Zone three at A should see a fault at the end of the next line, in case the breaker there does not open.
+
+00:12:59.127 --> 00:13:02.839
+Our line has sixteen ohms, the next line twenty-four.
+
+00:13:03.079 --> 00:13:08.306
+One thousand five hundred amps come from A, six thousand flow in the next line.
+
+00:13:08.546 --> 00:13:11.085
+So the relay sees one hundred twelve ohms.
+
+00:13:11.665 --> 00:13:14.673
+With margin: one hundred thirty-four ohms.
+
+00:13:14.913 --> 00:13:16.833
+The real distance is forty.
+
+00:13:17.413 --> 00:13:20.655
+Such a setting is an invitation to trip on load.
+
+00:13:20.895 --> 00:13:23.498
+We are going to check that with a formula.
+
+00:13:24.078 --> 00:13:27.953
+The better solution is local backup: two independent systems
+
+00:13:27.953 --> 00:13:31.246
+and breaker failure protection in the next station.
+
+00:13:31.486 --> 00:13:34.153
+Then the far zone three is not necessary.
+
+00:13:35.493 --> 00:13:40.250
+The loadability standard PRC zero two three gives a clear test.
+
+00:13:40.490 --> 00:13:45.638
+The relay must not trip at one hundred fifty percent of the four-hour rating of
+
+00:13:45.638 --> 00:13:51.242
+the line, with the voltage at eighty-five percent, and a load angle of thirty degrees.
+
+00:13:51.822 --> 00:13:55.734
+For a mho relay, the reach at thirty degrees is smaller than
+
+00:13:55.734 --> 00:13:59.907
+at its maximum torque angle: times the cosine of the difference.
+
+00:14:00.487 --> 00:14:05.252
+Then the largest rating allowed is point eight five times the voltage,
+
+00:14:05.252 --> 00:14:09.063
+over root three, times one and a half, times this reach.
+
+00:14:09.643 --> 00:14:13.761
+Three hundred forty-five kilovolts, a line with thirty ohms.
+
+00:14:14.001 --> 00:14:16.561
+Zone two is thirty-seven point five.
+
+00:14:16.801 --> 00:14:19.873
+At thirty degrees that is twenty-four point one.
+
+00:14:20.113 --> 00:14:24.251
+The largest rating is four thousand six hundred eighty-three amps.
+
+00:14:24.491 --> 00:14:26.881
+The line has three thousand: passed.
+
+00:14:27.461 --> 00:14:33.711
+And the zone three of the last slide: one hundred thirty-four ohms, eighty-six at thirty degrees.
+
+00:14:33.951 --> 00:14:36.426
+The limit is thirteen hundred seven amps.
+
+00:14:36.666 --> 00:14:38.223
+It fails, by far.
+
+00:14:39.563 --> 00:14:41.526
+What can we do if the setting fails?
+
+00:14:41.766 --> 00:14:43.302
+First, change the shape.
+
+00:14:43.542 --> 00:14:47.275
+A load region is cut out, or a quadrilateral is used.
+
+00:14:47.515 --> 00:14:51.441
+The reach for faults stays, but at thirty degrees it becomes short.
+
+00:14:52.021 --> 00:14:58.911
+For three thousand amps the reach at thirty degrees may not be larger than thirty-seven point six ohms.
+
+00:14:59.151 --> 00:15:02.309
+So this is where the limit of the load region goes.
+
+00:15:02.889 --> 00:15:05.022
+The standard has further criteria.
+
+00:15:05.262 --> 00:15:10.446
+If a fifteen-minute rating is known, one hundred fifteen percent of it can be used.
+
+00:15:11.026 --> 00:15:14.610
+Or one proves that the line cannot carry so much at all.
+
+00:15:15.190 --> 00:15:19.649
+This is the current at an angle of ninety degrees between the sources.
+
+00:15:20.229 --> 00:15:23.701
+With ten and fourteen ohms for the sources and thirty
+
+00:15:23.701 --> 00:15:27.567
+for the line, five thousand four hundred seventy-five amps.
+
+00:15:27.807 --> 00:15:31.477
+In this case that is above the rating, so it does not help.
+
+00:15:32.057 --> 00:15:34.595
+If nothing works, do without the zone.
+
+00:15:34.835 --> 00:15:39.849
+Or report the relay as the limit of the line, so that the operators respect it.
+
+00:15:41.189 --> 00:15:43.429
+The same idea for transformers.
+
+00:15:43.669 --> 00:15:49.034
+Fault relays must not trip below one hundred fifty percent of the largest nameplate
+
+00:15:49.034 --> 00:15:54.335
+rating, and not below one hundred fifteen percent of the highest emergency rating.
+
+00:15:54.915 --> 00:16:02.297
+A transformer for one hundred thirty-eight kilovolts, with one hundred sixty-seven MVA with all fans.
+
+00:16:02.537 --> 00:16:04.841
+That is six hundred ninety-nine amps.
+
+00:16:05.081 --> 00:16:08.025
+Times one and a half: one thousand forty-eight.
+
+00:16:08.605 --> 00:16:13.469
+The emergency rating is one hundred thirty percent, nine hundred eight amps.
+
+00:16:13.709 --> 00:16:17.399
+Times one point one five: one thousand forty-five.
+
+00:16:17.639 --> 00:16:22.141
+The larger one counts: pickup at least one thousand forty-eight amps.
+
+00:16:22.721 --> 00:16:26.801
+If you want to protect against overload, do it slowly, by oil
+
+00:16:26.801 --> 00:16:31.617
+and winding temperature, and give the operator at least fifteen minutes.
+
+00:16:32.957 --> 00:16:34.471
+And the pilot schemes?
+
+00:16:34.711 --> 00:16:38.146
+The ones that use only current do not care about load.
+
+00:16:38.726 --> 00:16:41.094
+Blocking schemes use distance elements.
+
+00:16:41.334 --> 00:16:45.025
+Load from A to B lies in front of A and behind B.
+
+00:16:45.265 --> 00:16:50.577
+If the reverse element at B sees the load too, it sends block, and nothing happens.
+
+00:16:51.157 --> 00:16:57.386
+So only that part of the forward zone counts which is not covered by the blocking zone at the other end.
+
+00:16:57.966 --> 00:17:00.590
+In POTT, both ends must see the fault ahead.
+
+00:17:00.830 --> 00:17:03.027
+Load is ahead at only one end.
+
+00:17:03.267 --> 00:17:05.081
+So it is safe by nature.
+
+00:17:05.661 --> 00:17:08.114
+With one exception: echo logic.
+
+00:17:08.354 --> 00:17:14.669
+If the other end does not see the load behind it, it returns the permission, and the first end trips.
+
+00:17:14.909 --> 00:17:19.645
+With echo, the reach at thirty degrees must be checked as if it stood alone.
+
+00:17:20.985 --> 00:17:23.545
+A special case: switching onto a fault.
+
+00:17:23.785 --> 00:17:28.307
+A line was out for maintenance, and somebody forgot the grounding clamps.
+
+00:17:28.547 --> 00:17:34.691
+The voltage transformers are on the line side, so there is no voltage, before or after closing.
+
+00:17:34.931 --> 00:17:38.409
+The distance relay has no direction and remains blind.
+
+00:17:38.989 --> 00:17:45.666
+The remedy: for a short time after closing, a simple overcurrent element is allowed to trip immediately.
+
+00:17:46.246 --> 00:17:50.833
+But this too can trip on load, if the line is closed during a disturbance.
+
+00:17:51.413 --> 00:17:55.579
+So it is active only for a fraction of a second, only after
+
+00:17:55.579 --> 00:17:59.605
+the line was dead before, and only if the voltage is low.
+
+00:18:00.185 --> 00:18:03.662
+Without voltage supervision: pickup at least one and a
+
+00:18:03.662 --> 00:18:07.203
+half times the rating, four thousand five hundred amps.
+
+00:18:07.443 --> 00:18:10.366
+The smallest close fault is nine thousand amps.
+
+00:18:10.606 --> 00:18:12.355
+So there is plenty of room.
+
+00:18:13.695 --> 00:18:17.130
+On lower voltages the company decides itself.
+
+00:18:17.370 --> 00:18:22.127
+A common rule: phase pickup about twice the largest expected load.
+
+00:18:22.367 --> 00:18:26.847
+And when the load reaches eighty percent of the pickup, someone gets a warning.
+
+00:18:27.427 --> 00:18:32.227
+For a pickup of six hundred amps, the warning comes at four hundred eighty.
+
+00:18:32.467 --> 00:18:37.033
+There is still time to change the setting, or to move load to another feeder.
+
+00:18:37.613 --> 00:18:40.343
+The ground relay does not see balanced load.
+
+00:18:40.583 --> 00:18:48.327
+But it sees unbalance: for example when a lateral is lost on one phase, or during switching phase by phase.
+
+00:18:48.907 --> 00:18:50.891
+Three hundred amps per phase.
+
+00:18:51.131 --> 00:18:55.185
+If one phase is opened, three hundred amps remain in the neutral.
+
+00:18:55.425 --> 00:18:58.347
+A ground relay at two hundred forty would trip.
+
+00:18:58.927 --> 00:19:04.367
+And after a long outage there is cold load pickup, which we know from the last chapter.
+
+00:19:05.707 --> 00:19:09.334
+In all large disturbances many generators tripped.
+
+00:19:09.574 --> 00:19:11.473
+Some had to protect themselves.
+
+00:19:11.713 --> 00:19:15.873
+But some left too early, and each one made the deficit larger.
+
+00:19:16.453 --> 00:19:19.610
+So the settings of plant and network must fit together.
+
+00:19:19.850 --> 00:19:25.375
+The plant's underfrequency relay has to wait until load shedding has done its work.
+
+00:19:25.955 --> 00:19:30.798
+Load shedding works from fifty-nine point three down to fifty-eight point five.
+
+00:19:31.038 --> 00:19:35.347
+A plant that trips at fifty-seven point eight after five seconds fits.
+
+00:19:35.587 --> 00:19:40.515
+A plant that trips already at fifty-eight point eight gives up while help is coming.
+
+00:19:41.095 --> 00:19:45.411
+The same is true for the backup distance relay, loss of field,
+
+00:19:45.411 --> 00:19:50.631
+overexcitation, and the undervoltage relays of pumps and fans in the plant.
+
+00:19:51.211 --> 00:19:55.819
+And the limiter in the voltage regulator must act before the protection trips.
+
+00:19:57.159 --> 00:20:00.445
+If you save on maintenance, nothing happens at first.
+
+00:20:00.685 --> 00:20:02.391
+That makes it so tempting.
+
+00:20:02.631 --> 00:20:05.234
+The result shows years later, during a fault.
+
+00:20:05.814 --> 00:20:09.313
+There are cases like this one: a fault in a transformer.
+
+00:20:09.553 --> 00:20:12.326
+Both differential relays operate correctly.
+
+00:20:12.566 --> 00:20:17.345
+But the lockout relays behind them had not been moved for years, and stuck.
+
+00:20:17.585 --> 00:20:20.081
+Nobody had been sure who was responsible.
+
+00:20:20.321 --> 00:20:21.985
+The transformer burned.
+
+00:20:22.565 --> 00:20:28.410
+So at each border between two departments or companies, write down who is responsible.
+
+00:20:28.990 --> 00:20:36.350
+And test the whole chain: relay, channel, instrument transformers, battery, auxiliary relays and trip coil.
+
+00:20:36.930 --> 00:20:41.133
+Typical intervals: look at the battery every month, test it each year.
+
+00:20:41.373 --> 00:20:44.551
+A self-testing relay every six to twelve years.
+
+00:20:44.791 --> 00:20:48.482
+And lockout relays must be moved about every six years.
+
+00:20:49.822 --> 00:20:50.974
+We look ahead.
+
+00:20:51.214 --> 00:20:56.419
+A smart grid has sensors, communication and switches that act by themselves.
+
+00:20:56.659 --> 00:20:58.558
+How does it change protection?
+
+00:20:59.138 --> 00:21:01.442
+Two feeders meet at an open tie.
+
+00:21:01.682 --> 00:21:05.565
+A fault near the station, between the breaker and recloser one.
+
+00:21:05.805 --> 00:21:09.922
+Without automation, all customers of this feeder are in the dark.
+
+00:21:10.502 --> 00:21:15.558
+With automation: the breaker locks out, recloser one opens, the tie closes.
+
+00:21:15.798 --> 00:21:18.870
+The far part has power again from the other feeder.
+
+00:21:19.450 --> 00:21:23.951
+Three thousand customers, two thousand of them beyond recloser one.
+
+00:21:24.191 --> 00:21:27.946
+Two hours of repair would be six thousand customer hours.
+
+00:21:28.186 --> 00:21:29.935
+Now it is two thousand.
+
+00:21:30.515 --> 00:21:33.673
+The price: the other feeder needs spare capacity.
+
+00:21:33.913 --> 00:21:39.033
+And the settings have to fit both directions, with setting groups and directional elements.
+
+00:21:40.373 --> 00:21:44.554
+The greatest change comes from solar and wind plants with inverters.
+
+00:21:44.794 --> 00:21:46.778
+An inverter limits its current.
+
+00:21:47.018 --> 00:21:50.922
+During a fault it gives only slightly more than its rated current.
+
+00:21:51.502 --> 00:21:54.553
+And it often gives hardly any negative sequence.
+
+00:21:54.793 --> 00:21:58.569
+Relays that use it to find the direction become uncertain.
+
+00:21:59.149 --> 00:22:04.354
+A synchronous generator with fifty MVA gives five times rated current.
+
+00:22:04.594 --> 00:22:08.263
+A solar plant of the same size one point two times.
+
+00:22:08.503 --> 00:22:13.047
+Overcurrent relays hardly notice a difference between fault and load.
+
+00:22:13.627 --> 00:22:16.315
+Power flows in both directions on feeders.
+
+00:22:16.555 --> 00:22:18.966
+The simple radial thinking is over.
+
+00:22:19.546 --> 00:22:25.260
+Good answers are the line differential, communication between relays, supervision
+
+00:22:25.260 --> 00:22:29.210
+by voltage, and tested computer models of the inverters.
+
+00:22:30.550 --> 00:22:32.278
+Protection is never finished.
+
+00:22:32.518 --> 00:22:35.483
+Every event on the system is a free lesson.
+
+00:22:35.723 --> 00:22:37.942
+Somebody only has to collect it.
+
+00:22:38.522 --> 00:22:41.765
+When you find an error, do not ask only who made it.
+
+00:22:42.005 --> 00:22:44.970
+Ask why the system allowed it, and change that.
+
+00:22:45.550 --> 00:22:49.283
+The network changes, the load changes, the sources change.
+
+00:22:49.523 --> 00:22:51.187
+The settings have to follow.
+
+00:22:51.767 --> 00:22:56.119
+And talk with others: operators, planners, owners of generators, and
+
+00:22:56.119 --> 00:22:58.935
+the neighbors on the other side of the line.
+
+00:23:00.275 --> 00:23:02.281
+Let us collect for the last time.
+
+00:23:02.521 --> 00:23:06.595
+Measure, analyze and correct, wherever the same error could hide.
+
+00:23:07.175 --> 00:23:12.658
+The great blackouts started small, in a stressed system, with relays that tripped on load.
+
+00:23:13.238 --> 00:23:19.574
+Check the loadability: one hundred fifty percent, eighty-five percent voltage, thirty degrees.
+
+00:23:20.154 --> 00:23:21.541
+A last question.
+
+00:23:21.781 --> 00:23:27.327
+Two hundred thirty kilovolts, a mho relay with fifty ohms at seventy-five degrees.
+
+00:23:27.567 --> 00:23:29.871
+What is the largest four-hour rating?
+
+00:23:30.111 --> 00:23:37.002
+The reach at thirty degrees is fifty times the cosine of forty-five: thirty-five point four ohms.
+
+00:23:37.242 --> 00:23:42.336
+Point eight five times two hundred thirty thousand, over root three, times one
+
+00:23:42.336 --> 00:23:47.887
+and a half, times thirty-five point four: two thousand one hundred twenty-eight amps.
+
+00:23:48.467 --> 00:23:51.830
+And the whole course in one sentence: see the fault, be
+
+00:23:51.830 --> 00:23:55.315
+sure, be quick, and leave the rest of the system running.
+
+00:23:55.555 --> 00:23:57.049
+Thank you for watching.
+
+00:23:57.289 --> 00:24:00.745
+Work through the chapter exams, and good luck in the final.
