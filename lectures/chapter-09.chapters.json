@@ -1,0 +1,349 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 25.25,
+  "title": "Transformers are everywhere",
+  "sections": [
+   "9.1"
+  ]
+ },
+ {
+  "t": 73.07,
+  "title": "Four things that upset a transformer differential",
+  "sections": [
+   "9.2",
+   "9.3"
+  ]
+ },
+ {
+  "t": 113.05,
+  "title": "Magnetizing inrush",
+  "sections": [
+   "9.3.1"
+  ]
+ },
+ {
+  "t": 167.97,
+  "title": "Three occasions for inrush",
+  "sections": [
+   "9.3.1"
+  ]
+ },
+ {
+  "t": 228.52,
+  "title": "Overexcitation",
+  "sections": [
+   "9.3.2"
+  ]
+ },
+ {
+  "t": 264.08,
+  "title": "CT saturation",
+  "sections": [
+   "9.3.3"
+  ]
+ },
+ {
+  "t": 304.05,
+  "title": "Telling inrush from a fault",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 355.9,
+  "title": "Connecting the relay: rules",
+  "sections": [
+   "9.5",
+   "9.10"
+  ]
+ },
+ {
+  "t": 403.36,
+  "title": "The classic recipe: wye CTs on delta, delta CTs on wye",
+  "sections": [
+   "9.6",
+   "9.6.1"
+  ]
+ },
+ {
+  "t": 454.73,
+  "title": "Example 1: matching a 40 MVA bank",
+  "sections": [
+   "9.6.2"
+  ]
+ },
+ {
+  "t": 527.22,
+  "title": "Load tap changers",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 567.7,
+  "title": "Example 2: three windings",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 633.72,
+  "title": "Buried tertiary, and auxiliary CTs",
+  "sections": [
+   "9.8",
+   "9.9"
+  ]
+ },
+ {
+  "t": 669.75,
+  "title": "Paralleling CTs: when does it go wrong?",
+  "sections": [
+   "9.10"
+  ]
+ },
+ {
+  "t": 714.39,
+  "title": "Star-connected CTs on a grounded wye: zero-sequence trap",
+  "sections": [
+   "9.11"
+  ]
+ },
+ {
+  "t": 769.67,
+  "title": "Banks of three single-phase units",
+  "sections": [
+   "9.12"
+  ]
+ },
+ {
+  "t": 809.08,
+  "title": "Ground differential (87N, REF)",
+  "sections": [
+   "9.13"
+  ]
+ },
+ {
+  "t": 865.4,
+  "title": "No breaker at the transformer: how to trip?",
+  "sections": [
+   "9.14",
+   "9.14.1",
+   "9.14.2",
+   "9.14.3"
+  ]
+ },
+ {
+  "t": 914.64,
+  "title": "Mechanical protection: gas and pressure",
+  "sections": [
+   "9.15",
+   "9.15.1",
+   "9.15.2"
+  ]
+ },
+ {
+  "t": 974.68,
+  "title": "Grounding transformers",
+  "sections": [
+   "9.16"
+  ]
+ },
+ {
+  "t": 1015.17,
+  "title": "Ground differential with a directional relay",
+  "sections": [
+   "9.17"
+  ]
+ },
+ {
+  "t": 1081.01,
+  "title": "Regulating transformers",
+  "sections": [
+   "9.18"
+  ]
+ },
+ {
+  "t": 1118.12,
+  "title": "Overcurrent protection for transformers",
+  "sections": [
+   "9.19"
+  ]
+ },
+ {
+  "t": 1169.4,
+  "title": "How much through fault can a transformer survive?",
+  "sections": [
+   "9.20"
+  ]
+ },
+ {
+  "t": 1229.13,
+  "title": "Faults seen through a delta\u2013wye bank",
+  "sections": [
+   "9.21"
+  ]
+ },
+ {
+  "t": 1283.99,
+  "title": "Example 3: industrial 5 MVA transformer with fuses",
+  "sections": [
+   "9.21.1"
+  ]
+ },
+ {
+  "t": 1348.79,
+  "title": "Example 4: distribution transformer with reclosers",
+  "sections": [
+   "9.21.2"
+  ]
+ },
+ {
+  "t": 1404.93,
+  "title": "Example 5: 24/32/40 MVA substation with relays",
+  "sections": [
+   "9.21.3"
+  ]
+ },
+ {
+  "t": 1464.83,
+  "title": "Thermal protection and overvoltage",
+  "sections": [
+   "9.22",
+   "9.23"
+  ]
+ },
+ {
+  "t": 1517.22,
+  "title": "Typical protection: single transformers",
+  "sections": [
+   "9.24",
+   "9.24.1"
+  ]
+ },
+ {
+  "t": 1559.4,
+  "title": "Parallel transformers with a bus tie",
+  "sections": [
+   "9.24.2"
+  ]
+ },
+ {
+  "t": 1621.94,
+  "title": "Reverse phase, and redundancy for bulk power",
+  "sections": [
+   "9.24.2",
+   "9.24.3"
+  ]
+ },
+ {
+  "t": 1654.74,
+  "title": "Shunt reactors: what are they for?",
+  "sections": [
+   "9.25",
+   "9.25.1",
+   "9.25.2"
+  ]
+ },
+ {
+  "t": 1715.93,
+  "title": "Reactor protection",
+  "sections": [
+   "9.25.3"
+  ]
+ },
+ {
+  "t": 1760.41,
+  "title": "Why shunt capacitors?",
+  "sections": [
+   "9.26",
+   "9.27"
+  ]
+ },
+ {
+  "t": 1806.23,
+  "title": "Shunt capacitors on power systems",
+  "sections": [
+   "9.28"
+  ]
+ },
+ {
+  "t": 1837.59,
+  "title": "How a capacitor bank is built",
+  "sections": [
+   "9.29"
+  ]
+ },
+ {
+  "t": 1880.63,
+  "title": "Distribution capacitor banks",
+  "sections": [
+   "9.30"
+  ]
+ },
+ {
+  "t": 1929.41,
+  "title": "Large banks: the design rule of 110%",
+  "sections": [
+   "9.31"
+  ]
+ },
+ {
+  "t": 1993.46,
+  "title": "Unbalance protection of large banks",
+  "sections": [
+   "9.32"
+  ]
+ },
+ {
+  "t": 2058.13,
+  "title": "Other protection of large banks",
+  "sections": [
+   "9.32"
+  ]
+ },
+ {
+  "t": 2107.3,
+  "title": "Series capacitor banks",
+  "sections": [
+   "9.33"
+  ]
+ },
+ {
+  "t": 2156.4,
+  "title": "What experience teaches about capacitor banks",
+  "sections": [
+   "9.34"
+  ]
+ },
+ {
+  "t": 2195.34,
+  "title": "Digital relays, part 1: magnitude",
+  "sections": [
+   "A9.1"
+  ]
+ },
+ {
+  "t": 2248.09,
+  "title": "Digital relays, part 2: phase angle and zero sequence",
+  "sections": [
+   "A9.1"
+  ]
+ },
+ {
+  "t": 2299.36,
+  "title": "Vector groups and crossed phases",
+  "sections": [
+   "A9.1"
+  ]
+ },
+ {
+  "t": 2352.69,
+  "title": "What to remember from chapter 9",
+  "sections": []
+ }
+]

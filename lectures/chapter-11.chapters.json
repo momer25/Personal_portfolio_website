@@ -1,0 +1,195 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 24.27,
+  "title": "Why there is no standard recipe",
+  "sections": [
+   "11.1"
+  ]
+ },
+ {
+  "t": 70.33,
+  "title": "What can go wrong",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 130.63,
+  "title": "The motor's portrait: starting current and limits",
+  "sections": [
+   "11.3"
+  ]
+ },
+ {
+  "t": 193.85,
+  "title": "Equivalent circuit: why the start is so hungry",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 251.14,
+  "title": "Our example motor",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 312.86,
+  "title": "The general plan",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 354.03,
+  "title": "Phase faults: instantaneous overcurrent",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 411.75,
+  "title": "What the source must be",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 468.96,
+  "title": "Differential protection",
+  "sections": [
+   "11.7"
+  ]
+ },
+ {
+  "t": 532.26,
+  "title": "Ground faults",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 604.38,
+  "title": "Thermal protection: running overload",
+  "sections": [
+   "11.9"
+  ]
+ },
+ {
+  "t": 658.46,
+  "title": "Thermal protection: locked rotor",
+  "sections": [
+   "11.9"
+  ]
+ },
+ {
+  "t": 726.41,
+  "title": "When the start is longer than the stall limit",
+  "sections": [
+   "11.9"
+  ]
+ },
+ {
+  "t": 760.09,
+  "title": "Locked rotor on large motors: speed switch and distance relay",
+  "sections": [
+   "11.10"
+  ]
+ },
+ {
+  "t": 830.18,
+  "title": "Unbalance: a small voltage, a large current",
+  "sections": [
+   "11.11"
+  ]
+ },
+ {
+  "t": 887.68,
+  "title": "The worst unbalance: an open phase",
+  "sections": [
+   "11.11"
+  ]
+ },
+ {
+  "t": 952.01,
+  "title": "Open phase behind a delta\u2013wye transformer",
+  "sections": [
+   "11.11"
+  ]
+ },
+ {
+  "t": 1002.08,
+  "title": "Detecting unbalance",
+  "sections": [
+   "11.11",
+   "11.12"
+  ]
+ },
+ {
+  "t": 1072.86,
+  "title": "Undervoltage",
+  "sections": [
+   "11.13"
+  ]
+ },
+ {
+  "t": 1129.73,
+  "title": "Bus transfer and reclosing: voltage out of step",
+  "sections": [
+   "11.14"
+  ]
+ },
+ {
+  "t": 1194.67,
+  "title": "Reclosing of the utility line",
+  "sections": [
+   "11.14"
+  ]
+ },
+ {
+  "t": 1250.58,
+  "title": "Repeated starts and jogging",
+  "sections": [
+   "11.15"
+  ]
+ },
+ {
+  "t": 1309.17,
+  "title": "Multifunction digital relays",
+  "sections": [
+   "11.16"
+  ]
+ },
+ {
+  "t": 1360.34,
+  "title": "Synchronous motors: what is added",
+  "sections": [
+   "11.17"
+  ]
+ },
+ {
+  "t": 1427.18,
+  "title": "Summary: typical protection",
+  "sections": [
+   "11.18"
+  ]
+ },
+ {
+  "t": 1462.46,
+  "title": "Practical considerations",
+  "sections": [
+   "11.19"
+  ]
+ },
+ {
+  "t": 1517.82,
+  "title": "What to remember from chapter 11",
+  "sections": []
+ }
+]

@@ -1,0 +1,1087 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.095
+Welcome to chapter ten, bus protection.
+
+00:00:03.675 --> 00:00:06.171
+A bus is the place where everything meets.
+
+00:00:06.411 --> 00:00:10.052
+We will look at the common bus layouts, at the differential
+
+00:00:10.052 --> 00:00:14.433
+schemes that protect them, and at simpler methods for smaller stations.
+
+00:00:15.013 --> 00:00:18.938
+The chapter covers sections ten point one to ten point fifteen.
+
+00:00:20.278 --> 00:00:21.686
+Bus faults are rare.
+
+00:00:21.926 --> 00:00:25.595
+Buses are short, well insulated and inside a fence.
+
+00:00:25.835 --> 00:00:31.382
+But when one happens, all sources feed it, so the current is the highest in the station.
+
+00:00:31.962 --> 00:00:35.823
+And clearing it means opening every breaker connected to the bus.
+
+00:00:36.063 --> 00:00:40.287
+One wrong operation has the same price as a real fault.
+
+00:00:40.527 --> 00:00:45.349
+So bus protection must be fast, and it must also be extremely secure.
+
+00:00:45.929 --> 00:00:47.550
+What causes these faults?
+
+00:00:47.790 --> 00:00:55.659
+Animals, wind-blown objects, failed insulators, contamination, lightning, a crane touching the conductor, and
+
+00:00:55.659 --> 00:01:01.507
+the classic one: safety grounds that somebody forgot to remove after maintenance.
+
+00:01:02.087 --> 00:01:04.391
+Most of them start as ground faults.
+
+00:01:04.631 --> 00:01:08.521
+In metal-enclosed switchgear, the arc has nowhere to go and
+
+00:01:08.521 --> 00:01:11.949
+can destroy a complete lineup in less than a second.
+
+00:01:12.529 --> 00:01:14.619
+The best protection is differential.
+
+00:01:14.859 --> 00:01:18.460
+The zone is drawn by the CTs on each circuit, and it
+
+00:01:18.460 --> 00:01:23.307
+should overlap the line zones around every breaker, as in chapter six.
+
+00:01:24.647 --> 00:01:29.575
+The first layout is the simplest: one bus, and one breaker for each circuit.
+
+00:01:29.815 --> 00:01:33.485
+It is economical, and very common in distribution.
+
+00:01:34.065 --> 00:01:36.987
+One differential zone covers the entire bus.
+
+00:01:37.227 --> 00:01:41.131
+One set of voltage transformers serves all line relays.
+
+00:01:41.371 --> 00:01:44.763
+For the protection engineer this is the easiest layout.
+
+00:01:45.343 --> 00:01:48.117
+The price: a bus fault trips everything.
+
+00:01:48.697 --> 00:01:52.622
+And if a breaker needs maintenance, its circuit is out of service.
+
+00:01:52.862 --> 00:01:54.697
+No flexibility at all.
+
+00:01:56.037 --> 00:02:00.047
+The second layout splits the bus into two halves with a tie breaker.
+
+00:02:00.287 --> 00:02:05.237
+It is popular in industrial and distribution stations with two supplies.
+
+00:02:05.817 --> 00:02:09.955
+Often each half has its own transformer, and the tie is open.
+
+00:02:10.195 --> 00:02:15.571
+If one supply is lost, the tie closes and the other transformer carries everything.
+
+00:02:15.811 --> 00:02:18.819
+Of course the lost supply must be opened first.
+
+00:02:19.399 --> 00:02:22.962
+There are two differential zones that overlap around the tie.
+
+00:02:23.202 --> 00:02:26.274
+A fault on one half leaves the other half alive.
+
+00:02:26.854 --> 00:02:29.478
+The weak point is the tie breaker itself.
+
+00:02:29.718 --> 00:02:35.563
+If it fails to open, or if it is the location of the fault, both buses must go.
+
+00:02:36.903 --> 00:02:41.042
+The third layout adds a transfer bus, normally de-energized.
+
+00:02:41.282 --> 00:02:45.798
+When a breaker needs maintenance, you close its disconnect switch to the
+
+00:02:45.798 --> 00:02:49.687
+transfer bus, close the tie breaker, and take the breaker out.
+
+00:02:49.927 --> 00:02:52.338
+The circuit stays in service through the tie.
+
+00:02:52.918 --> 00:02:56.779
+There is still only one differential zone, around the main bus.
+
+00:02:57.019 --> 00:02:59.323
+A bus fault still trips all circuits.
+
+00:02:59.903 --> 00:03:02.314
+The protection problem is on the tie.
+
+00:03:02.554 --> 00:03:05.711
+Its relays must protect any line that is transferred.
+
+00:03:05.951 --> 00:03:10.047
+So settings must be changed each time, or a compromise used.
+
+00:03:10.287 --> 00:03:15.685
+Digital relays with several setting groups make it easy: choose the group with a selector.
+
+00:03:16.265 --> 00:03:20.809
+Some stations instead switch the line's own relays to the tie breaker.
+
+00:03:21.049 --> 00:03:27.363
+That means switching CT circuits and trip circuits by hand, and it is a famous source of errors.
+
+00:03:27.603 --> 00:03:29.033
+Avoid it where you can.
+
+00:03:30.373 --> 00:03:37.135
+The fourth layout: two full buses, and each circuit has disconnect switches, so it can sit on either one.
+
+00:03:37.375 --> 00:03:41.258
+Great operating flexibility with one breaker per circuit.
+
+00:03:41.838 --> 00:03:43.801
+For protection it is difficult.
+
+00:03:44.041 --> 00:03:45.939
+There are two differential zones.
+
+00:03:46.179 --> 00:03:52.601
+When a circuit moves from bus one to bus two, its CT signal must move to the other zone also.
+
+00:03:52.841 --> 00:04:00.137
+In older stations this means switching CT circuits, with a risk of open-circuited CTs and false trips.
+
+00:04:00.717 --> 00:04:04.919
+And during the transfer, both disconnects are closed at the same time.
+
+00:04:05.159 --> 00:04:09.639
+Then the two buses are really one bus, and the two zones must be merged.
+
+00:04:10.219 --> 00:04:12.971
+Modern bus relays solve this in software.
+
+00:04:13.211 --> 00:04:19.291
+They read auxiliary contacts of every disconnect, and assign each current to the right zone.
+
+00:04:19.531 --> 00:04:21.835
+This is called dynamic zone selection.
+
+00:04:22.075 --> 00:04:28.923
+A check zone around the whole station, which does not depend on switch positions, supervises the trip.
+
+00:04:29.503 --> 00:04:34.431
+For example, line three carries six hundred amperes and moves to bus two.
+
+00:04:34.671 --> 00:04:38.776
+If its current stayed in the zone one calculation, zone one and
+
+00:04:38.776 --> 00:04:43.141
+zone two would both show a false difference of six hundred amperes.
+
+00:04:43.381 --> 00:04:47.562
+The relay moves it over with the switch, and both sums stay at zero.
+
+00:04:48.902 --> 00:04:51.633
+The fifth layout has two breakers per circuit.
+
+00:04:51.873 --> 00:04:55.478
+It gives very high reliability, and it costs the most.
+
+00:04:56.058 --> 00:05:01.199
+A bus fault trips one set of breakers, and every line continues on the other bus.
+
+00:05:01.439 --> 00:05:03.445
+No service is lost at all.
+
+00:05:04.025 --> 00:05:09.017
+The line protection uses the sum of the two breaker CTs, in parallel.
+
+00:05:09.257 --> 00:05:13.182
+This also protects the short piece of bus between the two breakers.
+
+00:05:13.762 --> 00:05:16.130
+A line fault must trip two breakers.
+
+00:05:16.370 --> 00:05:19.293
+That also doubles the possible breaker failures.
+
+00:05:19.533 --> 00:05:23.415
+Each breaker failure takes one bus, but still not the station.
+
+00:05:24.755 --> 00:05:26.761
+The sixth layout is the ring.
+
+00:05:27.001 --> 00:05:28.942
+Four circuits, four breakers.
+
+00:05:29.182 --> 00:05:31.593
+Each breaker is shared by two neighbors.
+
+00:05:31.833 --> 00:05:35.737
+This gives high flexibility with a minimum number of breakers.
+
+00:05:36.317 --> 00:05:38.194
+There is no bus differential.
+
+00:05:38.434 --> 00:05:42.355
+Each piece of bus is part of its line, and is covered by
+
+00:05:42.355 --> 00:05:46.626
+the line relays, whose current is the sum of two breaker CTs.
+
+00:05:47.206 --> 00:05:49.382
+A line fault opens two breakers.
+
+00:05:49.622 --> 00:05:53.185
+The ring opens and the other three circuits stay connected.
+
+00:05:53.765 --> 00:05:57.865
+Careful: if a breaker is out for maintenance, or the ring is
+
+00:05:57.865 --> 00:06:02.511
+already open, a second fault can split the station into two islands.
+
+00:06:02.751 --> 00:06:07.722
+So the open line's disconnect is opened quickly and the ring is closed again.
+
+00:06:08.302 --> 00:06:12.995
+For voltage, there is no common bus that is always connected to the line.
+
+00:06:13.235 --> 00:06:16.585
+So each line needs its own voltage transformers.
+
+00:06:16.825 --> 00:06:19.662
+Most ring buses have four to six circuits.
+
+00:06:21.002 --> 00:06:23.391
+The seventh layout is breaker and a half.
+
+00:06:23.631 --> 00:06:28.175
+Three breakers in a row between two buses, with two circuits in the row.
+
+00:06:28.415 --> 00:06:30.826
+That makes one and a half breakers per circuit.
+
+00:06:31.066 --> 00:06:34.458
+It is the favorite for large high-voltage stations.
+
+00:06:35.038 --> 00:06:37.235
+Each bus has its own differential.
+
+00:06:37.475 --> 00:06:43.918
+If a bus fails, its outer breakers open and all circuits stay in service through the center breakers.
+
+00:06:44.498 --> 00:06:47.783
+The section between two breakers belongs to the line.
+
+00:06:48.023 --> 00:06:51.714
+Its relays sum the outer CT and the center CT.
+
+00:06:52.294 --> 00:06:54.769
+The center breaker is the delicate one.
+
+00:06:55.009 --> 00:06:59.442
+If it fails to open for a fault on line one, then line two must
+
+00:06:59.442 --> 00:07:05.142
+be tripped also: its outer breaker here, and its remote breaker by transfer trip.
+
+00:07:05.722 --> 00:07:11.141
+Many stations start as a ring with few circuits, and grow into breaker and a half later.
+
+00:07:11.381 --> 00:07:13.749
+Lay out the station with this in mind.
+
+00:07:15.089 --> 00:07:16.945
+The eighth is a combination.
+
+00:07:17.185 --> 00:07:23.542
+In a small station with a single transformer, you can save the breaker between the transformer and the bus.
+
+00:07:24.122 --> 00:07:26.661
+One transformer differential covers both.
+
+00:07:26.901 --> 00:07:32.191
+Use a restraint for the high side and for each feeder that can supply fault current.
+
+00:07:32.771 --> 00:07:35.011
+You save a breaker and a relay.
+
+00:07:35.251 --> 00:07:40.755
+The price is that after a trip you do not know whether the bus or the transformer failed.
+
+00:07:40.995 --> 00:07:45.070
+An inspection of both is necessary before re-energizing.
+
+00:07:45.650 --> 00:07:49.575
+And transformer relays need higher slopes than bus relays.
+
+00:07:49.815 --> 00:07:54.509
+The sudden pressure relay helps: if it has operated, the fault is in the tank.
+
+00:07:55.849 --> 00:07:59.326
+Here is the comparison for a station with four circuits.
+
+00:07:59.906 --> 00:08:04.322
+The single bus needs four breakers, and a bus fault loses everything.
+
+00:08:04.902 --> 00:08:08.529
+With a tie, five breakers, and half the station is lost.
+
+00:08:09.109 --> 00:08:14.506
+Main and transfer: five breakers, and everything is lost, but maintenance is easy.
+
+00:08:15.086 --> 00:08:21.209
+The double bus with single breakers loses the circuits on the failed bus, and needs switched zones.
+
+00:08:21.789 --> 00:08:25.095
+Double breaker needs eight breakers, and loses nothing.
+
+00:08:25.675 --> 00:08:30.241
+The ring: four breakers, no bus zone, and at most one line is lost.
+
+00:08:30.821 --> 00:08:34.277
+Breaker and a half: six breakers, and nothing is lost.
+
+00:08:34.517 --> 00:08:38.186
+Now you see why these last two dominate at high voltage.
+
+00:08:39.526 --> 00:08:43.558
+The layout also decides what must be tripped when a breaker fails.
+
+00:08:43.798 --> 00:08:47.169
+A fault on line one, and the breaker does not open.
+
+00:08:47.749 --> 00:08:51.098
+On a single bus, all the other breakers must open.
+
+00:08:51.338 --> 00:08:58.207
+The result is the same as a bus fault, so the breaker failure relay can simply use the bus lockout relay.
+
+00:08:58.787 --> 00:09:01.305
+In a ring, the next breaker must open.
+
+00:09:01.545 --> 00:09:06.217
+But the neighboring line still feeds the fault from its far end through the stuck breaker.
+
+00:09:06.457 --> 00:09:08.697
+So transfer trip its remote end.
+
+00:09:09.277 --> 00:09:13.287
+In breaker and a half: if an outer breaker sticks, trip that bus.
+
+00:09:13.527 --> 00:09:19.181
+If the center breaker sticks, trip the other outer breaker, and the remote end of the other line.
+
+00:09:19.761 --> 00:09:21.851
+One more consequence of the layout.
+
+00:09:22.091 --> 00:09:27.851
+Wherever a line can be switched from one bus to another, use voltage transformers on the line.
+
+00:09:28.091 --> 00:09:31.505
+Otherwise the relays need voltage switching schemes.
+
+00:09:32.845 --> 00:09:34.445
+Now to the differential.
+
+00:09:34.685 --> 00:09:40.722
+The principle is trivial: the sum of all currents is zero, unless there is a fault on the bus.
+
+00:09:41.302 --> 00:09:44.630
+The problem is an external fault close to the station.
+
+00:09:44.870 --> 00:09:49.734
+The CT on the faulted line carries the sum of all other contributions.
+
+00:09:49.974 --> 00:09:53.515
+Suppose five circuits supply four thousand amperes each.
+
+00:09:53.755 --> 00:09:56.123
+The faulted line carries twenty thousand.
+
+00:09:56.703 --> 00:10:04.554
+With 1200 to 5 CTs, five of them deliver sixteen point seven amperes each without trouble.
+
+00:10:04.794 --> 00:10:07.375
+The sixth should deliver eighty-three amperes.
+
+00:10:07.615 --> 00:10:14.613
+If it saturates completely it delivers almost nothing, and the difference is the full eighty-three amperes.
+
+00:10:14.853 --> 00:10:17.839
+No simple overcurrent relay survives this.
+
+00:10:18.419 --> 00:10:24.073
+The DC offset is the main cause of saturation, as we saw in chapter five.
+
+00:10:24.313 --> 00:10:27.449
+Near large generators it lasts for a long time.
+
+00:10:28.029 --> 00:10:30.269
+Engineers found four answers.
+
+00:10:30.509 --> 00:10:32.429
+Restrain it with a percentage.
+
+00:10:32.669 --> 00:10:35.485
+Force the false current back with a high impedance.
+
+00:10:35.725 --> 00:10:37.922
+Remove the iron from the CT.
+
+00:10:38.162 --> 00:10:39.975
+Or combine the first two.
+
+00:10:40.215 --> 00:10:42.071
+We take them one at a time.
+
+00:10:43.411 --> 00:10:47.422
+The first answer is the multirestraint percentage differential.
+
+00:10:47.662 --> 00:10:52.083
+Each main circuit gets its own restraint input, so a large through
+
+00:10:52.083 --> 00:10:57.241
+current always produces a large restraint, even when the difference is large.
+
+00:10:57.821 --> 00:11:02.407
+The CTs are connected in wye, since there is no phase shift on a bus.
+
+00:11:02.647 --> 00:11:05.655
+Ratios can differ, with matching in the relay.
+
+00:11:05.895 --> 00:11:08.690
+And the CTs can be shared with other relays.
+
+00:11:09.270 --> 00:11:14.582
+If there are more circuits than inputs, you can parallel feeders that hardly contribute.
+
+00:11:14.822 --> 00:11:19.430
+But never parallel several strong sources, as chapter nine explained.
+
+00:11:20.010 --> 00:11:22.613
+Digital bus relays add a clever trick.
+
+00:11:22.853 --> 00:11:28.058
+When an external fault starts, all CTs work well for at least a few milliseconds.
+
+00:11:28.298 --> 00:11:33.461
+The restraint current jumps up immediately and the operating current stays at zero.
+
+00:11:33.701 --> 00:11:37.135
+Later, when a CT saturates, the difference appears.
+
+00:11:37.715 --> 00:11:41.129
+In an internal fault, both rise at the same instant.
+
+00:11:41.369 --> 00:11:43.353
+The relay looks at who came first.
+
+00:11:43.593 --> 00:11:49.481
+If restraint came first, it switches to a higher slope or asks for a directional check.
+
+00:11:50.821 --> 00:11:52.847
+Let us calculate the example.
+
+00:11:53.087 --> 00:11:59.658
+Six circuits, CTs 1200 to 5, so a ratio of 240.
+
+00:11:59.898 --> 00:12:05.317
+Five sources of four thousand amperes each, and an external fault on line six.
+
+00:12:05.897 --> 00:12:12.041
+Ideally there are five inputs of sixteen point seven amperes, and eighty-three point three out.
+
+00:12:12.281 --> 00:12:13.710
+The difference is zero.
+
+00:12:14.290 --> 00:12:19.581
+Now CT six saturates and delivers only sixty percent, fifty amperes.
+
+00:12:19.821 --> 00:12:22.018
+The difference is thirty-three amperes.
+
+00:12:22.258 --> 00:12:23.495
+That is large.
+
+00:12:24.075 --> 00:12:29.515
+The restraint, defined as half the sum of the magnitudes, is sixty-six point seven.
+
+00:12:29.755 --> 00:12:31.761
+The ratio is fifty percent.
+
+00:12:32.001 --> 00:12:34.582
+A slope of thirty percent would trip falsely.
+
+00:12:34.822 --> 00:12:36.913
+A slope of sixty percent holds.
+
+00:12:37.493 --> 00:12:41.126
+And for a real bus fault of twenty thousand amperes, the
+
+00:12:41.126 --> 00:12:45.343
+operating current is eighty-three and the restraint half of that.
+
+00:12:45.583 --> 00:12:47.077
+Two hundred percent.
+
+00:12:47.317 --> 00:12:51.349
+Between fifty and two hundred there is a lot of space for the slope.
+
+00:12:52.689 --> 00:12:55.419
+The second answer is the high-impedance scheme.
+
+00:12:55.659 --> 00:12:59.761
+All CTs are connected in parallel, and the relay between
+
+00:12:59.761 --> 00:13:03.937
+them has a very high resistance, about two thousand ohms.
+
+00:13:04.517 --> 00:13:06.437
+Here is the beautiful idea.
+
+00:13:06.677 --> 00:13:12.437
+When a CT saturates completely, its magnetizing branch looks like a short circuit.
+
+00:13:12.677 --> 00:13:17.797
+What remains is the resistance of its winding and its leads, perhaps two ohms.
+
+00:13:18.377 --> 00:13:22.374
+The false current from the good CTs now has a choice: two
+
+00:13:22.374 --> 00:13:26.931
+ohms through the saturated CT, or two thousand through the relay.
+
+00:13:27.171 --> 00:13:29.561
+Almost all of it goes through the CT.
+
+00:13:29.801 --> 00:13:33.726
+The relay sees only the voltage drop across these two ohms.
+
+00:13:34.306 --> 00:13:39.705
+So the highest voltage in an external fault is easy to calculate: the fault
+
+00:13:39.705 --> 00:13:46.039
+current, divided by the CT ratio, times the winding resistance plus the lead resistance.
+
+00:13:46.279 --> 00:13:52.679
+The factor p is two for ground faults, because of the return lead, and one for three-phase faults.
+
+00:13:53.259 --> 00:13:58.166
+In an internal fault, all CTs push their current into the high resistance.
+
+00:13:58.406 --> 00:14:04.806
+The voltage shoots up until the CTs saturate, hundreds of volts or even more than a thousand.
+
+00:14:05.046 --> 00:14:07.563
+The relay trips in less than one cycle.
+
+00:14:08.903 --> 00:14:10.226
+Let us set one.
+
+00:14:10.466 --> 00:14:14.861
+CTs 1200 to 5, class C 400.
+
+00:14:15.101 --> 00:14:19.410
+The winding has zero point six ohm and the lead half an ohm one way.
+
+00:14:19.650 --> 00:14:23.170
+The maximum external fault is twenty thousand amperes.
+
+00:14:23.750 --> 00:14:31.302
+For a ground fault, the resistance is zero point six plus twice zero point five, one point six ohms.
+
+00:14:31.542 --> 00:14:35.553
+Times eighty-three amperes, that is one hundred thirty-three volts.
+
+00:14:36.133 --> 00:14:40.357
+With a safety factor of one point five, set two hundred volts.
+
+00:14:40.597 --> 00:14:44.981
+Check that this is lower than the knee voltage of the poorest
+
+00:14:44.981 --> 00:14:48.575
+CT, about two hundred eighty volts for a C 400 CT.
+
+00:14:48.815 --> 00:14:49.519
+Good.
+
+00:14:50.099 --> 00:14:51.678
+And the sensitivity.
+
+00:14:51.918 --> 00:14:55.671
+At two hundred volts, each of the six CTs takes fifty
+
+00:14:55.671 --> 00:15:00.345
+milliamperes of exciting current, and the relay takes one hundred.
+
+00:15:00.585 --> 00:15:07.091
+Total zero point four amperes, times two hundred forty: ninety-six amperes primary.
+
+00:15:07.331 --> 00:15:11.385
+Far below any phase fault, and good for limited ground faults.
+
+00:15:11.965 --> 00:15:15.925
+Each additional circuit takes more exciting current, so a bus
+
+00:15:15.925 --> 00:15:19.431
+with many circuits has a higher minimum fault current.
+
+00:15:20.771 --> 00:15:22.691
+This scheme has strict rules.
+
+00:15:22.931 --> 00:15:30.569
+All CTs must have the same ratio, use the full winding, have low leakage, and serve only this relay.
+
+00:15:31.149 --> 00:15:34.131
+If a CT is used on a tap, it works as an
+
+00:15:34.131 --> 00:15:39.426
+autotransformer, and the unused part of the winding raises the voltage.
+
+00:15:39.666 --> 00:15:43.570
+With half the turns, one thousand volts become two thousand.
+
+00:15:43.810 --> 00:15:47.074
+The insulation of the terminals and wiring may fail.
+
+00:15:47.654 --> 00:15:52.838
+A varistor in parallel with the relay limits the voltage in internal faults.
+
+00:15:53.418 --> 00:15:56.661
+The varistor cannot carry fault current for a long time.
+
+00:15:56.901 --> 00:16:00.462
+So the lockout relay short-circuits it after a trip, or
+
+00:16:00.462 --> 00:16:04.218
+the breaker failure time must be within its energy rating.
+
+00:16:04.798 --> 00:16:11.475
+Connect the CTs together near the breakers in the yard, not in the control house, so the leads are short.
+
+00:16:11.715 --> 00:16:16.643
+The long cable to the relay does not matter, because it carries almost no current.
+
+00:16:17.223 --> 00:16:22.279
+It is simple to set, very secure, and has an excellent record of decades.
+
+00:16:22.519 --> 00:16:27.007
+Many utilities use it as their standard for high-voltage buses,
+
+00:16:27.007 --> 00:16:30.925
+whenever dedicated CTs of the same ratio are available.
+
+00:16:32.265 --> 00:16:35.721
+The third answer: if iron is the problem, remove it.
+
+00:16:35.961 --> 00:16:39.758
+The linear coupler looks like a CT but has no iron core.
+
+00:16:39.998 --> 00:16:41.961
+It cannot saturate at all.
+
+00:16:42.541 --> 00:16:46.231
+Its output is a voltage proportional to primary current.
+
+00:16:46.471 --> 00:16:51.954
+With a mutual impedance of five milliohms, one thousand amperes give five volts.
+
+00:16:52.534 --> 00:16:56.438
+All couplers are connected in series, with a sensitive relay.
+
+00:16:56.678 --> 00:17:00.070
+For an external fault, the voltages add to zero.
+
+00:17:00.650 --> 00:17:04.595
+For an internal fault, the current is the sum of voltages
+
+00:17:04.595 --> 00:17:09.162
+divided by the relay impedance plus the impedance of all couplers.
+
+00:17:09.742 --> 00:17:13.966
+In our example, twenty thousand amperes give one hundred volts.
+
+00:17:14.206 --> 00:17:19.283
+Six couplers of ten ohms plus sixty for the relay is one hundred twenty.
+
+00:17:19.523 --> 00:17:25.475
+The relay gets zero point eight three amperes, and needs only some milliamperes to operate.
+
+00:17:25.715 --> 00:17:27.529
+Fast, simple, reliable.
+
+00:17:28.109 --> 00:17:29.581
+So why is it rare?
+
+00:17:29.821 --> 00:17:36.114
+The couplers cannot supply any other relay, and existing iron-core CTs cannot be used.
+
+00:17:36.354 --> 00:17:41.602
+But the idea lives on in the Rogowski coils of modern digital systems.
+
+00:17:42.942 --> 00:17:46.491
+The fourth answer combines the first two: a percentage
+
+00:17:46.491 --> 00:17:50.238
+characteristic, and a relay circuit of some hundred ohms.
+
+00:17:50.818 --> 00:17:53.591
+Each circuit has a special auxiliary CT.
+
+00:17:53.831 --> 00:18:00.061
+So the main CTs may have different ratios and different quality, and may be shared with other relays.
+
+00:18:00.641 --> 00:18:05.419
+Diodes separate the half cycles and add up the magnitudes of all currents.
+
+00:18:05.659 --> 00:18:07.771
+This makes the restraint voltage.
+
+00:18:08.011 --> 00:18:10.955
+The difference current makes the operating voltage.
+
+00:18:11.535 --> 00:18:17.382
+If a CT saturates in an external fault, the resistance pushes the false current back
+
+00:18:17.382 --> 00:18:23.717
+through the saturated CT, as in the high-impedance scheme, and the restraint does the rest.
+
+00:18:24.297 --> 00:18:30.867
+The decision for an internal fault comes in a few milliseconds, before any CT has time to saturate.
+
+00:18:31.107 --> 00:18:34.947
+It is popular for complicated buses with many circuits.
+
+00:18:36.287 --> 00:18:40.533
+Now three simpler schemes, for older or less important stations.
+
+00:18:40.773 --> 00:18:47.301
+First: all CTs in parallel, connected to an ordinary inverse-time overcurrent relay.
+
+00:18:47.881 --> 00:18:53.058
+No restraint, so set the pickup above the expected false difference, and use
+
+00:18:53.058 --> 00:18:57.758
+the inverse time to ride through the time when the CTs are saturated.
+
+00:18:58.338 --> 00:19:02.733
+Verify that no CT saturates on symmetrical current alone.
+
+00:19:02.973 --> 00:19:08.839
+Then the error disappears together with the DC offset, after roughly three time constants.
+
+00:19:09.079 --> 00:19:14.455
+In a network with a time constant of fifty milliseconds, that is a hundred fifty.
+
+00:19:15.035 --> 00:19:18.129
+Typical clearing times are a few tenths of a second.
+
+00:19:18.369 --> 00:19:22.742
+It is cheap, but slow for the place with the highest current in the station.
+
+00:19:24.082 --> 00:19:26.066
+Second: directional comparison.
+
+00:19:26.306 --> 00:19:32.407
+Each circuit has a directional unit that looks into the bus, and all their contacts are in series.
+
+00:19:32.987 --> 00:19:38.129
+For load or an external fault, at least one circuit carries current out of the bus.
+
+00:19:38.369 --> 00:19:41.227
+Its contact is open and there is no trip.
+
+00:19:41.807 --> 00:19:46.117
+For a bus fault, all sources feed in, all contacts close, trip.
+
+00:19:46.697 --> 00:19:53.267
+A feeder without a source has no current during a bus fault, so its directional unit would not close.
+
+00:19:53.507 --> 00:20:00.462
+Use normally closed contacts of overcurrent units there: they open when the feeder feeds an external fault.
+
+00:20:01.042 --> 00:20:07.634
+The advantage: directions are correct even if CT ratios are different and the magnitude is wrong.
+
+00:20:07.874 --> 00:20:10.882
+The disadvantage is a long chain of contacts.
+
+00:20:11.122 --> 00:20:15.581
+Digital bus relays use the same idea in software as a check.
+
+00:20:16.921 --> 00:20:20.995
+Third, and really common in industry: the partial differential.
+
+00:20:21.235 --> 00:20:25.097
+Only the CTs of the sources and the bus tie are summed.
+
+00:20:25.337 --> 00:20:27.107
+The feeders are left out.
+
+00:20:27.687 --> 00:20:33.789
+So the relay sees the total current into this bus section, for bus faults and for feeder faults.
+
+00:20:34.029 --> 00:20:38.573
+Therefore it must be coordinated in time with the slowest feeder relay.
+
+00:20:39.153 --> 00:20:40.795
+Its beauty is the tie.
+
+00:20:41.035 --> 00:20:45.643
+Current that enters from the main breaker and leaves over the tie cancels.
+
+00:20:45.883 --> 00:20:48.678
+So it does not see faults on the other bus section.
+
+00:20:49.258 --> 00:20:52.202
+For example, a fault on a feeder of bus one.
+
+00:20:52.442 --> 00:20:57.925
+Its own transformer brings eight kilo-amperes, and six come over the tie from bus two.
+
+00:20:58.165 --> 00:21:00.447
+The relay of bus one sees fourteen.
+
+00:21:00.687 --> 00:21:04.421
+The relay of bus two sees six in and six out: zero.
+
+00:21:04.661 --> 00:21:09.973
+No coordination between main and tie is needed, which saves one time step.
+
+00:21:10.553 --> 00:21:16.825
+If the feeder relay takes zero point four seconds, the bus relay is set for zero point seven.
+
+00:21:17.065 --> 00:21:19.945
+A bus fault lasts zero point seven seconds.
+
+00:21:20.185 --> 00:21:24.003
+Backup for feeders is included, but bus protection is slow.
+
+00:21:24.583 --> 00:21:29.589
+If every feeder has a current-limiting reactor, a distance unit can distinguish
+
+00:21:29.589 --> 00:21:33.138
+a bus fault from a feeder fault, and trip without delay.
+
+00:21:34.478 --> 00:21:41.902
+Now a scheme that became very popular with digital relays: the fast bus trip, or zone-interlocked scheme.
+
+00:21:42.142 --> 00:21:46.067
+The main relay has a short delay, about six cycles or less.
+
+00:21:46.647 --> 00:21:51.959
+If the fault is on a feeder, the instantaneous unit of that feeder picks up at
+
+00:21:51.959 --> 00:21:57.271
+once, and sends a blocking signal to the main relay: wait, this fault is mine.
+
+00:21:57.851 --> 00:22:01.350
+If the fault is on the bus, no feeder relay picks up.
+
+00:22:01.590 --> 00:22:05.771
+No block arrives, and the main relay trips after its short delay.
+
+00:22:06.351 --> 00:22:11.898
+Compare with the last slide: zero point one second instead of zero point seven.
+
+00:22:12.138 --> 00:22:14.762
+The arc energy is seven times smaller.
+
+00:22:15.002 --> 00:22:18.729
+For arc flash safety that is a huge improvement, and it
+
+00:22:18.729 --> 00:22:23.066
+needs only wires or a network between relays that already exist.
+
+00:22:23.646 --> 00:22:24.841
+Two conditions.
+
+00:22:25.081 --> 00:22:28.878
+The blocking unit must be more sensitive than the unit it blocks.
+
+00:22:29.118 --> 00:22:31.251
+And the feeders must be radial.
+
+00:22:31.491 --> 00:22:35.857
+If large motors or generators feed back into a bus fault, their
+
+00:22:35.857 --> 00:22:40.707
+units could pick up and block wrongly, so use directional units there.
+
+00:22:42.047 --> 00:22:47.445
+A completely different idea is the ground-fault bus, or frame leakage protection.
+
+00:22:47.685 --> 00:22:53.037
+All metal supports and enclosures are lightly insulated from ground, connected
+
+00:22:53.037 --> 00:22:56.879
+together, and grounded at one single point through a CT.
+
+00:22:57.459 --> 00:23:03.070
+Any insulator that flashes over to the structure sends its current through this one CT.
+
+00:23:03.310 --> 00:23:05.081
+The relay trips the zone.
+
+00:23:05.321 --> 00:23:07.966
+No comparison, no CT mismatch.
+
+00:23:08.546 --> 00:23:13.687
+A second detector, for example in the transformer neutral, supervises the trip.
+
+00:23:13.927 --> 00:23:19.367
+Otherwise a mechanic's defective drill touching the frame could trip the whole station.
+
+00:23:19.947 --> 00:23:25.686
+It covers only faults to the frame, and insulating an outdoor structure is expensive.
+
+00:23:25.926 --> 00:23:29.105
+It is mostly found in metal-enclosed equipment.
+
+00:23:29.345 --> 00:23:36.683
+A dangerous detail: structures can have a voltage to ground during a fault, so people safety must be checked.
+
+00:23:38.023 --> 00:23:41.949
+For metal-enclosed switchgear there is also a direct method.
+
+00:23:42.189 --> 00:23:44.023
+An arc gives intense light.
+
+00:23:44.263 --> 00:23:49.767
+Fiber-optic light sensors in each compartment detect it in about one millisecond.
+
+00:23:50.347 --> 00:23:53.953
+The relay trips only if light and overcurrent occur together.
+
+00:23:54.193 --> 00:23:58.139
+So a camera flash alone, or load current alone, do nothing.
+
+00:23:58.719 --> 00:24:04.501
+The relay needs a few milliseconds, and the breaker's opening time becomes the largest part.
+
+00:24:05.081 --> 00:24:07.811
+Compare the arc energy at the same current.
+
+00:24:08.051 --> 00:24:12.809
+The partial differential with zero point seven seconds: one hundred percent.
+
+00:24:13.049 --> 00:24:16.377
+The blocking scheme, including the breaker, about a quarter.
+
+00:24:16.617 --> 00:24:18.494
+Arc detection, ten percent.
+
+00:24:19.834 --> 00:24:21.413
+A summary of the choice.
+
+00:24:21.653 --> 00:24:27.690
+Differential protection should be the primary protection wherever possible, for all important buses.
+
+00:24:28.270 --> 00:24:33.753
+At high voltage, use high impedance if all CTs are equal and dedicated.
+
+00:24:33.993 --> 00:24:41.459
+Use a digital low-impedance relay if ratios differ, CTs are shared, or circuits move between buses.
+
+00:24:42.039 --> 00:24:48.098
+For distribution and industrial buses: partial differential, or better, the blocking scheme.
+
+00:24:48.338 --> 00:24:51.410
+And light detection in metal-enclosed switchgear.
+
+00:24:51.990 --> 00:24:55.484
+Backup is given by the remote zone two relays and
+
+00:24:55.484 --> 00:25:00.118
+the transformer overcurrent relays, slowly, and with more outage.
+
+00:25:00.358 --> 00:25:04.326
+On critical buses use two independent bus differentials.
+
+00:25:04.906 --> 00:25:08.127
+Bus relays trip through a hand-reset lockout relay.
+
+00:25:08.367 --> 00:25:11.866
+Reclosing is usually blocked: first look at the bus.
+
+00:25:12.106 --> 00:25:16.629
+Some utilities do test an outdoor bus once from a weak source, because
+
+00:25:16.629 --> 00:25:21.023
+many faults there are caused by animals and are gone after the trip.
+
+00:25:21.603 --> 00:25:23.523
+And remember the human side.
+
+00:25:23.763 --> 00:25:25.470
+Remove safety grounds.
+
+00:25:25.710 --> 00:25:29.721
+And before anyone tests a bus relay, open its trip switches.
+
+00:25:29.961 --> 00:25:33.054
+One mistake here opens the entire station.
+
+00:25:34.394 --> 00:25:35.546
+What to remember.
+
+00:25:35.786 --> 00:25:42.122
+The layout decides the zones, what is lost in a bus fault, and what a stuck breaker takes with it.
+
+00:25:42.702 --> 00:25:48.675
+The hard case is always the external fault with a saturated CT on the faulted circuit.
+
+00:25:49.255 --> 00:25:52.071
+Percentage differential restrains the error.
+
+00:25:52.311 --> 00:25:56.023
+High impedance lets the saturated CT swallow it.
+
+00:25:56.603 --> 00:25:59.121
+Partial differential is simple but slow.
+
+00:25:59.361 --> 00:26:04.161
+The blocking scheme gives a tenth of a second with the relays you already have.
+
+00:26:04.741 --> 00:26:05.637
+Practice.
+
+00:26:05.877 --> 00:26:15.071
+High-impedance relay, CTs 2000 to 5, winding resistance one ohm, leads zero point seven five ohm one way.
+
+00:26:15.311 --> 00:26:19.642
+The maximum external ground fault is thirty-two thousand amperes.
+
+00:26:19.882 --> 00:26:22.591
+Which setting, with a factor of one point five?
+
+00:26:22.831 --> 00:26:25.178
+The current is eighty amperes secondary.
+
+00:26:25.418 --> 00:26:29.535
+The resistance is one plus one point five, two and a half ohms.
+
+00:26:29.775 --> 00:26:34.383
+That is two hundred volts, times one point five: three hundred volts.
+
+00:26:34.623 --> 00:26:39.871
+In the next chapter we protect the largest consumers of electricity: motors.

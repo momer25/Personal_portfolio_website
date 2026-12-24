@@ -1,0 +1,1720 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.309
+Welcome to chapter twelve, line protection.
+
+00:00:03.549 --> 00:00:07.261
+This is the longest chapter of the course, and for a good reason.
+
+00:00:07.841 --> 00:00:10.721
+Most faults in a power system happen on lines.
+
+00:00:10.961 --> 00:00:14.886
+They are long, and exposed to lightning, wind, trees and people.
+
+00:00:15.126 --> 00:00:21.398
+We will go from a simple radial feeder to a five hundred kilovolt line with series capacitors.
+
+00:00:21.978 --> 00:00:26.415
+The chapter covers sections twelve point one to twelve point twenty-nine.
+
+00:00:27.755 --> 00:00:30.102
+Lines are often grouped by voltage.
+
+00:00:30.342 --> 00:00:35.291
+Up to thirty-four point five kilovolts: distribution and industrial.
+
+00:00:35.531 --> 00:00:39.179
+Between that and one hundred thirty-eight: subtransmission.
+
+00:00:39.759 --> 00:00:45.712
+Then transmission, with high voltage up to two hundred thirty, extra high voltage from
+
+00:00:45.712 --> 00:00:52.218
+three hundred forty-five to seven hundred sixty-five, and ultra high voltage above a thousand.
+
+00:00:52.798 --> 00:00:54.931
+The number is a nominal value.
+
+00:00:55.171 --> 00:00:59.075
+Equipment is rated for a maximum about five percent higher.
+
+00:00:59.655 --> 00:01:03.154
+And do not worry about the names of the places at the ends.
+
+00:01:03.394 --> 00:01:07.362
+What one company calls a station, another calls a substation.
+
+00:01:07.942 --> 00:01:09.947
+Most lines have two terminals.
+
+00:01:10.187 --> 00:01:14.283
+Those with three or more, or with tapped loads, will need special care.
+
+00:01:15.623 --> 00:01:19.421
+For protection another classification is more important.
+
+00:01:19.661 --> 00:01:23.309
+In a radial line, there is a source on one end only.
+
+00:01:23.549 --> 00:01:26.151
+Open that end, and the fault is cleared.
+
+00:01:26.731 --> 00:01:30.785
+In a loop or network line, fault current arrives from both ends.
+
+00:01:31.025 --> 00:01:32.369
+Both must open.
+
+00:01:32.949 --> 00:01:37.877
+Take care: a line may be radial for phase faults but not for ground faults.
+
+00:01:38.117 --> 00:01:43.578
+A grounded wye-delta transformer at the load end supplies zero-sequence current.
+
+00:01:44.158 --> 00:01:49.660
+Distribution lines are mostly radial, with many single-phase taps, protected
+
+00:01:49.660 --> 00:01:52.990
+by fuses, and with reclosers in the main line.
+
+00:01:53.570 --> 00:01:59.735
+For dense loads such as a city center, there are open loops with ties, or secondary networks.
+
+00:02:01.075 --> 00:02:07.411
+Transmission lines are operated as a network, so losing one line does not interrupt service.
+
+00:02:07.991 --> 00:02:12.109
+For protection, a line's length is not measured in kilometers.
+
+00:02:12.349 --> 00:02:17.895
+What counts is the ratio of source impedance to line impedance, called S I R.
+
+00:02:18.475 --> 00:02:20.374
+The usual limits are these.
+
+00:02:20.954 --> 00:02:23.407
+Short lines have a ratio above four.
+
+00:02:23.987 --> 00:02:26.163
+Medium between one half and four.
+
+00:02:26.743 --> 00:02:28.877
+And long lines less than one half.
+
+00:02:29.457 --> 00:02:31.697
+Look what it means for overcurrent.
+
+00:02:31.937 --> 00:02:33.558
+A source of two ohms.
+
+00:02:33.798 --> 00:02:37.278
+On a line of half an ohm, close-in fault current is only
+
+00:02:37.278 --> 00:02:40.945
+twenty-five percent larger than for a fault at the far end.
+
+00:02:41.185 --> 00:02:44.683
+On a line of eight ohms, it is five times larger.
+
+00:02:44.923 --> 00:02:48.059
+On the long line, current tells you where the fault is.
+
+00:02:48.299 --> 00:02:50.134
+On the short line, it does not.
+
+00:02:51.474 --> 00:02:53.671
+Here is the toolbox for lines.
+
+00:02:53.911 --> 00:02:58.754
+Overcurrent elements: instantaneous, inverse time, and definite time.
+
+00:02:58.994 --> 00:03:01.341
+Each of them can also be directional.
+
+00:03:01.921 --> 00:03:06.209
+Distance relays with an instantaneous zone and delayed zones.
+
+00:03:06.789 --> 00:03:09.626
+Current balance, comparing two parallel lines.
+
+00:03:10.206 --> 00:03:14.025
+And pilot protection, with communication between the ends.
+
+00:03:14.265 --> 00:03:15.886
+That is our next chapter.
+
+00:03:16.466 --> 00:03:24.082
+In the field, along distribution lines, we have three more devices: fuses, reclosers and sectionalizers.
+
+00:03:24.322 --> 00:03:25.815
+Let us look at those.
+
+00:03:27.155 --> 00:03:32.297
+A fuse must carry the largest load, also the cold load after an outage.
+
+00:03:32.537 --> 00:03:35.459
+And it must interrupt the maximum fault current.
+
+00:03:36.039 --> 00:03:37.511
+It has two curves.
+
+00:03:37.751 --> 00:03:40.973
+Minimum melting: when the element begins to melt.
+
+00:03:41.213 --> 00:03:44.114
+Total clearing: when the arc is extinguished.
+
+00:03:44.354 --> 00:03:46.295
+Between the two is uncertainty.
+
+00:03:46.875 --> 00:03:52.785
+Two fuses in series coordinate if the smaller one clears before the bigger one is damaged.
+
+00:03:53.025 --> 00:03:59.659
+The rule: total clearing time downstream less than seventy-five percent of the melting time upstream.
+
+00:03:59.899 --> 00:04:03.249
+The twenty-five percent cover preheating and tolerances.
+
+00:04:03.829 --> 00:04:08.670
+For example at fifteen hundred amperes, a forty ampere link clears in
+
+00:04:08.670 --> 00:04:13.791
+sixty milliseconds, and the sixty-five begins to melt at one hundred ten.
+
+00:04:14.031 --> 00:04:15.951
+Fifty-five percent: good.
+
+00:04:16.531 --> 00:04:19.283
+K links are fast, T links are slow.
+
+00:04:19.523 --> 00:04:24.502
+And a fuse opens only its own phase, so three-phase motors behind
+
+00:04:24.502 --> 00:04:28.867
+it can remain on two phases, as we saw in chapter eleven.
+
+00:04:30.207 --> 00:04:33.642
+A recloser is a small breaker with its own control.
+
+00:04:33.882 --> 00:04:38.639
+It senses overcurrent, opens, and closes again after a short time.
+
+00:04:39.219 --> 00:04:44.169
+The reason: about eighty percent of the faults on overhead lines are temporary.
+
+00:04:44.409 --> 00:04:50.894
+A branch touches, a flashover occurs, and after the line is dead for a moment, the arc is gone.
+
+00:04:51.474 --> 00:04:56.359
+A typical sequence: two fast operations, two slow ones, then lockout.
+
+00:04:56.939 --> 00:05:00.118
+The fast ones are faster than the fuses downstream.
+
+00:05:00.358 --> 00:05:03.729
+So a temporary fault is cleared and the fuse is saved.
+
+00:05:03.969 --> 00:05:07.913
+If the fault is still there, the slow curve gives the fuse on
+
+00:05:07.913 --> 00:05:12.246
+the faulted tap time to blow, and the rest of the feeder continues.
+
+00:05:12.826 --> 00:05:16.602
+Single-phase reclosers keep the healthy phases alive.
+
+00:05:16.842 --> 00:05:22.197
+If there are three-phase motors, or a danger of ferroresonance, use three-phase units.
+
+00:05:23.537 --> 00:05:26.118
+A sectionalizer cannot interrupt a fault.
+
+00:05:26.358 --> 00:05:27.617
+But it can count.
+
+00:05:27.857 --> 00:05:34.534
+It watches how many times the fault current appears and disappears, because the recloser upstream opens.
+
+00:05:35.114 --> 00:05:40.767
+After, for example, three counts, it opens during the dead time, when no current flows.
+
+00:05:41.007 --> 00:05:44.783
+The recloser closes again, and the faulted section is gone.
+
+00:05:45.363 --> 00:05:49.054
+Set it to one count less than the recloser's number of shots.
+
+00:05:49.634 --> 00:05:51.341
+It has no time curve.
+
+00:05:51.581 --> 00:05:55.890
+So it fits where there is no room for another curve between two devices.
+
+00:05:57.230 --> 00:06:00.857
+When two relays see the same fault, the backup must wait.
+
+00:06:01.097 --> 00:06:05.342
+The waiting time is the coordinating time interval, C T I.
+
+00:06:05.922 --> 00:06:07.479
+It has three parts.
+
+00:06:07.719 --> 00:06:10.557
+The breaker needs two to eight cycles to clear.
+
+00:06:11.137 --> 00:06:17.963
+An electromechanical disk continues to turn a little after the current stops, up to a tenth of a second.
+
+00:06:18.543 --> 00:06:22.682
+And there is a margin for errors in relays, CTs and data.
+
+00:06:23.262 --> 00:06:28.458
+A five-cycle breaker, some overtravel and a margin of zero point one
+
+00:06:28.458 --> 00:06:33.502
+five give nearly zero point three seconds, the most popular value.
+
+00:06:34.842 --> 00:06:37.231
+Now the principle of coordination.
+
+00:06:37.471 --> 00:06:40.309
+A relay at bus G protects line G H.
+
+00:06:40.549 --> 00:06:42.981
+It should also be backup for the next line.
+
+00:06:43.561 --> 00:06:45.417
+Four fault cases are needed.
+
+00:06:45.657 --> 00:06:49.667
+First: the maximum close-in fault, just in front of the relay.
+
+00:06:50.247 --> 00:06:52.765
+Second: the maximum fault at the far bus.
+
+00:06:53.005 --> 00:06:59.106
+Here the relay sees faults of the neighbor's zone, so it must wait: neighbor time plus C T I.
+
+00:06:59.686 --> 00:07:02.353
+Third: the minimum fault at the end of the line.
+
+00:07:02.593 --> 00:07:04.491
+It must be detected for sure.
+
+00:07:05.071 --> 00:07:07.141
+Fourth: a fault behind the relay.
+
+00:07:07.381 --> 00:07:11.861
+If the current is large enough to operate it, the relay must be directional.
+
+00:07:13.201 --> 00:07:18.386
+For the phase time element: pickup above the largest load that can occur
+
+00:07:18.386 --> 00:07:22.779
+for a short time: one point two five to one point five times.
+
+00:07:23.019 --> 00:07:26.582
+Consider cold load, transferred load, and motor starts.
+
+00:07:27.162 --> 00:07:31.429
+And the smallest fault should be at least one and a half or two times the pickup.
+
+00:07:31.669 --> 00:07:36.319
+If both are not possible, overcurrent is the wrong tool: use distance.
+
+00:07:36.899 --> 00:07:39.673
+The ground element does not see balanced load.
+
+00:07:39.913 --> 00:07:42.579
+Its pickup is only above the unbalance.
+
+00:07:42.819 --> 00:07:44.782
+So it is much more sensitive.
+
+00:07:45.362 --> 00:07:50.726
+On distribution feeders, single-phase loads make a larger unbalance, and
+
+00:07:50.726 --> 00:07:54.749
+when one tap fuse blows, the unbalance grows suddenly.
+
+00:07:55.329 --> 00:07:59.186
+Then choose the time dial so that for each pair the C T I is
+
+00:07:59.186 --> 00:08:04.971
+respected at the highest current that both can see, because there the curves come closest.
+
+00:08:06.311 --> 00:08:10.578
+An instantaneous element has no time to wait for anybody.
+
+00:08:10.818 --> 00:08:13.463
+So it must not reach the next line at all.
+
+00:08:13.703 --> 00:08:18.717
+Set it at one point one to one point three times the maximum far-bus fault.
+
+00:08:19.297 --> 00:08:23.947
+The factor covers transient overreach from the DC offset, and errors.
+
+00:08:24.527 --> 00:08:29.690
+The covered part of the line can be estimated with this formula from the three currents.
+
+00:08:30.270 --> 00:08:36.563
+If the setting is also above the fault current for reverse faults, no directional element is needed.
+
+00:08:37.143 --> 00:08:39.618
+And always check with minimum generation.
+
+00:08:39.858 --> 00:08:41.735
+The coverage may shrink to nothing.
+
+00:08:43.075 --> 00:08:47.471
+Here is a typical distribution station: two supply lines, two
+
+00:08:47.471 --> 00:08:51.651
+transformers, two buses, and a tie which is normally open.
+
+00:08:52.231 --> 00:08:56.221
+If one supply fails, its breaker opens and the tie closes.
+
+00:08:56.461 --> 00:09:00.279
+The remaining transformer carries both buses for some hours.
+
+00:09:00.859 --> 00:09:06.939
+Each feeder has phase and ground overcurrent relays, one or more reclosers, and fuses.
+
+00:09:07.519 --> 00:09:11.604
+The station relay protects the first section, up to the recloser
+
+00:09:11.604 --> 00:09:14.986
+and the tap fuses, and backs them up a little beyond.
+
+00:09:15.226 --> 00:09:16.954
+The recloser covers the rest.
+
+00:09:17.534 --> 00:09:22.953
+One warning: a wire on dry sand or asphalt may carry only a few amperes.
+
+00:09:23.193 --> 00:09:25.241
+No overcurrent relay sees that.
+
+00:09:25.481 --> 00:09:29.278
+Special digital methods find some of these faults, but not all.
+
+00:09:29.518 --> 00:09:32.697
+A downed wire must always be treated as live.
+
+00:09:34.037 --> 00:09:35.637
+Now a complete example.
+
+00:09:35.877 --> 00:09:38.607
+A twelve point four seven kilovolt feeder.
+
+00:09:38.847 --> 00:09:43.255
+The three-phase fault current is eight thousand amperes at the station,
+
+00:09:43.255 --> 00:09:47.103
+three thousand at the recloser, and twelve hundred at the end.
+
+00:09:47.683 --> 00:09:53.849
+The maximum load is three hundred amperes at the station, and one hundred twenty at the recloser.
+
+00:09:54.089 --> 00:09:56.798
+Unbalance may reach one hundred amperes.
+
+00:09:57.378 --> 00:10:00.279
+The largest tap fuse is a sixty-five T.
+
+00:10:00.519 --> 00:10:06.407
+The recloser picks up at two hundred eighty amperes for phase, and one hundred forty for ground.
+
+00:10:06.987 --> 00:10:10.315
+Our task is to set the four elements at the station.
+
+00:10:11.655 --> 00:10:16.242
+The time element: twice the maximum load, to survive cold load pickup.
+
+00:10:16.482 --> 00:10:21.218
+Six hundred amperes, with a CT of six hundred to five: tap five.
+
+00:10:21.798 --> 00:10:27.238
+Coordination point: a fault just behind the recloser, three thousand amperes.
+
+00:10:27.478 --> 00:10:31.574
+The recloser's slow curve needs zero point one five seconds.
+
+00:10:31.814 --> 00:10:36.763
+Plus zero point three: the relay needs at least zero point four five.
+
+00:10:37.343 --> 00:10:43.765
+At five times pickup, the very inverse curve gives one point three one times the time dial.
+
+00:10:44.005 --> 00:10:46.778
+So time dial zero point three five.
+
+00:10:47.358 --> 00:10:53.971
+And for a fault at the station, thirteen times pickup, it operates in zero point two one seconds.
+
+00:10:54.551 --> 00:11:00.567
+The instantaneous element: one point three times three thousand is three thousand nine hundred.
+
+00:11:00.807 --> 00:11:05.949
+With these impedances, it covers sixty-three percent of the section to the recloser.
+
+00:11:06.529 --> 00:11:10.123
+At last, check that the transformer's fuse on the high side
+
+00:11:10.123 --> 00:11:13.291
+is slower than the relay for a fault at the station.
+
+00:11:13.531 --> 00:11:17.265
+If not, one feeder fault takes away the complete substation.
+
+00:11:18.605 --> 00:11:21.634
+The ground element: two hundred forty amperes.
+
+00:11:21.874 --> 00:11:26.909
+This is above the unbalance, and also above the recloser's own ground pickup.
+
+00:11:27.489 --> 00:11:33.718
+For a ground fault at the recloser, two thousand one hundred amperes, almost nine times pickup.
+
+00:11:33.958 --> 00:11:37.499
+The recloser's slow ground curve takes a quarter of a second.
+
+00:11:38.079 --> 00:11:44.522
+We need zero point five five seconds, and this gives a time dial of zero point seven five.
+
+00:11:45.102 --> 00:11:49.283
+The instantaneous ground element at two thousand seven hundred.
+
+00:11:49.863 --> 00:11:53.447
+The fault at the end of the line, seven hundred amperes,
+
+00:11:53.447 --> 00:11:57.351
+and with twenty ohms fault resistance only about two hundred.
+
+00:11:57.591 --> 00:11:59.874
+The station relay does not see this.
+
+00:12:00.114 --> 00:12:02.781
+The recloser with one hundred forty does.
+
+00:12:03.021 --> 00:12:06.050
+This is why reclosers are placed in long feeders.
+
+00:12:07.390 --> 00:12:09.822
+An old discussion among utilities.
+
+00:12:10.062 --> 00:12:13.219
+Should the first trip be so fast that it saves the fuse?
+
+00:12:13.459 --> 00:12:20.414
+Then for a temporary fault, all customers of the feeder see a short blink, and nobody stays without service.
+
+00:12:20.994 --> 00:12:22.914
+Or let the fuse blow at once.
+
+00:12:23.154 --> 00:12:29.298
+Then the few customers of the tap are out until the crew arrives, but the thousands of others see nothing.
+
+00:12:29.878 --> 00:12:31.862
+Physics also has an opinion.
+
+00:12:32.102 --> 00:12:37.457
+Near the station, at five thousand amperes, the fuse melts in about one cycle.
+
+00:12:37.697 --> 00:12:39.489
+No breaker is that fast.
+
+00:12:39.729 --> 00:12:43.974
+So fuse saving works only farther out, where the current is lower.
+
+00:12:44.554 --> 00:12:48.693
+Since customers have computers, short blinks have become annoying.
+
+00:12:48.933 --> 00:12:54.863
+Many utilities changed to fuse blowing, and activate fuse saving only during storms.
+
+00:12:55.443 --> 00:13:01.161
+Common details: the instantaneous element is blocked after the first trip, or
+
+00:13:01.161 --> 00:13:07.027
+delayed by some cycles, because transformer inrush on reclosing can operate it.
+
+00:13:08.367 --> 00:13:12.378
+When there are generators on the feeder, it is no longer radial.
+
+00:13:12.618 --> 00:13:14.709
+Fault current comes from two sides.
+
+00:13:15.289 --> 00:13:18.382
+First problem: a fault on the neighboring feeder.
+
+00:13:18.622 --> 00:13:24.702
+The generator feeds this fault backwards through its own feeder relay, which may trip its healthy feeder.
+
+00:13:24.942 --> 00:13:28.654
+If the contribution is large, make the relay directional.
+
+00:13:29.234 --> 00:13:35.911
+Second: for a fault at the end, the generator raises the voltage and the station supplies less current.
+
+00:13:36.151 --> 00:13:38.541
+The station relay's reach becomes shorter.
+
+00:13:39.121 --> 00:13:42.790
+For example, twelve hundred amperes without the generator.
+
+00:13:43.030 --> 00:13:47.809
+With it, four hundred from the generator and only one thousand from the station.
+
+00:13:48.389 --> 00:13:54.831
+Third: fuse saving fails if the generator continues to feed the fuse after the breaker is open.
+
+00:13:55.411 --> 00:13:56.841
+Fourth: reclosing.
+
+00:13:57.081 --> 00:14:00.281
+The generator must be off before the breaker closes.
+
+00:14:00.521 --> 00:14:03.294
+So wait longer, or check for a dead line.
+
+00:14:04.634 --> 00:14:05.807
+Next: the loop.
+
+00:14:06.047 --> 00:14:11.061
+Fault current can flow in both directions, so all relays must be directional.
+
+00:14:11.301 --> 00:14:17.359
+Then we can coordinate in two separate circles: once clockwise and once counterclockwise.
+
+00:14:17.939 --> 00:14:21.097
+Clockwise: relay one at bus G looks to H.
+
+00:14:21.337 --> 00:14:23.193
+It must wait for relay three.
+
+00:14:23.433 --> 00:14:26.483
+Relay three must wait for relay five at S.
+
+00:14:26.723 --> 00:14:29.582
+And relay five must wait for relay one.
+
+00:14:29.822 --> 00:14:32.745
+The circle closes: there is no first relay!
+
+00:14:33.325 --> 00:14:37.570
+So you assume a setting, go around, and correct until everything fits.
+
+00:14:37.810 --> 00:14:39.837
+Usually it takes two rounds.
+
+00:14:40.077 --> 00:14:42.146
+Computer programs do the same.
+
+00:14:42.726 --> 00:14:44.646
+There is a nice trick to start.
+
+00:14:44.886 --> 00:14:48.593
+Set each relay for at most zero point two seconds for its
+
+00:14:48.593 --> 00:14:52.950
+close-in fault, and at least zero point five for its far-bus fault.
+
+00:14:53.190 --> 00:14:58.331
+Then the interval of zero point three is always respected, all around the loop.
+
+00:14:58.911 --> 00:15:01.962
+That works only if the two currents are different enough.
+
+00:15:02.202 --> 00:15:03.994
+In short lines they are not.
+
+00:15:05.334 --> 00:15:10.646
+Let us do it for the clockwise relays of a thirty-four point five kilovolt loop.
+
+00:15:10.886 --> 00:15:15.345
+For each relay we have the load, the close-in fault and the far-bus fault.
+
+00:15:15.925 --> 00:15:19.573
+Relay one: pickup six hundred amperes, twice the load.
+
+00:15:19.813 --> 00:15:23.354
+Close-in ten times pickup, far bus four times.
+
+00:15:23.594 --> 00:15:30.271
+With time dial zero point two nine: zero point two, and zero point five two seconds.
+
+00:15:30.851 --> 00:15:33.241
+Relay three: pickup four hundred.
+
+00:15:33.481 --> 00:15:35.998
+Eight and three point seven five times.
+
+00:15:36.238 --> 00:15:38.841
+Zero point two and zero point five.
+
+00:15:39.421 --> 00:15:42.130
+Relay five: pickup two hundred forty.
+
+00:15:42.370 --> 00:15:45.314
+Zero point two and zero point five eight.
+
+00:15:45.894 --> 00:15:49.051
+Check one pair: a fault just beyond bus H.
+
+00:15:49.291 --> 00:15:51.830
+Relay three trips in zero point two.
+
+00:15:52.070 --> 00:15:55.057
+Relay one would trip in zero point five two.
+
+00:15:55.297 --> 00:15:57.814
+The interval is zero point three two.
+
+00:15:58.054 --> 00:15:58.758
+Good.
+
+00:15:59.338 --> 00:16:03.260
+Then repeat it counterclockwise, for ground faults, with one
+
+00:16:03.260 --> 00:16:06.463
+line out of service, and with minimum generation.
+
+00:16:06.703 --> 00:16:09.007
+You see why distance relays are loved.
+
+00:16:10.347 --> 00:16:13.334
+Instantaneous elements help a lot in a loop.
+
+00:16:13.574 --> 00:16:19.931
+For relay one, one point two times the far-bus current is two thousand eight hundred eighty amperes.
+
+00:16:20.171 --> 00:16:24.395
+It covers about eighty-seven percent of the line without any delay.
+
+00:16:24.975 --> 00:16:29.690
+The current for a fault behind it is nine hundred amperes, less than the setting.
+
+00:16:29.930 --> 00:16:33.130
+So this element does not need a directional unit.
+
+00:16:33.710 --> 00:16:35.374
+There is another advantage.
+
+00:16:35.614 --> 00:16:40.496
+When the near end has opened, the current distribution changes, and the relay
+
+00:16:40.496 --> 00:16:44.617
+at the other end often sees more current and trips instantly too.
+
+00:16:44.857 --> 00:16:47.651
+We call this sequential instantaneous tripping.
+
+00:16:48.231 --> 00:16:52.547
+And with an instantaneous element on relay three, relay one needs
+
+00:16:52.547 --> 00:16:56.530
+its margin only for faults beyond the reach of that element.
+
+00:16:56.770 --> 00:16:58.925
+So all time dials can be lower.
+
+00:17:00.265 --> 00:17:03.038
+Short lines are the problem for overcurrent.
+
+00:17:03.278 --> 00:17:08.848
+If close-in and far-bus currents are nearly equal, the instantaneous element cannot
+
+00:17:08.848 --> 00:17:12.942
+be set, and inverse time elements give no difference in time.
+
+00:17:13.522 --> 00:17:17.893
+Five thousand and four thousand three hundred: the instantaneous setting
+
+00:17:17.893 --> 00:17:20.989
+would be higher than the largest fault on the line.
+
+00:17:21.229 --> 00:17:22.722
+No coverage at all.
+
+00:17:23.302 --> 00:17:25.478
+A distance relay has trouble too.
+
+00:17:25.718 --> 00:17:31.179
+The voltage at the relay is very small for a fault at the far end, and errors dominate.
+
+00:17:31.759 --> 00:17:39.717
+With a source impedance ratio of ten, the voltage at the relay is one eleventh, about six volts of sixty-six.
+
+00:17:40.297 --> 00:17:46.739
+The best solution for short lines is a pilot scheme, and best of all, line current differential.
+
+00:17:48.079 --> 00:17:52.002
+In the center of large cities there is a special system:
+
+00:17:52.002 --> 00:17:57.466
+a low-voltage grid, fed by many transformers from several independent feeders.
+
+00:17:57.706 --> 00:18:01.205
+Losing one feeder is not noticed by any customer.
+
+00:18:01.785 --> 00:18:05.177
+A spot network is the same for one important building.
+
+00:18:05.757 --> 00:18:09.494
+If a primary feeder has a fault, the station breaker opens,
+
+00:18:09.494 --> 00:18:13.927
+but the grid still feeds the fault backwards through the transformers.
+
+00:18:14.167 --> 00:18:17.862
+So each transformer has a network protector on the low
+
+00:18:17.862 --> 00:18:22.103
+side: a breaker with a very sensitive directional power relay.
+
+00:18:22.683 --> 00:18:28.422
+It is so sensitive that even the magnetizing losses of its own transformer open it.
+
+00:18:28.662 --> 00:18:32.822
+And it recloses by itself when the voltage and the angle are right.
+
+00:18:33.402 --> 00:18:36.988
+Faults in the grid cables burn themselves clear at two
+
+00:18:36.988 --> 00:18:41.039
+hundred eight volts, or special fuses, called limiters, open.
+
+00:18:41.619 --> 00:18:45.434
+Local generation in such a building needs care: if power
+
+00:18:45.434 --> 00:18:49.726
+flows backwards, the protectors open, and the building is dark.
+
+00:18:51.066 --> 00:18:55.439
+Now distance protection, the standard above about sixty kilovolts.
+
+00:18:55.679 --> 00:18:56.831
+Three zones.
+
+00:18:57.071 --> 00:19:01.295
+Zone one covers eighty to ninety percent of the line, without delay.
+
+00:19:01.535 --> 00:19:07.253
+Never one hundred, because errors of a few percent would let it trip for faults on the next line.
+
+00:19:07.833 --> 00:19:11.831
+Zone two covers the rest and the far bus: at least one hundred
+
+00:19:11.831 --> 00:19:16.153
+twenty percent, and typically up to half of the shortest next line.
+
+00:19:16.393 --> 00:19:19.571
+With a delay of about zero point three seconds.
+
+00:19:20.151 --> 00:19:24.738
+Zone three is backup for all of the next line, after about one second.
+
+00:19:24.978 --> 00:19:27.474
+It is the zone that can collide with load.
+
+00:19:28.054 --> 00:19:30.422
+Example: our line has twenty ohms.
+
+00:19:30.662 --> 00:19:34.545
+At bus H, two lines begin, with fifteen and thirty ohms.
+
+00:19:34.785 --> 00:19:36.769
+Zone one: seventeen ohms.
+
+00:19:37.349 --> 00:19:42.426
+Zone two: twenty plus half of the shortest next line: twenty-seven and a half.
+
+00:19:43.006 --> 00:19:47.059
+Zone three: beyond the longest next line, fifty-three ohms.
+
+00:19:47.299 --> 00:19:48.985
+Then check it against load.
+
+00:19:50.325 --> 00:19:51.946
+Why is distance better?
+
+00:19:52.186 --> 00:19:56.730
+The reach depends on the impedance of the line, not on the source behind it.
+
+00:19:56.970 --> 00:20:02.687
+With strong or weak generation, zone one always covers the same eighty-five percent.
+
+00:20:03.267 --> 00:20:05.721
+Load and faults are separated by angle.
+
+00:20:05.961 --> 00:20:11.614
+The mho circle is long in the direction of the line and narrow in the direction of the load.
+
+00:20:12.194 --> 00:20:16.354
+So it even detects faults with a current smaller than the maximum load.
+
+00:20:16.934 --> 00:20:19.025
+Check the load limit of zone three.
+
+00:20:19.265 --> 00:20:24.353
+A circle of fifty-three ohms at seventy-five degrees reaches thirty-seven and
+
+00:20:24.353 --> 00:20:27.393
+a half ohms at a load angle of thirty degrees.
+
+00:20:27.633 --> 00:20:30.811
+That corresponds to two thousand one hundred amperes.
+
+00:20:31.051 --> 00:20:32.566
+Enough for this line.
+
+00:20:33.146 --> 00:20:37.839
+Zone three trips under heavy load have contributed to large blackouts.
+
+00:20:38.079 --> 00:20:42.043
+So today rules demand that line relays hold at one hundred
+
+00:20:42.043 --> 00:20:46.485
+fifty percent of the line rating and eighty-five percent voltage.
+
+00:20:46.725 --> 00:20:49.221
+Load blinders or shorter zones help.
+
+00:20:50.561 --> 00:20:51.627
+Now a trap.
+
+00:20:51.867 --> 00:20:54.769
+At bus H, other lines feed the fault too.
+
+00:20:55.009 --> 00:20:58.294
+The relay at G measures its own current only.
+
+00:20:58.534 --> 00:21:02.609
+But the voltage it sees includes the drop caused by all currents.
+
+00:21:03.189 --> 00:21:06.687
+So the apparent impedance is larger than the real one.
+
+00:21:06.927 --> 00:21:12.175
+The part beyond bus H is multiplied by one plus the ratio of currents.
+
+00:21:12.755 --> 00:21:16.600
+A fault five ohms beyond bus H, with an infeed twice
+
+00:21:16.600 --> 00:21:21.481
+our own current: the relay sees thirty-five ohms, not twenty-five.
+
+00:21:22.061 --> 00:21:25.773
+Zone two with twenty-seven and a half does not see this fault.
+
+00:21:26.013 --> 00:21:27.698
+The relay underreaches.
+
+00:21:28.278 --> 00:21:30.113
+Zone one is not affected.
+
+00:21:30.353 --> 00:21:35.046
+And zone two still covers our own line completely, that is its main task.
+
+00:21:35.286 --> 00:21:37.398
+But remote backup becomes doubtful.
+
+00:21:37.978 --> 00:21:40.815
+You could set a larger reach to include infeed.
+
+00:21:41.055 --> 00:21:45.014
+But when these sources are out of service, that relay reaches too
+
+00:21:45.014 --> 00:21:48.181
+far and competes with the zone two of the next line.
+
+00:21:48.421 --> 00:21:50.149
+Then you need a longer time.
+
+00:21:51.489 --> 00:21:54.923
+Tapped lines are cheap to build and difficult to protect.
+
+00:21:55.163 --> 00:22:01.734
+To set the relays you need the distance to the tap, the transformer data, and any generation behind it.
+
+00:22:02.314 --> 00:22:03.295
+The rules.
+
+00:22:03.535 --> 00:22:06.330
+Zone one must not reach the nearest terminal.
+
+00:22:06.570 --> 00:22:09.471
+Use the actual impedance, without infeed.
+
+00:22:10.051 --> 00:22:15.897
+Zone two must see all terminals, so use the largest apparent impedance, with infeed.
+
+00:22:16.477 --> 00:22:22.087
+Example: ten ohms to the tap, then six to terminal R, and twelve to terminal H.
+
+00:22:22.327 --> 00:22:26.530
+Zone one: eighty-five percent of sixteen, thirteen point six.
+
+00:22:27.110 --> 00:22:31.761
+Fault at H with equal current from R: apparent thirty-four ohms.
+
+00:22:32.001 --> 00:22:34.305
+Zone two must be about forty-one.
+
+00:22:34.545 --> 00:22:37.275
+The actual impedance is only twenty-two.
+
+00:22:37.855 --> 00:22:39.306
+And worse: outfeed.
+
+00:22:39.546 --> 00:22:43.942
+If there is another connection between the terminals outside, current can
+
+00:22:43.942 --> 00:22:47.013
+leave the line at one end during an internal fault.
+
+00:22:47.253 --> 00:22:49.407
+The relay there sees a reverse fault.
+
+00:22:49.647 --> 00:22:52.186
+Trip will come only after the others open.
+
+00:22:52.766 --> 00:22:58.505
+With a tapped load transformer, zone one must not reach through to its low-voltage side.
+
+00:22:58.745 --> 00:23:03.801
+For true three-terminal lines, use pilot protection, preferably differential.
+
+00:23:05.141 --> 00:23:08.597
+A distance relay is only as good as its voltage.
+
+00:23:08.837 --> 00:23:14.085
+Voltage transformers may be on the bus, serving all lines, or on each line.
+
+00:23:14.665 --> 00:23:19.635
+For a three-phase fault directly in front of the station, voltage falls to zero.
+
+00:23:19.875 --> 00:23:22.009
+The relay loses its reference.
+
+00:23:22.249 --> 00:23:25.854
+So it remembers the voltage before the fault for some cycles.
+
+00:23:26.434 --> 00:23:29.719
+With line-side VTs there is one more trap.
+
+00:23:29.959 --> 00:23:37.533
+If the line is energized onto forgotten safety grounds, there was no voltage before, so there is no memory.
+
+00:23:37.773 --> 00:23:44.258
+For this case a switch-onto-fault element trips with plain overcurrent for the first cycles after closing.
+
+00:23:44.838 --> 00:23:49.702
+Capacitive voltage transformers show a transient when voltage collapses.
+
+00:23:49.942 --> 00:23:54.294
+With a weak source this can make zone one overreach for a short moment.
+
+00:23:54.874 --> 00:24:00.527
+And a blown VT fuse looks like a fault: voltage gone, load current still there.
+
+00:24:00.767 --> 00:24:05.174
+A loss-of-potential detector looks for unbalanced voltage without
+
+00:24:05.174 --> 00:24:08.767
+unbalanced current, and blocks the distance elements.
+
+00:24:10.107 --> 00:24:13.969
+Many systems still have inverse time overcurrent relays.
+
+00:24:14.209 --> 00:24:15.958
+You can improve them simply.
+
+00:24:16.198 --> 00:24:20.678
+Replace the instantaneous element by a zone one distance element.
+
+00:24:21.258 --> 00:24:25.944
+The instantaneous overcurrent covers perhaps seventy-five percent with
+
+00:24:25.944 --> 00:24:29.023
+full generation and nearly nothing at minimum.
+
+00:24:29.263 --> 00:24:32.079
+Zone one covers eighty-five in all cases.
+
+00:24:32.659 --> 00:24:36.905
+And since eighty-five percent of each line is cleared at once, the
+
+00:24:36.905 --> 00:24:40.894
+time relays need to be coordinated only for faults at the end.
+
+00:24:41.134 --> 00:24:42.926
+All dials can be reduced.
+
+00:24:43.506 --> 00:24:48.674
+If you use zone two next to an overcurrent relay, check that the relay on the next
+
+00:24:48.674 --> 00:24:53.213
+line is faster than the zone two timer at the end of the zone two reach.
+
+00:24:53.453 --> 00:24:56.013
+An inverse curve is slow for low current.
+
+00:24:57.353 --> 00:25:00.787
+About eighty percent of all line faults involve ground.
+
+00:25:01.027 --> 00:25:07.769
+The method for ground overcurrent relays is the same as for phases, but with zero-sequence currents.
+
+00:25:08.349 --> 00:25:12.722
+The pickup is far below load, because balanced load does not appear.
+
+00:25:13.302 --> 00:25:18.358
+And the zero-sequence impedance of a line is about three times the positive.
+
+00:25:18.598 --> 00:25:22.353
+So ground fault current falls more rapidly along the line.
+
+00:25:22.593 --> 00:25:27.777
+That is good: the instantaneous ground element covers more than the phase element.
+
+00:25:28.357 --> 00:25:32.741
+For instance, a line with ten ohms positive and thirty ohms
+
+00:25:32.741 --> 00:25:37.274
+zero sequence, behind a source of five ohms in all sequences.
+
+00:25:37.514 --> 00:25:41.439
+Three-phase: the ratio of close-in to far current is three.
+
+00:25:41.679 --> 00:25:47.823
+For ground: the sum of the three impedances is fifteen at the bus, and sixty-five at the end.
+
+00:25:48.063 --> 00:25:50.218
+The ratio is four point three.
+
+00:25:50.798 --> 00:25:56.217
+Remember that zero-sequence current depends on which transformer neutrals are connected.
+
+00:25:56.457 --> 00:26:00.041
+If one transformer is switched off, everything changes.
+
+00:26:01.381 --> 00:26:04.133
+Ground distance relays are the alternative.
+
+00:26:04.373 --> 00:26:07.615
+They need the compensation factor from chapter six.
+
+00:26:08.195 --> 00:26:11.289
+Their reach is constant, and they are easy to set.
+
+00:26:11.529 --> 00:26:15.646
+But fault resistance and coupling with parallel lines disturb them.
+
+00:26:16.226 --> 00:26:20.310
+Directional ground overcurrent covers high fault resistance much
+
+00:26:20.310 --> 00:26:23.245
+better, but its reach changes with the system.
+
+00:26:23.825 --> 00:26:28.269
+Numbers: at one hundred thirty-eight kilovolts, a pickup of one
+
+00:26:28.269 --> 00:26:32.571
+hundred amperes detects, in theory, up to eight hundred ohms.
+
+00:26:32.811 --> 00:26:36.075
+A ground distance element perhaps twenty to fifty.
+
+00:26:36.655 --> 00:26:38.917
+So the best practice is to use both.
+
+00:26:39.157 --> 00:26:42.506
+Distance for speed, overcurrent for sensitivity.
+
+00:26:43.846 --> 00:26:45.403
+What is fault resistance?
+
+00:26:45.643 --> 00:26:49.816
+The arc, the tower, and the tower's footing to earth, which may
+
+00:26:49.816 --> 00:26:53.259
+be one ohm in wet clay, or hundreds of ohms in rock.
+
+00:26:53.499 --> 00:26:55.462
+A tree adds even more.
+
+00:26:56.042 --> 00:27:01.101
+A classic formula for the arc: eight thousand seven hundred fifty times the
+
+00:27:01.101 --> 00:27:05.621
+length in feet, divided by the current to the power one point four.
+
+00:27:06.201 --> 00:27:10.169
+A ten foot arc at two thousand amperes: only two ohms.
+
+00:27:10.409 --> 00:27:13.267
+At five hundred amperes: almost fifteen.
+
+00:27:13.507 --> 00:27:15.747
+Strong faults have small resistance.
+
+00:27:16.327 --> 00:27:19.442
+The arc is short at first, and wind stretches it.
+
+00:27:19.682 --> 00:27:21.666
+So fast zones see it best.
+
+00:27:21.906 --> 00:27:25.682
+Zone two, half a second later, sees a larger resistance.
+
+00:27:26.262 --> 00:27:30.187
+And current from the other end also flows through the resistance.
+
+00:27:30.427 --> 00:27:32.497
+Our relay sees it multiplied.
+
+00:27:32.737 --> 00:27:37.238
+If the remote current is three times ours, ten ohms look like forty.
+
+00:27:37.478 --> 00:27:42.137
+With load flow, the currents have different angles, so the resistance
+
+00:27:42.137 --> 00:27:46.054
+also appears tilted, and zone one can over- or underreach.
+
+00:27:47.394 --> 00:27:51.149
+Ground overcurrent relays in a network must be directional.
+
+00:27:51.389 --> 00:27:54.973
+They need a reference that does not change with fault location.
+
+00:27:55.553 --> 00:28:00.011
+The neutral current of a grounded wye-delta transformer is ideal.
+
+00:28:00.251 --> 00:28:04.070
+It always flows up the neutral, wherever the ground fault is.
+
+00:28:04.650 --> 00:28:09.541
+With two grounded wye windings and a delta, one neutral alone may be wrong,
+
+00:28:09.541 --> 00:28:13.781
+since the current can go down in one while going up in the other.
+
+00:28:14.021 --> 00:28:21.615
+Add both neutral CTs, with ratios inverse to the voltages, or use one CT inside the delta.
+
+00:28:22.195 --> 00:28:26.185
+Or use zero-sequence voltage from a broken-delta connection.
+
+00:28:26.765 --> 00:28:30.977
+If there are several banks, connect their neutral CTs in parallel,
+
+00:28:30.977 --> 00:28:34.679
+then the reference survives when one bank is switched off.
+
+00:28:36.019 --> 00:28:38.046
+Autotransformers are tricky.
+
+00:28:38.286 --> 00:28:44.025
+The high and the low side share a winding, so the neutral carries the difference of two currents.
+
+00:28:44.265 --> 00:28:46.526
+It may flow up, down, or be zero.
+
+00:28:47.106 --> 00:28:50.995
+For a fault on the high side, the neutral current depends
+
+00:28:50.995 --> 00:28:55.021
+on the distribution factors k and p, and the voltage ratio.
+
+00:28:55.601 --> 00:29:03.110
+With k zero point eight, p zero point four, and a ratio of two and a half: minus zero point two.
+
+00:29:03.350 --> 00:29:05.270
+The current flows down the neutral.
+
+00:29:05.510 --> 00:29:08.795
+A relay that uses it would see the wrong direction.
+
+00:29:09.375 --> 00:29:13.237
+For a fault on the medium-voltage side, it is always up.
+
+00:29:13.477 --> 00:29:17.978
+So the direction changes, and the neutral is not a reliable reference.
+
+00:29:18.558 --> 00:29:21.929
+The current in the delta tertiary is usually correct.
+
+00:29:22.169 --> 00:29:23.833
+But check it for your system.
+
+00:29:24.073 --> 00:29:30.106
+In rare cases, when the system's zero-sequence impedance is very small, the equivalent
+
+00:29:30.106 --> 00:29:35.017
+impedance of one winding is negative and the tertiary can reverse too.
+
+00:29:35.597 --> 00:29:39.949
+The safe choice is negative sequence or zero-sequence voltage.
+
+00:29:41.289 --> 00:29:43.123
+Voltage has its own limits.
+
+00:29:43.363 --> 00:29:49.443
+Zero-sequence voltage is largest at the fault, and falls toward the grounding transformers.
+
+00:29:50.023 --> 00:29:53.839
+A large bank with two ohms, and a line of sixty ohms to
+
+00:29:53.839 --> 00:29:58.557
+the fault: at the station we find only three percent of the voltage.
+
+00:29:58.797 --> 00:30:00.226
+One or two volts.
+
+00:30:00.466 --> 00:30:04.605
+It must be more than the VT errors and the normal unbalance.
+
+00:30:05.185 --> 00:30:09.579
+The negative-sequence voltage is often larger at such stations.
+
+00:30:10.159 --> 00:30:16.261
+A common solution is dual polarization: a voltage unit and a current unit in parallel.
+
+00:30:16.501 --> 00:30:19.637
+Strong bank: current is good and voltage weak.
+
+00:30:19.877 --> 00:30:22.117
+Weak or no bank: the opposite.
+
+00:30:22.697 --> 00:30:27.113
+Digital relays test the available quantities and use the best one.
+
+00:30:28.453 --> 00:30:31.887
+The modern standard is negative sequence for direction.
+
+00:30:32.127 --> 00:30:34.901
+The zero-sequence current detects the fault.
+
+00:30:35.141 --> 00:30:38.511
+Negative-sequence voltage and current tell the direction.
+
+00:30:39.091 --> 00:30:46.124
+Its advantages: almost no influence from parallel lines, no neutral CTs, and it works with
+
+00:30:46.124 --> 00:30:52.766
+open-delta voltage transformers, even with VTs on the other side of a delta-wye bank.
+
+00:30:53.346 --> 00:30:54.925
+It is easy to test.
+
+00:30:55.165 --> 00:30:59.031
+If you exchange two phases at the relay inputs, normal load
+
+00:30:59.031 --> 00:31:03.421
+looks like pure negative sequence, and you can check the direction.
+
+00:31:04.001 --> 00:31:07.969
+Digital relays calculate the negative-sequence impedance.
+
+00:31:08.209 --> 00:31:12.774
+For a forward fault, it is minus the source impedance behind the relay.
+
+00:31:13.014 --> 00:31:16.811
+For a reverse fault, it is plus the line and the remote source.
+
+00:31:17.051 --> 00:31:19.377
+A threshold between the two decides.
+
+00:31:19.617 --> 00:31:20.641
+Very clear.
+
+00:31:21.221 --> 00:31:26.149
+The limit: with a very strong source, the negative-sequence voltage is tiny.
+
+00:31:26.389 --> 00:31:29.055
+The impedance method handles even this.
+
+00:31:30.395 --> 00:31:35.494
+Two lines on the same towers or the same corridor are coupled magnetically.
+
+00:31:35.734 --> 00:31:41.857
+For positive sequence it is only a few percent, since the three phase currents cancel each other.
+
+00:31:42.097 --> 00:31:45.832
+But zero-sequence currents flow in the same direction in all
+
+00:31:45.832 --> 00:31:49.691
+phases, and their coupling can reach fifty to seventy percent.
+
+00:31:50.271 --> 00:31:55.669
+The voltage drop on one line includes a part induced by the current of the other.
+
+00:31:56.249 --> 00:32:00.296
+Two parallel lines with forty ohms each and twenty-four
+
+00:32:00.296 --> 00:32:04.270
+ohms mutual: together not twenty, but thirty-two ohms.
+
+00:32:04.510 --> 00:32:07.006
+So fault current is lower than you would think.
+
+00:32:07.246 --> 00:32:09.059
+Fault studies must include it.
+
+00:32:09.639 --> 00:32:15.357
+This happens even between lines of different voltages, with no electrical connection at all.
+
+00:32:16.697 --> 00:32:18.169
+Here is the danger.
+
+00:32:18.409 --> 00:32:20.755
+There is a ground fault on line G H.
+
+00:32:20.995 --> 00:32:26.819
+The parallel line R S belongs to a different system, but it is grounded at both ends.
+
+00:32:27.059 --> 00:32:28.702
+So it is a closed loop.
+
+00:32:29.282 --> 00:32:34.039
+One thousand amperes in the faulted line induce twenty-four kilovolts.
+
+00:32:34.279 --> 00:32:39.762
+In a loop of fifty ohms, four hundred eighty amperes circulate in the healthy line.
+
+00:32:40.342 --> 00:32:41.686
+Look at the directions.
+
+00:32:41.926 --> 00:32:46.427
+At station S, current comes up the neutral and goes out into the line.
+
+00:32:46.667 --> 00:32:48.609
+That looks like a forward fault.
+
+00:32:48.849 --> 00:32:53.158
+At station R, current arrives from the line and goes down the neutral.
+
+00:32:53.398 --> 00:32:57.494
+Both quantities are reversed, so the relay also says forward.
+
+00:32:58.074 --> 00:33:00.442
+Both ends say: internal fault!
+
+00:33:00.682 --> 00:33:04.266
+A directional comparison scheme would trip a healthy line.
+
+00:33:04.506 --> 00:33:08.623
+The same error appears with current and with voltage polarization.
+
+00:33:09.203 --> 00:33:13.833
+The remedy is negative-sequence direction, since that is hardly induced.
+
+00:33:14.073 --> 00:33:19.939
+It is still possible that enough current is there for the overcurrent units, so check the settings too.
+
+00:33:20.519 --> 00:33:25.738
+And even if the lines share a bus, the situation can appear for a moment: when
+
+00:33:25.738 --> 00:33:33.298
+the first breaker opens during fault clearing, the zero-sequence circuits may be separated, and currents reverse.
+
+00:33:33.538 --> 00:33:38.999
+So pilot schemes need current reversal logic, as we will see in chapter thirteen.
+
+00:33:40.339 --> 00:33:43.305
+Coupling disturbs ground distance relays also.
+
+00:33:43.545 --> 00:33:47.886
+If the parallel line carries zero-sequence current in the same
+
+00:33:47.886 --> 00:33:52.227
+direction, the relay sees more voltage, so a larger impedance.
+
+00:33:52.467 --> 00:33:53.854
+It underreaches.
+
+00:33:54.434 --> 00:33:59.106
+Zone one, set for eighty-five percent, may cover only about seventy.
+
+00:33:59.686 --> 00:34:04.985
+If the current flows in the opposite direction, or if the parallel line is out of
+
+00:34:04.985 --> 00:34:11.462
+service and grounded at both ends for maintenance, the impedance looks smaller, and it overreaches.
+
+00:34:12.042 --> 00:34:13.514
+Calculate this case.
+
+00:34:13.754 --> 00:34:20.026
+The grounded line lowers the zero-sequence impedance from forty to twenty-five point six.
+
+00:34:20.266 --> 00:34:24.383
+The whole loop is seventeen point two ohms instead of twenty-two.
+
+00:34:24.623 --> 00:34:28.101
+The complete line looks like seventy-eight percent of its length.
+
+00:34:28.681 --> 00:34:33.395
+So eighty-five percent would reach one hundred nine percent, beyond the bus!
+
+00:34:33.635 --> 00:34:35.150
+That is a false trip.
+
+00:34:35.390 --> 00:34:37.907
+With seventy percent, it reaches ninety.
+
+00:34:38.147 --> 00:34:38.851
+Good.
+
+00:34:39.431 --> 00:34:43.015
+Zone two must cover the whole line even with underreach.
+
+00:34:43.255 --> 00:34:47.138
+So set it at one hundred thirty to one hundred fifty percent.
+
+00:34:48.478 --> 00:34:54.089
+Long EHV lines may have series capacitors, which cancel part of the reactance.
+
+00:34:54.329 --> 00:35:00.665
+For a distance relay that is confusing: impedance does not grow evenly with distance any more.
+
+00:35:01.245 --> 00:35:07.111
+Suppose the capacitor of minus thirty ohms is at the beginning of a line of fifty ohms.
+
+00:35:07.351 --> 00:35:11.341
+A fault just behind the capacitor looks like minus thirty ohms.
+
+00:35:11.581 --> 00:35:15.058
+That is capacitive, and a simple relay says: reverse.
+
+00:35:15.298 --> 00:35:19.053
+Meanwhile the relay of the neighboring line sees it as forward.
+
+00:35:19.633 --> 00:35:21.830
+This is called voltage inversion.
+
+00:35:22.070 --> 00:35:27.979
+If the capacitor's reactance is even larger than that of the source, the current reverses too.
+
+00:35:28.559 --> 00:35:32.744
+For strong faults the varistor or gap bypasses the capacitor
+
+00:35:32.744 --> 00:35:36.581
+in some milliseconds, and the relay sees a normal line.
+
+00:35:36.821 --> 00:35:38.954
+For weak faults, the capacitor stays.
+
+00:35:39.194 --> 00:35:42.074
+So the relay must be right in both conditions.
+
+00:35:42.654 --> 00:35:46.355
+Zone one must be reduced to thirty or fifty percent, or
+
+00:35:46.355 --> 00:35:50.057
+switched off, to be safe with the capacitor in service.
+
+00:35:50.637 --> 00:35:56.546
+The preferred solutions are line differential or phase comparison, which need no voltage.
+
+00:35:56.786 --> 00:36:00.967
+Test such applications with a simulator before you commission them.
+
+00:36:02.307 --> 00:36:03.417
+Now backup.
+
+00:36:03.657 --> 00:36:07.219
+Remote backup uses relays in the neighboring stations.
+
+00:36:07.459 --> 00:36:09.443
+They are completely independent.
+
+00:36:09.683 --> 00:36:14.483
+But they are slow, they interrupt more lines, and infeed can make them blind.
+
+00:36:15.063 --> 00:36:19.885
+Local backup means a second set of relays in the same station: fast.
+
+00:36:20.465 --> 00:36:23.110
+But what if the breaker itself does not open?
+
+00:36:23.350 --> 00:36:25.270
+A second relay does not help.
+
+00:36:25.510 --> 00:36:28.006
+So we need breaker failure protection.
+
+00:36:28.586 --> 00:36:32.126
+With strong infeed, remote relays see the fault only one
+
+00:36:32.126 --> 00:36:35.477
+after the other, when infeeds have been switched off.
+
+00:36:35.717 --> 00:36:37.189
+That may take seconds.
+
+00:36:37.769 --> 00:36:43.456
+For ring and breaker-and-a-half stations, breaker failure must also send a transfer
+
+00:36:43.456 --> 00:36:46.814
+trip to the remote end, as we saw in chapter ten.
+
+00:36:48.154 --> 00:36:49.647
+The logic is simple.
+
+00:36:49.887 --> 00:36:53.791
+The line relay has given a trip command, and starts a timer.
+
+00:36:54.031 --> 00:37:00.111
+If current still flows when the timer ends, the breaker has failed: trip all neighboring breakers.
+
+00:37:00.691 --> 00:37:04.172
+The timer must be longer than the normal opening of the
+
+00:37:04.172 --> 00:37:08.158
+breaker, plus the reset of the current detector, plus a margin.
+
+00:37:08.738 --> 00:37:15.991
+For a two-cycle breaker: two plus one plus three cycles margin: six cycles, one hundred milliseconds.
+
+00:37:16.571 --> 00:37:23.270
+The total clearing time is relay one, timer six, lockout one half, and the neighboring breakers two.
+
+00:37:23.510 --> 00:37:27.329
+Nine and a half cycles, one hundred fifty-eight milliseconds.
+
+00:37:27.569 --> 00:37:31.835
+This must be less than the time in which the system loses stability.
+
+00:37:32.415 --> 00:37:35.701
+The current detector is set below the minimum fault.
+
+00:37:35.941 --> 00:37:42.853
+It must reset quickly, although a CT can deliver a decaying DC current after the breaker has opened.
+
+00:37:43.433 --> 00:37:46.441
+A false breaker failure trip costs an entire bus.
+
+00:37:46.681 --> 00:37:49.689
+Many of them were caused by people during tests.
+
+00:37:49.929 --> 00:37:56.051
+A retrip command to the breaker's second coil comes first, and prevents many false operations.
+
+00:37:57.391 --> 00:37:58.415
+A summary.
+
+00:37:58.655 --> 00:38:03.413
+Radial feeder: phase and ground overcurrent, reclosers and fuses.
+
+00:38:03.993 --> 00:38:08.089
+With a ground source at the load end: directional ground relays.
+
+00:38:08.669 --> 00:38:15.218
+Loops: distance relays with three zones, and directional ground overcurrent or ground distance.
+
+00:38:15.798 --> 00:38:20.507
+High and extra high voltage: two independent pilot systems, with
+
+00:38:20.507 --> 00:38:25.142
+distance and ground overcurrent as backup, and breaker failure.
+
+00:38:25.722 --> 00:38:27.898
+Short lines: current differential.
+
+00:38:28.138 --> 00:38:30.399
+Long lines: distance with pilot.
+
+00:38:31.739 --> 00:38:33.126
+Finally, practice.
+
+00:38:33.366 --> 00:38:36.118
+Lines are tested by nature every month.
+
+00:38:36.358 --> 00:38:38.342
+Analyze each operation.
+
+00:38:38.582 --> 00:38:43.211
+The fault record shows the distance to the fault, so the crew knows where to look.
+
+00:38:43.791 --> 00:38:49.807
+Fault location with data from both ends is much better, because the fault resistance cancels.
+
+00:38:50.387 --> 00:38:55.025
+Line impedances are calculated, with errors of a few percent, and
+
+00:38:55.025 --> 00:38:58.878
+more for zero sequence, because the soil is not known.
+
+00:38:59.118 --> 00:39:00.633
+Measure them if you can.
+
+00:39:01.213 --> 00:39:06.610
+If somebody adds a line or a generator, settings two stations away may be wrong.
+
+00:39:06.850 --> 00:39:08.173
+Review regularly.
+
+00:39:08.753 --> 00:39:14.982
+And use standard schemes with settings which are easy to understand, also at three o'clock in the morning.
+
+00:39:16.322 --> 00:39:17.474
+What to remember.
+
+00:39:17.714 --> 00:39:21.682
+The coordinating interval is about zero point three seconds.
+
+00:39:21.922 --> 00:39:27.426
+Instantaneous elements: one point two to one point three times the far-bus fault.
+
+00:39:28.006 --> 00:39:33.382
+Distance: eighty-five percent, at least one hundred twenty percent, and the next line.
+
+00:39:33.622 --> 00:39:35.179
+Always check the load.
+
+00:39:35.759 --> 00:39:38.127
+Infeed makes relays underreach.
+
+00:39:38.367 --> 00:39:42.143
+For taps: zone one without infeed, zone two with infeed.
+
+00:39:42.723 --> 00:39:47.033
+For ground faults, do not trust the neutral of an autotransformer.
+
+00:39:47.273 --> 00:39:50.985
+Negative sequence is nearly immune to mutual coupling.
+
+00:39:51.565 --> 00:39:55.746
+Breaker failure timer: breaker time plus reset plus margin.
+
+00:39:56.326 --> 00:39:57.222
+Practice.
+
+00:39:57.462 --> 00:40:00.491
+Our line has twelve ohms, the next one ten.
+
+00:40:00.731 --> 00:40:06.171
+The fault is four ohms beyond the bus, and the infeed is one and a half times our current.
+
+00:40:06.411 --> 00:40:09.718
+Zone one is eighty-five percent: ten point two.
+
+00:40:09.958 --> 00:40:12.987
+Zone two is twelve plus five: seventeen.
+
+00:40:13.227 --> 00:40:18.625
+The apparent impedance is twelve plus four times two point five: twenty-two ohms.
+
+00:40:18.865 --> 00:40:23.430
+Not seen by zone two, although the real distance is only sixteen.
+
+00:40:23.670 --> 00:40:29.089
+In the next chapter, both ends of the line begin to talk to each other: pilot protection.

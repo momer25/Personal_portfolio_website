@@ -1,0 +1,198 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 19.83,
+  "title": "Why buses are special",
+  "sections": [
+   "10.1"
+  ]
+ },
+ {
+  "t": 84.2,
+  "title": "Layout 1: single breaker, single bus",
+  "sections": [
+   "10.2"
+  ]
+ },
+ {
+  "t": 115.59,
+  "title": "Layout 2: two buses with a tie",
+  "sections": [
+   "10.3"
+  ]
+ },
+ {
+  "t": 156.45,
+  "title": "Layout 3: main and transfer bus",
+  "sections": [
+   "10.4"
+  ]
+ },
+ {
+  "t": 209.92,
+  "title": "Layout 4: single breaker, double bus",
+  "sections": [
+   "10.5"
+  ]
+ },
+ {
+  "t": 288.45,
+  "title": "Layout 5: double breaker, double bus",
+  "sections": [
+   "10.6"
+  ]
+ },
+ {
+  "t": 324.31,
+  "title": "Layout 6: ring bus",
+  "sections": [
+   "10.7"
+  ]
+ },
+ {
+  "t": 380.55,
+  "title": "Layout 7: breaker and a half",
+  "sections": [
+   "10.8"
+  ]
+ },
+ {
+  "t": 434.64,
+  "title": "Layout 8: transformer and bus together",
+  "sections": [
+   "10.9"
+  ]
+ },
+ {
+  "t": 475.4,
+  "title": "Comparing the layouts",
+  "sections": [
+   "10.10"
+  ]
+ },
+ {
+  "t": 519.08,
+  "title": "When a breaker fails to open",
+  "sections": [
+   "10.10"
+  ]
+ },
+ {
+  "t": 572.39,
+  "title": "The problem with bus differential",
+  "sections": [
+   "10.11",
+   "10.15"
+  ]
+ },
+ {
+  "t": 642.96,
+  "title": "Answer 1: multirestraint percentage differential",
+  "sections": [
+   "10.11.1"
+  ]
+ },
+ {
+  "t": 710.37,
+  "title": "Example: percentage differential in numbers",
+  "sections": [
+   "10.11.1"
+  ]
+ },
+ {
+  "t": 772.24,
+  "title": "Answer 2: high-impedance differential",
+  "sections": [
+   "10.11.2"
+  ]
+ },
+ {
+  "t": 848.45,
+  "title": "Example: setting the high-impedance relay",
+  "sections": [
+   "10.11.2"
+  ]
+ },
+ {
+  "t": 920.32,
+  "title": "High impedance: rules and dangers",
+  "sections": [
+   "10.11.2"
+  ]
+ },
+ {
+  "t": 991.81,
+  "title": "Answer 3: remove the iron",
+  "sections": [
+   "10.11.3"
+  ]
+ },
+ {
+  "t": 1062.49,
+  "title": "Answer 4: moderately high impedance",
+  "sections": [
+   "10.11.4"
+  ]
+ },
+ {
+  "t": 1115.84,
+  "title": "Simple scheme 1: time overcurrent differential",
+  "sections": [
+   "10.12",
+   "10.12.1"
+  ]
+ },
+ {
+  "t": 1163.63,
+  "title": "Simple scheme 2: directional comparison",
+  "sections": [
+   "10.12.2"
+  ]
+ },
+ {
+  "t": 1216.47,
+  "title": "Simple scheme 3: partial differential",
+  "sections": [
+   "10.12.3"
+  ]
+ },
+ {
+  "t": 1294.03,
+  "title": "Simple scheme 4: fast bus trip with blocking",
+  "sections": [
+   "10.12.4"
+  ]
+ },
+ {
+  "t": 1361.6,
+  "title": "Ground-fault bus",
+  "sections": [
+   "10.13"
+  ]
+ },
+ {
+  "t": 1417.57,
+  "title": "Arc-flash detection",
+  "sections": [
+   "10.13",
+   "10.15"
+  ]
+ },
+ {
+  "t": 1459.38,
+  "title": "What should I choose?",
+  "sections": [
+   "10.14",
+   "10.15"
+  ]
+ },
+ {
+  "t": 1533.94,
+  "title": "What to remember from chapter 10",
+  "sections": []
+ }
+]
