@@ -35,6 +35,12 @@ export const gnd = (x, y) => l(x, y, x, y + 8) + l(x - 10, y + 8, x + 10, y + 8)
 export const res = (x, y, h = 34) => r(x - 6, y, 12, h, 'box');
 export const coil = (x, y, n = 4, d = 10) => p(`M${x} ${y}` + Array.from({ length: n }, () => `a${d / 2} ${d / 2} 0 0 1 0 ${d}`).join(''));
 export const hcoil = (x, y, n = 4, d = 12) => p(`M${x} ${y}` + Array.from({ length: n }, () => `a${d / 2} ${d / 2} 0 0 1 ${d} 0`).join(''));
+// Series impedance: a coil centred between x1 and x2 on a line at y, with its label above. zv is the same on a vertical lead.
+export const zh = (x1, x2, y, s = '', n = 4, dy = -13) => { const m = (x1 + x2) / 2, w = n * 6; return l(x1, y, m - w, y) + hcoil(m - w, y, n, 12) + l(m + w, y, x2, y) + (s ? t(m, y + dy, s) : ''); };
+export const zv = (x, y1, y2, s = '', n = 3) => { const m = (y1 + y2) / 2, w = n * 6; return l(x, y1, x, m - w) + coil(x, m - w, n, 12) + l(x, m + w, x, y2) + (s ? t(x + 13, m + 5, s, '', 'start') : ''); };
+// Resistors as zigzags, 36 long: rh from (x, y) to the right, rv from (x, y) down.
+export const rh = (x, y, k = 'ln') => p(`M${x} ${y}l3 -7l6 14l6 -14l6 14l6 -14l6 14l3 -7`, k);
+export const rv = (x, y, k = 'ln') => p(`M${x} ${y}l7 3l-14 6l14 6l-14 6l14 6l-14 6l7 3`, k);
 export const cap = (x, y) => l(x - 11, y, x + 11, y) + l(x - 11, y + 6, x + 11, y + 6);
 // Every fault is this red bolt, placed on the conductor, with a red label.
 export const bolt = (x, y) => p(`M${x + 5} ${y - 20}L${x - 9} ${y + 2}H${x - 1}L${x - 6} ${y + 18}L${x + 9} ${y - 6}H${x + 1}Z`, 'bolt');

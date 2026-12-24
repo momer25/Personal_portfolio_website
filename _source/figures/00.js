@@ -1,9 +1,9 @@
-import { svg, t, l, p, c, r, brk, curve, arrow, rad, ct, xf, gen, fault } from './lib.js';
+import { svg, t, l, p, c, r, brk, curve, arrow, rad, ct, xf, gen, fault, zv, zh } from './lib.js';
 export default {
   zones: ['Overlapping zones on a small system. Each boundary is set by the location of a current transformer, and each breaker lies inside two zones.', () => {
     const Z = [[18, 172, 'zone', 'Generator', 200], [128, 312, 'z2', 'Transformer', 214], [268, 402, 'z3', 'Bus', 28], [358, 612, 'zone', 'Line', 200], [568, 702, 'z3', 'Bus', 28]];
-    return svg(720, 230, 'One-line diagram with overlapping protection zones', Z.map(([a, b, k], i) => r(a, i % 2 ? 42 : 52, b - a, i % 2 ? 136 : 116, k, 14)).join('') +
-      l(66, 110, 712, 110) + gen(45, 110, 'G', 21) + xf(220, 110, 17) + l(335, 72, 335, 148, 'bus') + l(635, 72, 635, 148, 'bus') + [150, 290, 380, 590, 680].map((x) => brk(x, 110) + ct(x - 22, 110) + ct(x + 22, 110)).join('') +
+    return svg(750, 230, 'One-line diagram with overlapping protection zones', Z.map(([a, b, k], i) => r(a, i % 2 ? 42 : 52, b - a, i % 2 ? 136 : 116, k, 14)).join('') +
+      arrow(66, 110, 740, 110) + gen(45, 110, 'G', 21) + xf(220, 110, 17) + l(335, 72, 335, 148, 'bus') + l(635, 72, 635, 148, 'bus') + [150, 290, 380, 590, 680].map((x) => brk(x, 110) + ct(x - 22, 110) + ct(x + 22, 110)).join('') +
       Z.map(([a, b, , n, y]) => t((a + b) / 2, y, n)).join(''));
   }],
   perunit: ['A 40 MVA, 138/34.5 kV bank with 8% reactance. The ohmic value depends on the side you stand on. The per-unit value does not.', () => svg(720, 210, 'Transformer impedance seen from both sides',
@@ -22,17 +22,16 @@ export default {
       t(120, 200, 'does not operate') + t(415, 205, 'operates') + t(236, 60, 'zero-torque line', '', 'end'));
   }],
 
-  sequence: ['How the sequence networks join for the four shunt faults. Each box is the reduced network seen from the fault. Only the positive-sequence network has a source.', () => {
-    const net = (x, y, n) => r(x, y, 56, 34, n === 1 ? 'zone' : n === 2 ? 'z2' : 'z3', 4) + t(x + 28, y + 22, 'Z' + n);
-    const col = (x, name) => t(x + 60, 24, name, 'big');
-    return svg(720, 250, 'Sequence network interconnections',
-      col(10, 'Three-phase') + net(42, 60, 1) + p('M70 60V46H130V124H70V94') +
-      col(185, 'Phase to ground') + net(195, 50, 1) + net(195, 110, 2) + net(195, 170, 0) + p('M223 84V110M223 144V170M223 204V222H285V38H223V50') +
-      col(365, 'Phase to phase') + net(372, 90, 1) + net(446, 90, 2) + p('M400 90V66H474V90M400 124V148H474V124') +
-      col(556, 'Two phases to ground') + net(526, 90, 1) + net(590, 90, 2) + net(654, 90, 0) + p('M554 90V66H682V90M618 66V90M554 124V148H682V124M618 148V124') +
-      t(70, 180, 'shorted') + t(438, 180, 'parallel') + t(618, 180, 'all parallel') + t(310, 180, 'series', '', 'start'));
+  sequence: ['How the sequence networks join for the four shunt faults. N is the zero-potential bus and F the fault point of each network. Only the positive-sequence network has a source.', () => {
+    const net = (x, y, n, h = 78) => c(x, y, 3.5, 'dot') + (n === 1 ? l(x, y, x, y + 8) + c(x, y + 17, 9, 'nofill') + zv(x, y + 26, y + h, 'Z₁') : zv(x, y, y + h, n === 2 ? 'Z₂' : 'Z₀')) + c(x, y + h, 3.5, 'hotdot') + t(x - 9, y + (n === 1 ? 5 : 12), n === 1 ? 'N₁' : n === 2 ? 'N₂' : 'N₀', 'small', 'end') + t(x - 9, y + h - 2, 'F' + (n === 1 ? '₁' : n === 2 ? '₂' : '₀'), 'small hotx', 'end');
+    const col = (x, name) => t(x, 24, name, 'big');
+    return svg(720, 290, 'Sequence network interconnections',
+      col(75, 'Three-phase') + net(60, 60, 1) + p('M60 60V48H112V150H60V138') +
+      col(230, 'Phase to ground') + net(205, 60, 1, 68) + net(205, 128, 2, 60) + net(205, 188, 0, 60) + p('M205 60V44H265V262H205V248') +
+      col(400, 'Phase to phase') + net(365, 72, 1) + net(440, 72, 2) + p('M365 72V54H440V72M365 150V168H440V150') +
+      col(610, 'Two phases to ground') + net(530, 72, 1) + net(608, 72, 2) + net(686, 72, 0) + p('M530 72V54H686V72M608 54V72M530 150V168H686V150M608 150V168') + c(608, 54, 3, 'dot') + c(608, 168, 3, 'dot') +
+      t(75, 200, 'shorted') + t(402, 200, 'parallel') + t(608, 200, 'all parallel') + t(230, 284, 'series'));
   }],
-
   ct: ['Secondary current from a CT fed with a fully offset fault current, X/R = 15 at 60 Hz. The dashed curve is what a perfect CT would deliver. The solid curve comes from a simple saturating-core model.', () => {
     // Ideal core up to a flux limit, resistive burden: dlambda/dt = i*R while unsaturated.
     const w = 2 * Math.PI * 60, tau = 15 / w, N = 3000, T = 0.1, dt = T / N, lim = 4.5 / w;
