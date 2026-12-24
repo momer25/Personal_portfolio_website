@@ -1,5 +1,15 @@
 // Video slots, chapter exams and chapter progress (kept only in this browser).
 (() => {
+  // Addresses end with a folder name. Opened from a local folder, the browser needs the file itself.
+  if (location.protocol === 'file:') {
+    document.querySelectorAll('a[href]').forEach((a) => {
+      const [path, hash] = a.getAttribute('href').split('#');
+      if (path.endsWith('/') && !path.includes(':')) a.setAttribute('href', `${path}index.html${hash ? `#${hash}` : ''}`);
+    });
+  } else if (location.pathname.endsWith('/index.html')) {
+    history.replaceState(null, '', location.pathname.slice(0, -10) + location.search + location.hash);
+  }
+
   // Each course keeps its own list. The protection course has no data-course.
   const course = document.querySelector('main')?.dataset.course;
   const key = course ? `${course}-finished` : 'psp-finished';
@@ -105,7 +115,7 @@
     const items = [...document.querySelectorAll('li[data-chapter]')];
     items.forEach((li) => li.classList.toggle('finished', done.includes(Number(li.dataset.chapter))));
     const next = items.find((li) => !done.includes(Number(li.dataset.chapter)));
-    const exam = document.querySelector('#chapters a[href$="exam/index.html"]');
+    const exam = document.querySelector('#chapters a[href*="final-exam/"]');
     if (next) {
       resume.textContent = `Continue with chapter ${next.dataset.chapter}`;
       resume.href = next.querySelector('a').href;

@@ -14,10 +14,10 @@ const automation = svg(400, 210, 'A control center connected to a station networ
   [12, 20, 28].map((q) => p(`M${318 + q * 0.5} ${50 - q * 0.8}a${q} ${q} 0 0 1 0 ${q * 1.6}`, 'z2l')).join('') + c(312, 50, 3.5, 'dot') + p('M312 50V103H280', 'z2l') + p('M120 103H60V35H130', 'dash'));
 
 export default [
-  { id: 'protection', url: 'protection/index.html', art: protection, title: 'Power System Protection', meta: '17 chapters, 16 lectures, 13 solved-problem videos',
+  { id: 'protection', url: 'protection/', art: protection, title: 'Power System Protection', meta: '17 chapters, 16 lectures, 13 solved-problem videos',
     text: 'The full theory: faults, relay inputs, and the protection of generators, transformers, buses, motors and lines, with an exam for every subject.' },
   { id: 'practical', url: '', art: practical, title: 'Practical Protection Applications', meta: '8 lessons, 230 and 115 kV',
     text: 'How real stations are protected: single-line, AC, DC and control drawings and settings for lines, buses, banks and generators, with System A and System B relays.' },
-  { id: 'automation', url: 'automation/index.html', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters, 14 lectures, 54 worked examples',
+  { id: 'automation', url: 'automation/', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters, 14 lectures, 54 worked examples',
     text: 'How a grid is measured, controlled and connected: station networks, DNP3 and IEC 61850, fiber, radio and carrier channels, precise time, control centers and security.' },
 ];

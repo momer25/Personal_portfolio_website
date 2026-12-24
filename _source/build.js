@@ -82,7 +82,7 @@ function chapter(n, dir = '') {
   return { n, ...meta, sections };
 }
 
-const page = ({ title, desc, root, body, cls = '', nav = [['protection/index.html', 'Protection chapters'], ['exam/index.html', 'Final exam']] }) => `<!DOCTYPE html>
+const page = ({ title, desc, root, at, body, cls = '', nav = [['protection/', 'Protection chapters'], ['protection/final-exam/', 'Final exam']] }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -90,20 +90,40 @@ const page = ({ title, desc, root, body, cls = '', nav = [['protection/index.htm
 <title>${title}</title>
 <meta name="description" content="${esc(desc).replace(/"/g, '&quot;')}">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="${root}course/icon.svg" type="image/svg+xml">
+${at === undefined ? '' : `<link rel="canonical" href="${site}${at}">\n`}<link rel="icon" href="${root}course/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}course/course.css">
 <script src="${root}course/course.js" defer></script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="brand" href="${root}index.html">Power System Courses</a>
-${cls === 'landing' ? '' : `<nav aria-label="Main"><a href="${root}index.html">All courses</a>${nav.map(([h, n]) => `<a href="${root}${h}">${n}</a>`).join('')}</nav>`}</header>
+<header class="top"><a class="brand" href="${home(root)}">Power System Courses</a>
+${cls === 'landing' ? '' : `<nav aria-label="Main"><a href="${home(root)}">All courses</a>${nav.map(([h, n]) => `<a href="${root}${h}">${n}</a>`).join('')}</nav>`}</header>
 ${body}
-<footer class="foot"><p>For study only. Do not use it to set relays in service.</p>${cls === 'landing' ? '<p>Looking for the Mini Gharo dictionary? It is now at <a href="dictionary.html">momer25.com/dictionary.html</a>.</p>' : ''}</footer>
+<footer class="foot"><p>For study only. Do not use it to set relays in service.</p>${cls === 'landing' ? '<p>Looking for the Mini Gharo dictionary? It is now at <a href="dictionary/">momer25.com/dictionary</a>.</p>' : ''}</footer>
 </body>
 </html>
 `;
 
+// Every page is a folder with an index.html, so its address is only the folder name. course.js adds index.html to these links when the site is opened from a local folder.
+const site = 'https://momer25.com/';
+const home = (root) => root || './';
+const publish = (at, data) => write(`${at}index.html`, page({ ...data, at }));
+// An earlier address of a page: sends the visitor on, with the section they asked for.
+const moved = (from, to) => {
+  const link = `${'../'.repeat(from.split('/').length - 1)}${to}`;
+  write(from, `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page moved</title>
+<link rel="canonical" href="${site}${to}">
+<script>location.replace('${link}' + (location.protocol === 'file:' ? 'index.html' : '') + location.hash);</script>
+<meta http-equiv="refresh" content="1; url=${link}">
+</head>
+<body><p>This page is now at <a href="${link}">${site.slice(8)}${to}</a>.</p></body>
+</html>
+`);
+};
 const write = (f, s) => { const p = path.join(out, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
 const refText = (refs) => {
   const range = refs.length > 2 ? `${refs[0]} to ${refs.at(-1)}` : refs.join(', ');
@@ -116,11 +136,11 @@ const quizForm = (list) => `<form>${list.map((q, i) => `<fieldset data-answer="$
 <p class="files"><button class="btn" type="submit">Check answers</button> <button class="btn quiet" type="reset" hidden>Try again</button></p><p class="score" role="status"></p></form>`;
 const chapterExam = (n) => `<section id="exam" class="quiz"><h2>Chapter exam</h2>
 <p>Part 1 is ten multiple-choice questions, which you can answer here. Part 2 is worked problems, which are in the PDF together with part 1. The full exam is 50 points in 75 minutes, open book.</p>
-<p class="files"><a class="btn" href="../exam/chapter-${pad(n)}-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="../exam/chapter-${pad(n)}-solutions.pdf">Open the solutions (PDF)</a></p>
+<p class="files"><a class="btn" href="../../exam/chapter-${pad(n)}-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="../../exam/chapter-${pad(n)}-solutions.pdf">Open the solutions (PDF)</a></p>
 ${quizForm(quizzes[pad(n)])}</section>`;
 // Chapters with a solved-problems video, lectures/problems-NN.mp4.
 const solved = [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16];
-const url = (n) => `chapters/${pad(n)}.html`;
+const url = (n) => `${chapters[n - 1].slug}/`;
 
 for (const c of chapters) {
   const isProblems = c.n === 17;
@@ -133,61 +153,64 @@ for (const c of chapters) {
 ${blocks(text)}</section>${check}`;
   }).join('\n');
   const prev = chapters[c.n - 2], next = chapters[c.n];
-  write(url(c.n), page({
-    title: `Chapter ${c.n}: ${c.title} | Power System Protection`, desc: c.lead, root: '../', cls: 'chapter',
+  moved(`chapters/${pad(c.n)}.html`, `protection/${url(c.n)}`);
+  publish(`protection/${url(c.n)}`, {
+    title: `Chapter ${c.n}: ${c.title} | Power System Protection`, desc: c.lead, root: '../../', cls: 'chapter',
     body: `<main id="main" data-chapter="${c.n}">
 <div class="intro"><p class="kicker">Chapter ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
-${isProblems ? '' : `<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>The video lecture for this chapter is not available yet. The notes below cover the same topics.</p></div>${solved.includes(c.n) ? `<section class="solved"><h2>Solved problems</h2><p>Try each problem on paper first, then watch the solution.</p><div class="lecture" data-video="../lectures/problems-${pad(c.n)}"><p>This video could not be loaded.</p></div></section>` : ''}`}
+${isProblems ? '' : `<div class="lecture" data-video="../../lectures/chapter-${pad(c.n)}"><p>The video lecture for this chapter is not available yet. The notes below cover the same topics.</p></div>${solved.includes(c.n) ? `<section class="solved"><h2>Solved problems</h2><p>Try each problem on paper first, then watch the solution.</p><div class="lecture" data-video="../../lectures/problems-${pad(c.n)}"><p>This video could not be loaded.</p></div></section>` : ''}`}
 <div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}${isProblems ? '' : '<li><a href="#exam">Chapter exam</a></li>'}</ol></nav>
 <article>${body}${isProblems ? '' : chapterExam(c.n)}
 <p class="done"><button type="button" aria-pressed="false">Mark chapter as finished</button></p>
 </article></div>
-<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="${pad(prev.n)}.html"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="${pad(next.n)}.html"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../exam/index.html"><span>Next</span>Final exam</a>'}</nav>
+<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../final-exam/"><span>Next</span>Final exam</a>'}</nav>
 </main>`,
-  }));
+  });
 }
 
 const exam = JSON.parse(read('exam.json'));
 const parts = [...new Set(chapters.map((c) => c.part))];
-write('index.html', page({
+publish('', {
   title: 'Power System Courses', desc: 'Online courses in power system protection, practical protection applications, and automation and telecommunications.', root: '', cls: 'landing',
   body: `<main id="main">
 <div class="hero"><h1>Power System Courses</h1><p class="lead">Protection theory, protection in real stations, and the automation that ties the grid together.</p></div>
 <ul class="cards">${cards.map((k) => { const inner = `<span class="art" aria-hidden="true">${k.art}</span><span class="cardbody"><span class="cardname">${k.url ? `<a href="${k.url}">${esc(k.title)}</a>` : esc(k.title)}</span><span class="meta">${k.url ? '' : 'In preparation. '}${esc(k.meta)}</span><span class="cardtext">${esc(k.text)}</span></span>`; return `<li class="card${k.url ? '' : ' soon'}" id="${k.id}">${inner}</li>`; }).join('')}</ul>
 </main>`,
-}));
+});
 
-write('protection/index.html', page({
+publish('protection/', {
   title: 'Power System Protection: a complete course', desc: 'Seventeen chapters on protective relaying with video lectures, notes, worked examples, chapter exams and a final exam.', root: '../', cls: 'home',
   body: `<main id="main">
 <div class="hero"><h1>Power System Protection</h1><p class="lead">From per-unit arithmetic to pilot schemes and blackouts: 17 chapters with worked examples, diagrams and field scenarios, a video lecture and an exam for each subject chapter, and a final exam.</p>
-<p><a class="btn" id="resume" href="../${url(1)}">Start with chapter 1</a></p></div>
-<figure class="oneline"><div class="scroll">${read('oneline.svg').replaceAll('href="chapters/', 'href="../chapters/')}</div><figcaption>Every relay on this system has a chapter. Select a device to open it.</figcaption></figure>
-<div id="chapters">${parts.map((p) => `<section class="part"><h2>${p}</h2><ol>${chapters.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="../${url(c.n)}"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}
-<section class="part"><h2>Final exam</h2><ol><li><a href="../exam/index.html"><span class="num">E</span><span class="name">Practice final exam</span><span class="desc">${exam.facts.slice(0, 3).map(([k, v]) => (k === 'Time' ? v : `${v} ${k.toLowerCase()}`)).join(', ')}, with full solutions.</span></a></li></ol></section></div>
+<p><a class="btn" id="resume" href="${url(1)}">Start with chapter 1</a></p></div>
+<figure class="oneline"><div class="scroll">${read('oneline.svg')}</div><figcaption>Every relay on this system has a chapter. Select a device to open it.</figcaption></figure>
+<div id="chapters">${parts.map((p) => `<section class="part"><h2>${p}</h2><ol>${chapters.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="${url(c.n)}"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}
+<section class="part"><h2>Final exam</h2><ol><li><a href="final-exam/"><span class="num">E</span><span class="name">Practice final exam</span><span class="desc">${exam.facts.slice(0, 3).map(([k, v]) => (k === 'Time' ? v : `${v} ${k.toLowerCase()}`)).join(', ')}, with full solutions.</span></a></li></ol></section></div>
 </main>`,
-}));
+});
 
-write('exam/index.html', page({
-  title: 'Final exam | Power System Protection', desc: exam.summary, root: '../', cls: 'exam',
+moved('exam/index.html', 'protection/final-exam/');
+publish('protection/final-exam/', {
+  title: 'Final exam | Power System Protection', desc: exam.summary, root: '../../', cls: 'exam',
   body: `<main id="main"><div class="intro"><h1>Final exam</h1><p class="lead">${esc(exam.summary)}</p></div>
 <dl class="facts">${exam.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
-<p class="files"><a class="btn" href="final-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="final-exam-solutions.pdf">Open the solutions (PDF)</a></p>
+<p class="files"><a class="btn" href="../../exam/final-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="../../exam/final-exam-solutions.pdf">Open the solutions (PDF)</a></p>
 <p>Sit the exam in one session before you open the solutions. Then grade yourself by the method shown and not only by the final number, and return to the chapter behind any problem that cost you points.</p>
 <p class="note">${esc(exam.note)}</p></main>`,
-}));
+});
 
-write('404.html', page({ title: 'Page not found | Power System Protection', desc: 'Page not found', root: '/', body: '<main id="main"><div class="intro"><h1>Page not found</h1><p class="lead">This address does not lead anywhere. <a href="/index.html">Go to the home page.</a></p></div></main>' }));
+write('404.html', page({ title: 'Page not found | Power System Protection', desc: 'Page not found', root: '/', body: '<main id="main"><div class="intro"><h1>Page not found</h1><p class="lead">This address does not lead anywhere. <a href="/">Go to the home page.</a></p></div></main>' }));
 reportUnused();
+moved('dictionary.html', 'dictionary/');
 
-// The other courses: _source/courses/ID/ holds chapters, figures and quizzes.json. Pages go to ID/index.html and ID/chapters/, videos are in ID/lectures/.
+// The other courses: _source/courses/ID/ holds chapters, figures and quizzes.json. Pages go to ID/ and ID/SLUG/, videos are in ID/lectures/.
 async function buildCourse(course) {
   const dir = `courses/${course.id}/`;
   figures = await loadFigures(`${dir}figures`);
   used = new Set();
   const list = Array.from({ length: course.chapters }, (_, i) => chapter(i + 1, dir));
   const questions = JSON.parse(read(`${dir}quizzes.json`));
-  const nav = [[`${course.id}/index.html`, course.navName]];
+  const nav = [[`${course.id}/`, course.navName]];
   for (const c of list) {
     const body = c.sections.map((s, i) => {
       const at = s.body.search(/^\? /m);
@@ -196,7 +219,8 @@ async function buildCourse(course) {
 ${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself</h2>${blocks(s.body.slice(at))}</div>`}`;
     }).join('\n');
     const prev = list[c.n - 2], next = list[c.n];
-    write(`${course.id}/chapters/${pad(c.n)}.html`, page({
+    moved(`${course.id}/chapters/${pad(c.n)}.html`, `${course.id}/${c.slug}/`);
+    publish(`${course.id}/${c.slug}/`, {
       title: `Chapter ${c.n}: ${c.title} | ${course.title}`, desc: c.lead, root: '../../', cls: 'chapter', nav,
       body: `<main id="main" data-course="${course.id}" data-chapter="${c.n}">
 <div class="intro"><p class="kicker">Chapter ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
@@ -207,18 +231,18 @@ ${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself<
 ${quizForm(questions[pad(c.n)])}</section>
 <p class="done"><button type="button" aria-pressed="false">Mark chapter as finished</button></p>
 </article></div>
-<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="${pad(prev.n)}.html"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="${pad(next.n)}.html"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../index.html"><span>End of the course</span>All chapters</a>'}</nav>
+<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../"><span>End of the course</span>All chapters</a>'}</nav>
 </main>`,
-    }));
+    });
   }
-  write(`${course.id}/index.html`, page({
+  publish(`${course.id}/`, {
     title: `${course.title}: a complete course`, desc: course.desc, root: '../', cls: 'home', nav,
     body: `<main id="main" data-course="${course.id}">
 <div class="hero"><h1>${esc(course.title)}</h1><p class="lead">${esc(course.lead)}</p>
-<p><a class="btn" id="resume" href="chapters/01.html">Start with chapter 1</a></p></div>
-<div id="chapters">${[...new Set(list.map((c) => c.part))].map((p) => `<section class="part"><h2>${esc(p)}</h2><ol>${list.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="chapters/${pad(c.n)}.html"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}</div>
+<p><a class="btn" id="resume" href="${list[0].slug}/">Start with chapter 1</a></p></div>
+<div id="chapters">${[...new Set(list.map((c) => c.part))].map((p) => `<section class="part"><h2>${esc(p)}</h2><ol>${list.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="${c.slug}/"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}</div>
 </main>`,
-  }));
+  });
   reportUnused();
   console.log(`Built ${course.id}: ${list.length} chapters.`);
 }
