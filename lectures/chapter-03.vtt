@@ -1,0 +1,796 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:02.967
+Chapter three: phasors and polarity.
+
+00:00:03.547 --> 00:00:06.385
+Magnitude tells a relay that something is wrong.
+
+00:00:06.625 --> 00:00:08.182
+Angle tells it where.
+
+00:00:08.422 --> 00:00:13.334
+A phase angle means nothing until we agree on directions, so this chapter is
+
+00:00:13.334 --> 00:00:19.409
+about being careful: with drawings, with subscripts, and with the little dots on transformers.
+
+00:00:19.649 --> 00:00:23.638
+At the end, we use all of it to build relays that know direction.
+
+00:00:24.978 --> 00:00:27.431
+Two tools come together in this chapter.
+
+00:00:27.671 --> 00:00:33.901
+The phasor turns a sine wave into an arrow, so that a fault becomes a picture you can check by eye.
+
+00:00:34.481 --> 00:00:37.702
+Polarity ties that picture to the actual wiring.
+
+00:00:37.942 --> 00:00:42.593
+Reverse one CT and the arrow turns by one hundred eighty degrees.
+
+00:00:42.833 --> 00:00:45.713
+The relay is then sure of itself, and wrong.
+
+00:00:46.293 --> 00:00:52.842
+Reversed connections are among the most common wiring errors found in directional and differential schemes.
+
+00:00:53.082 --> 00:00:58.095
+They stay hidden at light load and reveal themselves in the first external fault.
+
+00:00:58.335 --> 00:00:59.765
+So learn this well.
+
+00:01:01.105 --> 00:01:07.313
+A phasor is a complex number representing a sinusoidal quantity at one fixed frequency.
+
+00:01:07.893 --> 00:01:12.303
+We can write it in four ways: rectangular form, x plus j
+
+00:01:12.303 --> 00:01:18.367
+y; trigonometric form; exponential form; and polar form, magnitude and angle.
+
+00:01:18.607 --> 00:01:20.399
+They are all the same arrow.
+
+00:01:20.979 --> 00:01:24.606
+The conjugate has the same length and the opposite angle.
+
+00:01:24.846 --> 00:01:26.403
+We need it for power.
+
+00:01:26.983 --> 00:01:29.330
+The same plane carries different labels.
+
+00:01:29.570 --> 00:01:33.133
+For impedance, the axes are resistance and reactance.
+
+00:01:33.373 --> 00:01:36.061
+For power, they are real and reactive power.
+
+00:01:36.301 --> 00:01:39.373
+An impedance is a ratio of two phasors.
+
+00:01:39.613 --> 00:01:43.239
+It does not rotate, but it is drawn with the same rules.
+
+00:01:44.579 --> 00:01:48.569
+Imagine an arrow spinning counterclockwise, once per cycle.
+
+00:01:48.809 --> 00:01:52.393
+Its projection on a fixed axis traces the sine wave.
+
+00:01:52.973 --> 00:01:59.799
+All voltages and currents in the system spin at the same speed, so their relative positions stay constant.
+
+00:02:00.039 --> 00:02:03.026
+We take a photograph at one instant and draw that.
+
+00:02:03.606 --> 00:02:08.575
+The length is normally the R M S value, which is the peak divided by the
+
+00:02:08.575 --> 00:02:14.166
+square root of two, because that is what meters read and what relay settings use.
+
+00:02:14.746 --> 00:02:19.546
+In this drawing, the current reaches its peak thirty degrees after the voltage.
+
+00:02:19.786 --> 00:02:21.429
+We say that it lags.
+
+00:02:21.669 --> 00:02:26.405
+On the phasor diagram, it sits thirty degrees clockwise from the voltage.
+
+00:02:27.745 --> 00:02:31.755
+To multiply, multiply the magnitudes and add the angles.
+
+00:02:31.995 --> 00:02:34.363
+Current times impedance gives voltage.
+
+00:02:34.943 --> 00:02:38.634
+To divide, divide the magnitudes and subtract the angles.
+
+00:02:38.874 --> 00:02:41.690
+This is exactly what a distance relay does.
+
+00:02:42.270 --> 00:02:46.899
+For complex power, multiply voltage by the conjugate of current.
+
+00:02:47.139 --> 00:02:51.406
+With this convention, lagging current gives positive reactive power.
+
+00:02:51.986 --> 00:02:57.383
+To add or subtract, use rectangular form, or place the arrows head to tail.
+
+00:02:57.963 --> 00:02:59.713
+Here is a quick example.
+
+00:02:59.953 --> 00:03:07.035
+Ten at zero degrees plus ten at one hundred twenty degrees is ten at sixty degrees, not twenty.
+
+00:03:07.275 --> 00:03:09.451
+Angles matter as much as size.
+
+00:03:10.791 --> 00:03:13.671
+Here is a rule that will save you much trouble.
+
+00:03:13.911 --> 00:03:16.621
+A phasor diagram on its own means nothing.
+
+00:03:16.861 --> 00:03:22.770
+The circuit diagram shows where each quantity is and which direction we assumed as positive.
+
+00:03:23.010 --> 00:03:25.527
+The phasor diagram shows size and angle.
+
+00:03:25.767 --> 00:03:26.834
+You need both.
+
+00:03:27.414 --> 00:03:30.422
+The assumed direction does not need to be correct.
+
+00:03:30.662 --> 00:03:37.681
+If you guess the opposite direction, the calculated phasor simply comes out one hundred eighty degrees away.
+
+00:03:37.921 --> 00:03:41.185
+What you may not do is change your mind halfway.
+
+00:03:41.765 --> 00:03:46.668
+So draw the circuit first, mark arrows and polarities, give each quantity
+
+00:03:46.668 --> 00:03:50.362
+a name, and only then draw phasors with the same names.
+
+00:03:51.702 --> 00:03:55.947
+There is no universal standard for notation, so we state ours.
+
+00:03:56.187 --> 00:04:01.499
+For current, we use an arrow on the circuit diagram and a label such as I a.
+
+00:04:01.739 --> 00:04:06.795
+With a double subscript, I a b flows from a to b in the positive half cycle.
+
+00:04:07.035 --> 00:04:08.678
+The same goes for flux.
+
+00:04:09.258 --> 00:04:13.183
+For voltage, V a b is the voltage drop from a to b.
+
+00:04:13.423 --> 00:04:16.965
+In the positive half cycle, a is at the higher potential.
+
+00:04:17.205 --> 00:04:21.361
+Many people mix voltage drops and rises and get lost, so in
+
+00:04:21.361 --> 00:04:25.589
+this course every voltage is a drop unless we say otherwise.
+
+00:04:26.169 --> 00:04:27.939
+The subscripts then do the work.
+
+00:04:28.179 --> 00:04:30.889
+V b a is the negative of V a b.
+
+00:04:31.129 --> 00:04:39.662
+And you can insert any point between the subscripts: V a b is V a n plus V n b, that is V a n minus V b n.
+
+00:04:40.242 --> 00:04:44.231
+Current through a load drops voltage in the direction it flows.
+
+00:04:44.471 --> 00:04:47.927
+Inside a source, voltage rises in that direction.
+
+00:04:49.267 --> 00:04:51.827
+With the labels fixed, drawing is easy.
+
+00:04:52.067 --> 00:04:55.161
+In a resistor, current and voltage are in phase.
+
+00:04:55.741 --> 00:05:00.306
+In an inductor, current lags the voltage across it by ninety degrees.
+
+00:05:00.886 --> 00:05:04.086
+In a capacitor, current leads by ninety degrees.
+
+00:05:04.666 --> 00:05:07.525
+Power system fault paths are mostly inductive.
+
+00:05:07.765 --> 00:05:12.754
+Fault current lags the source voltage by something like fifty degrees on a
+
+00:05:12.754 --> 00:05:18.282
+small distribution line, and more than eighty degrees on extra high voltage lines.
+
+00:05:18.522 --> 00:05:23.877
+Load current, in contrast, is usually within about thirty degrees of voltage.
+
+00:05:24.117 --> 00:05:29.429
+That difference in angle is information, and directional and distance relays use it.
+
+00:05:30.769 --> 00:05:38.065
+In a balanced system, phases a, b and c have equal magnitudes, one hundred twenty degrees apart.
+
+00:05:38.305 --> 00:05:41.654
+Their sum is zero, so the neutral carries no current.
+
+00:05:42.234 --> 00:05:44.026
+There are two ways to draw it.
+
+00:05:44.266 --> 00:05:48.127
+In the open type, all phasors start at a common origin.
+
+00:05:48.367 --> 00:05:51.951
+It shows any current and any voltage without confusion.
+
+00:05:52.531 --> 00:05:57.310
+In the closed type, the voltages form a triangle, with neutral in the middle.
+
+00:05:57.550 --> 00:06:00.921
+It is attractive because it looks like the delta winding.
+
+00:06:01.161 --> 00:06:06.469
+Read it carefully: with the voltage drop convention, V a b is the drop from a
+
+00:06:06.469 --> 00:06:11.294
+to b, so think of points of potential, not of the direction of a wire.
+
+00:06:11.874 --> 00:06:17.165
+In both, V a b is root three times V a n and leads it by thirty degrees.
+
+00:06:17.405 --> 00:06:22.781
+Remember this one: we use it for wye-delta transformers and for relay connections.
+
+00:06:23.361 --> 00:06:24.726
+And one caution.
+
+00:06:24.966 --> 00:06:29.041
+Neutral and ground coincide only when the system is balanced.
+
+00:06:29.281 --> 00:06:32.549
+In a ground fault they can separate, and the voltage
+
+00:06:32.549 --> 00:06:36.321
+between them becomes the very signal that ground relays use.
+
+00:06:37.661 --> 00:06:40.925
+Two terms sound alike and are entirely different.
+
+00:06:41.165 --> 00:06:45.431
+Phasor rotation is always counterclockwise, by convention.
+
+00:06:46.011 --> 00:06:52.646
+Phase rotation, better called phase sequence, is the order in which the phases reach their maximum.
+
+00:06:52.886 --> 00:06:55.467
+Stand at a fixed point as the arrows pass.
+
+00:06:55.707 --> 00:06:59.462
+If you see a, then b, then c, the sequence is a b c.
+
+00:07:00.042 --> 00:07:03.135
+Both a b c and a c b systems exist.
+
+00:07:03.375 --> 00:07:07.557
+In an a c b system, the arrows still turn counterclockwise.
+
+00:07:07.797 --> 00:07:10.613
+Only the labels b and c trade places.
+
+00:07:11.193 --> 00:07:15.948
+If a relay is set for the wrong sequence, a perfectly balanced load looks
+
+00:07:15.948 --> 00:07:20.899
+like pure negative sequence, and the relay may trip as soon as load appears.
+
+00:07:21.139 --> 00:07:24.105
+Always confirm the sequence before commissioning.
+
+00:07:25.445 --> 00:07:26.767
+Now polarity.
+
+00:07:27.007 --> 00:07:32.810
+The marks may be dots, squares, crosses, or the terminal names H1 and X1.
+
+00:07:33.050 --> 00:07:34.671
+They all say the same thing.
+
+00:07:35.251 --> 00:07:36.617
+There are two rules.
+
+00:07:36.857 --> 00:07:41.731
+The current rule: current flowing into the marked end on one side flows out
+
+00:07:41.731 --> 00:07:46.670
+of the marked end on the other, in phase, if we neglect magnetizing current.
+
+00:07:47.250 --> 00:07:52.354
+The voltage rule: the voltage drop from marked to unmarked end on one winding
+
+00:07:52.354 --> 00:07:56.530
+is in phase with the drop from marked to unmarked on the other.
+
+00:07:57.110 --> 00:08:02.507
+Subtractive and additive polarity describe the physical position of the terminals.
+
+00:08:02.747 --> 00:08:06.097
+In subtractive, the marked terminals are adjacent.
+
+00:08:06.337 --> 00:08:11.414
+In additive, they are diagonal, as on some small distribution transformers.
+
+00:08:11.654 --> 00:08:13.574
+The rules are the same for both.
+
+00:08:14.914 --> 00:08:18.285
+For current transformers there is an easy way to think.
+
+00:08:18.525 --> 00:08:23.384
+Primary current enters at the mark, and secondary current comes out at its
+
+00:08:23.384 --> 00:08:27.783
+mark, as if the primary wire had continued straight into the relay.
+
+00:08:28.363 --> 00:08:35.254
+By common custom, the marks on CTs around breakers and transformers face away from the equipment.
+
+00:08:35.494 --> 00:08:38.907
+This is only custom, so look at the drawing and test.
+
+00:08:39.487 --> 00:08:44.799
+If you turn both the primary and the secondary around, the two reversals cancel.
+
+00:08:45.039 --> 00:08:49.199
+If you turn one around, you get one hundred eighty degrees of error.
+
+00:08:50.539 --> 00:08:54.763
+The voltage rule is a very good way to check three-phase connections.
+
+00:08:55.003 --> 00:08:58.865
+Windings on the same core have voltages that are in phase.
+
+00:08:59.445 --> 00:09:05.759
+In this bank, the core with wye winding a to n also carries the delta winding from A to B.
+
+00:09:05.999 --> 00:09:09.519
+So capital V A B is in phase with small V a n.
+
+00:09:10.099 --> 00:09:14.473
+But in the delta system, V A B leads V A N by thirty degrees.
+
+00:09:14.713 --> 00:09:20.835
+So wye-side voltage V a n also leads delta-side V A N by thirty degrees.
+
+00:09:21.415 --> 00:09:26.818
+The American standard says that the high-voltage side phase to neutral voltage
+
+00:09:26.818 --> 00:09:31.527
+leads the low-voltage side by thirty degrees, whichever side is wye.
+
+00:09:31.767 --> 00:09:36.823
+For a standard bank connected like this, the wye must therefore be the high side.
+
+00:09:37.063 --> 00:09:42.013
+If the delta were the high side, we would connect the windings from A to C instead.
+
+00:09:43.353 --> 00:09:47.491
+Relays that compare two inputs need polarity marks as well.
+
+00:09:47.731 --> 00:09:54.003
+A directional unit has an operating current and a reference, which we call the polarizing quantity.
+
+00:09:54.243 --> 00:09:58.937
+The reference must keep its direction whether the fault is ahead or behind.
+
+00:09:59.517 --> 00:10:04.146
+Each design has an angle of maximum torque, where it is most sensitive.
+
+00:10:04.726 --> 00:10:08.097
+At ninety degrees to that is the zero torque line.
+
+00:10:08.337 --> 00:10:12.134
+On one side the relay can trip, and on the other it blocks.
+
+00:10:12.374 --> 00:10:14.443
+The trip region is a half plane.
+
+00:10:15.023 --> 00:10:17.007
+There are three classic designs.
+
+00:10:17.247 --> 00:10:20.650
+In the thirty degree unit, maximum torque occurs with
+
+00:10:20.650 --> 00:10:24.245
+current leading the reference voltage by thirty degrees.
+
+00:10:24.485 --> 00:10:29.071
+In the sixty degree unit, current lags the reference voltage by sixty.
+
+00:10:29.311 --> 00:10:32.938
+And in the zero degree unit, both inputs are in phase.
+
+00:10:33.178 --> 00:10:36.335
+That one is used with two currents, or for watts.
+
+00:10:36.915 --> 00:10:43.870
+Away from the maximum torque angle, the relay needs more current, by one over the cosine of the offset.
+
+00:10:44.110 --> 00:10:48.249
+Fifteen degrees away costs only about three and a half percent.
+
+00:10:48.489 --> 00:10:50.963
+Sixty degrees away doubles the pickup.
+
+00:10:52.303 --> 00:10:55.354
+For phase faults, we could compare I a with V a.
+
+00:10:55.594 --> 00:10:57.791
+But consider a fault close to the relay.
+
+00:10:58.031 --> 00:11:02.191
+V a collapses, and the reference disappears exactly when we need it.
+
+00:11:02.771 --> 00:11:05.630
+So we borrow a voltage from the other phases.
+
+00:11:05.870 --> 00:11:08.345
+For phase a current, use V b c.
+
+00:11:08.585 --> 00:11:14.985
+It stays large for a phase a to ground fault, and it keeps some value for a to b or c to a faults.
+
+00:11:15.565 --> 00:11:23.117
+At unity power factor, I a is in phase with V a, and V b c lags that position by ninety degrees.
+
+00:11:23.357 --> 00:11:26.301
+The name ninety degree connection comes from that.
+
+00:11:26.541 --> 00:11:33.111
+Other pairings exist, called thirty and sixty degree connections, but quadrature is the most used.
+
+00:11:33.691 --> 00:11:39.003
+For a bolted three-phase fault at the relay location, all the voltages vanish.
+
+00:11:39.243 --> 00:11:42.839
+Relays then rely on memory of the voltage before the
+
+00:11:42.839 --> 00:11:47.542
+fault, and an instantaneous overcurrent element is a useful partner.
+
+00:11:48.882 --> 00:11:50.973
+Let us draw the popular version.
+
+00:11:51.213 --> 00:11:58.231
+The relay uses I a and V b c, with a unit that likes current thirty degrees ahead of its voltage.
+
+00:11:58.811 --> 00:12:00.177
+Put V a at zero.
+
+00:12:00.417 --> 00:12:02.806
+V b c is at minus ninety.
+
+00:12:03.046 --> 00:12:05.926
+Thirty degrees ahead of that is minus sixty.
+
+00:12:06.166 --> 00:12:10.561
+So the relay is most sensitive when I a lags V a by sixty degrees.
+
+00:12:10.801 --> 00:12:12.529
+That is where the name comes from.
+
+00:12:13.109 --> 00:12:19.594
+Fault current typically lags by fifty to eighty-five degrees, close to the center of the trip region.
+
+00:12:19.834 --> 00:12:21.199
+That is good design.
+
+00:12:21.779 --> 00:12:28.883
+The trip region extends ninety degrees either side: from thirty degrees leading to one hundred fifty lagging.
+
+00:12:29.123 --> 00:12:34.329
+A reverse fault puts the current on the opposite side, safely in the block region.
+
+00:12:34.909 --> 00:12:36.167
+Check two points.
+
+00:12:36.407 --> 00:12:42.850
+A fault at seventy-five degrees is only fifteen off, so sensitivity is ninety-seven percent.
+
+00:12:43.090 --> 00:12:47.613
+Load at unity power factor is sixty degrees off, but still inside.
+
+00:12:47.853 --> 00:12:50.903
+A directional unit shows direction, not a fault.
+
+00:12:51.143 --> 00:12:55.282
+The overcurrent element must decide whether the current is too high.
+
+00:12:55.862 --> 00:13:01.942
+There is a ninety, forty-five version, with maximum torque at forty-five degrees lag.
+
+00:13:02.182 --> 00:13:04.145
+The difference is small in practice.
+
+00:13:04.385 --> 00:13:10.891
+Digital relays can let you choose the angle, and even make the operating zone narrower than a half plane.
+
+00:13:12.231 --> 00:13:16.157
+Let us test the ninety, sixty connection with four currents.
+
+00:13:16.397 --> 00:13:18.573
+Measure every angle from V a.
+
+00:13:18.813 --> 00:13:22.362
+The operating effort is proportional to the cosine of the
+
+00:13:22.362 --> 00:13:25.725
+angle between the current and the maximum torque line.
+
+00:13:26.305 --> 00:13:29.803
+A forward fault has current lagging by seventy degrees.
+
+00:13:30.043 --> 00:13:34.374
+That is ten degrees from maximum torque: ninety-eight percent effort.
+
+00:13:34.614 --> 00:13:36.086
+The unit operates.
+
+00:13:36.666 --> 00:13:41.551
+The same fault behind the relay turns the current by one hundred eighty degrees.
+
+00:13:41.791 --> 00:13:43.839
+The effort is strongly negative.
+
+00:13:44.079 --> 00:13:45.765
+The unit blocks firmly.
+
+00:13:46.345 --> 00:13:52.041
+Power flowing toward the bus at unity power factor is at one hundred eighty degrees.
+
+00:13:52.281 --> 00:13:53.326
+It blocks.
+
+00:13:53.906 --> 00:13:58.301
+And outgoing load at thirty degrees lag gives eighty-seven percent.
+
+00:13:58.541 --> 00:14:01.741
+The directional unit is picked up all day, every day.
+
+00:14:01.981 --> 00:14:03.261
+This is normal.
+
+00:14:03.501 --> 00:14:08.557
+It is the overcurrent unit, set above load, that keeps the relay from tripping.
+
+00:14:09.897 --> 00:14:14.291
+For reference, here are the connections that you will find in older drawings.
+
+00:14:14.871 --> 00:14:18.327
+The thirty degree connection uses I a with V a c.
+
+00:14:18.907 --> 00:14:25.179
+The sixty degree delta connection uses delta current, I a minus I b, with V a c.
+
+00:14:25.419 --> 00:14:27.681
+It needs delta-connected CTs.
+
+00:14:28.261 --> 00:14:32.591
+The sixty degree wye connection uses I a with minus V c.
+
+00:14:33.171 --> 00:14:39.571
+And the two quadrature connections use I a with V b c, with maximum torque at forty-five
+
+00:14:40.151 --> 00:14:42.029
+or at sixty degrees lag.
+
+00:14:42.269 --> 00:14:47.070
+The quadrature versions became the standard, because their reference voltage
+
+00:14:47.070 --> 00:14:50.482
+survives best in unbalanced faults close to the relay.
+
+00:14:51.822 --> 00:14:55.888
+For ground faults, we use the residual current as the operating
+
+00:14:55.888 --> 00:14:59.438
+quantity, which is the sum of the three phase currents.
+
+00:15:00.018 --> 00:15:04.093
+The reference can be the sum of the three phase to ground voltages.
+
+00:15:04.333 --> 00:15:08.387
+We obtain it from VTs with wye-grounded primaries and
+
+00:15:08.387 --> 00:15:12.823
+secondaries connected in an open corner, or broken, delta.
+
+00:15:13.063 --> 00:15:15.645
+In a balanced system, the sum is zero.
+
+00:15:16.225 --> 00:15:19.275
+When phase a faults to ground, V a g falls.
+
+00:15:19.515 --> 00:15:21.563
+The other two stay about normal.
+
+00:15:21.803 --> 00:15:24.235
+So their sum is about minus V a.
+
+00:15:24.475 --> 00:15:26.609
+It points in the opposite direction.
+
+00:15:27.189 --> 00:15:31.989
+We therefore connect it reversed, so that the relay sees minus three V zero.
+
+00:15:32.229 --> 00:15:36.710
+For a fault ahead, three I zero lags minus three V zero by the
+
+00:15:36.710 --> 00:15:44.517
+angle of the zero-sequence impedance behind the relay, typically between forty-five and eighty-five degrees.
+
+00:15:44.757 --> 00:15:48.831
+A unit with maximum torque at sixty degrees lag fits well.
+
+00:15:49.411 --> 00:15:50.990
+There is a limitation.
+
+00:15:51.230 --> 00:15:56.883
+Zero-sequence voltage is largest at the fault and smallest near grounded sources.
+
+00:15:57.123 --> 00:16:01.561
+Close to a big grounded transformer, there may be too little to work with.
+
+00:16:02.901 --> 00:16:06.015
+The second option is to use a current as reference.
+
+00:16:06.255 --> 00:16:11.994
+When there is a ground fault, current returns up the grounded neutral of a power transformer.
+
+00:16:12.234 --> 00:16:16.010
+It flows in the same direction, whichever way the fault is.
+
+00:16:16.590 --> 00:16:22.201
+With a wye-grounded, delta transformer, this neutral current is a reliable reference.
+
+00:16:22.781 --> 00:16:27.942
+For a fault in the forward direction, line residual current and neutral current
+
+00:16:27.942 --> 00:16:32.189
+are nearly in phase, so the zero degree unit is the right choice.
+
+00:16:32.429 --> 00:16:37.250
+For a reverse fault, the line current reverses while the neutral stays the same.
+
+00:16:37.830 --> 00:16:39.899
+But not every neutral is suitable.
+
+00:16:40.139 --> 00:16:47.329
+In wye-grounded, wye-grounded banks and in autotransformers, neutral current can be zero or reverse.
+
+00:16:47.569 --> 00:16:50.598
+We will calculate such a case in the next chapter.
+
+00:16:51.178 --> 00:16:58.389
+Many relays use both references together, called dual polarization, so that if one is weak, the other works.
+
+00:16:59.729 --> 00:17:02.203
+The same units can also measure power.
+
+00:17:02.443 --> 00:17:08.907
+Give a zero degree unit I a and V a n, and maximum torque occurs at unity power factor.
+
+00:17:09.147 --> 00:17:10.555
+It measures watts.
+
+00:17:11.135 --> 00:17:17.770
+Shift the reference by ninety degrees, for example by using V b c, and it responds to vars.
+
+00:17:18.350 --> 00:17:23.550
+Uses include reverse power protection for generators, supervision of power
+
+00:17:23.550 --> 00:17:27.203
+flow at an intertie, and some loss of field schemes.
+
+00:17:27.443 --> 00:17:30.515
+Here load current is the signal, not the enemy.
+
+00:17:31.095 --> 00:17:33.165
+Do not confuse the two jobs.
+
+00:17:33.405 --> 00:17:36.711
+A fault directional relay must be fast and robust.
+
+00:17:36.951 --> 00:17:42.861
+A power relay must be sensitive and precise, even for one percent of rated power.
+
+00:17:44.201 --> 00:17:46.014
+When do we need direction?
+
+00:17:46.254 --> 00:17:50.718
+When fault current can flow through the relay in both directions, as
+
+00:17:50.718 --> 00:17:54.787
+in loops, parallel lines and lines with a source at both ends.
+
+00:17:55.367 --> 00:18:01.170
+If the current for the worst reverse fault is well below your pickup, you do not need direction.
+
+00:18:01.410 --> 00:18:05.826
+A nondirectional relay is simpler and does not depend on voltage.
+
+00:18:06.406 --> 00:18:10.827
+When you do need it, prefer directional control, also called torque
+
+00:18:10.827 --> 00:18:15.643
+control: the overcurrent element starts only when direction says forward.
+
+00:18:15.883 --> 00:18:20.403
+If the two run independently and only the contacts are in series,
+
+00:18:20.403 --> 00:18:24.993
+the overcurrent unit may already have operated in a reverse fault.
+
+00:18:25.233 --> 00:18:31.035
+When the current then reverses as breakers clear, there is a race, and you can get a false trip.
+
+00:18:31.615 --> 00:18:36.458
+When either quantity is very small, the angle between them is unreliable.
+
+00:18:36.698 --> 00:18:40.047
+Digital relays test for a minimum before they decide.
+
+00:18:40.287 --> 00:18:43.189
+Know what your relay does when it cannot decide.
+
+00:18:44.529 --> 00:18:45.553
+To review.
+
+00:18:45.793 --> 00:18:48.161
+Draw the circuit first, then the phasors.
+
+00:18:48.741 --> 00:18:53.754
+V a b is the drop from a to b, and it leads V a n by thirty degrees.
+
+00:18:54.334 --> 00:18:57.811
+Into the mark on one side, out of the mark on the other.
+
+00:18:58.391 --> 00:19:02.530
+Phase directional relays usually pair I a with V b c.
+
+00:19:02.770 --> 00:19:10.343
+Ground directional relays use residual current with minus three V zero, or with transformer neutral current.
+
+00:19:10.923 --> 00:19:12.331
+Here is one for you.
+
+00:19:12.571 --> 00:19:18.225
+In a system with a c b sequence, which voltage gives I a the ninety degree connection?
+
+00:19:18.465 --> 00:19:19.830
+Pause and draw it.
+
+00:19:20.070 --> 00:19:24.486
+The answer is V c b, because b and c have changed places.
+
+00:19:24.726 --> 00:19:31.361
+Next is chapter four, symmetrical components, where I zero finally gets its full explanation.

@@ -1,0 +1,1954 @@
+{
+ "01": [
+  {
+   "q": "On an overhead transmission system, which fault type is by far the most common?",
+   "options": [
+    "Single phase to ground",
+    "Phase to phase",
+    "Phase to phase to ground",
+    "Three phase"
+   ],
+   "answer": 0,
+   "why": "About 70 to 80 percent of faults are single phase to ground. Three-phase faults are only a few percent.",
+   "section": "1.1"
+  },
+  {
+   "q": "What does dependability mean for a relay system?",
+   "options": [
+    "It operates correctly when it should",
+    "It costs less than a backup breaker",
+    "It operates in under 50 ms",
+    "It never operates when it should not"
+   ],
+   "answer": 0,
+   "why": "Dependability is the certainty of correct operation. Not operating incorrectly is security. Together they make up reliability.",
+   "section": "1.6.1"
+  },
+  {
+   "q": "Two independent relays have their trip contacts connected in series. Compared with one relay, what happens?",
+   "options": [
+    "Security improves and dependability falls",
+    "Neither changes",
+    "Both improve",
+    "Dependability improves and security falls"
+   ],
+   "answer": 0,
+   "why": "Both contacts must close to trip, so one false operation cannot trip the breaker, but one failure can block a needed trip.",
+   "section": "1.6.1"
+  },
+  {
+   "q": "Which device number is assigned to an instantaneous overcurrent relay?",
+   "options": [
+    "51",
+    "50",
+    "67",
+    "87"
+   ],
+   "answer": 1,
+   "why": "50 is instantaneous overcurrent, 51 is time overcurrent, 67 is directional overcurrent and 87 is differential.",
+   "section": "1.4"
+  },
+  {
+   "q": "Why do adjacent protection zones overlap around a circuit breaker?",
+   "options": [
+    "So that both zones always trip together",
+    "So that relays need no DC supply",
+    "So that one CT can be left out of every breaker",
+    "So that no part of the system is left unprotected"
+   ],
+   "answer": 3,
+   "why": "Overlap leaves no gap. The small cost is that a fault inside the overlap trips both zones.",
+   "section": "1.10"
+  },
+  {
+   "q": "What does the term \"instantaneous\" mean for a relay?",
+   "options": [
+    "It operates in zero time",
+    "It has no intentional time delay",
+    "It resets by itself",
+    "It operates within one millisecond"
+   ],
+   "answer": 1,
+   "why": "Instantaneous means no delay is purposely added. In practice such relays operate in about 50 ms or less.",
+   "section": "1.6.3"
+  },
+  {
+   "q": "A relay is to protect a high-voltage line. Which quantity gives the most common sign of a fault?",
+   "options": [
+    "A slow, steady fall in frequency",
+    "A small rise in line voltage",
+    "A sudden, large rise in current",
+    "A fall in current"
+   ],
+   "answer": 2,
+   "why": "Fault current is usually well above load current, which is why overcurrent protection is so widely used.",
+   "section": "1.1"
+  },
+  {
+   "q": "What is selectivity?",
+   "options": [
+    "Relays act quickly in their primary zone and wait in their backup zone",
+    "A relay measures only the phase that carries the most current",
+    "Only one relay is installed per station",
+    "Relays in every zone act together so that the fault clears sooner"
+   ],
+   "answer": 0,
+   "why": "Selectivity, or coordination, keeps the outage small by letting the closest protection act first.",
+   "section": "1.6.2"
+  },
+  {
+   "q": "A relay operates, but a later review finds no cause, even after tests. How is this operation classed?",
+   "options": [
+    "Incorrect, failure to trip",
+    "No conclusion",
+    "Correct but unwanted",
+    "Correct and wanted"
+   ],
+   "answer": 1,
+   "why": "When the cause cannot be found, the event is recorded as no conclusion.",
+   "section": "1.9.3"
+  },
+  {
+   "q": "What usually supplies the energy to trip a high-voltage circuit breaker?",
+   "options": [
+    "The faulted line itself",
+    "The secondary of the current transformer",
+    "A station battery, often 125 V DC",
+    "The voltage transformer"
+   ],
+   "answer": 2,
+   "why": "The battery is independent of the power system voltage, which may collapse during the fault.",
+   "section": "1.5"
+  }
+ ],
+ "02": [
+  {
+   "q": "What is the per-unit value of a quantity?",
+   "options": [
+    "The quantity multiplied by 100",
+    "The base value divided by the quantity",
+    "The quantity divided by √3",
+    "The quantity divided by its base value"
+   ],
+   "answer": 3,
+   "why": "Per unit is a dimensionless ratio of the actual value to a chosen base. Percent is 100 times per unit.",
+   "section": "2.2"
+  },
+  {
+   "q": "Two percent values, 20% and 30%, are multiplied. What is the result?",
+   "options": [
+    "0.06%",
+    "600%",
+    "60%",
+    "6%"
+   ],
+   "answer": 3,
+   "why": "The product of two percent values must be divided by 100. In per unit, 0.2 × 0.3 = 0.06, with no correction needed.",
+   "section": "2.3"
+  },
+  {
+   "q": "Which pair of base values is normally chosen first?",
+   "options": [
+    "Three-phase MVA and line-to-line kV",
+    "Phase current and impedance in ohms",
+    "Phase angle and frequency",
+    "Line resistance and line reactance"
+   ],
+   "answer": 0,
+   "why": "With MVA and kV chosen, base current and base impedance follow from them.",
+   "section": "2.5"
+  },
+  {
+   "q": "A transformer has 8% reactance seen from its high-voltage side. What is it seen from its low-voltage side, on the matching voltage base?",
+   "options": [
+    "8% divided by the turns ratio squared",
+    "8% times the turns ratio",
+    "24%",
+    "8%"
+   ],
+   "answer": 3,
+   "why": "Per-unit impedance is the same from both sides when each side uses its own rated voltage as base. This is a main benefit of the method.",
+   "section": "2.7"
+  },
+  {
+   "q": "How does the per-unit reactance of a transformer bank change if it is wye-delta instead of wye-wye?",
+   "options": [
+    "It is multiplied by 3",
+    "It is divided by √3",
+    "It does not change",
+    "It is multiplied by √3"
+   ],
+   "answer": 2,
+   "why": "The per-unit value does not depend on the bank connection, provided line-to-line voltage bases are used.",
+   "section": "2.7"
+  },
+  {
+   "q": "An impedance is 0.10 pu on 25 MVA. What is it on 100 MVA at the same voltage?",
+   "options": [
+    "0.10 pu",
+    "0.40 pu",
+    "0.025 pu",
+    "1.6 pu"
+   ],
+   "answer": 1,
+   "why": "Per-unit impedance rises in direct proportion to the MVA base: 0.10 × 100/25.",
+   "section": "2.10"
+  },
+  {
+   "q": "When is the voltage-squared term needed in a change of base?",
+   "options": [
+    "Whenever the MVA base changes",
+    "Whenever the impedance is moved across a transformer",
+    "Only when the impedance belongs to a rotating machine",
+    "When the two voltage bases differ slightly at the same voltage level"
+   ],
+   "answer": 3,
+   "why": "The term corrects for different kV bases at one voltage level, such as 115 and 110 kV. It must not be used to move across a transformer.",
+   "section": "2.10"
+  },
+  {
+   "q": "Which generator reactance gives the largest fault current, just after a fault?",
+   "options": [
+    "Zero-sequence reactance of the line",
+    "Subtransient reactance",
+    "Synchronous reactance",
+    "Transient reactance"
+   ],
+   "answer": 1,
+   "why": "The subtransient reactance is the smallest. It applies for the first few cycles.",
+   "section": "2.8"
+  },
+  {
+   "q": "At a fixed MVA base, how does base impedance change when the base voltage doubles?",
+   "options": [
+    "It becomes one quarter as large",
+    "It becomes four times as large",
+    "It does not change",
+    "It becomes twice as large"
+   ],
+   "answer": 1,
+   "why": "Base impedance is kV² divided by MVA.",
+   "section": "2.5"
+  },
+  {
+   "q": "Why are typical per-unit values useful when nameplate data is missing?",
+   "options": [
+    "They are exact for every machine of the same voltage class",
+    "They depend only on the frequency of the system",
+    "They are always 1.0",
+    "They fall in a narrow range over a wide range of ratings"
+   ],
+   "answer": 3,
+   "why": "Ohmic values vary widely with rating, but per-unit values of similar equipment are close to each other.",
+   "section": "2.3"
+  }
+ ],
+ "03": [
+  {
+   "q": "A phasor diagram has no clear meaning unless it comes with what?",
+   "options": [
+    "A table of losses",
+    "A circuit diagram",
+    "A relay manual",
+    "A frequency plot"
+   ],
+   "answer": 1,
+   "why": "The circuit diagram gives the locations and the assumed directions of the quantities drawn in the phasor diagram.",
+   "section": "3.2.4"
+  },
+  {
+   "q": "For Vab, what does the double-subscript notation mean?",
+   "options": [
+    "The voltage drop from a to b",
+    "The voltage rise from a to b",
+    "The average of Va and Vb",
+    "The product of Va and Vb"
+   ],
+   "answer": 0,
+   "why": "The order of the subscripts shows direction: Vab is the drop from point a to point b, so Vba is its negative.",
+   "section": "3.2.5"
+  },
+  {
+   "q": "Polarity marks on a transformer show that current entering one marked terminal does what?",
+   "options": [
+    "Enters the other marked terminal, nearly in phase",
+    "Leaves the other marked terminal, nearly in phase",
+    "Leaves the other marked terminal, 90° later",
+    "Returns through the core"
+   ],
+   "answer": 1,
+   "why": "Current into the primary polarity mark comes out of the secondary polarity mark, substantially in phase.",
+   "section": "3.5.1"
+  },
+  {
+   "q": "In a standard wye-delta power transformer (ANSI/IEEE), what is the phase shift?",
+   "options": [
+    "The low side leads the high side by 30°",
+    "The high side leads by 60°",
+    "There is no shift",
+    "The high side leads the low side by 30°"
+   ],
+   "answer": 3,
+   "why": "The standard sets the high-voltage side 30° ahead, whichever winding is the delta.",
+   "section": "3.5.1"
+  },
+  {
+   "q": "In the 90° directional connection, which voltage polarizes the phase A relay?",
+   "options": [
+    "Vab",
+    "Vca",
+    "Vbc",
+    "Van"
+   ],
+   "answer": 2,
+   "why": "At unity power factor Ia leads Vbc by 90°, which gives the connection its name. Vbc stays strong for a phase A fault.",
+   "section": "3.6"
+  },
+  {
+   "q": "Why is Va not used to polarize a directional relay for a close-in phase A fault?",
+   "options": [
+    "Va collapses at the fault",
+    "Va can only be measured in delta",
+    "Va has the wrong frequency",
+    "Va is always 90° from Ia"
+   ],
+   "answer": 0,
+   "why": "The directional unit needs a reference that stays usable. The faulted-phase voltage can fall to nearly zero.",
+   "section": "3.6"
+  },
+  {
+   "q": "Which current can serve as a polarizing reference for ground faults?",
+   "options": [
+    "The magnetizing current of a line current transformer",
+    "The neutral current of a grounded wye-delta transformer",
+    "The load current of the phase that is not faulted",
+    "The charging current of phase C"
+   ],
+   "answer": 1,
+   "why": "That neutral current flows up the neutral for ground faults in either direction, so it is a steady reference.",
+   "section": "3.8"
+  },
+  {
+   "q": "A phase relay has a 90° connection and gets maximum torque when its current leads its voltage by 45°. Where does Ia lie for maximum torque?",
+   "options": [
+    "45° behind its unity power factor position",
+    "At its unity power factor position",
+    "90° behind its unity power factor position",
+    "45° ahead of its unity power factor position"
+   ],
+   "answer": 0,
+   "why": "At unity power factor Ia leads Vbc by 90°. At maximum torque it leads by only 45°, so it lags its unity position by 45°.",
+   "section": "3.6.1"
+  },
+  {
+   "q": "Phases b and c are swapped on a set of three-phase conductors. What changes?",
+   "options": [
+    "The line voltage magnitude",
+    "The polarity of the CTs",
+    "The phase sequence",
+    "The frequency"
+   ],
+   "answer": 2,
+   "why": "The sequence changes from a, b, c to a, c, b. This affects motors, directional relays and negative-sequence relays.",
+   "section": "3.4"
+  },
+  {
+   "q": "What is a cost of adding directional elements where they are not needed?",
+   "options": [
+    "Lower system voltage",
+    "Loss of phase sequence during normal load",
+    "Higher fault current and more stress on breakers",
+    "Added complexity and lower dependability"
+   ],
+   "answer": 3,
+   "why": "They add wiring and a polarizing source that can fail or be connected wrongly, so use them only where they improve the settings.",
+   "section": "3.10"
+  }
+ ],
+ "04": [
+  {
+   "q": "In a positive-sequence set with rotation a, b, c, what is the phase b quantity?",
+   "options": [
+    "a² times the phase a quantity",
+    "a times the phase a quantity",
+    "Minus the phase a quantity",
+    "Equal to the phase a quantity"
+   ],
+   "answer": 0,
+   "why": "Phase b lags phase a by 120°, which is the same as a² or 1∠240°.",
+   "section": "4.2"
+  },
+  {
+   "q": "Which sequence networks are used for a three-phase fault?",
+   "options": [
+    "Zero only",
+    "Positive and negative",
+    "Positive only",
+    "All three in series"
+   ],
+   "answer": 2,
+   "why": "A balanced fault produces only positive-sequence quantities.",
+   "section": "4.10.3"
+  },
+  {
+   "q": "How are the sequence networks joined for a phase-to-ground fault?",
+   "options": [
+    "Positive and negative in parallel",
+    "All three in parallel",
+    "All three in series",
+    "Positive and zero in parallel"
+   ],
+   "answer": 2,
+   "why": "In series, so I1 = I2 = I0 and the fault current is 3I0.",
+   "section": "4.10.4"
+  },
+  {
+   "q": "Which sequence currents flow for a phase-to-phase fault that does not involve ground?",
+   "options": [
+    "Positive and negative",
+    "Zero sequence only",
+    "Negative and zero",
+    "Positive and zero"
+   ],
+   "answer": 0,
+   "why": "With no path to ground, there is no zero-sequence current.",
+   "section": "4.10.5"
+  },
+  {
+   "q": "A resistor R connects a transformer neutral to ground. How is it entered in the zero-sequence network?",
+   "options": [
+    "As R/3",
+    "As √3 R",
+    "As R",
+    "As 3R"
+   ],
+   "answer": 3,
+   "why": "The neutral carries 3I0, so the drop is 3I0·R, which equals I0 times 3R.",
+   "section": "4.9.3"
+  },
+  {
+   "q": "What does zero-sequence current need in order to flow?",
+   "options": [
+    "A synchronous generator near the fault",
+    "A delta-connected winding at the fault",
+    "A phase-to-phase fault",
+    "A path to ground through a grounded neutral"
+   ],
+   "answer": 3,
+   "why": "Zero-sequence currents are equal and in phase in all three phases, so they need a return path.",
+   "section": "4.9.3"
+  },
+  {
+   "q": "Which sequence voltage is highest at the fault and falls toward the source?",
+   "options": [
+    "Negative and zero sequence",
+    "Positive and zero sequence",
+    "Positive sequence only",
+    "None of them"
+   ],
+   "answer": 0,
+   "why": "Negative- and zero-sequence voltages are produced by the unbalance at the fault. Positive-sequence voltage is highest at the generators.",
+   "section": "4.16.2"
+  },
+  {
+   "q": "In a line, how does X0 usually compare with X1?",
+   "options": [
+    "X0 is always zero",
+    "X0 equals X1, because the conductors are the same",
+    "X0 is smaller, often about one third of X1",
+    "X0 is larger, often about 2 to 3.5 times X1"
+   ],
+   "answer": 3,
+   "why": "The return path through earth and ground wires makes the zero-sequence reactance of a line larger.",
+   "section": "4.9.3"
+  },
+  {
+   "q": "When can a phase-to-ground fault current exceed the three-phase value at the same bus?",
+   "options": [
+    "When X2 is zero",
+    "When X0 is less than X1",
+    "When X0 is greater than 2 X1",
+    "Never"
+   ],
+   "answer": 1,
+   "why": "With X1 = X2, the ground fault current is 3/(2X1 + X0). This exceeds 1/X1 when X0 is smaller than X1.",
+   "section": "4.11"
+  },
+  {
+   "q": "Load current flows and one phase opens without any fault to ground. What appears in the system?",
+   "options": [
+    "A three-phase fault",
+    "Zero-sequence current only, whether or not the system is grounded",
+    "Negative-sequence current, and zero-sequence if grounds exist on both sides",
+    "Only positive-sequence current, because there is no fault to ground"
+   ],
+   "answer": 2,
+   "why": "An open phase is a series unbalance. The networks connect across the open point.",
+   "section": "4.13"
+  }
+ ],
+ "05": [
+  {
+   "q": "What does the class C800 mean for a CT?",
+   "options": [
+    "It can deliver 800 V to a standard burden at 20 times rated current with no more than 10% ratio error",
+    "It can carry 800 A in the primary continuously with no more than 10% rise in its excitation current",
+    "It can deliver 800 V to any burden, however large, at rated current with no ratio error",
+    "It has 800 secondary turns"
+   ],
+   "answer": 0,
+   "why": "The number is the secondary terminal voltage available at 100 A secondary (20 × 5 A) within the 10% limit.",
+   "section": "5.4.3"
+  },
+  {
+   "q": "A C400 multi-ratio 1200:5 CT is used on its 600:5 tap. What voltage can it deliver, by the class rating?",
+   "options": [
+    "200 V",
+    "400 V",
+    "100 V",
+    "800 V"
+   ],
+   "answer": 0,
+   "why": "Class ratings apply to the full winding and fall in proportion to the turns in use: 400 × 600/1200.",
+   "section": "5.4.3"
+  },
+  {
+   "q": "Why must the secondary of a loaded iron-core CT never be opened?",
+   "options": [
+    "The relay trips at once",
+    "The primary current stops, so the load loses its supply",
+    "A dangerously high voltage appears across the open secondary",
+    "The core loses its flux, so the ratio doubles permanently"
+   ],
+   "answer": 2,
+   "why": "With no secondary current to oppose it, the primary current all goes to magnetizing the core, which induces very high voltage peaks.",
+   "section": "5.2"
+  },
+  {
+   "q": "Which kind of CT error is worst during the first cycles after a fault with full offset?",
+   "options": [
+    "Phase error caused by a fall in system frequency",
+    "Error in the voltage transformer",
+    "Saturation caused by the decaying DC component",
+    "Ratio error caused by the inductance of the leads"
+   ],
+   "answer": 2,
+   "why": "The slow DC component builds flux in one direction and can drive the core into saturation.",
+   "section": "5.10"
+  },
+  {
+   "q": "Phase-to-ground faults are often the harder case for the CT circuit. Why?",
+   "options": [
+    "The burden includes both the outgoing and the return leads",
+    "The residual relay is bypassed when only one phase is faulted",
+    "The CT ratio falls to one third when only one phase is faulted",
+    "The fault voltage is higher"
+   ],
+   "answer": 0,
+   "why": "For a balanced three-phase fault no current flows in the return lead, so only the one-way lead counts.",
+   "section": "5.5"
+  },
+  {
+   "q": "What does a flux-summation (doughnut) CT measure?",
+   "options": [
+    "The sum of the three phase currents, 3I0",
+    "The largest of the three phase currents",
+    "The voltage to ground",
+    "The positive-sequence current, I1"
+   ],
+   "answer": 0,
+   "why": "All three conductors pass through one core, so balanced load cancels and only the zero-sequence sum is left.",
+   "section": "5.9"
+  },
+  {
+   "q": "What sets the ratio of a flux-summation CT?",
+   "options": [
+    "The ground-fault sensitivity wanted, not the load current",
+    "The line voltage",
+    "The full-load current of the feeder, with a margin",
+    "The number of feeders in parallel on the bus"
+   ],
+   "answer": 0,
+   "why": "Load current cancels in the core, so a low ratio such as 50:5 can be used for high sensitivity.",
+   "section": "5.9"
+  },
+  {
+   "q": "Two identical CTs on the same conductor have their secondaries in series. What happens to the voltage each must produce?",
+   "options": [
+    "It is the same as the voltage for one CT",
+    "It is about half of the voltage for one CT",
+    "It is about twice the voltage for one CT",
+    "It falls to zero"
+   ],
+   "answer": 1,
+   "why": "They share the burden voltage. This helps where low ratios must be used with high fault current.",
+   "section": "5.4.3"
+  },
+  {
+   "q": "What is a CCVT?",
+   "options": [
+    "A DC battery charger",
+    "A voltage transformer fed from a capacitor divider",
+    "An optical sensor that measures current without iron",
+    "A current transformer with a capacitor in its secondary"
+   ],
+   "answer": 1,
+   "why": "It is economical at high voltage, and its capacitors can also couple carrier signals. Its transients can affect fast relays.",
+   "section": "5.14"
+  },
+  {
+   "q": "A CT carries no primary current but is connected in parallel with others in a differential circuit. What is its effect?",
+   "options": [
+    "It adds current to the relay and raises sensitivity",
+    "None at all, because it has no primary current to transform",
+    "It draws exciting current from the others and lowers sensitivity",
+    "It raises the CT ratio of the others"
+   ],
+   "answer": 2,
+   "why": "The voltage across the common connection excites every connected CT, including the idle ones.",
+   "section": "5.8"
+  }
+ ],
+ "06": [
+  {
+   "q": "What does a differential relay compare?",
+   "options": [
+    "Current entering and leaving a protected zone",
+    "Frequency at the two ends of a line",
+    "Voltage magnitude and angle at two separate buses",
+    "Fault current in a zone with its normal load current"
+   ],
+   "answer": 0,
+   "why": "For load or an external fault the two are equal and the difference is nearly zero. An internal fault gives a large difference.",
+   "section": "6.2"
+  },
+  {
+   "q": "Why do percentage differential relays use restraint?",
+   "options": [
+    "To remove the need for CTs",
+    "To tolerate CT errors that grow with through current",
+    "To let the relay operate on low voltage as well as current",
+    "To slow the relay down for faults inside the zone"
+   ],
+   "answer": 1,
+   "why": "CT mismatch and saturation make false differential current for heavy external faults. Restraint raises the pickup as through current rises.",
+   "section": "6.2"
+  },
+  {
+   "q": "On an R-X diagram, what shape is a mho characteristic?",
+   "options": [
+    "A horizontal straight line",
+    "A circle centered on the origin",
+    "A circle through the origin",
+    "A vertical straight line"
+   ],
+   "answer": 2,
+   "why": "Passing through the origin makes the unit directional: it does not operate for faults behind it.",
+   "section": "6.5.7"
+  },
+  {
+   "q": "Which distance characteristic is not affected in reach by pure arc resistance at the fault, with no remote infeed?",
+   "options": [
+    "Reactance",
+    "Lens",
+    "Impedance circle",
+    "Mho"
+   ],
+   "answer": 0,
+   "why": "A reactance unit responds only to X. It must be supervised by a mho unit, because it would also operate on load.",
+   "section": "6.5.11"
+  },
+  {
+   "q": "A plain impedance relay (circle centered on the origin) needs what extra element on a line?",
+   "options": [
+    "A synchronism check",
+    "A second harmonic filter",
+    "A thermal unit",
+    "A directional unit"
+   ],
+   "answer": 3,
+   "why": "It operates equally for faults in front and behind, so direction must be added.",
+   "section": "6.5.6"
+  },
+  {
+   "q": "Why is current alone not enough to tell a fault at the end of a line from one just past the remote bus?",
+   "options": [
+    "The currents are practically the same",
+    "The relay voltage is zero in both cases",
+    "The fault types always differ",
+    "The current always reverses at the remote bus"
+   ],
+   "answer": 0,
+   "why": "The impedance between the two points is negligible. Time delay or a communication channel is needed to tell them apart.",
+   "section": "6.3"
+  },
+  {
+   "q": "What is the main weakness of remote backup?",
+   "options": [
+    "It works only for faults that involve ground, not for phase faults",
+    "It uses the same battery and trip coil as the breaker that failed",
+    "It needs a pilot channel",
+    "It is slow and can open more of the system than necessary"
+   ],
+   "answer": 3,
+   "why": "Its strength is that it is fully independent of the failed station.",
+   "section": "6.4"
+  },
+  {
+   "q": "What happens to the operating time of an inverse time-overcurrent relay as current rises?",
+   "options": [
+    "It rises",
+    "It stays constant",
+    "It becomes random",
+    "It falls"
+   ],
+   "answer": 3,
+   "why": "High current from nearby faults gives fast operation. Low current gives slow operation.",
+   "section": "6.5.1"
+  },
+  {
+   "q": "A relay is set on tap 5 and its CT ratio is 400:5. What primary current picks it up?",
+   "options": [
+    "500 A",
+    "400 A",
+    "2000 A",
+    "80 A"
+   ],
+   "answer": 1,
+   "why": "5 A × 80 = 400 A.",
+   "section": "6.5.1"
+  },
+  {
+   "q": "Why does a ground distance unit need zero-sequence compensation?",
+   "options": [
+    "The ground fault current is always smaller than the load current",
+    "The line's positive-sequence impedance changes when a fault occurs",
+    "The line's zero-sequence impedance differs from its positive-sequence impedance",
+    "The VT is connected in delta"
+   ],
+   "answer": 2,
+   "why": "Without compensation, V/I for a ground fault does not equal the positive-sequence impedance to the fault.",
+   "section": "6.6"
+  }
+ ],
+ "07": [
+  {
+   "q": "In an ungrounded system, a solid ground fault occurs on phase A. What happens to the voltages of phases B and C to ground?",
+   "options": [
+    "They double",
+    "They stay the same as before the fault",
+    "They rise to about 1.73 times normal",
+    "They fall to about 0.58 times normal"
+   ],
+   "answer": 2,
+   "why": "Phase A moves to ground potential, so the other two phases see full line-to-line voltage to ground.",
+   "section": "7.2"
+  },
+  {
+   "q": "What limits the current for a single ground fault on an ungrounded system?",
+   "options": [
+    "The transformer leakage reactance",
+    "The system's capacitance to ground",
+    "The neutral resistor",
+    "The load impedance"
+   ],
+   "answer": 1,
+   "why": "The only return path is through the distributed capacitance, so the current is small.",
+   "section": "7.2"
+  },
+  {
+   "q": "What is the main danger of an ungrounded system with an arcing ground fault?",
+   "options": [
+    "The fault current is too high for the breakers to interrupt",
+    "The line voltages collapse",
+    "All loads on the feeder lose their supply at the first fault",
+    "Repeated restrikes can build up high transient overvoltage"
+   ],
+   "answer": 3,
+   "why": "Each restrike can overshoot from the trapped voltage, stepping toward 3, 5 or more times normal.",
+   "section": "7.3"
+  },
+  {
+   "q": "In high-resistance grounding, how is the resistor usually chosen?",
+   "options": [
+    "Its fault current is about equal to the three-phase fault current of the system",
+    "It is as large as possible",
+    "Its resistance is about equal to the leakage reactance of the supply transformer",
+    "Its fault current is about equal to or slightly above the total capacitive current"
+   ],
+   "answer": 3,
+   "why": "This keeps the fault current low and holds transient overvoltage to about 2.5 times normal.",
+   "section": "7.5.2"
+  },
+  {
+   "q": "How does a zigzag transformer help an ungrounded system?",
+   "options": [
+    "It provides a low-impedance path for zero-sequence current only",
+    "It raises the line voltage",
+    "It provides a high-impedance path that blocks zero-sequence current",
+    "It carries the unbalanced load of the feeder in normal service"
+   ],
+   "answer": 0,
+   "why": "Positive- and negative-sequence currents see only its high magnetizing impedance, so it acts as a ground source.",
+   "section": "7.7"
+  },
+  {
+   "q": "For which case is solid grounding generally used?",
+   "options": [
+    "Large motors at 4 kV",
+    "Medium-voltage motors and mine supplies",
+    "Systems below 1000 V and most utility transmission",
+    "Generators connected in unit with a transformer"
+   ],
+   "answer": 2,
+   "why": "It allows line-to-neutral insulation and gives large, easily detected ground-fault currents.",
+   "section": "7.8, 7.11"
+  },
+  {
+   "q": "What makes ferroresonance likely on a distribution circuit?",
+   "options": [
+    "One or two open phases feeding a lightly loaded ungrounded transformer through cable",
+    "A solidly grounded primary with heavy load",
+    "A high-resistance neutral on a generator that feeds its own step-up transformer",
+    "A three-phase fault close to the secondary terminals of a heavily loaded transformer"
+   ],
+   "answer": 0,
+   "why": "Cable capacitance in series with the transformer's magnetizing reactance can resonate when phases are switched one at a time.",
+   "section": "7.9"
+  },
+  {
+   "q": "A single VT is connected from one phase to ground on an ungrounded system. What is the risk?",
+   "options": [
+    "Excessive fault current to ground",
+    "Loss of the other two phases",
+    "Reversal of the phase sequence",
+    "Neutral inversion and ferroresonance"
+   ],
+   "answer": 3,
+   "why": "The VT's inductive reactance can combine with the system capacitance to shift the neutral outside the voltage triangle.",
+   "section": "7.4.2"
+  },
+  {
+   "q": "What is the purpose of the ground mat in a substation?",
+   "options": [
+    "To reduce lightning strikes",
+    "To raise the zero-sequence impedance of the station",
+    "To carry the unbalanced load current back",
+    "To keep touch and step voltages low for people"
+   ],
+   "answer": 3,
+   "why": "Bonding all frames to the mat keeps everything a person can touch at nearly the same potential during a fault.",
+   "section": "7.10"
+  },
+  {
+   "q": "Resonant grounding uses a neutral reactor tuned to what?",
+   "options": [
+    "The leakage reactance of the supply transformer",
+    "The third harmonic",
+    "The total capacitance to ground of the system",
+    "The inductance of the connected motor load"
+   ],
+   "answer": 2,
+   "why": "The reactor current cancels the capacitive fault current, so an arc tends to go out by itself.",
+   "section": "7.5.1"
+  }
+ ],
+ "08": [
+  {
+   "q": "Why is differential protection the first choice for generator stator phase faults?",
+   "options": [
+    "It detects turn-to-turn faults in every design",
+    "It is fast, sensitive and not affected by load",
+    "It needs no CTs",
+    "It protects the field winding"
+   ],
+   "answer": 1,
+   "why": "It covers phase faults in the zone quickly. Turn-to-turn faults need other methods, such as split-phase protection.",
+   "section": "8.3"
+  },
+  {
+   "q": "After a generator trips for an internal fault, why does the fault current not stop at once?",
+   "options": [
+    "The station battery feeds the fault until the breaker opens",
+    "The breaker recloses",
+    "The governor holds the speed, so the field must stay on",
+    "The flux in the machine keeps supplying it for several seconds"
+   ],
+   "answer": 3,
+   "why": "The field flux decays slowly, for about 8 to 16 seconds, so fast detection matters all the more.",
+   "section": "8.3"
+  },
+  {
+   "q": "Which protection covers the part of a high-resistance grounded stator winding near the neutral?",
+   "options": [
+    "Third-harmonic voltage or injection schemes",
+    "The 51V relay",
+    "The 87 phase differential relay of the stator",
+    "A 59G overvoltage relay set at 5% voltage"
+   ],
+   "answer": 0,
+   "why": "A fault close to the neutral gives almost no fundamental voltage across the grounding resistor.",
+   "section": "8.7.6"
+  },
+  {
+   "q": "What does the 46 relay on a generator protect against?",
+   "options": [
+    "Turbine damage from loss of the prime mover",
+    "Core heating from too much voltage for the frequency",
+    "Field ground faults",
+    "Rotor heating from negative-sequence current"
+   ],
+   "answer": 3,
+   "why": "Unbalanced stator current induces double-frequency currents in the rotor surface, which heat it quickly.",
+   "section": "8.6"
+  },
+  {
+   "q": "Which device detects a generator that is running as a motor?",
+   "options": [
+    "32",
+    "40",
+    "24",
+    "59"
+   ],
+   "answer": 0,
+   "why": "A reverse-power relay senses real power flowing into the machine after the prime mover is lost.",
+   "section": "8.12.1"
+  },
+  {
+   "q": "Why does a 51V relay use voltage control or restraint?",
+   "options": [
+    "Sustained generator fault current is always too high for a plain time relay",
+    "It protects the VTs",
+    "Sustained generator fault current can be lower than full-load current",
+    "The relay must operate for overvoltage as well as for overcurrent"
+   ],
+   "answer": 2,
+   "why": "As the machine reactance rises to its synchronous value, the current decays. Low voltage tells a fault from load.",
+   "section": "8.5.1"
+  },
+  {
+   "q": "Loss of field moves the impedance seen at the generator terminals where?",
+   "options": [
+    "Into the second quadrant",
+    "Far to the right along the R axis, away from the origin",
+    "Into the lower half of the R-X plane, the negative X region",
+    "Into the first quadrant, close to the normal load point"
+   ],
+   "answer": 2,
+   "why": "The machine draws reactive power from the system, so X becomes negative.",
+   "section": "8.11.1"
+  },
+  {
+   "q": "A single ground on a generator field winding does no immediate harm. Why is it still detected?",
+   "options": [
+    "It trips the 87 relay",
+    "A second ground would short part of the field and cause vibration",
+    "The first ground stops the exciter, so the unit loses synchronism",
+    "The first ground raises the terminal voltage above its limit"
+   ],
+   "answer": 1,
+   "why": "Two grounds unbalance the magnetic pull and can cause severe mechanical damage.",
+   "section": "8.9"
+  },
+  {
+   "q": "What does a 24 relay measure?",
+   "options": [
+    "Volts per hertz",
+    "Negative-sequence voltage",
+    "Reverse power",
+    "Field current"
+   ],
+   "answer": 0,
+   "why": "Core flux depends on voltage divided by frequency, so V/Hz detects overexcitation, even at low speed.",
+   "section": "8.12.2"
+  },
+  {
+   "q": "What must a utility confirm before it automatically recloses a line that has distributed generation?",
+   "options": [
+    "The generator is at full output and in step",
+    "The line has no fuses, or they have already blown",
+    "The load is at its peak",
+    "The line is dead, or the generation is disconnected"
+   ],
+   "answer": 3,
+   "why": "Reclosing onto an energized island can happen out of phase and damage the generator.",
+   "section": "8.19.1"
+  }
+ ],
+ "09": [
+  {
+   "q": "Which harmonic is used most often to tell magnetizing inrush from an internal fault?",
+   "options": [
+    "Fifth",
+    "Second",
+    "Seventh",
+    "Third"
+   ],
+   "answer": 1,
+   "why": "Inrush has a strong second harmonic, often 15 percent or more of the fundamental. Internal fault current has little.",
+   "section": "9.3.1"
+  },
+  {
+   "q": "When is transformer inrush most severe?",
+   "options": [
+    "When energized near voltage zero with residual flux of the wrong sign",
+    "When energized near voltage maximum with residual flux of the wrong sign",
+    "When already carrying full load with the tap changer at one end",
+    "When the tap changer is at midpoint"
+   ],
+   "answer": 0,
+   "why": "The required flux then starts far from the flux in the core, which drives the core deep into saturation.",
+   "section": "9.3.1"
+  },
+  {
+   "q": "In a scheme with electromechanical relays, how are the CTs on the wye side of a wye-delta transformer connected?",
+   "options": [
+    "In delta",
+    "In wye",
+    "In zigzag",
+    "In open delta"
+   ],
+   "answer": 0,
+   "why": "Delta CTs correct the 30° shift and trap zero-sequence current, so external ground faults do not operate the relay.",
+   "section": "9.6.1"
+  },
+  {
+   "q": "Which protection best detects a fault between a few turns of an oil-filled transformer?",
+   "options": [
+    "Phase differential with a high slope",
+    "Undervoltage",
+    "Time overcurrent on the source side",
+    "Sudden pressure or gas relay"
+   ],
+   "answer": 3,
+   "why": "Such faults change the terminal currents very little but quickly produce gas and pressure in the tank.",
+   "section": "9.15"
+  },
+  {
+   "q": "Which harmonic marks overexcitation of a transformer?",
+   "options": [
+    "Fifth",
+    "Second",
+    "Ninth",
+    "Fourth"
+   ],
+   "answer": 0,
+   "why": "Overexcited cores draw odd harmonics. The third is trapped in delta windings, so the fifth is used.",
+   "section": "9.3.2"
+  },
+  {
+   "q": "Why must a transformer differential relay be less sensitive than a bus or generator one?",
+   "options": [
+    "CT mismatch, tap changing and exciting current all cause false difference current",
+    "Transformer faults always give more current than faults on a bus or in a generator",
+    "Transformers have no internal faults",
+    "The oil slows the rise of fault current, so a sensitive relay would operate too late"
+   ],
+   "answer": 0,
+   "why": "Different voltage levels, ratios and CT types add to normal difference current.",
+   "section": "9.2"
+  },
+  {
+   "q": "A phase-to-ground fault on the grounded-wye side of a delta-wye bank gives 1.0 pu current there. What is the largest line current on the delta side?",
+   "options": [
+    "0.333 pu",
+    "1.73 pu",
+    "1.0 pu",
+    "0.577 pu"
+   ],
+   "answer": 3,
+   "why": "The fault looks like a phase-to-phase fault on the delta side, with 1/√3 per unit in two phases.",
+   "section": "9.19"
+  },
+  {
+   "q": "What continuous voltage must standard capacitor units withstand?",
+   "options": [
+    "100% of rated",
+    "150% of rated",
+    "110% of rated",
+    "200% of rated"
+   ],
+   "answer": 2,
+   "why": "Protection must trip the bank before the units left in a group stay above 110 percent.",
+   "section": "9.31"
+  },
+  {
+   "q": "Which reactor fault is hardest to detect electrically?",
+   "options": [
+    "Phase-to-ground at the line end",
+    "Bushing flashover",
+    "Three-phase at the terminals",
+    "Turn-to-turn"
+   ],
+   "answer": 3,
+   "why": "It changes the terminal current very little, and differential relays do not see it.",
+   "section": "9.25.3"
+  },
+  {
+   "q": "A transformer has no high-side breaker. How can a remote breaker be made to trip for a transformer fault?",
+   "options": [
+    "With a fault switch or a transfer-trip channel",
+    "With a surge arrester placed on the high side",
+    "By opening the transformer neutral during the fault",
+    "By raising the load"
+   ],
+   "answer": 0,
+   "why": "A fault switch creates a fault the remote relays can see. A channel sends the trip directly.",
+   "section": "9.14"
+  }
+ ],
+ "10": [
+  {
+   "q": "Why do bus faults need fast clearing, although they are rare?",
+   "options": [
+    "Fault current is too low for slow relays to detect with certainty",
+    "Fault current is very high and many circuits are affected",
+    "They are always temporary, so a fast reclose restores service",
+    "They occur only at low voltage"
+   ],
+   "answer": 1,
+   "why": "All sources feed the bus, so damage and disturbance to the system are severe.",
+   "section": "10.1"
+  },
+  {
+   "q": "On a single bus with one breaker per circuit, what must open for a bus fault?",
+   "options": [
+    "Only the nearest breaker",
+    "Two breakers",
+    "None",
+    "Every breaker on the bus"
+   ],
+   "answer": 3,
+   "why": "All circuits feed the fault, so the whole bus is lost. This is the main weakness of the layout.",
+   "section": "10.2"
+  },
+  {
+   "q": "In a ring bus, how many breakers open for a line fault?",
+   "options": [
+    "One",
+    "All of them",
+    "Two",
+    "Four"
+   ],
+   "answer": 2,
+   "why": "Each line sits between two breakers, and both must open.",
+   "section": "10.7"
+  },
+  {
+   "q": "Why does a ring bus not need separate bus protection?",
+   "options": [
+    "Each bus section is part of a line's protection zone",
+    "Its breakers open on overvoltage before a bus fault can develop",
+    "Its bus is insulated in a way that makes a fault impossible",
+    "It has a ground mat"
+   ],
+   "answer": 0,
+   "why": "The section between two breakers belongs to the connected line, whose relays cover it.",
+   "section": "10.7"
+  },
+  {
+   "q": "In a breaker-and-a-half scheme, a fault occurs on one main bus. What service is lost?",
+   "options": [
+    "Half of the lines, on the side of the fault",
+    "Every line, until the bus is repaired",
+    "None, if all breakers were closed",
+    "Only the transformers"
+   ],
+   "answer": 2,
+   "why": "The breakers next to that bus open, and every line stays fed from the other bus.",
+   "section": "10.8"
+  },
+  {
+   "q": "What is the worst CT condition for a bus differential scheme?",
+   "options": [
+    "An external fault with the faulted circuit's CT saturated",
+    "An internal fault with all the CTs working in their linear range",
+    "Light load on all circuits",
+    "An internal fault with one lightly loaded circuit out of service"
+   ],
+   "answer": 0,
+   "why": "That CT carries the sum of all the other currents, so it saturates first and leaves a false difference current.",
+   "section": "10.11"
+  },
+  {
+   "q": "How does a high-impedance bus differential relay stay stable when one CT saturates?",
+   "options": [
+    "Its long time delay lets the saturated CT recover before the relay trips",
+    "Its high impedance blocks the second harmonic made by the saturated CT",
+    "Its high impedance forces the error current through the saturated CT",
+    "It opens the CT circuit"
+   ],
+   "answer": 2,
+   "why": "The saturated CT looks like a low resistance, so little voltage appears across the relay.",
+   "section": "10.11.2"
+  },
+  {
+   "q": "What property of linear couplers removes the saturation problem?",
+   "options": [
+    "They have two iron cores",
+    "They use gapped steel cores",
+    "They work at high frequency",
+    "They have no iron core"
+   ],
+   "answer": 3,
+   "why": "Air-core couplers are linear at any current.",
+   "section": "10.11.3"
+  },
+  {
+   "q": "What does a partial differential scheme leave out?",
+   "options": [
+    "The trip circuit of the bus tie, which has its own lockout",
+    "CTs on the feeder circuits, which have their own relays",
+    "The trip coils of the breakers",
+    "CTs on the source circuits, which carry the most fault current"
+   ],
+   "answer": 1,
+   "why": "It sums only the source currents, so its relays must be coordinated in time with the feeders.",
+   "section": "10.12.3"
+  },
+  {
+   "q": "In the instantaneous blocking scheme, what blocks the bus relay?",
+   "options": [
+    "Second harmonic in the source transformer current",
+    "A lockout relay",
+    "Operation of an instantaneous relay on a feeder",
+    "A low voltage on the bus that is protected"
+   ],
+   "answer": 2,
+   "why": "If a feeder relay sees the fault, it is outside the bus. If none does, the source relay trips after a short delay.",
+   "section": "10.12.4"
+  }
+ ],
+ "11": [
+  {
+   "q": "What are the main limits that motor protection must respect?",
+   "options": [
+    "The speed of the driven load",
+    "The voltage rating of the motor and the interrupting rating of its breaker",
+    "The size of the feeder's fuse and the capacity of the supply transformer",
+    "Thermal and mechanical limits during starting, overload and unbalance"
+   ],
+   "answer": 3,
+   "why": "The relays should let the motor run up to its limits but not beyond them.",
+   "section": "11.5"
+  },
+  {
+   "q": "What is the typical impedance of a stalled induction motor, in per unit?",
+   "options": [
+    "About 0.15",
+    "About 0.01",
+    "About 1.0",
+    "About 3.0"
+   ],
+   "answer": 0,
+   "why": "It is nearly equal to the subtransient reactance, so starting current is about 6 to 7 times rated.",
+   "section": "11.4"
+  },
+  {
+   "q": "How does the negative-sequence impedance of a running motor compare with its value at standstill?",
+   "options": [
+    "It is about one tenth",
+    "It is ten times as large",
+    "It is nearly the same",
+    "It is zero"
+   ],
+   "answer": 2,
+   "why": "The rotor moves at nearly twice synchronous speed relative to the negative-sequence field, so the impedance stays low.",
+   "section": "11.4"
+  },
+  {
+   "q": "Why can a small voltage unbalance overheat a motor?",
+   "options": [
+    "Low negative-sequence impedance turns it into a large negative-sequence current",
+    "Unbalance raises the supply frequency, so the iron losses rise with its square",
+    "It raises the power factor",
+    "Unbalance lowers the slip to zero, so the cooling fan no longer moves enough air"
+   ],
+   "answer": 0,
+   "why": "An unbalance of a few percent can produce a negative-sequence current several times as large in per unit.",
+   "section": "11.11"
+  },
+  {
+   "q": "What is the preferred ground-fault detector for a motor whose cables fit through the opening?",
+   "options": [
+    "A flux-summation CT with an instantaneous relay",
+    "A reverse-power relay",
+    "Three phase CTs with a sensitive residual relay",
+    "A neutral overvoltage relay"
+   ],
+   "answer": 0,
+   "why": "Balanced starting current cancels in the core, so the relay can be both sensitive and secure.",
+   "section": "11.8"
+  },
+  {
+   "q": "A motor takes longer to start than its locked-rotor thermal limit allows it to stand still. Which method solves this?",
+   "options": [
+    "A second ground relay (50G), set to pick up while the motor is starting",
+    "A larger fuse",
+    "A longer time-overcurrent delay, set above the full accelerating time of the motor",
+    "A distance relay (21), or a speed switch, that detects whether the rotor turns"
+   ],
+   "answer": 3,
+   "why": "As the motor speeds up, the impedance grows and moves out of the 21 circle. If it stays inside, the rotor is stalled.",
+   "section": "11.10"
+  },
+  {
+   "q": "When may an induction motor be reconnected to a source safely after a loss of supply?",
+   "options": [
+    "After its residual voltage has fallen to about 33% or less",
+    "At any time, because an induction motor has no residual voltage",
+    "Within one cycle, while its residual voltage is still about 100%",
+    "Only after an hour"
+   ],
+   "answer": 0,
+   "why": "Reconnecting to a high residual voltage out of phase gives severe transient torque.",
+   "section": "11.14"
+  },
+  {
+   "q": "What happens when the phase sequence of a motor supply is reversed?",
+   "options": [
+    "All the voltage becomes negative sequence and the motor turns backward",
+    "The current falls to zero, because the rotor and field turn together",
+    "Nothing changes, because an induction motor has no fixed direction",
+    "The motor stops at once"
+   ],
+   "answer": 0,
+   "why": "A negative-sequence voltage relay detects this.",
+   "section": "11.12"
+  },
+  {
+   "q": "What extra protection does a synchronous motor need?",
+   "options": [
+    "Loss of field and pull-out protection",
+    "Bus differential and breaker failure",
+    "Zero-sequence voltage and blocking",
+    "A second set of phase CTs"
+   ],
+   "answer": 0,
+   "why": "Without field, or after pulling out of step, the machine and its field windings can be damaged.",
+   "section": "11.17"
+  },
+  {
+   "q": "Why should repeated starts be limited?",
+   "options": [
+    "Each start lowers the supply frequency, and other motors slow down with it",
+    "Each start saturates the CTs, and the relays stay blind until the flux decays",
+    "Each start heats the rotor, and heat builds up if there is no time to cool",
+    "The motor reverses"
+   ],
+   "answer": 2,
+   "why": "Starting current is about six times rated, so rotor heating is many times normal.",
+   "section": "11.15"
+  }
+ ],
+ "12": [
+  {
+   "q": "A line has a source-to-line impedance ratio (SIR) of 6. How is it classed?",
+   "options": [
+    "Short",
+    "Medium",
+    "Radial",
+    "Long"
+   ],
+   "answer": 0,
+   "why": "Above about 4 a line is classed as short. Fault current then barely changes along it, so current-based relays cannot tell where the fault is.",
+   "section": "12.2"
+  },
+  {
+   "q": "Which device counts the operations of an upstream recloser and opens while the line is dead?",
+   "options": [
+    "Differential relay",
+    "Synchronism-check relay",
+    "Sectionalizer",
+    "Fuse"
+   ],
+   "answer": 2,
+   "why": "A sectionalizer cannot interrupt fault current, so it opens after a set number of counts during a dead time.",
+   "section": "12.3.3"
+  },
+  {
+   "q": "What are the parts of the coordinating time interval?",
+   "options": [
+    "Breaker clearing time, relay overtravel and a safety margin",
+    "CT ratio error, relay burden and the tap setting",
+    "Zone 1 delay, Zone 2 delay and a reclosing interval",
+    "Load current, voltage and power factor"
+   ],
+   "answer": 0,
+   "why": "It is commonly about 0.3 s, within a range of 0.2 to 0.5 s.",
+   "section": "12.3.4"
+  },
+  {
+   "q": "What is fuse saving?",
+   "options": [
+    "The fuse is rated above the largest fault current so that it never needs to be replaced",
+    "The breaker trips fast once so that a temporary fault clears before the fuse melts",
+    "The fuse melts first for every fault so that the breaker never has to trip or reclose",
+    "The fuse is replaced by a link"
+   ],
+   "answer": 1,
+   "why": "If the fault remains after the fast trip and reclose, a delayed trip lets the fuse clear it.",
+   "section": "12.6"
+  },
+  {
+   "q": "What is a typical Zone 1 setting for a phase distance relay?",
+   "options": [
+    "About 90% of the line",
+    "120% of the line",
+    "50% of the line",
+    "100% of the line plus the next line"
+   ],
+   "answer": 0,
+   "why": "The remaining margin avoids overreach from errors in CTs, VTs, relays and line data.",
+   "section": "12.12"
+  },
+  {
+   "q": "How does infeed at a tap between the relay and the fault affect a distance relay?",
+   "options": [
+    "The impedance seen is larger, so it underreaches",
+    "The impedance seen is smaller, so it overreaches",
+    "There is no effect",
+    "The relay sees a reverse fault"
+   ],
+   "answer": 0,
+   "why": "The tap current adds voltage drop that the relay sees but does not measure as current.",
+   "section": "12.13"
+  },
+  {
+   "q": "Parallel lines on one tower couple strongly in which sequence?",
+   "options": [
+    "Zero",
+    "Positive and negative equally",
+    "Positive",
+    "Negative"
+   ],
+   "answer": 0,
+   "why": "Mutual zero-sequence impedance can be 50 to 70 percent of the self-impedance. For the other sequences it is only a few percent.",
+   "section": "12.24"
+  },
+  {
+   "q": "Why may the neutral current of an autotransformer be unsuitable for polarizing?",
+   "options": [
+    "It contains only positive-sequence current",
+    "It is always zero for faults that involve ground",
+    "It is too large",
+    "Its direction can reverse for faults on the two sides"
+   ],
+   "answer": 3,
+   "why": "A polarizing quantity must keep the same direction for every fault it serves.",
+   "section": "12.20"
+  },
+  {
+   "q": "What starts a breaker failure timer?",
+   "options": [
+    "Loss of load on the feeder, with normal voltage on the bus",
+    "Operation of the reclosing relay, with the breaker already open",
+    "An overvoltage",
+    "Operation of the primary protection, with current still flowing"
+   ],
+   "answer": 3,
+   "why": "If the current has not stopped when the timer ends, the adjacent breakers are tripped.",
+   "section": "12.27"
+  },
+  {
+   "q": "Why is cold-load pickup a concern for feeder relays?",
+   "options": [
+    "Fault current in cold weather can be several times lower than the relay's pickup",
+    "A cold breaker takes several minutes to close after a long outage",
+    "Cold conductors have no current",
+    "Load after a long outage can be several times normal for some minutes"
+   ],
+   "answer": 3,
+   "why": "Loads that normally cycle all start together, so the relay must not trip on this current.",
+   "section": "12.5"
+  }
+ ],
+ "13": [
+  {
+   "q": "What can pilot protection do that distance relays alone cannot?",
+   "options": [
+    "Clear faults at high speed from all terminals over 100% of the line",
+    "Shorten the breaker's opening time",
+    "Detect faults on the line without current or voltage transformers",
+    "Clear faults without any breaker at the remote terminal of the line"
+   ],
+   "answer": 0,
+   "why": "Zone 1 relays at the two ends together give high-speed clearing at both ends for only the middle part of the line.",
+   "section": "13.1"
+  },
+  {
+   "q": "In directional comparison blocking, when is a signal sent?",
+   "options": [
+    "During external faults, to stop the other end from tripping",
+    "Continuously in normal operation, to block every trip",
+    "During internal faults, to permit the other end to trip",
+    "Only when the channel fails"
+   ],
+   "answer": 0,
+   "why": "The end that sees the fault behind it sends a block. No signal is needed to trip for an internal fault.",
+   "section": "13.4"
+  },
+  {
+   "q": "Why is power-line carrier a good match for a blocking scheme?",
+   "options": [
+    "A fault on the line makes the signal stronger, so the trip command is sure to arrive",
+    "A carrier signal carries far more data than fiber, so the ends can compare samples",
+    "A fault on the line may stop the signal, but no signal is needed to trip",
+    "It works only on dead lines"
+   ],
+   "answer": 2,
+   "why": "In a transfer trip scheme, the internal fault itself could interrupt the signal that is required.",
+   "section": "13.4"
+  },
+  {
+   "q": "What does an unblocking scheme do when the signal disappears during a fault?",
+   "options": [
+    "It allows tripping for a short window, then locks out",
+    "It recloses the breaker",
+    "It trips at once, with no need for a fault detector",
+    "It blocks tripping until the channel is repaired"
+   ],
+   "answer": 0,
+   "why": "The window, about 150 ms, covers a loss of signal caused by an internal fault. A longer loss is treated as a channel failure.",
+   "section": "13.5"
+  },
+  {
+   "q": "What must be true for either end to trip in a permissive overreaching (POTT) scheme?",
+   "options": [
+    "A signal arrives from the other end, and no local relay has operated",
+    "Its own overreaching relay operates and a signal arrives from the other end",
+    "Its own underreaching relay operates, and no signal arrives from the other end",
+    "Both breakers are open"
+   ],
+   "answer": 1,
+   "why": "Each end needs the other's agreement that the fault is in the forward direction.",
+   "section": "13.6"
+  },
+  {
+   "q": "What does weak-infeed logic solve?",
+   "options": [
+    "The weak end has too little fault current to operate its relays and give permission",
+    "Too much load on a strong line",
+    "The strong end has so much fault current that its CTs saturate and it cannot send permission",
+    "The weak end has lost its battery, so its breaker must be tripped from the strong end"
+   ],
+   "answer": 0,
+   "why": "The logic echoes the received signal back if no reverse fault is seen, so the strong end can trip.",
+   "section": "13.14.2"
+  },
+  {
+   "q": "What problem does transient (current reversal) blocking address?",
+   "options": [
+    "Slow decay of the DC offset in the CTs of a parallel line when a fault begins",
+    "Sudden change of current direction on a healthy parallel line when a breaker opens",
+    "Reversed CT polarity",
+    "Second-harmonic current from a transformer when a parallel line is switched on"
+   ],
+   "answer": 1,
+   "why": "The directional relays at the two ends may briefly disagree while the signal resets, so tripping is blocked for a short time.",
+   "section": "13.14.1"
+  },
+  {
+   "q": "What is needed for a line current differential relay to compare currents correctly?",
+   "options": [
+    "Samples from both ends lined up in time",
+    "The same load current at both ends of the line",
+    "The same relay maker as the breaker",
+    "A power-line carrier channel on each phase"
+   ],
+   "answer": 0,
+   "why": "A time error looks like a phase error, which creates false differential current.",
+   "section": "13.17.2"
+  },
+  {
+   "q": "Why are pilot schemes based on current less affected by system swings?",
+   "options": [
+    "They are switched off when a swing begins",
+    "A swing is through current, equal at both ends",
+    "A swing has no current, only a voltage change",
+    "They sample faster than the swing"
+   ],
+   "answer": 1,
+   "why": "Distance-based schemes see a changing impedance and may operate, but the current entering and leaving the line still matches.",
+   "section": "13.8, 14.5"
+  },
+  {
+   "q": "What is a direct benefit of single-pole tripping?",
+   "options": [
+    "The two sound phases keep transferring power, which helps stability",
+    "The faulted phase stays in service, which avoids the need for reclosing",
+    "The ground relays need no settings, which makes coordination simpler",
+    "The arc goes out sooner"
+   ],
+   "answer": 0,
+   "why": "Only the faulted phase opens. The arc takes longer to go out, because the sound phases couple energy into it.",
+   "section": "13.11"
+  }
+ ],
+ "14": [
+  {
+   "q": "What sets the most power that can be sent across a lossless tie?",
+   "options": [
+    "Both end voltages and the total reactance between them",
+    "The line resistance and the power factor of the load at the far end",
+    "The settings of the overcurrent relays at both ends of the tie",
+    "The speed of the governor"
+   ],
+   "answer": 0,
+   "why": "P = VS·VR·sin φ / X, which is largest at 90°.",
+   "section": "14.2"
+  },
+  {
+   "q": "Transient stability is the ability of a system to do what?",
+   "options": [
+    "Follow slow daily changes in the load",
+    "Hold every bus at exactly 1.0 pu voltage",
+    "Stay in step after a large, sudden disturbance",
+    "Carry harmonics"
+   ],
+   "answer": 2,
+   "why": "Faults, line trips and loss of large loads or generators are such disturbances.",
+   "section": "14.4"
+  },
+  {
+   "q": "How does fast fault clearing help stability?",
+   "options": [
+    "It raises the inertia of the generator during the fault",
+    "It increases the reactance",
+    "It lowers the mechanical power before the fault",
+    "It reduces the accelerating area on the power-angle curve"
+   ],
+   "answer": 3,
+   "why": "Generators speed up less, so there is more room to slow them down after the fault.",
+   "section": "14.4"
+  },
+  {
+   "q": "How can a distance relay tell a swing from a fault?",
+   "options": [
+    "By the second harmonic in the phase current",
+    "By the slower rate of change of impedance",
+    "By the direction of the load",
+    "By the zero-sequence current in the neutral"
+   ],
+   "answer": 1,
+   "why": "A fault crosses two characteristics almost at once. A swing takes longer, about 60 ms or more between them.",
+   "section": "14.6"
+  },
+  {
+   "q": "Where should a system be separated after it loses synchronism?",
+   "options": [
+    "At every tie line at once, whatever the power flow",
+    "At the largest generator only",
+    "At the bus nearest the fault that started the swing",
+    "Where load and generation nearly match on both sides"
+   ],
+   "answer": 3,
+   "why": "The parts can then keep running and be tied together again later.",
+   "section": "14.6"
+  },
+  {
+   "q": "Why is automatic reclosing not normally used on underground feeders?",
+   "options": [
+    "Cables have no fault current",
+    "Relays cannot detect cable faults",
+    "Cable faults are usually permanent",
+    "Cable breakers cannot close"
+   ],
+   "answer": 2,
+   "why": "Reclosing would only add damage. Faults on overhead lines are mostly temporary.",
+   "section": "14.8"
+  },
+  {
+   "q": "Why is high-speed reclosing avoided near large turbine generators?",
+   "options": [
+    "It can cause damaging shaft torque if the fault is still there",
+    "It overheats the exciter",
+    "It uses up the energy of the battery before the next trip",
+    "It can reverse the phase sequence if the fault is still there"
+   ],
+   "answer": 0,
+   "why": "Repeated shocks add to fatigue in long shafts.",
+   "section": "14.9"
+  },
+  {
+   "q": "What does underfrequency load shedding respond to?",
+   "options": [
+    "A ground fault",
+    "Too much reactive power",
+    "High voltage",
+    "More load than generation"
+   ],
+   "answer": 3,
+   "why": "Frequency falls when generation is short. Load is dropped in steps to restore the balance.",
+   "section": "14.12"
+  },
+  {
+   "q": "Which problem calls for undervoltage load shedding instead?",
+   "options": [
+    "A shortage of generation with voltage near normal",
+    "A shortage of reactive power with frequency near normal",
+    "A generator overspeed after a loss of load",
+    "Transformer inrush"
+   ],
+   "answer": 1,
+   "why": "Voltage collapse may happen with frequency almost unchanged, so frequency relays do not see it.",
+   "section": "14.16, 14.17"
+  },
+  {
+   "q": "What does a seal-in relay do in a trip circuit?",
+   "options": [
+    "It blocks reclosing until an operator resets the lockout relay by hand",
+    "It opens the relay contact early so that the trip coil cannot overheat",
+    "It charges the battery",
+    "It bypasses the relay contact and holds the circuit until the breaker opens"
+   ],
+   "answer": 3,
+   "why": "The protective relay's light contact then does not have to interrupt the trip-coil current.",
+   "section": "14.20.2"
+  }
+ ],
+ "15": [
+  {
+   "q": "What does the analog-to-digital converter do in a numerical relay?",
+   "options": [
+    "Turns the processor's trip decision into a contact output",
+    "Turns the station battery voltage into a 5 V supply",
+    "Turns sampled currents and voltages into numbers",
+    "Raises the ratio of the CTs"
+   ],
+   "answer": 2,
+   "why": "The processor works on numbers, so waveforms are filtered, sampled and converted first.",
+   "section": "15.2"
+  },
+  {
+   "q": "In Boolean relay logic, what is 1 + 1?",
+   "options": [
+    "0",
+    "1",
+    "10",
+    "2"
+   ],
+   "answer": 1,
+   "why": "The plus sign means OR. The result can only be 0 or 1.",
+   "section": "15.5.1"
+  },
+  {
+   "q": "By De Morgan's laws, NOT (A AND B) is the same as which expression?",
+   "options": [
+    "(NOT A) OR (NOT B)",
+    "NOT A AND B",
+    "A OR B",
+    "(NOT A) AND (NOT B)"
+   ],
+   "answer": 0,
+   "why": "Inverting an AND gives an OR of the inverted terms.",
+   "section": "15.5.1"
+  },
+  {
+   "q": "Why can CTs on both sides of a wye-delta transformer be connected in wye with a numerical differential relay?",
+   "options": [
+    "The relay compares magnitudes only and ignores all phase angles",
+    "The transformer has no phase shift when the relay is numerical",
+    "The relay corrects phase shift and removes zero sequence in software",
+    "CT saturation is impossible"
+   ],
+   "answer": 2,
+   "why": "This simplifies wiring and leaves the phase currents available for other functions.",
+   "section": "15.9"
+  },
+  {
+   "q": "What do self-tests in a numerical relay improve most?",
+   "options": [
+    "Fault current level",
+    "Knowledge that the relay is healthy between tests",
+    "Speed of the breaker when the relay trips",
+    "Accuracy of the CTs during heavy faults"
+   ],
+   "answer": 1,
+   "why": "An alarm is raised when many types of failure occur, instead of a failure staying hidden until the next fault.",
+   "section": "15.6"
+  },
+  {
+   "q": "Which failure is a relay's self-test least likely to find?",
+   "options": [
+    "A failed power supply",
+    "A stopped processor",
+    "A memory error",
+    "A wrong setting"
+   ],
+   "answer": 3,
+   "why": "The relay does what it is told. Settings must be checked by review and testing.",
+   "section": "15.6, 15.11"
+  },
+  {
+   "q": "What is an event report?",
+   "options": [
+    "The maker's test certificate",
+    "A record of currents, voltages and element states around an operation",
+    "A monthly count of the outages on each protected line",
+    "A list of all the relay's settings and its firmware version"
+   ],
+   "answer": 1,
+   "why": "It shows what the relay saw and did before, during and after the event.",
+   "section": "15.10"
+  },
+  {
+   "q": "Why should firmware versions be recorded and controlled?",
+   "options": [
+    "The relay erases its settings after each trip",
+    "New firmware changes the CT ratio and polarity",
+    "The law forbids updates",
+    "Behavior and setting software can differ between versions"
+   ],
+   "answer": 3,
+   "why": "A defect may affect every relay of a type, so the owner must know where each version is in use.",
+   "section": "15.12"
+  },
+  {
+   "q": "What is a common source of error in single-ended impedance fault location?",
+   "options": [
+    "Breaker opening time combined with battery voltage",
+    "Fault resistance combined with infeed from the far end",
+    "The breaker's age",
+    "Conductor sag combined with a high ambient temperature"
+   ],
+   "answer": 1,
+   "why": "The far-end current shifts the angle of the voltage drop across the fault resistance, which adds a false reactance.",
+   "section": "15.13"
+  },
+  {
+   "q": "How are relays usually connected to a communications processor in a star arrangement?",
+   "options": [
+    "All of them share one pair of wires to the processor",
+    "Each has its own direct link to the processor",
+    "They use the trip circuit",
+    "They are chained, each one passing on the next one's data"
+   ],
+   "answer": 1,
+   "why": "One failed link affects only one relay. In a multidrop network all devices share the same line.",
+   "section": "15.14"
+  }
+ ],
+ "16": [
+  {
+   "q": "Under NERC PRC-004, what must an owner do with a protection misoperation?",
+   "options": [
+    "Report it only if customer load was interrupted",
+    "Ignore it if the breaker reclosed",
+    "Replace the relay with a new type from another maker",
+    "Analyze it and carry out a corrective action plan"
+   ],
+   "answer": 3,
+   "why": "The aim is to stop the same cause from acting again.",
+   "section": "16.4"
+  },
+  {
+   "q": "Which of these counts as a misoperation?",
+   "options": [
+    "A relay trips on heavy load with no fault",
+    "A technician trips a breaker by accident during testing",
+    "Backup trips after a breaker fails to open",
+    "Zone 1 trips for a fault inside its zone"
+   ],
+   "answer": 0,
+   "why": "A trip with no fault or abnormal condition in the zone is a misoperation. Correct backup and accidental trips during on-site work are not.",
+   "section": "16.5"
+  },
+  {
+   "q": "What is a dynamic disturbance recorder best suited for?",
+   "options": [
+    "Power swings and slow oscillations over seconds to minutes",
+    "The first microseconds of a lightning surge on a line",
+    "The temperature inside a relay",
+    "The number of breaker operations and the wear of contacts"
+   ],
+   "answer": 0,
+   "why": "It records phasors and RMS values over a long time. Fault recorders capture short, detailed waveforms.",
+   "section": "16.6.2"
+  },
+  {
+   "q": "What makes phasor measurement units useful across a wide area?",
+   "options": [
+    "They sample more slowly than SCADA",
+    "They trip the breakers directly, with no relay between them",
+    "They need no voltage or current transformers at the station",
+    "Their measurements share a common, precise time reference"
+   ],
+   "answer": 3,
+   "why": "Time from satellites lets angles at distant stations be compared.",
+   "section": "16.6.2"
+  },
+  {
+   "q": "What was a common factor in several of the large blackouts?",
+   "options": [
+    "The frequency rose too high",
+    "Generators tripped first, before any line had been lost",
+    "Every relay that operated was solid state, with no self-test",
+    "Relays tripped lines on heavy load or swings, not on faults"
+   ],
+   "answer": 3,
+   "why": "Such trips move load onto other lines, and the failure spreads. This led to loadability standards.",
+   "section": "16.7"
+  },
+  {
+   "q": "In the 2003 Northeast blackout, what began the loss of several lines?",
+   "options": [
+    "An earthquake",
+    "Ice on the conductors during a storm",
+    "Contact with trees under heavy load",
+    "Failure of an underground cable joint"
+   ],
+   "answer": 2,
+   "why": "Sagging lines touched trees that had not been cut back. Loss of alarms hid the problem from operators.",
+   "section": "16.7.3"
+  },
+  {
+   "q": "Which load condition is used to check relay loadability in PRC-023?",
+   "options": [
+    "1.1 pu voltage and 0°",
+    "0.5 pu voltage and a 60° power factor angle",
+    "0.85 pu voltage and a 30° power factor angle",
+    "1.0 pu voltage and a power factor of unity"
+   ],
+   "answer": 2,
+   "why": "These represent a stressed but recoverable system.",
+   "section": "16.9.1"
+  },
+  {
+   "q": "If a mho relay fails the loadability check, what change keeps the line protected?",
+   "options": [
+    "Turn off the breaker failure relay",
+    "Remove the mho relay, and depend on the remote terminals to clear every line fault",
+    "Raise the CT ratio, and leave the relay's characteristic and its settings as they are",
+    "Use a characteristic with a narrower resistive reach, or load encroachment logic"
+   ],
+   "answer": 3,
+   "why": "The reach along the line angle stays the same, while the reach toward load is cut back.",
+   "section": "16.9.1"
+  },
+  {
+   "q": "What is the purpose of switch-on-to-fault protection?",
+   "options": [
+    "To trip fast when a breaker closes onto a close-in three-phase fault",
+    "To shed load",
+    "To detect an open fuse in the voltage circuit before closing",
+    "To reclose a breaker faster after a temporary single-phase fault"
+   ],
+   "answer": 0,
+   "why": "With no voltage before closing, a distance relay has no memory voltage to polarize it.",
+   "section": "16.9.4"
+  },
+  {
+   "q": "Why must generator protection be coordinated with transmission protection?",
+   "options": [
+    "So that lines never trip while a generator is still connected to them",
+    "So that units stay connected during faults and swings that the system can survive",
+    "So that units trip before the lines during any fault or swing on the system",
+    "So that load is shed sooner"
+   ],
+   "answer": 1,
+   "why": "Unneeded loss of generators during a disturbance makes it worse.",
+   "section": "16.11"
+  }
+ ]
+}

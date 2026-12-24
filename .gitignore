@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+_previous-site/
+lectures/.part*

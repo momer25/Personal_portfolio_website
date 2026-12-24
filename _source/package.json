@@ -1,0 +1,7 @@
+{
+  "name": "protection-course",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "temml": "^0.11.0" }
+}

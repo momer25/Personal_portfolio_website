@@ -1,0 +1,297 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.73,
+  "title": "Protection limits damage. It does not prevent faults.",
+  "sections": [
+   "1.1"
+  ]
+ },
+ {
+  "t": 88.41,
+  "title": "How common are the different faults?",
+  "sections": [
+   "1.1"
+  ]
+ },
+ {
+  "t": 150.32,
+  "title": "Shunt faults, series faults, and where faults come from",
+  "sections": [
+   "1.1"
+  ]
+ },
+ {
+  "t": 206.79,
+  "title": "From disk to processor: three generations of relay",
+  "sections": [
+   "1.2"
+  ]
+ },
+ {
+  "t": 275.2,
+  "title": "Inside any relay: the same four blocks",
+  "sections": [
+   "1.2"
+  ]
+ },
+ {
+  "t": 319.91,
+  "title": "A relay system is a chain",
+  "sections": [
+   "1.2"
+  ]
+ },
+ {
+  "t": 372.15,
+  "title": "Relay and breaker are a team",
+  "sections": [
+   "1.2",
+   "1.3"
+  ]
+ },
+ {
+  "t": 436.27,
+  "title": "The circuit breaker interrupts at current zero",
+  "sections": [
+   "1.3"
+  ]
+ },
+ {
+  "t": 497.03,
+  "title": "Dead tank and live tank construction",
+  "sections": [
+   "1.3"
+  ]
+ },
+ {
+  "t": 549.81,
+  "title": "Independent poles",
+  "sections": [
+   "1.3"
+  ]
+ },
+ {
+  "t": 596.56,
+  "title": "Device numbers: the shorthand on every drawing",
+  "sections": [
+   "1.4"
+  ]
+ },
+ {
+  "t": 674.73,
+  "title": "More device numbers you will meet in this course",
+  "sections": [
+   "1.4"
+  ]
+ },
+ {
+  "t": 747.56,
+  "title": "Suffix letters and contact language",
+  "sections": [
+   "1.4"
+  ]
+ },
+ {
+  "t": 801.78,
+  "title": "AC connections: how the relay sees the system",
+  "sections": [
+   "1.5"
+  ]
+ },
+ {
+  "t": 856.24,
+  "title": "DC connections: the trip circuit",
+  "sections": [
+   "1.5"
+  ]
+ },
+ {
+  "t": 917.73,
+  "title": "Follow one fault from start to finish",
+  "sections": [
+   "1.5"
+  ]
+ },
+ {
+  "t": 997.93,
+  "title": "Five objectives, always in tension",
+  "sections": [
+   "1.6"
+  ]
+ },
+ {
+  "t": 1033.74,
+  "title": "Reliability is two opposite virtues",
+  "sections": [
+   "1.6.1"
+  ]
+ },
+ {
+  "t": 1087.52,
+  "title": "Worked example: parallel, series, two out of three",
+  "sections": [
+   "1.6.1"
+  ]
+ },
+ {
+  "t": 1152.75,
+  "title": "Selectivity: zones that overlap",
+  "sections": [
+   "1.6.2"
+  ]
+ },
+ {
+  "t": 1213.55,
+  "title": "Speed: why cycles matter",
+  "sections": [
+   "1.6.3"
+  ]
+ },
+ {
+  "t": 1262.29,
+  "title": "A relay works for seconds in a lifetime",
+  "sections": [
+   "1.6.1",
+   "1.6.3"
+  ]
+ },
+ {
+  "t": 1328.93,
+  "title": "Simplicity, economics, and the summary",
+  "sections": [
+   "1.6.4",
+   "1.6.5",
+   "1.6.6"
+  ]
+ },
+ {
+  "t": 1388.87,
+  "title": "Four things that shape every scheme",
+  "sections": [
+   "1.7",
+   "1.7.1",
+   "1.7.2",
+   "1.7.3",
+   "1.7.4"
+  ]
+ },
+ {
+  "t": 1462.45,
+  "title": "Classifying relays by job",
+  "sections": [
+   "1.8",
+   "1.8.1",
+   "1.8.2",
+   "1.8.3"
+  ]
+ },
+ {
+  "t": 1509.94,
+  "title": "Monitoring, auxiliary, and other ways to classify",
+  "sections": [
+   "1.8.4",
+   "1.8.5",
+   "1.8.6"
+  ]
+ },
+ {
+  "t": 1560.53,
+  "title": "Grading performance: correct operation",
+  "sections": [
+   "1.9",
+   "1.9.1"
+  ]
+ },
+ {
+  "t": 1607.21,
+  "title": "When it goes wrong, and keeping score",
+  "sections": [
+   "1.9.2",
+   "1.9.3",
+   "1.9.4"
+  ]
+ },
+ {
+  "t": 1663.81,
+  "title": "Principles of relay application",
+  "sections": [
+   "1.10"
+  ]
+ },
+ {
+  "t": 1711.34,
+  "title": "Six kinds of zone, and what happens in the overlap",
+  "sections": [
+   "1.10"
+  ]
+ },
+ {
+  "t": 1769.59,
+  "title": "Information you need before setting anything (1 of 2)",
+  "sections": [
+   "1.11",
+   "1.11.1",
+   "1.11.2",
+   "1.11.3",
+   "1.11.4"
+  ]
+ },
+ {
+  "t": 1817.22,
+  "title": "Information you need before setting anything (2 of 2)",
+  "sections": [
+   "1.11.5",
+   "1.11.6",
+   "1.11.7",
+   "1.11.8",
+   "1.11.9"
+  ]
+ },
+ {
+  "t": 1864.82,
+  "title": "What to ask from a fault study",
+  "sections": [
+   "1.11.6"
+  ]
+ },
+ {
+  "t": 1930.06,
+  "title": "Worked example: is there room for a setting?",
+  "sections": [
+   "1.11.6",
+   "1.11.7"
+  ]
+ },
+ {
+  "t": 1984.75,
+  "title": "The industry has changed around the relay",
+  "sections": [
+   "1.12"
+  ]
+ },
+ {
+  "t": 2058.04,
+  "title": "What restructuring asks of protection engineers",
+  "sections": [
+   "1.12"
+  ]
+ },
+ {
+  "t": 2110.2,
+  "title": "Reliability standards and who sets them",
+  "sections": [
+   "1.13",
+   "1.13.1"
+  ]
+ },
+ {
+  "t": 2185.05,
+  "title": "What to remember from chapter 1",
+  "sections": []
+ }
+]

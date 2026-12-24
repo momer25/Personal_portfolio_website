@@ -1,0 +1,622 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.181
+Chapter two: per-unit and percent values.
+
+00:00:03.421 --> 00:00:05.789
+This is the arithmetic of protection.
+
+00:00:06.369 --> 00:00:12.582
+By the end you will be able to take a generator, a transformer and a line, each described in
+
+00:00:12.582 --> 00:00:18.593
+its own units, put them on one common base, and calculate a fault current in a few lines.
+
+00:00:19.933 --> 00:00:22.429
+Follow a fault current back to its source.
+
+00:00:22.669 --> 00:00:26.990
+It may pass through a feeder at twelve kilovolts, a transmission line
+
+00:00:26.990 --> 00:00:31.437
+at a hundred and thirty-eight, and a generator at thirteen point eight.
+
+00:00:32.017 --> 00:00:35.729
+You cannot add the ohms of one level to the ohms of another.
+
+00:00:35.969 --> 00:00:40.299
+Each must first be referred through the square of a transformer ratio.
+
+00:00:40.539 --> 00:00:45.745
+In a real network, that is tedious, and it is an easy place to make mistakes.
+
+00:00:46.325 --> 00:00:48.458
+Per unit removes the ratios.
+
+00:00:48.698 --> 00:00:55.162
+We describe each quantity as a fraction of a base value chosen for its own part of the system.
+
+00:00:55.402 --> 00:01:00.566
+Kilovolts, kiloamps, and megavolt-amperes remain the practical units, but the
+
+00:01:00.566 --> 00:01:04.725
+network itself becomes one circuit with no transformers in it.
+
+00:01:06.065 --> 00:01:07.750
+Here is the definition.
+
+00:01:07.990 --> 00:01:14.923
+Per unit equals the actual quantity divided by the base value of that same quantity, in the same units.
+
+00:01:15.163 --> 00:01:18.513
+The result has no unit, so we write p u after it.
+
+00:01:19.093 --> 00:01:21.845
+Percent is simply one hundred times per unit.
+
+00:01:22.425 --> 00:01:26.435
+The actual quantity can be a phasor or a complex impedance.
+
+00:01:26.675 --> 00:01:30.430
+The base is always a positive real number with no angle.
+
+00:01:30.670 --> 00:01:35.705
+So converting to per unit changes the magnitude and leaves the angle alone.
+
+00:01:36.285 --> 00:01:40.935
+For example, one hundred seventeen point three kilovolts, on a base
+
+00:01:40.935 --> 00:01:45.309
+of one hundred thirty-eight, is zero point eight five per unit.
+
+00:01:45.549 --> 00:01:48.237
+You can see at once that it is a low voltage.
+
+00:01:48.477 --> 00:01:54.557
+The raw number in kilovolts does not tell you that unless you remember the nominal value.
+
+00:01:55.137 --> 00:01:56.929
+One warning about percent.
+
+00:01:57.169 --> 00:02:00.945
+Multiply two per-unit numbers and you get a per-unit number.
+
+00:02:01.185 --> 00:02:05.025
+Multiply two percents and you must divide by one hundred.
+
+00:02:05.265 --> 00:02:10.193
+That is why most people calculate in per unit and only report in percent.
+
+00:02:11.533 --> 00:02:12.727
+What do we gain?
+
+00:02:12.967 --> 00:02:14.354
+First, comparison.
+
+00:02:14.594 --> 00:02:19.905
+Transformers of very different size and voltage have per-unit impedances in a
+
+00:02:19.905 --> 00:02:24.941
+narrow range, commonly about five to fifteen percent on their own rating.
+
+00:02:25.181 --> 00:02:27.485
+In ohms, they would differ by thousands.
+
+00:02:27.725 --> 00:02:31.757
+If someone gives you three hundred percent, you know something is wrong.
+
+00:02:32.337 --> 00:02:36.734
+Second, per-unit impedance is the same seen from either side of a
+
+00:02:36.734 --> 00:02:41.809
+transformer, and the wye or delta connection does not change its magnitude.
+
+00:02:42.389 --> 00:02:46.357
+Third, with proper bases, the square root of three disappears.
+
+00:02:46.597 --> 00:02:50.548
+A per-unit line voltage equals the per-unit phase voltage,
+
+00:02:50.548 --> 00:02:55.045
+and per-unit three-phase power equals per-unit single-phase power.
+
+00:02:55.625 --> 00:03:00.809
+Fourth, nameplates already give impedance in percent on the equipment's own rating.
+
+00:03:01.389 --> 00:03:03.714
+And fifth, results are easy to check.
+
+00:03:03.954 --> 00:03:05.959
+Voltages should be close to one.
+
+00:03:06.199 --> 00:03:09.570
+An answer of twelve is a mistake, and you will see it.
+
+00:03:10.910 --> 00:03:13.534
+Before choosing bases, a short review.
+
+00:03:13.774 --> 00:03:17.820
+In a balanced three-phase system, total apparent power is the
+
+00:03:17.820 --> 00:03:22.265
+square root of three times line-to-line voltage times line current.
+
+00:03:22.505 --> 00:03:26.099
+Line-to-line voltage is the square root of three times
+
+00:03:26.099 --> 00:03:30.291
+line-to-neutral voltage, and shifted from it by thirty degrees.
+
+00:03:30.871 --> 00:03:36.823
+Impedance per phase of the equivalent wye is line-to-neutral voltage over line current.
+
+00:03:37.063 --> 00:03:44.295
+Substitute, and you get a very useful form: line-to-line voltage squared, divided by three-phase power.
+
+00:03:44.875 --> 00:03:50.273
+A balanced delta can always be replaced by a wye with one third of the impedance.
+
+00:03:50.853 --> 00:03:55.354
+And S is P plus j Q, real power plus reactive power.
+
+00:03:55.594 --> 00:03:59.971
+The important observation is this: of the four quantities S, V, I
+
+00:03:59.971 --> 00:04:03.338
+and Z, choose any two and the other two are fixed.
+
+00:04:03.578 --> 00:04:10.021
+Unless we say otherwise, we work with the wye equivalent, so every impedance is line to neutral.
+
+00:04:11.361 --> 00:04:15.649
+We choose two bases: three-phase power, and line-to-line voltage.
+
+00:04:15.889 --> 00:04:17.339
+The other two follow.
+
+00:04:17.579 --> 00:04:24.683
+Base current, in amps, is base M V A times one thousand, over root three times base kV.
+
+00:04:25.263 --> 00:04:30.298
+Base impedance, in ohms, is base kV squared over base M V A.
+
+00:04:30.538 --> 00:04:31.946
+Memorize this one.
+
+00:04:32.186 --> 00:04:35.791
+You will use it more than any other formula in the chapter.
+
+00:04:36.371 --> 00:04:37.907
+The rules are simple.
+
+00:04:38.147 --> 00:04:40.857
+Use one power base everywhere in the system.
+
+00:04:41.097 --> 00:04:45.534
+One hundred M V A is a common choice for transmission studies.
+
+00:04:46.114 --> 00:04:49.570
+Pick the voltage base at one level, usually nominal.
+
+00:04:49.810 --> 00:04:54.674
+At every other level, the base must follow the transformer turns ratios.
+
+00:04:54.914 --> 00:05:00.503
+This is the step people forget, and it is what makes the transformer ratios disappear.
+
+00:05:01.083 --> 00:05:05.627
+Here are three reference points worth keeping, all on one hundred M V A.
+
+00:05:06.207 --> 00:05:11.056
+At thirteen point eight kV, base current is about four thousand one
+
+00:05:11.056 --> 00:05:15.978
+hundred eighty-four amps, and base impedance is one point nine ohms.
+
+00:05:16.558 --> 00:05:20.919
+At one hundred thirty-eight kV, ten times the voltage gives a
+
+00:05:20.919 --> 00:05:24.707
+tenth of the current, and one hundred times the ohms.
+
+00:05:25.287 --> 00:05:32.562
+At five hundred kV, one per unit is twenty-five hundred ohms, but only one hundred fifteen amps.
+
+00:05:33.902 --> 00:05:37.870
+To go from ohms to per unit, divide by base impedance.
+
+00:05:38.110 --> 00:05:42.569
+That puts the M V A base on top, and kV squared underneath.
+
+00:05:43.149 --> 00:05:45.858
+For percent, multiply by one hundred.
+
+00:05:46.438 --> 00:05:52.134
+And to come back to ohms, which you will need for distance relay settings, turn it around.
+
+00:05:52.714 --> 00:05:57.173
+Check it with a line of forty ohms at one hundred thirty-eight kV.
+
+00:05:57.413 --> 00:06:02.938
+Divide by one hundred ninety point four four and you get zero point two one per unit.
+
+00:06:03.518 --> 00:06:09.257
+The same formula works for resistance, reactance, or the full complex impedance.
+
+00:06:09.497 --> 00:06:12.206
+When you have to divide, prefer per unit.
+
+00:06:12.446 --> 00:06:16.798
+The extra hundred in percent has caused many decimal point errors.
+
+00:06:18.138 --> 00:06:20.271
+Why does the transformer disappear?
+
+00:06:20.511 --> 00:06:26.442
+An impedance on one side, seen from the other, changes by the square of the turns ratio.
+
+00:06:27.022 --> 00:06:29.027
+Now look at the base impedances.
+
+00:06:29.267 --> 00:06:32.318
+They are kV squared over the same M V A.
+
+00:06:32.558 --> 00:06:36.334
+So the bases change by exactly the same squared ratio.
+
+00:06:36.914 --> 00:06:42.802
+Actual ohms and base ohms scale together, so their quotient is the same on both sides.
+
+00:06:43.042 --> 00:06:47.031
+The ideal transformer has become a plain series impedance.
+
+00:06:47.611 --> 00:06:52.027
+This is true for wye-wye, delta-delta and wye-delta banks alike.
+
+00:06:52.267 --> 00:06:57.942
+What per unit does not include is the thirty degree phase shift of a wye-delta bank.
+
+00:06:58.182 --> 00:07:03.558
+For balanced fault magnitudes, we can ignore it, but it returns in chapter four.
+
+00:07:04.898 --> 00:07:06.221
+Let us test it.
+
+00:07:06.461 --> 00:07:11.064
+A bank is rated twenty-five M V A, one hundred thirty-eight to
+
+00:07:11.064 --> 00:07:16.039
+thirteen point eight kV, with a leakage reactance of eight percent.
+
+00:07:16.619 --> 00:07:20.886
+From the high side, base impedance is one thirty-eight squared
+
+00:07:20.886 --> 00:07:25.153
+over twenty-five, or seven hundred sixty-one point eight ohms.
+
+00:07:25.393 --> 00:07:28.955
+Eight percent of that is sixty point nine four ohms.
+
+00:07:29.535 --> 00:07:34.059
+From the low side, base impedance is seven point six two ohms,
+
+00:07:34.059 --> 00:07:38.218
+and eight percent of it is zero point six zero nine ohms.
+
+00:07:38.798 --> 00:07:44.515
+The two values differ by one hundred, which is ten squared, the turns ratio squared.
+
+00:07:44.755 --> 00:07:49.577
+Two very different numbers in ohms, and a single eight percent in per unit.
+
+00:07:50.157 --> 00:07:52.013
+There is also a physical meaning.
+
+00:07:52.253 --> 00:07:58.930
+Short the secondary, and eight percent of rated voltage on the primary is enough to push rated current.
+
+00:07:59.170 --> 00:08:04.032
+So with full voltage held at the primary, a short at the terminals gives
+
+00:08:04.032 --> 00:08:08.962
+one over zero point zero eight, or twelve and a half times rated current.
+
+00:08:09.202 --> 00:08:13.170
+That is a very fast estimate for a fault behind a transformer.
+
+00:08:14.510 --> 00:08:19.651
+Generator impedances come from the manufacturer on the machine's own rating.
+
+00:08:19.891 --> 00:08:24.410
+Be careful: a synchronous machine has several reactances, because
+
+00:08:24.410 --> 00:08:27.955
+its magnetic response to a fault changes with time.
+
+00:08:28.535 --> 00:08:31.586
+These are typical ranges on the machine rating.
+
+00:08:31.826 --> 00:08:34.791
+Use the manufacturer's data when you have it.
+
+00:08:35.371 --> 00:08:39.489
+The subtransient reactance applies during the first few cycles.
+
+00:08:39.729 --> 00:08:44.870
+It gives the highest current, so we use it for breaker duty and high-speed relays.
+
+00:08:45.450 --> 00:08:52.085
+The transient reactance applies after that, up to a few seconds, and it is used in stability studies.
+
+00:08:52.665 --> 00:08:55.651
+The synchronous reactance governs the steady state.
+
+00:08:55.891 --> 00:08:59.561
+It is above one per unit for many turbine generators.
+
+00:08:59.801 --> 00:09:03.894
+So a sustained fault current can be lower than full load current,
+
+00:09:03.894 --> 00:09:08.931
+a surprising fact that matters for generator backup protection in chapter eight.
+
+00:09:10.271 --> 00:09:12.917
+For lines, the natural data is in ohms.
+
+00:09:13.157 --> 00:09:17.850
+Resistance and reactance depend on conductor size, spacing and length.
+
+00:09:18.090 --> 00:09:22.357
+They come from tables or, more often, from a line constants program.
+
+00:09:22.937 --> 00:09:27.459
+Multiply by length, then convert with the base of that voltage level.
+
+00:09:28.039 --> 00:09:33.419
+A useful check: positive-sequence reactance is close to zero point eight
+
+00:09:33.419 --> 00:09:38.351
+ohms per mile for ordinary single conductor lines, and nearer zero
+
+00:09:38.351 --> 00:09:42.461
+point six for bundled conductors at extra high voltage.
+
+00:09:43.041 --> 00:09:49.057
+We usually leave out shunt capacitance in fault studies, except for long lines and cables.
+
+00:09:49.297 --> 00:09:53.969
+The full derivation of line impedance comes in the chapter four appendix.
+
+00:09:55.309 --> 00:09:59.213
+Every nameplate uses its own base, so we have to convert.
+
+00:09:59.453 --> 00:10:04.402
+Ohms do not change, so write the ohms on each base and set them equal.
+
+00:10:04.642 --> 00:10:12.791
+The result: multiply by new M V A over old M V A, and by old kV over new kV, squared.
+
+00:10:13.371 --> 00:10:20.070
+Most of the time, the rated voltage equals the chosen base, and only the power ratio remains.
+
+00:10:20.650 --> 00:10:26.909
+The voltage factor is only for small differences at one voltage level, for instance
+
+00:10:26.909 --> 00:10:32.490
+a generator rated thirteen point two kV on a thirteen point eight kV base.
+
+00:10:33.070 --> 00:10:36.931
+Never use it to move from one side of a transformer to the other.
+
+00:10:37.171 --> 00:10:40.862
+The ratio is already accounted for by the voltage bases.
+
+00:10:41.102 --> 00:10:44.857
+Using it there is the most common error in this whole subject.
+
+00:10:46.197 --> 00:10:47.477
+First example.
+
+00:10:47.717 --> 00:10:53.647
+Take our twenty-five M V A bank, eight percent, and move it to one hundred M V A.
+
+00:10:53.887 --> 00:10:56.255
+The voltage bases match its rating.
+
+00:10:56.835 --> 00:10:58.905
+Only the power ratio counts.
+
+00:10:59.145 --> 00:11:05.054
+One hundred over twenty-five is four, so the reactance is zero point three two per unit.
+
+00:11:05.634 --> 00:11:11.095
+Convert back to ohms on the low side, and you get zero point six zero nine again.
+
+00:11:11.335 --> 00:11:13.767
+The physical transformer has not changed.
+
+00:11:14.007 --> 00:11:15.586
+Only our ruler has.
+
+00:11:16.166 --> 00:11:17.574
+Notice the direction.
+
+00:11:17.814 --> 00:11:24.649
+A small transformer on a large base has a large per-unit impedance, which makes sense: to
+
+00:11:24.649 --> 00:11:30.486
+a hundred M V A system, a twenty-five M V A transformer is a narrow passage.
+
+00:11:31.826 --> 00:11:33.085
+Second example.
+
+00:11:33.325 --> 00:11:38.951
+A generator rated twenty M V A and thirteen point two kV, with fifteen
+
+00:11:38.951 --> 00:11:45.783
+percent subtransient reactance, feeds that same transformer and a line of forty ohms.
+
+00:11:46.023 --> 00:11:51.229
+Use one hundred M V A, and one hundred thirty-eight kV on the line.
+
+00:11:51.809 --> 00:11:54.646
+First find the voltage base at the generator.
+
+00:11:54.886 --> 00:12:02.331
+It follows the transformer ratio, so it is thirteen point eight, not the generator's own thirteen point two.
+
+00:12:02.911 --> 00:12:04.661
+Now both factors are needed.
+
+00:12:04.901 --> 00:12:11.471
+Zero point one five, times five, times thirteen point two over thirteen point eight squared.
+
+00:12:11.711 --> 00:12:14.463
+That gives zero point six eight six per unit.
+
+00:12:15.043 --> 00:12:20.334
+Add the transformer, zero point three two, and the line, zero point two one.
+
+00:12:20.574 --> 00:12:23.305
+The total is one point two one six per unit.
+
+00:12:23.545 --> 00:12:29.411
+We could simply add them, although three pieces of equipment at two voltage levels are involved.
+
+00:12:30.751 --> 00:12:37.407
+For a three-phase fault at the end of that line, with one per unit voltage behind the generator,
+
+00:12:37.407 --> 00:12:43.231
+the current is one over one point two one six, or zero point eight two two per unit.
+
+00:12:43.811 --> 00:12:48.291
+To get amps, multiply by the base current of the level you care about.
+
+00:12:48.531 --> 00:12:54.377
+On the line that is four hundred eighteen, so the fault current is three hundred forty-four amps.
+
+00:12:54.957 --> 00:13:00.205
+At the generator, the same per-unit current is three thousand four hundred forty amps.
+
+00:13:00.445 --> 00:13:02.749
+Same per-unit number, different base.
+
+00:13:03.329 --> 00:13:04.715
+Is that reasonable?
+
+00:13:04.955 --> 00:13:12.017
+The generator's rated current is eight hundred seventy-five amps, so the fault is about four times rated.
+
+00:13:12.257 --> 00:13:17.505
+That fits a small machine behind its own reactance, a transformer, and a line.
+
+00:13:17.745 --> 00:13:19.857
+Always finish with a check like this.
+
+00:13:21.197 --> 00:13:26.402
+One more system, because this pattern appears in almost every distribution problem.
+
+00:13:26.642 --> 00:13:31.883
+A strong source at one hundred thirty-eight kV, a twenty-five M V A
+
+00:13:31.883 --> 00:13:36.967
+transformer, and a two mile feeder at twelve point four seven kV.
+
+00:13:37.547 --> 00:13:39.595
+Work on one hundred M V A.
+
+00:13:39.835 --> 00:13:42.737
+The source is described by its short-circuit power.
+
+00:13:42.977 --> 00:13:49.505
+Its impedance is base over short-circuit M V A, or zero point zero six seven per unit.
+
+00:13:50.085 --> 00:13:53.498
+The transformer is zero point three two, as before.
+
+00:13:54.078 --> 00:13:56.275
+The feeder has one point two ohms.
+
+00:13:56.515 --> 00:14:00.868
+Base impedance at this level is only one point five five five
+
+00:14:00.868 --> 00:14:04.793
+ohms, so the feeder is zero point seven seven per unit.
+
+00:14:05.033 --> 00:14:09.534
+A small number of ohms becomes large in per unit at low voltage.
+
+00:14:10.114 --> 00:14:15.042
+A three-phase fault at the substation bus gives about twelve thousand amps.
+
+00:14:15.282 --> 00:14:18.077
+Two miles out, it falls to four thousand.
+
+00:14:18.657 --> 00:14:25.185
+And on the high side of the transformer, that same four thousand amps is only three hundred sixty-one.
+
+00:14:25.425 --> 00:14:30.609
+That is not far above the transformer's full load current of one hundred five amps.
+
+00:14:30.849 --> 00:14:36.459
+A high side relay has a hard time seeing remote feeder faults, and you now know why.
+
+00:14:37.799 --> 00:14:42.066
+Before the summary, here are five mistakes I would like you never to make.
+
+00:14:42.646 --> 00:14:46.465
+One: mixing line to neutral voltage with three-phase power.
+
+00:14:46.705 --> 00:14:49.883
+The impedance is then wrong by a factor of three.
+
+00:14:50.463 --> 00:14:55.413
+Two: adding nameplate percentages directly, without a common M V A base.
+
+00:14:55.993 --> 00:14:59.385
+Three: using the voltage factor across a transformer.
+
+00:14:59.625 --> 00:15:04.787
+The error can be a hundred times or more, so check any impedance that looks extreme.
+
+00:15:05.367 --> 00:15:11.234
+Four: the right per-unit current, multiplied by the base current of the wrong voltage level.
+
+00:15:11.814 --> 00:15:15.739
+And five: mixing percent and per unit in the same equation.
+
+00:15:15.979 --> 00:15:18.262
+Work in one, and report in the other.
+
+00:15:19.602 --> 00:15:20.733
+To summarize.
+
+00:15:20.973 --> 00:15:24.615
+Choose the power base once, choose the voltage base at
+
+00:15:24.615 --> 00:15:28.461
+one level, and let the transformer ratios set the others.
+
+00:15:29.041 --> 00:15:32.646
+Base impedance is kV squared over M V A.
+
+00:15:33.226 --> 00:15:39.455
+Change the base with the power ratio, and use the voltage factor only within one voltage level.
+
+00:15:40.035 --> 00:15:47.907
+For practice, take a sixty M V A bank, two hundred thirty to sixty-nine kV, with ten percent reactance.
+
+00:15:48.147 --> 00:15:53.374
+Find the ohms on both sides and the per-unit value on one hundred M V A.
+
+00:15:53.614 --> 00:15:55.470
+Pause here if you want to try it.
+
+00:15:56.050 --> 00:16:00.415
+The answers are eighty-eight point two ohms, seven point nine
+
+00:16:00.415 --> 00:16:03.922
+four ohms, and zero point one six seven per unit.
+
+00:16:04.162 --> 00:16:09.005
+In chapter three we give these numbers a direction, with phasors and polarity.

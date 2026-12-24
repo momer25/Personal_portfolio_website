@@ -1,0 +1,166 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 24.53,
+  "title": "Why protection people care about angles",
+  "sections": [
+   "3.1"
+  ]
+ },
+ {
+  "t": 60.65,
+  "title": "Representing a phasor",
+  "sections": [
+   "3.2",
+   "3.2.1"
+  ]
+ },
+ {
+  "t": 104.13,
+  "title": "From sine wave to arrow",
+  "sections": [
+   "3.2.2"
+  ]
+ },
+ {
+  "t": 147.29,
+  "title": "Combining phasors",
+  "sections": [
+   "3.2.3"
+  ]
+ },
+ {
+  "t": 190.34,
+  "title": "A phasor diagram needs a circuit diagram",
+  "sections": [
+   "3.2.4"
+  ]
+ },
+ {
+  "t": 231.25,
+  "title": "Naming currents and voltages",
+  "sections": [
+   "3.2.5",
+   "3.2.5.1",
+   "3.2.5.2"
+  ]
+ },
+ {
+  "t": 288.82,
+  "title": "Phasor diagram for R, L and C",
+  "sections": [
+   "3.2.6"
+  ]
+ },
+ {
+  "t": 330.32,
+  "title": "A balanced three-phase system",
+  "sections": [
+   "3.3"
+  ]
+ },
+ {
+  "t": 397.21,
+  "title": "Phasor rotation is not phase rotation",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 444.99,
+  "title": "Transformer polarity",
+  "sections": [
+   "3.5",
+   "3.5.1"
+  ]
+ },
+ {
+  "t": 494.46,
+  "title": "Polarity on current transformers",
+  "sections": [
+   "3.5.1"
+  ]
+ },
+ {
+  "t": 530.09,
+  "title": "Example: checking a wye-delta bank with the voltage rule",
+  "sections": [
+   "3.5.1"
+  ]
+ },
+ {
+  "t": 582.9,
+  "title": "Relay polarity and directional units",
+  "sections": [
+   "3.5.2"
+  ]
+ },
+ {
+  "t": 651.85,
+  "title": "Which voltage should a phase directional relay use?",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 708.43,
+  "title": "The 90\u00b0\u201360\u00b0 connection",
+  "sections": [
+   "3.6.1"
+  ]
+ },
+ {
+  "t": 791.78,
+  "title": "Worked example: four currents, one relay",
+  "sections": [
+   "3.6",
+   "3.6.1"
+  ]
+ },
+ {
+  "t": 849.45,
+  "title": "The classic phase connections compared",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 891.37,
+  "title": "Ground faults: voltage polarization with 3V0",
+  "sections": [
+   "3.7"
+  ]
+ },
+ {
+  "t": 962.45,
+  "title": "Ground faults: current polarization",
+  "sections": [
+   "3.8"
+  ]
+ },
+ {
+  "t": 1019.28,
+  "title": "Other directional connections: watts, vars and power flow",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 1063.75,
+  "title": "Applying directional relays",
+  "sections": [
+   "3.10"
+  ]
+ },
+ {
+  "t": 1124.08,
+  "title": "What to remember from chapter 3",
+  "sections": [
+   "3.11"
+  ]
+ }
+]
