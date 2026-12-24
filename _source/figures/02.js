@@ -1,4 +1,4 @@
-import { svg, t, l, p, c, brk, gen, xf, bolt, boxt, plot, arrow } from './lib.js';
+import { svg, ctu, t, l, p, c, brk, gen, xf, bolt, fault, boxt, plot, arrow } from './lib.js';
 export default {
   wyedelta: ['The same load drawn as wye and as delta. Equal terminal behavior requires each delta branch to be three times each wye branch.', () => {
     const z = (x1, y1, x2, y2, s, ox, oy) => { const a = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI, mx = (x1 + x2) / 2, my = (y1 + y2) / 2; return l(x1, y1, x2, y2) + `<g transform="translate(${mx} ${my}) rotate(${a})"><rect x="-20" y="-8" width="40" height="16" class="box"/></g>` + t(mx + ox, my + oy + 5, s); };
@@ -12,7 +12,7 @@ export default {
     return svg(720, 300, 'Generator fault current decay', g.frame + g.line(f, 0, 120, 'hot') + l(g.x(0), g.y(1), g.x(120), g.y(1), 'dash') + t(g.x(118), g.y(1) - 8, 'rated current', '', 'end') + t(g.x(7), g.y(5.9), 'subtransient', '', 'start') + t(g.x(32), g.y(3.3), 'transient', '', 'start') + t(g.x(92), g.y(2.2), 'toward synchronous', '', 'start'));
   }],
   pusystem: ['The example system, and the single per-unit circuit that replaces it. The transformers have become plain reactances.', () => svg(720, 280, 'One-line diagram and per-unit circuit',
-    gen(60, 70) + l(78, 70, 160, 70) + xf(180, 70) + l(203, 70, 480, 70) + xf(502, 70) + l(525, 70, 620, 70) + l(620, 40, 620, 100, 'bus') + l(130, 45, 130, 95, 'bus') + bolt(650, 72) + l(620, 70, 645, 70) +
+    gen(60, 70) + l(78, 70, 160, 70) + xf(180, 70) + l(203, 70, 480, 70) + xf(502, 70) + l(525, 70, 620, 70) + l(620, 40, 620, 100, 'bus') + l(130, 45, 130, 95, 'bus') + l(620, 70, 660, 70) + fault(660, 70, 'fault', 36) +
     t(60, 118, '60 MVA') + t(60, 136, '15%') + t(182, 118, '80 MVA') + t(182, 136, '10%') + t(340, 58, '138 kV line, 20 Ω') + t(502, 118, '30 MVA') + t(502, 136, '9%') + t(620, 30, '13.8 kV') +
     c(60, 215, 18, 'nofill') + t(60, 220, '1.0') + l(78, 215, 120, 215) + boxt(120, 200, 80, 30, 'j0.250') + l(200, 215, 230, 215) + boxt(230, 200, 80, 30, 'j0.125') + l(310, 215, 340, 215) + boxt(340, 200, 80, 30, 'j0.105') + l(420, 215, 450, 215) + boxt(450, 200, 80, 30, 'j0.300') + arrow(530, 215, 600, 215, 'hot') + p('M600 215V260H60V233') + t(612, 220, '1.282 pu', 'hotx', 'start'))],
 };

@@ -103,6 +103,6 @@
     document.querySelectorAll('li[data-chapter]').forEach((li) => li.classList.toggle('finished', done.includes(Number(li.dataset.chapter))));
     const next = Array.from({ length: 17 }, (_, i) => i + 1).find((n) => !done.includes(n));
     resume.textContent = next ? `Continue with chapter ${next}` : 'Take the final exam';
-    resume.href = next ? `chapters/${String(next).padStart(2, '0')}.html` : 'exam/index.html';
+    resume.href = next ? `../chapters/${String(next).padStart(2, '0')}.html` : '../exam/index.html';
   }
 })();

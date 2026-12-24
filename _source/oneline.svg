@@ -3,22 +3,22 @@
 <circle cx="60" cy="190" r="30" class="box"/>
 <text x="60" y="197" class="lbl big" text-anchor="middle">G</text>
 <rect x="131" y="181" width="18" height="18" class="box"/>
-<circle cx="208" cy="190" r="22" class="nofill"/><circle cx="236" cy="190" r="22" class="nofill"/>
+<circle cx="208" cy="190" r="22" class="box"/><circle cx="236" cy="190" r="22" class="box"/><circle cx="208" cy="190" r="22" class="nofill"/>
 <rect x="296" y="181" width="18" height="18" class="box"/>
 <line x1="355" y1="110" x2="355" y2="270" class="bus"/>
 <rect x="396" y="181" width="18" height="18" class="box"/>
-<line x1="455" y1="190" x2="455" y2="190" class="ln"/>
+<path d="M441 197a7 7 0 0 1 14 0a7 7 0 0 1 14 0" class="nofill"/>
 <rect x="726" y="181" width="18" height="18" class="box"/>
 <line x1="785" y1="110" x2="785" y2="270" class="bus"/>
 <rect x="826" y="181" width="18" height="18" class="box"/>
-<path d="M905 190h60" class="ln"/><rect x="965" y="166" width="34" height="48" class="box"/>
+<rect x="965" y="166" width="34" height="48" class="box"/>
 <text x="982" y="234" class="lbl " text-anchor="middle">System</text>
 <line x1="60" y1="220" x2="60" y2="262" class="ln"/>
 <line x1="44" y1="262" x2="76" y2="262" class="ln"/>
 <line x1="50" y1="269" x2="70" y2="269" class="ln"/>
 <line x1="56" y1="276" x2="64" y2="276" class="ln"/>
 <line x1="785" y1="250" x2="860" y2="250" class="ln"/>
-<line x1="860" y1="250" x2="860" y2="300" class="ln"/>
+<line x1="860" y1="250" x2="860" y2="308" class="ln"/>
 <rect x="851" y="275" width="18" height="18" class="box"/>
 <circle cx="860" cy="330" r="22" class="box"/>
 <text x="860" y="336" class="lbl " text-anchor="middle">M</text>
@@ -27,7 +27,7 @@
 <line x1="284" y1="285" x2="316" y2="285" class="ln"/>
 <line x1="284" y1="294" x2="316" y2="294" class="ln"/>
 <line x1="300" y1="294" x2="300" y2="312" class="ln"/>
-<line x1="286" y1="312" x2="314" y2="312" class="ln"/>
+<line x1="286" y1="312" x2="314" y2="312" class="ln"/><line x1="291" y1="318" x2="309" y2="318" class="ln"/><line x1="296" y1="324" x2="304" y2="324" class="ln"/>
 <text x="570" y="216" class="lbl " text-anchor="middle">230 kV line</text>
 <text x="355" y="298" class="lbl " text-anchor="middle">Bus A</text>
 <text x="785" y="298" class="lbl " text-anchor="middle">Bus B</text>
@@ -37,7 +37,7 @@
 <a href="chapters/10.html" class="dev" aria-label="Device 87B: Bus protection, chapter 10"><title>Chapter 10: Bus protection</title><line x1="355" y1="50" x2="355" y2="110" class="lead-ln"/><circle cx="355" cy="50" r="25"/><text x="355" y="56" text-anchor="middle">87B</text></a>
 <a href="chapters/12.html" class="dev" aria-label="Device 21: Line protection, chapter 12"><title>Chapter 12: Line protection</title><line x1="480" y1="80" x2="480" y2="190" class="lead-ln"/><circle cx="480" cy="80" r="25"/><text x="480" y="86" text-anchor="middle">21</text></a>
 <a href="chapters/13.html" class="dev" aria-label="Device 85: Pilot protection, chapter 13"><title>Chapter 13: Pilot protection</title><line x1="660" y1="80" x2="660" y2="190" class="lead-ln"/><circle cx="660" cy="80" r="25"/><text x="660" y="86" text-anchor="middle">85</text></a>
-<a href="chapters/05.html" class="dev" aria-label="Device CT: Relay input sources, chapter 5"><title>Chapter 5: Relay input sources</title><line x1="480" y1="300" x2="455" y2="190" class="lead-ln"/><circle cx="480" cy="300" r="25"/><text x="480" y="306" text-anchor="middle">CT</text></a>
+<a href="chapters/05.html" class="dev" aria-label="Device CT: Relay input sources, chapter 5"><title>Chapter 5: Relay input sources</title><line x1="480" y1="300" x2="455" y2="197" class="lead-ln"/><circle cx="480" cy="300" r="25"/><text x="480" y="306" text-anchor="middle">CT</text></a>
 <a href="chapters/14.html" class="dev" aria-label="Device 25: Stability and reclosing, chapter 14"><title>Chapter 14: Stability and reclosing</title><line x1="785" y1="50" x2="785" y2="110" class="lead-ln"/><circle cx="785" cy="50" r="25"/><text x="785" y="56" text-anchor="middle">25</text></a>
 <a href="chapters/11.html" class="dev" aria-label="Device 49: Motor protection, chapter 11"><title>Chapter 11: Motor protection</title><line x1="950" y1="330" x2="882" y2="330" class="lead-ln"/><circle cx="950" cy="330" r="25"/><text x="950" y="336" text-anchor="middle">49</text></a>
 <path d="M505 80H635" class="dash"/>

@@ -1,15 +1,15 @@
-import { svg, t, l, p, c, r, brk, curve, arrow, rad } from './lib.js';
+import { svg, t, l, p, c, r, brk, curve, arrow, rad, ct, xf, gen, fault } from './lib.js';
 export default {
-  zones: ['Overlapping zones on a small system. Each boundary is set by current transformer location, and each breaker lies inside two zones.', () => svg(720, 220, 'One-line diagram with overlapping protection zones',
-    r(20, 50, 150, 110, 'zone', 14) + r(132, 38, 168, 134, 'z2', 14) + r(262, 50, 86, 110, 'z3', 14) + r(310, 62, 282, 86, 'zone', 14) + r(554, 50, 90, 110, 'z3', 14) +
-    l(80, 105, 690, 105) + c(60, 105, 22, 'box') + t(60, 111, 'G') + brk(150, 105) +
-    c(208, 105, 16, 'nofill') + c(228, 105, 16, 'nofill') + brk(281, 105) + l(304, 72, 304, 138, 'bus') + brk(329, 105) + brk(573, 105) + l(600, 72, 600, 138, 'bus') + brk(627, 105) +
-    t(82, 185, 'Generator') + t(216, 195, 'Transformer') + t(304, 28, 'Bus') + t(450, 185, 'Line') + t(600, 28, 'Bus'))],
-
+  zones: ['Overlapping zones on a small system. Each boundary is set by the location of a current transformer, and each breaker lies inside two zones.', () => {
+    const Z = [[18, 172, 'zone', 'Generator', 200], [128, 312, 'z2', 'Transformer', 214], [268, 402, 'z3', 'Bus', 28], [358, 612, 'zone', 'Line', 200], [568, 702, 'z3', 'Bus', 28]];
+    return svg(720, 230, 'One-line diagram with overlapping protection zones', Z.map(([a, b, k], i) => r(a, i % 2 ? 42 : 52, b - a, i % 2 ? 136 : 116, k, 14)).join('') +
+      l(66, 110, 712, 110) + gen(45, 110, 'G', 21) + xf(220, 110, 17) + l(335, 72, 335, 148, 'bus') + l(635, 72, 635, 148, 'bus') + [150, 290, 380, 590, 680].map((x) => brk(x, 110) + ct(x - 22, 110) + ct(x + 22, 110)).join('') +
+      Z.map(([a, b, , n, y]) => t((a + b) / 2, y, n)).join(''));
+  }],
   perunit: ['A 40 MVA, 138/34.5 kV bank with 8% reactance. The ohmic value depends on the side you stand on. The per-unit value does not.', () => svg(720, 210, 'Transformer impedance seen from both sides',
-    l(60, 80, 330, 80) + l(390, 80, 660, 80) + c(346, 80, 26, 'nofill') + c(376, 80, 26, 'nofill') +
+    l(60, 80, 320, 80) + l(402, 80, 660, 80) + c(346, 80, 26, 'nofill') + c(376, 80, 26, 'nofill') +
     t(170, 60, '138 kV') + t(550, 60, '34.5 kV') + t(170, 122, 'Z base = 476.1 Ω') + t(170, 148, '38.1 Ω', 'big') +
-    t(550, 122, 'Z base = 29.8 Ω') + t(550, 148, '2.38 Ω', 'big') + t(361, 190, '0.08 pu on both sides', 'big hotx'))],
+    t(550, 122, 'Z base = 29.8 Ω') + t(550, 148, '2.38 Ω', 'big') + t(361, 190, '0.08 pu on both sides', 'big z1x'))],
 
   direction: ['The 90°–60° connection for the phase-a unit. The polarizing voltage is V<sub>bc</sub>. The unit is most sensitive when I<sub>a</sub> lags its unity-power-factor position by 60°, and operates anywhere in the shaded half-plane.', () => {
     const O = [330, 170], R = 130, P = (d, k = R) => [O[0] + k * Math.cos(rad(d)), O[1] - k * Math.sin(rad(d))];
@@ -19,7 +19,7 @@ export default {
       p(`M${a.map(n => n.toFixed(1)).join(' ')}A${R} ${R} 0 0 1 ${b.map(n => n.toFixed(1)).join(' ')}Z`, 'fillz') +
       l(...P(120, 155), ...P(-60, 155), 'dash') + arrow(...O, ...P(90, 120)) + arrow(...O, ...P(0, 160)) + arrow(...O, ...P(30, 150), 'hot') +
       t(342, 28, 'Van, and Ia at unity power factor', '', 'start') + t(500, 176, 'Vbc (polarizing)', '', 'start') + t(470, 92, 'maximum sensitivity', 'hotx', 'start') + t(470, 112, 'Ia lagging 60°', 'hotx', 'start') +
-      t(120, 200, 'does not operate') + t(400, 240, 'operates') + t(236, 60, 'zero-torque line', '', 'end'));
+      t(120, 200, 'does not operate') + t(415, 205, 'operates') + t(236, 60, 'zero-torque line', '', 'end'));
   }],
 
   sequence: ['How the sequence networks join for the four shunt faults. Each box is the reduced network seen from the fault. Only the positive-sequence network has a source.', () => {
@@ -95,21 +95,9 @@ export default {
       t(X(2.6), Y(120), 'thermal limit', '', 'start') + t(X(1.7), Y(38), 'relay', 'hotx', 'end') + t(X(3.2), Y(3.2), 'starting current') + t(655, 306, 'current, multiples of full load', '', 'end') + t(92, 20, 'seconds', '', 'start'));
   }],
 
-  coord: ['The feeder example computed with the IEEE very inverse equation. At 3000 A the breaker relay operates 0.30 s after the recloser.', () => {
-    const X = (i) => 80 + (Math.log10(i) - 2) * 270, Y = (s) => 240 - (Math.log10(s) + 1) * 88;
-    const vi = (pu, td) => (i) => { const m = i / pu; return td * (19.61 / (m * m - 1) + 0.491); };
-    const R = vi(480, 0.4969), M = 3000 / 200, D = vi(200, 0.2 / (19.61 / (M * M - 1) + 0.491));
-    const pl = (f, a) => curve(e => { const i = 10 ** e; return [X(i), Math.max(15, Y(f(i)))]; }, Math.log10(a), Math.log10(10000));
-    return svg(720, 290, 'Time overcurrent coordination', [0.1, 1, 10, 100].slice(0, 3).map(v => l(80, Y(v), 640, Y(v), 'thin') + t(70, Y(v) + 5, v, '', 'end')).join('') + [100, 1000, 10000].map(v => l(X(v), 15, X(v), 240, 'thin') + t(X(v), 260, v)).join('') +
-      p(pl(D, 232)) + p(pl(R, 560), 'hot') + l(X(3000), Y(0.2), X(3000), Y(0.5), 'bus') + l(X(3000), Y(0.2), X(3000), 240, 'dash') + t(X(3000) - 10, Y(0.27), '0.30 s', '', 'end') +
-      t(X(300), Y(1.5), 'recloser', '', 'end') + t(X(1000) + 12, Y(4.4), 'breaker relay', 'hotx', 'start') + t(640, 282, 'fault current, A', '', 'end') + t(92, 12, 'seconds', '', 'start'));
-  }],
-
-  pilot: ['Directional comparison blocking. For an external fault beyond bus H, relay G sees it forward, but relay H sees it behind and transmits a block.', () => svg(720, 230, 'Directional comparison blocking scheme',
-    l(60, 120, 660, 120) + l(110, 75, 110, 165, 'bus') + l(520, 75, 520, 165, 'bus') + brk(140, 120) + brk(490, 120) + t(110, 188, 'G') + t(520, 188, 'H') +
-    arrow(150, 88, 610, 88, 'z2l') + t(330, 78, 'forward trip element at G') + arrow(480, 152, 620, 152, 'z3l') + t(540, 212, 'carrier start at H (looks behind)') +
-    p('M585 104L572 124L588 122L576 142', 'hot') + t(604, 114, 'fault', 'hotx', 'start') + p('M480 40C400 14 230 14 150 40', 'dash') + p('M162 30L149 41L166 43') + t(315, 38, 'block', 'big'))],
-
+  pilot: ['Directional comparison blocking. For an external fault beyond bus H, relay G sees it forward, but relay H sees it behind and transmits a block.', () => svg(720, 240, 'Directional comparison blocking scheme',
+    l(50, 125, 680, 125) + gen(50, 125) + gen(680, 125) + l(110, 80, 110, 170, 'bus') + l(510, 80, 510, 170, 'bus') + brk(140, 125) + brk(480, 125) + t(110, 193, 'G', 'big') + t(510, 193, 'H', 'big') +
+    arrow(150, 92, 615, 92, 'z1l') + t(320, 82, 'forward trip element at G', 'z1x') + arrow(480, 158, 625, 158, 'z2l') + t(530, 178, 'carrier start at H, looks behind', 'z2x', 'start') + fault(580, 125, 'fault', 22, 'start', 10) + p('M480 48C400 28 230 28 150 48', 'dash') + p('M163 37L149 48L167 51') + t(315, 24, 'block signal', 'big'))],
   equalarea: ['Equal-area criterion. The rotor gains energy (A1) while the fault reduces output and gives it back (A2) after clearing. The system is stable if A2 can match A1.', () => {
     const X = (d) => 80 + d * 3.1, Y = (q) => 250 - q * 105, Pm = 1.0;
     const pre = (d) => 2 * Math.sin(rad(d)), post = (d) => 1.6 * Math.sin(rad(d)), flt = (d) => 0.6 * Math.sin(rad(d));

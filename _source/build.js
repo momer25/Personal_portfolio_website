@@ -3,11 +3,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import temml from 'temml';
+import cards from './cards.js';
 
 const src = import.meta.dirname;
 const out = path.dirname(src);
 const figures = {};
-for (const f of fs.readdirSync(path.join(src, 'figures')).filter((f) => /^\d+\.js$/.test(f))) Object.assign(figures, (await import(`./figures/${f}`)).default);
+for (const f of fs.readdirSync(path.join(src, 'figures')).filter((f) => /^\d+\.js$/.test(f))) {
+  for (const [k, v] of Object.entries((await import(`./figures/${f}`)).default)) {
+    if (figures[k]) throw new Error(`Two figures are named ${k}`);
+    figures[k] = v;
+  }
+}
 const used = new Set();
 const figure = (name) => {
   if (!figures[name]) throw new Error(`No figure ${name}`);
@@ -83,10 +89,10 @@ const page = ({ title, desc, root, body, cls = '' }) => `<!DOCTYPE html>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="brand" href="${root}index.html">Power System Protection</a>
-<nav aria-label="Main"><a href="${root}index.html#chapters">Chapters</a><a href="${root}exam/index.html">Final exam</a></nav></header>
+<header class="top"><a class="brand" href="${root}index.html">Power System Courses</a>
+${cls === 'landing' ? '' : `<nav aria-label="Main"><a href="${root}index.html">All courses</a><a href="${root}protection/index.html">Protection chapters</a><a href="${root}exam/index.html">Final exam</a></nav>`}</header>
 ${body}
-<footer class="foot"><p>For study only. Do not use it to set relays in service.</p>${cls === 'home' ? '<p>Looking for the Mini Gharo dictionary? It is now at <a href="dictionary.html">momer25.com/dictionary.html</a>.</p>' : ''}</footer>
+<footer class="foot"><p>For study only. Do not use it to set relays in service.</p>${cls === 'landing' ? '<p>Looking for the Mini Gharo dictionary? It is now at <a href="dictionary.html">momer25.com/dictionary.html</a>.</p>' : ''}</footer>
 </body>
 </html>
 `;
@@ -136,13 +142,21 @@ ${isProblems ? '' : `<div class="lecture" data-video="../lectures/chapter-${pad(
 const exam = JSON.parse(read('exam.json'));
 const parts = [...new Set(chapters.map((c) => c.part))];
 write('index.html', page({
-  title: 'Power System Protection: a complete course', desc: 'Seventeen chapters on protective relaying with video lectures, notes, worked examples, chapter exams and a final exam.', root: '', cls: 'home',
+  title: 'Power System Courses', desc: 'Online courses in power system protection, practical protection applications, and automation and telecommunications.', root: '', cls: 'landing',
+  body: `<main id="main">
+<div class="hero"><h1>Power System Courses</h1><p class="lead">Protection theory, protection in real stations, and the automation that ties the grid together.</p></div>
+<ul class="cards">${cards.map((k) => { const inner = `<span class="art" aria-hidden="true">${k.art}</span><span class="cardbody"><span class="cardname">${k.url ? `<a href="${k.url}">${esc(k.title)}</a>` : esc(k.title)}</span><span class="meta">${k.url ? '' : 'In preparation. '}${esc(k.meta)}</span><span class="cardtext">${esc(k.text)}</span></span>`; return `<li class="card${k.url ? '' : ' soon'}" id="${k.id}">${inner}</li>`; }).join('')}</ul>
+</main>`,
+}));
+
+write('protection/index.html', page({
+  title: 'Power System Protection: a complete course', desc: 'Seventeen chapters on protective relaying with video lectures, notes, worked examples, chapter exams and a final exam.', root: '../', cls: 'home',
   body: `<main id="main">
 <div class="hero"><h1>Power System Protection</h1><p class="lead">From per-unit arithmetic to pilot schemes and blackouts: 17 chapters with worked examples, diagrams and field scenarios, a video lecture and an exam for each subject chapter, and a final exam.</p>
-<p><a class="btn" id="resume" href="${url(1)}">Start with chapter 1</a></p></div>
-<figure class="oneline"><div class="scroll">${read('oneline.svg')}</div><figcaption>Every relay on this system has a chapter. Select a device to open it.</figcaption></figure>
-<div id="chapters">${parts.map((p) => `<section class="part"><h2>${p}</h2><ol>${chapters.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="${url(c.n)}"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}
-<section class="part"><h2>Final exam</h2><ol><li><a href="exam/index.html"><span class="num">E</span><span class="name">Practice final exam</span><span class="desc">${exam.facts.slice(0, 3).map(([k, v]) => (k === 'Time' ? v : `${v} ${k.toLowerCase()}`)).join(', ')}, with full solutions.</span></a></li></ol></section></div>
+<p><a class="btn" id="resume" href="../${url(1)}">Start with chapter 1</a></p></div>
+<figure class="oneline"><div class="scroll">${read('oneline.svg').replaceAll('href="chapters/', 'href="../chapters/')}</div><figcaption>Every relay on this system has a chapter. Select a device to open it.</figcaption></figure>
+<div id="chapters">${parts.map((p) => `<section class="part"><h2>${p}</h2><ol>${chapters.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="../${url(c.n)}"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}
+<section class="part"><h2>Final exam</h2><ol><li><a href="../exam/index.html"><span class="num">E</span><span class="name">Practice final exam</span><span class="desc">${exam.facts.slice(0, 3).map(([k, v]) => (k === 'Time' ? v : `${v} ${k.toLowerCase()}`)).join(', ')}, with full solutions.</span></a></li></ol></section></div>
 </main>`,
 }));
 
@@ -155,6 +169,6 @@ write('exam/index.html', page({
 <p class="note">${esc(exam.note)}</p></main>`,
 }));
 
-write('404.html', page({ title: 'Page not found | Power System Protection', desc: 'Page not found', root: '/', body: '<main id="main"><div class="intro"><h1>Page not found</h1><p class="lead">This address does not lead anywhere. <a href="/index.html">Go to the course home page.</a></p></div></main>' }));
+write('404.html', page({ title: 'Page not found | Power System Protection', desc: 'Page not found', root: '/', body: '<main id="main"><div class="intro"><h1>Page not found</h1><p class="lead">This address does not lead anywhere. <a href="/index.html">Go to the home page.</a></p></div></main>' }));
 for (const f of Object.keys(figures)) if (!used.has(f)) console.log(`Unused figure ${f}`);
-console.log(`Built ${chapters.length} chapters, home, exam and 404.`);
+console.log(`Built ${chapters.length} chapters, landing page, course page, exam and 404.`);
