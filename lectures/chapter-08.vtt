@@ -1,0 +1,1516 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:06.445
+Chapter eight: generator protection, and intertie protection for distributed generation.
+
+00:00:07.025 --> 00:00:10.907
+A generator can be hurt in more ways than any other equipment.
+
+00:00:11.147 --> 00:00:14.983
+Not only by short circuits, but by its field, its turbine,
+
+00:00:14.983 --> 00:00:18.422
+its frequency, and by the system it is connected to.
+
+00:00:18.662 --> 00:00:23.298
+We take the hazards one at a time, see which relay handles each, and at
+
+00:00:23.298 --> 00:00:28.326
+the end, we go to small generators and how they are connected to the utility.
+
+00:00:29.666 --> 00:00:32.866
+Early power systems were small local companies.
+
+00:00:33.106 --> 00:00:38.503
+They grew into regulated utilities, which owned everything from the boiler to the meter.
+
+00:00:39.083 --> 00:00:45.675
+From the nineteen seventies, new laws required utilities to buy power from independent producers.
+
+00:00:46.255 --> 00:00:48.474
+Today, generation is a market.
+
+00:00:48.714 --> 00:00:54.709
+Transmission is run by independent operators, with mandatory reliability standards.
+
+00:00:55.289 --> 00:00:56.825
+What does that mean for you?
+
+00:00:57.065 --> 00:00:59.603
+Two owners often meet at a single breaker.
+
+00:00:59.843 --> 00:01:03.662
+Who protects what, and who pays, must be agreed in writing.
+
+00:01:05.002 --> 00:01:06.943
+We distinguish two families.
+
+00:01:07.183 --> 00:01:12.281
+Bulk generators are large synchronous machines, typically above one hundred
+
+00:01:12.281 --> 00:01:17.039
+megavolt-amps, connected to the transmission network at strong points.
+
+00:01:17.619 --> 00:01:24.574
+Distributed generators are small, and connected to distribution lines where customers are connected as well.
+
+00:01:25.154 --> 00:01:30.978
+They can be synchronous, induction, or inverter-based, and each behaves differently in a fault.
+
+00:01:31.558 --> 00:01:38.449
+The basic difficulty is that the distribution line was designed for power flowing one way, from one source.
+
+00:01:38.689 --> 00:01:40.118
+Now there are two.
+
+00:01:41.458 --> 00:01:46.685
+Here is our map for the lecture: the hazards, and the relay number that deals with each.
+
+00:01:47.265 --> 00:01:48.950
+Internal faults first.
+
+00:01:49.190 --> 00:01:52.262
+Stator phase faults: differential, with backup.
+
+00:01:52.842 --> 00:01:56.405
+Stator ground faults: the most common internal fault.
+
+00:01:56.985 --> 00:01:58.691
+Faults in the field winding.
+
+00:01:59.271 --> 00:02:01.469
+Then problems that come from outside.
+
+00:02:01.709 --> 00:02:04.098
+Unbalanced current that heats the rotor.
+
+00:02:04.678 --> 00:02:07.195
+Loss of field, and loss of the turbine.
+
+00:02:07.775 --> 00:02:11.402
+Overvoltage, overexcitation, abnormal frequency.
+
+00:02:11.982 --> 00:02:16.590
+Loss of synchronism, energizing by accident, and breaker flashover.
+
+00:02:17.170 --> 00:02:22.567
+And thermal overload, a breaker that does not open, and lost voltage signals.
+
+00:02:23.907 --> 00:02:25.827
+There are two common connections.
+
+00:02:26.067 --> 00:02:31.913
+In the first, one or several generators are each connected through a breaker to a common bus.
+
+00:02:32.493 --> 00:02:37.229
+In the second, the generator and its step-up transformer form a single block.
+
+00:02:37.469 --> 00:02:39.965
+The breaker is on the high-voltage side.
+
+00:02:40.205 --> 00:02:42.615
+This is standard for large machines.
+
+00:02:43.195 --> 00:02:49.745
+In the unit connection, the delta winding separates the generator zone from the grid for zero sequence.
+
+00:02:49.985 --> 00:02:55.275
+That makes high-resistance grounding possible, as in our example from chapter seven.
+
+00:02:55.855 --> 00:02:59.397
+The price: any fault within the block trips the whole block.
+
+00:03:00.737 --> 00:03:04.001
+Here is a typical protection for a large unit.
+
+00:03:04.241 --> 00:03:10.513
+First, overlapping differential zones: generator, transformer, and one covering everything.
+
+00:03:11.093 --> 00:03:13.034
+Ground protection at the neutral.
+
+00:03:13.614 --> 00:03:18.691
+Backup protection for faults in the system, for phase faults and for unbalance.
+
+00:03:19.271 --> 00:03:21.981
+And the relays for abnormal operation.
+
+00:03:22.221 --> 00:03:23.501
+We will visit each.
+
+00:03:24.081 --> 00:03:29.568
+In a modern plant, all of this is included in two multifunction relays, with
+
+00:03:29.568 --> 00:03:35.345
+separate CTs and DC supply, so that no single failure takes away the protection.
+
+00:03:36.685 --> 00:03:39.949
+For small generators, there is a beautiful scheme.
+
+00:03:40.189 --> 00:03:44.199
+Pass both ends of the phase winding through the same ring CT.
+
+00:03:44.439 --> 00:03:48.194
+In normal operation the two currents cancel in the core.
+
+00:03:48.774 --> 00:03:52.379
+There is only one CT, so nothing has to be matched.
+
+00:03:52.619 --> 00:03:55.713
+Sensitivity does not depend on load current.
+
+00:03:56.293 --> 00:03:59.948
+With a fifty to five CT and half an amp of pickup, it
+
+00:03:59.948 --> 00:04:05.189
+detects five amps of internal fault, on a machine that carries four hundred.
+
+00:04:05.769 --> 00:04:11.360
+The limits: both conductors have to fit through the opening, and the leads between
+
+00:04:11.360 --> 00:04:16.201
+CT and breaker are not covered unless the CT is located at the breaker.
+
+00:04:17.541 --> 00:04:21.701
+For all other sizes: CTs at the neutral and at the terminals.
+
+00:04:21.941 --> 00:04:25.764
+Both have the same current and voltage level, so the CTs
+
+00:04:25.764 --> 00:04:29.791
+can be equal and the slope low: ten to twenty-five percent.
+
+00:04:30.371 --> 00:04:34.190
+Sensitivity is typically around two or three tenths of an amp.
+
+00:04:34.770 --> 00:04:37.223
+The neutral ends must be accessible.
+
+00:04:37.463 --> 00:04:44.845
+For delta machines, CTs go into each winding inside the delta, or the zone covers only the leads.
+
+00:04:45.425 --> 00:04:46.982
+Know its blind spot.
+
+00:04:47.222 --> 00:04:52.662
+In a turn to turn fault, the current entering the winding still equals the current leaving.
+
+00:04:52.902 --> 00:04:54.715
+The differential sees nothing.
+
+00:04:55.295 --> 00:05:01.909
+If the machine has two parallel windings per phase, common in hydro machines, compare the halves.
+
+00:05:02.149 --> 00:05:05.626
+Now a shorted turn or an open conductor does show.
+
+00:05:06.966 --> 00:05:10.209
+An alternative is the high-impedance differential.
+
+00:05:10.449 --> 00:05:17.681
+All CTs are in parallel, and the relay across them has a high impedance, more than a thousand ohms.
+
+00:05:18.261 --> 00:05:22.229
+In an external fault, current circulates between the CTs.
+
+00:05:22.469 --> 00:05:25.071
+Suppose one of them saturates completely.
+
+00:05:25.311 --> 00:05:29.279
+Then it is just a low resistance, so the voltage stays low.
+
+00:05:29.859 --> 00:05:34.339
+In an internal fault, no path exists for the current except the relay.
+
+00:05:34.579 --> 00:05:37.609
+Voltage rises at once to very high values.
+
+00:05:38.189 --> 00:05:42.306
+All CTs have to be equal, and dedicated to this purpose.
+
+00:05:42.546 --> 00:05:47.261
+We calculate a setting in chapter ten, for buses, where it is used most.
+
+00:05:48.601 --> 00:05:50.073
+Let us calculate.
+
+00:05:50.313 --> 00:05:57.609
+A ten megavolt-amp generator, connected through a transformer to a system of five hundred MVA.
+
+00:05:57.849 --> 00:06:02.201
+The base current is also the load current, four hundred eighteen amps.
+
+00:06:02.781 --> 00:06:06.282
+For a three-phase fault at the terminals, the generator
+
+00:06:06.282 --> 00:06:10.738
+supplies twenty-eight hundred amps and the system fifty-seven hundred.
+
+00:06:11.318 --> 00:06:18.635
+With six hundred to five CTs, the relay gets seventy amps in the operating coil, and it needs two tenths.
+
+00:06:18.875 --> 00:06:20.561
+No doubt about tripping.
+
+00:06:21.141 --> 00:06:23.999
+What if the fault occurs before the breaker is closed?
+
+00:06:24.239 --> 00:06:27.418
+Then only the generator feeds it: twenty-three amps.
+
+00:06:27.658 --> 00:06:28.853
+Still plenty.
+
+00:06:29.433 --> 00:06:32.697
+Now a ground fault, limited to four hundred amps.
+
+00:06:32.937 --> 00:06:36.329
+At the terminals there are three point three amps: fine.
+
+00:06:36.569 --> 00:06:43.374
+But five percent from the neutral end, voltage is only five percent, and so is current: less than pickup.
+
+00:06:43.614 --> 00:06:46.643
+The last part of the winding is not protected.
+
+00:06:46.883 --> 00:06:48.974
+That is why we add ground relays.
+
+00:06:50.314 --> 00:06:53.493
+Not every small machine has differential protection.
+
+00:06:53.733 --> 00:06:58.402
+If it is connected to a large system, simple overcurrent relays in the
+
+00:06:58.402 --> 00:07:03.738
+connection will see a generator fault, because the system supplies high current.
+
+00:07:04.318 --> 00:07:10.121
+But they must not count on the generator's current, which falls within seconds, as we will see.
+
+00:07:10.701 --> 00:07:16.354
+With several units in parallel, the relay of the faulty one sees the sum of all others.
+
+00:07:16.934 --> 00:07:24.102
+Induction generators lose excitation when voltage collapses, and deliver current for a few cycles only.
+
+00:07:24.342 --> 00:07:28.465
+But if islanded with capacitors or other machines, they may
+
+00:07:28.465 --> 00:07:32.449
+keep generating, so use voltage and frequency relays too.
+
+00:07:33.789 --> 00:07:40.807
+Now our two hundred megavolt-amp unit from chapter seven, with a step-up transformer and a strong system.
+
+00:07:41.047 --> 00:07:43.522
+We use a one hundred MVA base.
+
+00:07:44.102 --> 00:07:51.014
+For a fault at the generator terminals, the generator gives thirty-two kiloamps, and the system thirty-seven.
+
+00:07:51.594 --> 00:07:57.802
+Full load is fifty-seven hundred seventy-four amps, so choose six thousand to five CTs.
+
+00:07:58.042 --> 00:08:01.797
+An internal fault puts fifty-eight amps into the operating coil.
+
+00:08:02.377 --> 00:08:05.683
+Move the fault a few feet outward, beyond the CTs.
+
+00:08:05.923 --> 00:08:10.489
+Now the generator's twenty-seven amps pass through both CTs and cancel.
+
+00:08:10.729 --> 00:08:12.393
+The relay stays quiet.
+
+00:08:12.633 --> 00:08:18.670
+The same fault, the same currents, and a different place: this is the power of differential protection.
+
+00:08:20.010 --> 00:08:24.277
+The overall differential includes both generator and transformer.
+
+00:08:24.517 --> 00:08:28.773
+It must tolerate different CTs and transformer inrush, so it is
+
+00:08:28.773 --> 00:08:33.029
+less sensitive, but it gives a second layer over the generator.
+
+00:08:33.609 --> 00:08:37.747
+Look now at the auxiliary transformer, tapped from the same leads.
+
+00:08:37.987 --> 00:08:40.547
+It is small, so its impedance is large.
+
+00:08:41.127 --> 00:08:45.388
+A fault on its secondary draws only five thousand amps on the
+
+00:08:45.388 --> 00:08:49.021
+twenty kV side: less than the full load of the unit!
+
+00:08:49.601 --> 00:08:53.441
+In the big differential, that is four amps, hardly above pickup.
+
+00:08:53.681 --> 00:08:58.950
+With its own differential and six hundred to five CTs, it is forty-two amps.
+
+00:08:59.190 --> 00:09:02.027
+So give small transformers their own protection.
+
+00:09:03.367 --> 00:09:07.229
+Backup relays respond when the primary protection fails.
+
+00:09:07.469 --> 00:09:09.901
+That means after half a second or more.
+
+00:09:10.141 --> 00:09:12.850
+And what does generator current look like then?
+
+00:09:13.430 --> 00:09:18.870
+It decays, as we saw in chapter four, from the subtransient to the synchronous level.
+
+00:09:19.450 --> 00:09:26.149
+With a synchronous reactance of one point five, sustained current is two thirds of full load current.
+
+00:09:26.389 --> 00:09:30.250
+A simple overcurrent relay set above load would never trip!
+
+00:09:30.830 --> 00:09:35.225
+So we need a second quantity to distinguish fault from load: voltage.
+
+00:09:36.565 --> 00:09:37.909
+There are two types.
+
+00:09:38.149 --> 00:09:44.058
+In the voltage-controlled relay, the overcurrent unit is switched on only if voltage is low.
+
+00:09:44.298 --> 00:09:47.455
+Then the pickup may be set at half of full load current.
+
+00:09:48.035 --> 00:09:53.689
+In the voltage-restrained relay, the pickup falls gradually, together with voltage.
+
+00:09:54.269 --> 00:09:59.965
+For our ten MVA machine: rated four hundred eighteen, set to two hundred nine.
+
+00:10:00.205 --> 00:10:07.095
+The sustained fault current of two hundred seventy-nine is above that, and voltage is low, so it operates.
+
+00:10:07.335 --> 00:10:09.981
+Full load at normal voltage is blocked.
+
+00:10:10.561 --> 00:10:14.934
+The controlled type is easier to coordinate, as it has one curve.
+
+00:10:15.174 --> 00:10:18.801
+In all cases it must be slower than the system's relays.
+
+00:10:19.041 --> 00:10:21.750
+Used mostly on medium and small machines.
+
+00:10:23.090 --> 00:10:28.061
+For large units, use distance relays, as impedance is a better measure.
+
+00:10:28.301 --> 00:10:31.778
+The reach goes through the transformer and into the system.
+
+00:10:32.358 --> 00:10:39.633
+With CTs at the neutral end, the relay also sees faults within the generator, even before synchronizing.
+
+00:10:40.213 --> 00:10:44.970
+The delay has to be longer than zone two of the lines plus breaker failure time.
+
+00:10:45.550 --> 00:10:47.982
+Check that it does not limit the generator.
+
+00:10:48.222 --> 00:10:54.281
+Several blackouts became worse because these relays tripped on overload with low voltage.
+
+00:10:54.861 --> 00:11:00.258
+And remember the phase shift of the transformer: some types need auxiliary VTs.
+
+00:11:01.598 --> 00:11:04.521
+Unbalanced currents contain negative sequence.
+
+00:11:04.761 --> 00:11:07.662
+This produces a field that rotates backward.
+
+00:11:07.902 --> 00:11:11.872
+The rotor meets it at double speed, so one hundred twenty hertz
+
+00:11:11.872 --> 00:11:16.158
+currents flow in its surface, in the wedges and the retaining rings.
+
+00:11:16.738 --> 00:11:19.021
+The heating follows I two squared t.
+
+00:11:19.261 --> 00:11:22.802
+The constant K is specified by the manufacturer.
+
+00:11:23.382 --> 00:11:26.753
+For salient pole machines, K is about forty.
+
+00:11:26.993 --> 00:11:31.110
+For large, directly cooled machines it is ten or even less.
+
+00:11:31.690 --> 00:11:37.343
+With K of ten and two per unit of negative sequence, the rotor has two and a half seconds.
+
+00:11:37.583 --> 00:11:42.319
+With an open conductor at zero point four per unit, about one minute.
+
+00:11:42.899 --> 00:11:50.217
+The relay uses the same formula, set slightly below the machine limit, plus an alarm for small values.
+
+00:11:50.457 --> 00:11:56.323
+The typical causes are uncleared faults and an open phase, which no other relay may see.
+
+00:11:57.663 --> 00:12:01.951
+Now to ground faults in the stator: the most frequent internal fault.
+
+00:12:02.191 --> 00:12:03.834
+Windings can be replaced.
+
+00:12:04.074 --> 00:12:09.898
+Melted iron laminations mean restacking the core, so we want little current and quick tripping.
+
+00:12:10.478 --> 00:12:16.387
+The machine may be grounded at its own neutral, or by the connected system, or not at all.
+
+00:12:16.967 --> 00:12:20.231
+A ground overcurrent relay in the neutral is simple.
+
+00:12:20.471 --> 00:12:24.546
+But it also sees ground faults out on the system, so it must wait.
+
+00:12:25.126 --> 00:12:30.438
+A ground differential compares neutral current with the residual current at the terminals.
+
+00:12:30.678 --> 00:12:33.579
+For external faults they are equal and opposite.
+
+00:12:33.819 --> 00:12:35.846
+For internal faults they are not.
+
+00:12:36.086 --> 00:12:37.430
+It can be fast.
+
+00:12:38.010 --> 00:12:42.720
+A directional relay, operating on the product of the two currents, is a
+
+00:12:42.720 --> 00:12:46.501
+good way to do this when the CTs are of different ratios.
+
+00:12:47.841 --> 00:12:52.107
+With several generators on one bus, which neutral do we ground?
+
+00:12:52.347 --> 00:12:55.453
+If all of them, the ground current varies with the
+
+00:12:55.453 --> 00:13:00.113
+number running, and third harmonic current circulates between the machines.
+
+00:13:00.353 --> 00:13:04.427
+If one, the system is ungrounded whenever that machine stops.
+
+00:13:05.007 --> 00:13:07.845
+The best solution is to ground the bus itself.
+
+00:13:08.085 --> 00:13:13.406
+Then a ground relay in each generator breaker sees current only if that
+
+00:13:13.406 --> 00:13:19.626
+generator is faulty, because an ungrounded generator does not supply zero sequence.
+
+00:13:20.206 --> 00:13:26.990
+If nothing is grounded, a voltage relay on a broken delta detects the fault, but not its location.
+
+00:13:27.230 --> 00:13:30.643
+Add this wherever a system could become ungrounded.
+
+00:13:31.223 --> 00:13:36.770
+Very small, solidly grounded machines need just a simple relay in the neutral.
+
+00:13:38.110 --> 00:13:42.547
+Back to our two hundred MVA unit with high-resistance grounding.
+
+00:13:42.787 --> 00:13:47.694
+A fault at the terminals gives one hundred thirty-nine volts across the resistor.
+
+00:13:48.274 --> 00:13:54.802
+For a fault inside the winding, the voltage is proportional to the number of turns between neutral and fault.
+
+00:13:55.382 --> 00:14:01.142
+With a pickup of five point four volts, it sees all faults beyond the first four percent.
+
+00:14:01.382 --> 00:14:03.686
+So ninety-six percent is covered.
+
+00:14:04.266 --> 00:14:06.037
+The relay must be filtered.
+
+00:14:06.277 --> 00:14:14.127
+Generators produce third harmonic, which is zero sequence, and lies across the neutral resistor permanently.
+
+00:14:14.707 --> 00:14:18.953
+Add an overcurrent relay in the resistor secondary as backup.
+
+00:14:19.193 --> 00:14:25.571
+And coordinate with VT fuses, since a ground on a VT secondary looks like a stator fault.
+
+00:14:26.911 --> 00:14:31.413
+Why worry about the last four percent, where there is almost no voltage?
+
+00:14:31.653 --> 00:14:34.938
+Vibration or water leaks can cause a fault there.
+
+00:14:35.178 --> 00:14:38.186
+Nothing happens, until a second fault occurs.
+
+00:14:38.426 --> 00:14:42.117
+Now the resistor is shorted out, and current is unlimited.
+
+00:14:42.697 --> 00:14:46.942
+The generator itself provides a solution: its third harmonic.
+
+00:14:47.182 --> 00:14:52.281
+In normal operation, part of it appears at the neutral, and part at the terminals.
+
+00:14:52.861 --> 00:14:58.279
+If the fault is close to the neutral, third harmonic voltage there falls to zero.
+
+00:14:58.519 --> 00:15:02.551
+An undervoltage relay tuned to one hundred eighty hertz detects it.
+
+00:15:03.131 --> 00:15:07.355
+One can also look at the rise at the terminals, or compare both.
+
+00:15:07.595 --> 00:15:13.398
+The level varies greatly with load, so measure on the real machine before you set the relay.
+
+00:15:13.978 --> 00:15:16.453
+Together the two cover the entire winding.
+
+00:15:16.693 --> 00:15:21.862
+The other method injects a subharmonic signal, for example at twenty hertz,
+
+00:15:21.862 --> 00:15:26.549
+and measures resistance to ground, even when the machine is at rest.
+
+00:15:27.889 --> 00:15:31.387
+A trap: the capacitance between the transformer windings.
+
+00:15:31.627 --> 00:15:35.592
+For a ground fault on the two hundred thirty kV side, high
+
+00:15:35.592 --> 00:15:41.334
+zero-sequence voltage appears there, and a small part comes through the capacitance.
+
+00:15:41.914 --> 00:15:48.229
+Take fifty kilovolts of zero-sequence voltage, coupled through three hundred thirty-two kiloohms.
+
+00:15:48.469 --> 00:15:55.018
+On the generator side, the grounding resistor and the capacitance together are about sixty-two hundred.
+
+00:15:55.598 --> 00:16:02.019
+The divider gives nine hundred thirty volts, which is eleven volts at the relay: twice its pickup.
+
+00:16:02.599 --> 00:16:08.893
+The remedy is to delay the relay beyond the time in which ground faults on the high side are cleared.
+
+00:16:10.233 --> 00:16:16.611
+For several units on one bus with high-resistance bus grounding, an alarm tells of the ground fault.
+
+00:16:16.851 --> 00:16:24.211
+Finding the faulty machine requires very sensitive ring CTs, or switching the units off one by one.
+
+00:16:24.791 --> 00:16:29.229
+Cross-compound units have two generators on one steam supply.
+
+00:16:29.469 --> 00:16:31.581
+They are started and tripped together.
+
+00:16:32.161 --> 00:16:36.491
+If they are in parallel on the same winding, ground just one neutral.
+
+00:16:36.731 --> 00:16:38.694
+Each gets its own differential.
+
+00:16:39.274 --> 00:16:44.183
+With separate transformer windings, they are electrically separate for zero
+
+00:16:44.183 --> 00:16:47.914
+sequence, and each needs its own ground and ground relay.
+
+00:16:49.254 --> 00:16:53.201
+The field winding is a DC circuit without any ground.
+
+00:16:53.441 --> 00:16:55.659
+A first ground fault does nothing.
+
+00:16:56.239 --> 00:16:59.055
+A second ground shorts out part of the winding.
+
+00:16:59.295 --> 00:17:02.922
+The magnetic forces on the rotor are no longer balanced.
+
+00:17:03.162 --> 00:17:06.362
+A rotor of a hundred tons begins to vibrate.
+
+00:17:06.942 --> 00:17:12.553
+With brushes, a relay is connected from a voltage divider across the field to ground.
+
+00:17:12.793 --> 00:17:18.190
+A nonlinear resistor shifts the null point, so that the entire winding is covered.
+
+00:17:18.770 --> 00:17:22.119
+In brushless machines, the field is not accessible.
+
+00:17:22.359 --> 00:17:27.394
+Drop a small pilot brush from time to time, or use a transmitter on the shaft.
+
+00:17:27.974 --> 00:17:29.638
+Then alarm, or trip.
+
+00:17:29.878 --> 00:17:33.270
+On large machines, many owners prefer to trip.
+
+00:17:34.610 --> 00:17:40.071
+When a steam turbine warms up, the generator may run at reduced speed for hours.
+
+00:17:40.311 --> 00:17:43.170
+If the field is applied, faults are possible.
+
+00:17:43.410 --> 00:17:47.527
+But many relays are tuned to sixty hertz and are weak at twenty.
+
+00:17:48.107 --> 00:17:53.355
+Electromechanical and filtered relays can lose most of their sensitivity.
+
+00:17:53.935 --> 00:17:58.484
+Add simple overcurrent units that work at any frequency, set very
+
+00:17:58.484 --> 00:18:02.682
+sensitively, and enable them only while the breaker is open.
+
+00:18:03.262 --> 00:18:07.443
+A sensitive overcurrent in the differential circuit, for example.
+
+00:18:07.683 --> 00:18:14.211
+Digital relays often track the frequency and avoid this problem, but check from which frequency on.
+
+00:18:15.551 --> 00:18:18.943
+If the field is lost, the generator does not stop.
+
+00:18:19.183 --> 00:18:25.946
+It speeds up a little and continues as an induction generator, taking its magnetization from the system.
+
+00:18:26.526 --> 00:18:31.710
+The rotor overheats, and the voltage around drops, which can bring down the area.
+
+00:18:31.950 --> 00:18:35.214
+So the system is in danger as well as the machine.
+
+00:18:35.794 --> 00:18:37.437
+How do we recognize it?
+
+00:18:37.677 --> 00:18:39.085
+Look at impedance.
+
+00:18:39.325 --> 00:18:43.997
+In normal operation, power flows out and the impedance is on the right.
+
+00:18:44.237 --> 00:18:49.698
+As the machine takes in reactive power, impedance moves down, to negative X.
+
+00:18:50.278 --> 00:18:54.682
+The classic relay is a mho circle below the origin, with an offset
+
+00:18:54.682 --> 00:19:00.219
+of half the transient reactance, and a diameter equal to the synchronous reactance.
+
+00:19:00.799 --> 00:19:06.346
+For our unit, base impedance is two ohms primary, fourteen point four secondary.
+
+00:19:06.586 --> 00:19:11.429
+The offset is one point eight, and the diameter twenty-four and a half ohms.
+
+00:19:12.769 --> 00:19:17.206
+To set this relay well, you must know the capability curve of the machine.
+
+00:19:17.446 --> 00:19:19.686
+At the top, field heating is the limit.
+
+00:19:19.926 --> 00:19:21.526
+On the right, the stator.
+
+00:19:21.766 --> 00:19:24.177
+At the bottom, heating of the end iron.
+
+00:19:24.757 --> 00:19:28.383
+Also at the bottom is the steady-state stability limit.
+
+00:19:28.623 --> 00:19:31.013
+It depends on the strength of the system.
+
+00:19:31.593 --> 00:19:37.374
+The voltage regulator has a minimum excitation limiter, which should act before either limit.
+
+00:19:37.614 --> 00:19:39.982
+The relay should be located behind it.
+
+00:19:40.222 --> 00:19:42.633
+So: limiter, then relay, then damage.
+
+00:19:43.213 --> 00:19:49.006
+To plot these curves with the relay, convert each point of power to
+
+00:19:49.006 --> 00:19:54.541
+an impedance: kV squared over MVA, times CT ratio over VT ratio.
+
+00:19:55.121 --> 00:20:01.414
+For example, sixty megavars into the machine corresponds to forty-eight ohms, straight down.
+
+00:20:01.994 --> 00:20:04.789
+If the voltage is low as well, trip quickly.
+
+00:20:05.029 --> 00:20:10.063
+If the system holds the voltage, sound an alarm and leave some time for correction.
+
+00:20:11.403 --> 00:20:18.059
+A second method uses a directional relay turned to respond to reactive power flowing into the machine.
+
+00:20:18.639 --> 00:20:25.509
+Its line is tilted by some degrees for a margin with normal operation at unity power factor.
+
+00:20:26.089 --> 00:20:33.193
+It is combined with undervoltage and a short delay, so that synchronizing and stable swings do not trip it.
+
+00:20:33.773 --> 00:20:38.392
+If a machine is used regularly to absorb reactive power, as many do
+
+00:20:38.392 --> 00:20:43.287
+at night, take care that this normal duty stays outside of the setting.
+
+00:20:44.627 --> 00:20:50.238
+If the steam supply stops while the breaker is closed, the generator does not stop either.
+
+00:20:50.478 --> 00:20:53.187
+It becomes a motor and drives the turbine.
+
+00:20:53.767 --> 00:20:55.815
+This does not harm the generator.
+
+00:20:56.055 --> 00:21:00.471
+It harms the turbine, whose blades churn stagnant steam and overheat.
+
+00:21:01.051 --> 00:21:03.313
+The relay is a reverse power relay.
+
+00:21:03.553 --> 00:21:05.515
+How sensitive must it be?
+
+00:21:06.095 --> 00:21:11.237
+A condensing steam turbine takes only one to three percent of rated power.
+
+00:21:11.477 --> 00:21:12.650
+That is little.
+
+00:21:13.230 --> 00:21:16.302
+A hydro turbine with water drained even less.
+
+00:21:16.882 --> 00:21:21.255
+A gas turbine must drive its compressor, so up to fifty percent.
+
+00:21:21.835 --> 00:21:24.097
+And a diesel up to twenty-five.
+
+00:21:24.677 --> 00:21:28.602
+Allow a delay of some seconds up to half a minute for power swings.
+
+00:21:28.842 --> 00:21:32.625
+The same relay is used for a gentle shutdown: close the
+
+00:21:32.625 --> 00:21:36.821
+steam valves first, and open the breaker when power reverses.
+
+00:21:37.061 --> 00:21:41.157
+This proves that the steam is really off and avoids overspeed.
+
+00:21:42.497 --> 00:21:44.267
+Next: overexcitation.
+
+00:21:44.507 --> 00:21:48.497
+Flux in the iron is proportional to voltage over frequency.
+
+00:21:48.737 --> 00:21:52.454
+If it is too high, the core saturates, and flux escapes
+
+00:21:52.454 --> 00:21:56.374
+into parts not made for it, which overheat within seconds.
+
+00:21:56.954 --> 00:22:01.327
+Generators are designed for one hundred five percent continuously.
+
+00:22:01.567 --> 00:22:06.943
+Transformers for one hundred five at full load, and one hundred ten at no load.
+
+00:22:07.523 --> 00:22:09.550
+The danger hides at low speed.
+
+00:22:09.790 --> 00:22:16.062
+Suppose the regulator is switched on at forty hertz, and brings the voltage to eighty-five percent.
+
+00:22:16.302 --> 00:22:17.966
+The meter looks harmless.
+
+00:22:18.206 --> 00:22:21.470
+But volts per hertz are one hundred twenty-eight percent.
+
+00:22:22.050 --> 00:22:29.154
+The relay has an alarm, and time steps or an inverse curve matching the limits of generator and transformer.
+
+00:22:29.734 --> 00:22:36.795
+Overvoltage follows from sudden loss of load, mostly in hydro units, which speed up considerably.
+
+00:22:37.035 --> 00:22:40.918
+Set an overvoltage relay just above the permitted range.
+
+00:22:42.258 --> 00:22:46.034
+Now an accident that has destroyed several large machines.
+
+00:22:46.274 --> 00:22:51.586
+The unit is at rest, and someone closes the breaker, or a contact flashes over.
+
+00:22:52.166 --> 00:22:57.905
+The machine starts like a big induction motor, with sixty hertz currents in the rotor surface.
+
+00:22:58.145 --> 00:23:00.129
+The bearings have no oil film.
+
+00:23:00.709 --> 00:23:03.973
+For our unit, current is about three times rated.
+
+00:23:04.213 --> 00:23:06.090
+Damage comes in a few seconds.
+
+00:23:06.670 --> 00:23:11.384
+And normal protection does not help: at standstill it may be out
+
+00:23:11.384 --> 00:23:15.289
+of service, with VT fuses removed, or it is too slow.
+
+00:23:15.869 --> 00:23:20.424
+So we use a dedicated scheme: a sensitive overcurrent relay that
+
+00:23:20.424 --> 00:23:24.551
+is armed when voltage has been absent for several seconds.
+
+00:23:24.791 --> 00:23:27.159
+In normal service it is disarmed.
+
+00:23:27.399 --> 00:23:29.959
+It has to work when everything else is off.
+
+00:23:31.299 --> 00:23:36.035
+Before synchronizing, the two sides of the open breaker slip past each other.
+
+00:23:36.275 --> 00:23:41.566
+Twice normal voltage appears across the contacts, and a pole may flash over.
+
+00:23:42.146 --> 00:23:44.727
+Then current flows in one or two phases.
+
+00:23:44.967 --> 00:23:48.658
+Tripping the breaker does not help, because it is already open.
+
+00:23:49.238 --> 00:23:55.510
+Detect it by pole disagreement, or by neutral current in the transformer with the breaker open.
+
+00:23:55.750 --> 00:23:58.267
+Then trip the neighboring breakers and the field.
+
+00:23:58.847 --> 00:24:02.047
+Breaker failure protection has the same problem.
+
+00:24:02.287 --> 00:24:06.251
+In motoring or overexcitation, there is little current, so a
+
+00:24:06.251 --> 00:24:09.818
+current detector may believe that the breaker is open.
+
+00:24:10.398 --> 00:24:15.305
+So use the current detector in parallel with the breaker auxiliary switch.
+
+00:24:15.545 --> 00:24:21.817
+Remote relays cannot serve as backup for such problems, so local breaker failure is essential.
+
+00:24:23.157 --> 00:24:30.154
+Thermal overload is measured with temperature detectors in the winding, or by a relay with a thermal model.
+
+00:24:30.394 --> 00:24:32.293
+It usually gives an alarm.
+
+00:24:32.873 --> 00:24:36.286
+Off-nominal frequency harms the steam turbine.
+
+00:24:36.526 --> 00:24:41.603
+The long blades of the last stage are tuned to avoid resonance at rated speed.
+
+00:24:41.843 --> 00:24:45.662
+Away from it, they vibrate, and every minute adds to fatigue.
+
+00:24:46.242 --> 00:24:49.079
+Within half a hertz of sixty: no limit.
+
+00:24:49.319 --> 00:24:53.373
+At fifty-eight and a half, maybe some minutes in a whole lifetime.
+
+00:24:53.613 --> 00:24:55.767
+Near fifty-seven, only seconds.
+
+00:24:56.347 --> 00:24:59.462
+When frequency falls, generation is lacking.
+
+00:24:59.702 --> 00:25:04.417
+If generators now trip, the shortage worsens, and the system collapses.
+
+00:25:04.657 --> 00:25:10.417
+So load shedding must come first, and the generator relay must be coordinated below it.
+
+00:25:10.997 --> 00:25:13.215
+Gas turbines may have tighter limits.
+
+00:25:13.455 --> 00:25:16.207
+Hydro turbines have no such problem.
+
+00:25:17.547 --> 00:25:22.625
+If a fault is cleared too slowly, the generator can fall out of step with the system.
+
+00:25:22.865 --> 00:25:28.518
+With every pole slip, current is as high as in a fault, and the shaft is twisted hard.
+
+00:25:29.098 --> 00:25:35.263
+Formerly, the electrical center lay out on the lines, and line relays would separate the systems.
+
+00:25:35.503 --> 00:25:39.221
+Today, it is often in the step-up transformer or the
+
+00:25:39.221 --> 00:25:43.653
+generator itself, so the unit needs its own out-of-step relay.
+
+00:25:43.893 --> 00:25:46.645
+We treat the principle in chapter fourteen.
+
+00:25:47.225 --> 00:25:52.302
+Subsynchronous oscillation arises with series capacitors in long lines.
+
+00:25:52.542 --> 00:25:58.430
+Line and capacitor form a resonant circuit, with a natural frequency below sixty hertz.
+
+00:25:59.010 --> 00:26:03.213
+With thirty percent compensation, that is about thirty-three hertz.
+
+00:26:03.453 --> 00:26:07.186
+The rotor feels the difference to sixty: twenty-seven hertz.
+
+00:26:07.766 --> 00:26:12.801
+If this is a natural torsion frequency of the shaft, the oscillation grows.
+
+00:26:13.041 --> 00:26:14.875
+Shafts have been cracked this way.
+
+00:26:15.115 --> 00:26:18.038
+It takes special studies, filters and relays.
+
+00:26:18.278 --> 00:26:21.307
+The same can occur near HVDC converters.
+
+00:26:22.647 --> 00:26:25.122
+What happens if a VT fuse blows?
+
+00:26:25.362 --> 00:26:29.522
+Distance, loss of field and voltage-controlled relays might trip.
+
+00:26:29.762 --> 00:26:34.519
+And the voltage regulator thinks that voltage is low, and boosts the field.
+
+00:26:35.099 --> 00:26:37.830
+Large machines have two sets of VTs.
+
+00:26:38.070 --> 00:26:40.033
+A balance relay compares them.
+
+00:26:40.613 --> 00:26:44.602
+If the relay set fails, block the voltage-dependent relays.
+
+00:26:44.842 --> 00:26:48.213
+If the regulator set fails, transfer it to manual.
+
+00:26:48.793 --> 00:26:56.238
+With only one set, use logic: unbalanced voltage without unbalanced current means a fuse, not a fault.
+
+00:26:57.578 --> 00:27:01.567
+The excitation system has its own control and protection.
+
+00:27:01.807 --> 00:27:05.696
+Modern static exciters are fast, but they take their power
+
+00:27:05.696 --> 00:27:09.786
+from the generator terminals, so a nearby fault weakens them.
+
+00:27:10.366 --> 00:27:12.414
+The key idea is a sequence.
+
+00:27:12.654 --> 00:27:15.918
+First a limiter, which corrects the operating point.
+
+00:27:16.158 --> 00:27:18.761
+Only if this fails does the protection trip.
+
+00:27:19.341 --> 00:27:23.395
+The field overexcitation limiter allows high field current for
+
+00:27:23.395 --> 00:27:27.383
+some seconds, because this supports the system during faults.
+
+00:27:27.623 --> 00:27:29.159
+Then it brings it back.
+
+00:27:29.399 --> 00:27:34.519
+This concerns heating of the field, not flux in the core as with volts per hertz.
+
+00:27:35.099 --> 00:27:40.283
+The underexcitation limiter prevents the regulator from lowering the field too far.
+
+00:27:40.863 --> 00:27:46.325
+In practice, the exciter is often set by one group and the relays by another.
+
+00:27:46.565 --> 00:27:48.527
+Put both on the same diagram.
+
+00:27:48.767 --> 00:27:53.845
+Many units have tripped needlessly in system disturbances because nobody did.
+
+00:27:55.185 --> 00:27:59.046
+A synchronous condenser is a synchronous motor without load.
+
+00:27:59.286 --> 00:28:06.198
+It provides reactive power, and is becoming popular again, as it strengthens grids with many inverters.
+
+00:28:06.778 --> 00:28:08.826
+Protect it like a generator.
+
+00:28:09.066 --> 00:28:12.863
+But without reverse power, as it always draws its losses.
+
+00:28:13.443 --> 00:28:18.862
+The loss of field relay should enclose the impedance the machine has with zero field.
+
+00:28:19.442 --> 00:28:26.567
+If absorbing reactive power is part of normal operation, an undervoltage unit supervises tripping.
+
+00:28:26.807 --> 00:28:31.415
+Large units also start as motors, so allow for starting current.
+
+00:28:32.755 --> 00:28:35.955
+When a relay operates, what should actually open?
+
+00:28:36.535 --> 00:28:41.015
+For internal faults, everything at once: breaker, field and turbine.
+
+00:28:41.255 --> 00:28:43.730
+Fast, but a violent shock at full load.
+
+00:28:44.310 --> 00:28:49.153
+Generator trip opens the breaker and field but leaves the turbine running.
+
+00:28:49.733 --> 00:28:53.039
+Unit separation opens only the main breaker.
+
+00:28:53.279 --> 00:28:57.247
+The unit carries its own auxiliaries, and can return quickly.
+
+00:28:57.487 --> 00:28:59.535
+For disturbances from outside.
+
+00:29:00.115 --> 00:29:05.641
+Sequential trip stops the turbine first, and opens the breaker when power reverses.
+
+00:29:05.881 --> 00:29:10.723
+This avoids overspeed, and it is used when there is no electrical fault.
+
+00:29:11.303 --> 00:29:15.817
+Note that even after the breaker opens, the machine continues to feed
+
+00:29:15.817 --> 00:29:20.199
+an internal fault for several seconds, until the field has decayed.
+
+00:29:20.439 --> 00:29:23.426
+You cannot switch off a generator instantly.
+
+00:29:24.766 --> 00:29:31.550
+Generators need auxiliary power for pumps and fans, usually from the unit auxiliary transformer.
+
+00:29:31.790 --> 00:29:35.993
+For startup and as reserve, there is a transformer from the system.
+
+00:29:36.573 --> 00:29:42.759
+When the unit trips, the auxiliary bus must be transferred, before the motors slow down too much.
+
+00:29:43.339 --> 00:29:47.243
+In an open transfer, the old source is disconnected first.
+
+00:29:47.483 --> 00:29:50.662
+In a closed transfer, both are connected briefly.
+
+00:29:51.242 --> 00:29:57.237
+If the new source closes when the motor voltage is out of phase, the shaft torque can be destructive.
+
+00:29:57.477 --> 00:30:05.135
+So transfer very fast, check the angle, or wait until the residual voltage falls under twenty-five percent.
+
+00:30:06.475 --> 00:30:08.950
+We come to distributed generation.
+
+00:30:09.190 --> 00:30:12.617
+Beside the protection of the machine, there is a second
+
+00:30:12.617 --> 00:30:16.294
+kind: intertie protection, at the point of common coupling.
+
+00:30:16.534 --> 00:30:19.585
+It protects the utility and its other customers.
+
+00:30:20.165 --> 00:30:25.382
+It has three goals: maintain power quality, disconnect for faults on the utility
+
+00:30:25.382 --> 00:30:30.469
+line, and disconnect if the generator becomes separated with part of the load.
+
+00:30:31.049 --> 00:30:38.323
+The typical relays are voltage, frequency, phase and ground fault backup, sync check, and sometimes power.
+
+00:30:38.903 --> 00:30:42.935
+Directional power relays can limit the export to the contract.
+
+00:30:43.175 --> 00:30:48.210
+And if local relays may be too slow, the substation sends a transfer trip.
+
+00:30:49.550 --> 00:30:51.001
+Consider voltage.
+
+00:30:51.241 --> 00:30:58.153
+When a generator pushes power back through a line, voltage at its end rises above that of the substation.
+
+00:30:58.733 --> 00:31:03.042
+The approximate rise is P R plus Q X, over V squared.
+
+00:31:03.622 --> 00:31:08.900
+Forty megawatts, fifteen miles out on a sixty-nine kV line, while
+
+00:31:08.900 --> 00:31:14.502
+supplying thirteen megavars: voltage rises by five point six percent.
+
+00:31:15.082 --> 00:31:17.855
+At unity power factor only two and a half.
+
+00:31:18.095 --> 00:31:21.338
+And when absorbing reactive power, almost nothing.
+
+00:31:21.578 --> 00:31:26.613
+So the power factor of the generator is a protection for the neighbors' voltage.
+
+00:31:27.193 --> 00:31:30.798
+And if the generator trips suddenly, everyone sees a dip.
+
+00:31:31.038 --> 00:31:34.857
+Overvoltage and undervoltage relays guard the limits.
+
+00:31:35.097 --> 00:31:39.737
+Newer rules require generators to ride through short disturbances, so
+
+00:31:39.737 --> 00:31:43.907
+follow the interconnection standard in force at your location.
+
+00:31:45.247 --> 00:31:49.540
+The most dangerous situation: the utility breaker opens, but
+
+00:31:49.540 --> 00:31:53.333
+the distributed generator goes on supplying the line.
+
+00:31:53.573 --> 00:31:55.045
+This is an island.
+
+00:31:55.285 --> 00:31:57.973
+Voltage and frequency are uncontrolled.
+
+00:31:58.553 --> 00:32:02.734
+After a second or less, the utility recloses automatically.
+
+00:32:02.974 --> 00:32:07.049
+The two may be out of phase, as if you had synchronized blindly.
+
+00:32:07.629 --> 00:32:11.269
+Usually, the load does not match generation, so that
+
+00:32:11.269 --> 00:32:15.330
+frequency or voltage changes quickly, and the relays trip.
+
+00:32:15.910 --> 00:32:23.334
+For example: a five megawatt generator with eight megawatts of load, and an inertia constant of two seconds.
+
+00:32:23.574 --> 00:32:26.305
+Frequency falls nine hertz per second.
+
+00:32:26.545 --> 00:32:30.406
+The relay setting is reached in less than a tenth of a second.
+
+00:32:30.986 --> 00:32:35.189
+But if load and generation happen to match, the relays see nothing.
+
+00:32:35.429 --> 00:32:39.857
+Rule: if minimum load can be close to generation, use a transfer
+
+00:32:39.857 --> 00:32:43.663
+trip, and let the recloser check that the line is dead.
+
+00:32:45.003 --> 00:32:49.419
+The generator must also disconnect for faults on the utility line.
+
+00:32:49.659 --> 00:32:55.633
+Its fault current may be small and decaying, hence voltage-controlled relays, or distance.
+
+00:32:56.213 --> 00:32:59.690
+For ground faults the interconnection transformer decides.
+
+00:32:59.930 --> 00:33:04.175
+If the utility side is delta, there is no zero-sequence source.
+
+00:33:04.415 --> 00:33:09.007
+After the substation breaker opens, the line becomes ungrounded,
+
+00:33:09.007 --> 00:33:12.522
+and healthy phases rise to one point seven three.
+
+00:33:12.762 --> 00:33:14.682
+Customers' equipment suffers.
+
+00:33:14.922 --> 00:33:17.525
+You need a zero-sequence voltage relay.
+
+00:33:18.105 --> 00:33:21.980
+If the utility side is grounded wye, with delta at the
+
+00:33:21.980 --> 00:33:26.787
+generator, voltages stay normal and a neutral relay detects faults.
+
+00:33:27.027 --> 00:33:31.102
+But the transformer now supplies ground current for every fault
+
+00:33:31.102 --> 00:33:35.113
+on the feeder, which desensitizes the relay in the substation.
+
+00:33:35.693 --> 00:33:40.204
+Grounded wye on both sides passes zero sequence right through,
+
+00:33:40.204 --> 00:33:43.842
+so ground relays on both sides have to coordinate.
+
+00:33:44.082 --> 00:33:45.959
+There is no perfect connection.
+
+00:33:46.199 --> 00:33:48.674
+The utility normally prescribes one.
+
+00:33:50.014 --> 00:33:56.478
+For faults within the generation facility, the owner is responsible, using the methods of this chapter.
+
+00:33:57.058 --> 00:33:59.554
+The important requirement is selectivity.
+
+00:33:59.794 --> 00:34:05.469
+A fault inside the plant should open the intertie breaker, and not the utility's feeder.
+
+00:34:06.049 --> 00:34:09.398
+So the plant's relays must be faster than the utility's.
+
+00:34:09.638 --> 00:34:12.177
+The two owners have to exchange their curves.
+
+00:34:12.757 --> 00:34:14.655
+And keep each other informed.
+
+00:34:14.895 --> 00:34:19.482
+A changed setting on one side can destroy coordination on the other.
+
+00:34:20.822 --> 00:34:22.145
+Now other types.
+
+00:34:22.385 --> 00:34:29.297
+Induction generators take their magnetization from the grid, and their fault current vanishes within cycles.
+
+00:34:29.537 --> 00:34:35.894
+But isolated with enough capacitors, they may excite themselves, with dangerous overvoltage.
+
+00:34:36.474 --> 00:34:38.351
+Inverters are different again.
+
+00:34:38.591 --> 00:34:40.895
+They are controlled current sources.
+
+00:34:41.135 --> 00:34:47.557
+Fault current is only ten to fifty percent above rated, and depends on software, not on physics.
+
+00:34:48.137 --> 00:34:52.787
+A twenty megawatt solar plant gives about four hundred amps in a fault.
+
+00:34:53.027 --> 00:34:57.166
+A synchronous generator of the same size would give two thousand.
+
+00:34:57.406 --> 00:35:00.478
+Overcurrent relays cannot tell this from load.
+
+00:35:01.058 --> 00:35:06.114
+So the tie protection has to rely on voltage, frequency and transfer trip.
+
+00:35:06.694 --> 00:35:12.006
+Certified inverters have built-in anti-islanding, and must stop within two seconds.
+
+00:35:12.246 --> 00:35:17.174
+With several units of different types on one line, do not rely on this alone.
+
+00:35:17.414 --> 00:35:21.487
+Similarly for solar plants: voltage at the connection varies
+
+00:35:21.487 --> 00:35:24.881
+with every cloud, so regulation has to be studied.
+
+00:35:26.221 --> 00:35:32.727
+Wind turbines are classified in four types, and protection engineers must know which one they have.
+
+00:35:33.307 --> 00:35:37.126
+Type one: a simple induction generator at fixed speed.
+
+00:35:37.366 --> 00:35:39.457
+High current for a few cycles.
+
+00:35:40.037 --> 00:35:42.831
+Type two adds a variable rotor resistance.
+
+00:35:43.411 --> 00:35:47.465
+Type three is doubly fed, with a converter in the rotor circuit.
+
+00:35:47.705 --> 00:35:53.294
+In heavy faults, a crowbar shorts the rotor, and it behaves like an induction machine.
+
+00:35:53.874 --> 00:36:00.039
+Type four transmits everything through a converter, with limited fault current like a solar inverter.
+
+00:36:00.619 --> 00:36:03.115
+The collector system has its own trap.
+
+00:36:03.355 --> 00:36:07.161
+If a feeder breaker opens, its turbines continue for a
+
+00:36:07.161 --> 00:36:11.249
+moment and feed an ungrounded cable with high overvoltage.
+
+00:36:11.489 --> 00:36:17.441
+So each feeder gets a grounding transformer, or a breaker that grounds the feeder on opening.
+
+00:36:18.021 --> 00:36:24.271
+And check relay settings with few and with all turbines running, because fault current changes greatly.
+
+00:36:25.611 --> 00:36:27.702
+Let us assemble two examples.
+
+00:36:27.942 --> 00:36:31.852
+A small one megawatt generator on a distribution feeder:
+
+00:36:31.852 --> 00:36:36.390
+voltage, frequency, ground and phase overcurrent, and sync check.
+
+00:36:36.630 --> 00:36:39.083
+A single multifunction relay does it.
+
+00:36:39.663 --> 00:36:43.721
+A larger one of forty megawatts at sixty-nine kV: add
+
+00:36:43.721 --> 00:36:49.157
+distance relays, directional ground, breaker failure and transfer trip.
+
+00:36:49.737 --> 00:36:54.238
+Always follow the interconnection standard and the rules of your utility.
+
+00:36:54.478 --> 00:36:58.072
+They change regularly, for example from tripping at once
+
+00:36:58.072 --> 00:37:01.987
+to riding through disturbances, so check the current edition.
+
+00:37:02.567 --> 00:37:05.977
+And every generator that is added changes the fault
+
+00:37:05.977 --> 00:37:10.055
+currents, so the existing coordination must be studied again.
+
+00:37:11.395 --> 00:37:13.273
+Here is a summary by size.
+
+00:37:13.513 --> 00:37:15.475
+It is a guide, not a law.
+
+00:37:16.055 --> 00:37:20.770
+Phase faults: from simple overcurrent to three overlapping differentials.
+
+00:37:21.350 --> 00:37:25.531
+Ground faults: from a neutral relay to one hundred percent coverage.
+
+00:37:26.111 --> 00:37:28.757
+Backup with voltage control, or distance.
+
+00:37:29.337 --> 00:37:33.283
+Abnormal operation: more functions for larger machines.
+
+00:37:33.863 --> 00:37:38.237
+And for the large ones, two independent systems with breaker failure.
+
+00:37:39.577 --> 00:37:41.219
+What should you keep in mind?
+
+00:37:41.459 --> 00:37:47.475
+Differential protection is best, but it does not see shorted turns, and is weak near the neutral.
+
+00:37:48.055 --> 00:37:52.962
+Backup needs voltage, because the sustained fault current is lower than load.
+
+00:37:53.542 --> 00:37:56.315
+Field lost: reactive power flows in.
+
+00:37:56.555 --> 00:37:59.073
+Steam lost: real power flows in.
+
+00:37:59.313 --> 00:38:01.894
+At low speed, watch volts per hertz.
+
+00:38:02.474 --> 00:38:08.085
+For distributed generation: protect the neighbors, and never feed an unplanned island.
+
+00:38:08.665 --> 00:38:12.365
+Practice: a machine has a K of eight, and one phase of
+
+00:38:12.365 --> 00:38:16.409
+the line opens, so that negative sequence is half of rated.
+
+00:38:16.649 --> 00:38:17.630
+How long?
+
+00:38:17.870 --> 00:38:21.347
+Eight over zero point two five: thirty-two seconds.
+
+00:38:21.587 --> 00:38:26.214
+Next, in chapter nine: transformers, where the differential relay has
+
+00:38:26.214 --> 00:38:29.566
+to live with inrush, tap changers and phase shift.

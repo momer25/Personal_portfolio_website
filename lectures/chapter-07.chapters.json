@@ -1,0 +1,176 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 27.57,
+  "title": "Why ground a system at all?",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 74.21,
+  "title": "Ungrounded systems: what happens in a ground fault",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 129.95,
+  "title": "Ungrounded systems: the current",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 188.39,
+  "title": "Transient overvoltages: the hidden danger",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 241.02,
+  "title": "Detecting a ground: three VTs in broken delta",
+  "sections": [
+   "7.4",
+   "7.4.1"
+  ]
+ },
+ {
+  "t": 289.81,
+  "title": "Detecting a ground: a single VT, and neutral inversion",
+  "sections": [
+   "7.4.2"
+  ]
+ },
+ {
+  "t": 342.55,
+  "title": "Resonant grounding: the Petersen coil",
+  "sections": [
+   "7.5",
+   "7.5.1"
+  ]
+ },
+ {
+  "t": 393.7,
+  "title": "High-resistance grounding",
+  "sections": [
+   "7.5.2"
+  ]
+ },
+ {
+  "t": 448.89,
+  "title": "Example 1: a 200 MVA generator",
+  "sections": [
+   "7.5.3"
+  ]
+ },
+ {
+  "t": 520.04,
+  "title": "Where does that current flow?",
+  "sections": [
+   "7.5.3"
+  ]
+ },
+ {
+  "t": 580.17,
+  "title": "Example 2: a plant with several sources",
+  "sections": [
+   "7.5.4"
+  ]
+ },
+ {
+  "t": 653.08,
+  "title": "Mining and other hazardous places",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 705.45,
+  "title": "Low-impedance grounding",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 749.52,
+  "title": "The zigzag transformer",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 801.0,
+  "title": "Example 3: limit the ground fault to 500 A",
+  "sections": [
+   "7.7.1",
+   "7.7.2"
+  ]
+ },
+ {
+  "t": 863.49,
+  "title": "Solid (effective) grounding",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 904.88,
+  "title": "Example 4: the same system, solidly grounded",
+  "sections": [
+   "7.8.1"
+  ]
+ },
+ {
+  "t": 957.05,
+  "title": "V\u2080 in grounded and ungrounded systems",
+  "sections": [
+   "7.8.2"
+  ]
+ },
+ {
+  "t": 1000.54,
+  "title": "Ferroresonance: when iron meets capacitance",
+  "sections": [
+   "7.9"
+  ]
+ },
+ {
+  "t": 1063.2,
+  "title": "Ferroresonance in distribution: when is it likely?",
+  "sections": [
+   "7.9.1"
+  ]
+ },
+ {
+  "t": 1111.95,
+  "title": "Ferroresonance at high voltage",
+  "sections": [
+   "7.9.2"
+  ]
+ },
+ {
+  "t": 1165.19,
+  "title": "Safety grounding",
+  "sections": [
+   "7.10"
+  ]
+ },
+ {
+  "t": 1233.37,
+  "title": "Summary: which grounding where?",
+  "sections": [
+   "7.11"
+  ]
+ },
+ {
+  "t": 1274.81,
+  "title": "What to remember from chapter 7",
+  "sections": []
+ }
+]
