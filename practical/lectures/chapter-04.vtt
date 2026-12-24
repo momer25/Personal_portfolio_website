@@ -1,0 +1,427 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:01.645
+Lesson 4.
+
+00:00:01.885 --> 00:00:04.786
+We protect the 230 kV bus.
+
+00:00:05.366 --> 00:00:06.881
+A bus fault is rare.
+
+00:00:07.121 --> 00:00:12.262
+But it has the highest current in the station, and it must open every breaker on the bus.
+
+00:00:12.842 --> 00:00:18.965
+System A is the SEL-487B and System B is the GE B90.
+
+00:00:19.205 --> 00:00:21.957
+Both are low-impedance differential relays.
+
+00:00:23.297 --> 00:00:28.694
+Four circuits connect to the bus: line 1, line 2, the bank and the generator.
+
+00:00:29.274 --> 00:00:35.738
+The bus zone reaches from one bus CT to the next, so it covers the bus and all four breakers.
+
+00:00:36.318 --> 00:00:41.993
+By Kirchhoff's law, the sum of the four currents is zero as long as the bus is healthy.
+
+00:00:42.573 --> 00:00:45.794
+The bus CTs stand on the far side of each breaker.
+
+00:00:46.034 --> 00:00:51.559
+All four sets are 2000 to 5, class C800, ratio 400.
+
+00:00:51.799 --> 00:00:56.962
+The 115 kV bus gets the same scheme, with its own numbers.
+
+00:00:58.302 --> 00:01:00.734
+Each circuit has two bus CT cores.
+
+00:01:01.314 --> 00:01:06.306
+The SEL-487B receives four separate three-phase inputs.
+
+00:01:06.546 --> 00:01:09.234
+It also gets the bus voltage as a check.
+
+00:01:09.814 --> 00:01:15.510
+The B90 receives the other four cores, and the bus voltage from the second winding.
+
+00:01:16.090 --> 00:01:21.850
+Each relay operates its own lockout relay, 86B-A and 86B-B.
+
+00:01:22.430 --> 00:01:29.150
+Each lockout trips all four breakers, blocks closing, and sends a transfer trip to Birch and Dogwood.
+
+00:01:29.390 --> 00:01:36.515
+The transfer trip opens the far ends too, so the bus fault is cleared even if one of our own breakers sticks.
+
+00:01:37.855 --> 00:01:39.263
+The AC schematic.
+
+00:01:39.503 --> 00:01:41.573
+One circuit is drawn completely.
+
+00:01:42.153 --> 00:01:49.854
+The three CTs of breaker 52-L1 go to inputs I01, I02 and I03.
+
+00:01:50.094 --> 00:01:52.953
+The star point is grounded once, at the panel.
+
+00:01:53.533 --> 00:01:56.050
+The other breakers use the next inputs.
+
+00:01:56.290 --> 00:01:58.445
+Twelve inputs are used in total.
+
+00:01:59.025 --> 00:02:03.206
+Do not connect the CT secondaries together outside the relay.
+
+00:02:03.446 --> 00:02:08.182
+A low-impedance relay needs each current separately, to build its restraint.
+
+00:02:08.762 --> 00:02:12.261
+The voltage transformer stands on the bus side of the breaker.
+
+00:02:12.501 --> 00:02:16.191
+The low bus voltage is the second condition for a trip.
+
+00:02:16.431 --> 00:02:19.781
+We come back to it when we look at open CT circuits.
+
+00:02:21.121 --> 00:02:25.494
+The B90 has the same arrangement with the second set of cores.
+
+00:02:26.074 --> 00:02:33.285
+Input F1 is phase A of breaker 52-L1, F2 is phase B and F3 is phase C.
+
+00:02:33.865 --> 00:02:36.425
+The other breakers follow in the same order.
+
+00:02:37.005 --> 00:02:40.247
+All star points are on the same side of the CTs.
+
+00:02:40.487 --> 00:02:45.735
+One reversed CT set would show up as differential current with the first load.
+
+00:02:46.315 --> 00:02:50.667
+The bus voltage comes from the second winding, with its own fuses.
+
+00:02:52.007 --> 00:02:54.290
+The relay calculates two quantities.
+
+00:02:54.530 --> 00:02:58.391
+The operate current is the size of the sum of all currents.
+
+00:02:58.971 --> 00:03:01.873
+For a healthy bus this sum is close to zero.
+
+00:03:02.453 --> 00:03:07.125
+The restraint current is the sum of the sizes, in the SEL relay.
+
+00:03:07.705 --> 00:03:12.249
+It grows with every current in the zone, also with an outside fault.
+
+00:03:12.829 --> 00:03:16.754
+The B90 uses the largest single current instead.
+
+00:03:16.994 --> 00:03:20.919
+So the same slope number means different things in the two relays.
+
+00:03:21.499 --> 00:03:28.049
+The relay trips when the operate current is above the pickup, and also above the slope times the restraint.
+
+00:03:29.389 --> 00:03:32.781
+A bus relay is at risk when one CT saturates.
+
+00:03:33.021 --> 00:03:36.455
+The worst case is a fault just outside one breaker.
+
+00:03:36.695 --> 00:03:39.639
+Then one CT carries the sum of all others.
+
+00:03:40.219 --> 00:03:47.366
+The bus fault current is about 7300 amperes, 18.25 amperes secondary.
+
+00:03:47.946 --> 00:03:53.301
+The CT resistance, the leads and the relay input make 1.7 ohms.
+
+00:03:53.881 --> 00:03:58.993
+With a system X over R ratio of 12, the CT must deliver 403
+
+00:03:58.993 --> 00:04:05.145
+volts to stay completely out of saturation, even with a full DC offset.
+
+00:04:05.725 --> 00:04:08.114
+That is half of the C800 rating.
+
+00:04:08.354 --> 00:04:10.615
+Our CTs do not saturate.
+
+00:04:11.955 --> 00:04:15.369
+All values are in per unit of 2000 amperes.
+
+00:04:15.949 --> 00:04:20.258
+Slope 1 is 60 percent and is used in normal operation.
+
+00:04:20.838 --> 00:04:25.406
+When restraint current rises before operate current, the fault is
+
+00:04:25.406 --> 00:04:29.201
+outside, and the relay changes to slope 2, 80 percent.
+
+00:04:29.781 --> 00:04:34.111
+The pickup is 0.5 per unit, 1000 amperes.
+
+00:04:34.351 --> 00:04:44.229
+The weakest bus fault, 1634 amperes, is 0.82 per unit, so there is a margin of 1.6.
+
+00:04:44.809 --> 00:04:50.227
+A normal bus fault is 3.65 per unit, far inside the trip area.
+
+00:04:51.567 --> 00:04:53.253
+Now an important check.
+
+00:04:53.493 --> 00:05:01.215
+If a CT circuit of line 1 opens at full load, 1200 amperes appear as operate current.
+
+00:05:01.455 --> 00:05:04.826
+That is 0.6 per unit, above our pickup.
+
+00:05:05.406 --> 00:05:10.590
+We can't raise the pickup above the load, because then the weakest fault would be missed.
+
+00:05:11.170 --> 00:05:14.733
+So the trip needs a second condition, low bus voltage.
+
+00:05:14.973 --> 00:05:19.602
+With an open CT the voltage stays normal, and the relay doesn't trip.
+
+00:05:20.182 --> 00:05:27.713
+We use a phase voltage below 80 percent, or a zero-sequence voltage above 10 percent for ground faults.
+
+00:05:28.293 --> 00:05:33.145
+A sensitive element at 0.1 per unit finds the open CT within
+
+00:05:33.145 --> 00:05:38.725
+5 seconds, blocks the differential of that zone, and raises an alarm.
+
+00:05:40.065 --> 00:05:43.990
+In the B90 the pickup is again 1000 amperes.
+
+00:05:44.570 --> 00:05:46.831
+The low slope is 25 percent.
+
+00:05:47.071 --> 00:05:53.386
+It looks lower than the SEL value, because the restraint is the largest current, not the sum.
+
+00:05:53.966 --> 00:05:56.377
+The low break is 1.4 per unit.
+
+00:05:56.617 --> 00:06:01.331
+Below it, the CTs stay linear even with 80 percent remanent flux.
+
+00:06:01.911 --> 00:06:03.981
+The high break is 7 per unit.
+
+00:06:04.221 --> 00:06:09.277
+Above it a CT may saturate with full offset, and the slope is 60 percent.
+
+00:06:10.617 --> 00:06:17.187
+The high break point is the current at which the CT just reaches 800 volts, with full offset.
+
+00:06:17.767 --> 00:06:26.535
+800 divided by 1.7 ohms and by 13 is 36.2 amperes, or 7.2 per unit.
+
+00:06:26.775 --> 00:06:27.949
+We set 7.
+
+00:06:28.529 --> 00:06:35.910
+The low break assumes that the core has 80 percent remanent flux, so only 20 percent of its range is free.
+
+00:06:36.490 --> 00:06:40.287
+That gives 1.45, and we set 1.4.
+
+00:06:40.867 --> 00:06:48.526
+The unrestrained element is set at 15 per unit, 30 000 amperes, higher than any outside fault here.
+
+00:06:49.866 --> 00:06:53.066
+The settings sheet for the SEL-487B.
+
+00:06:53.646 --> 00:06:56.057
+All twelve ratios are 400.
+
+00:06:56.637 --> 00:06:58.813
+The taps follow from the ratios.
+
+00:06:59.393 --> 00:07:00.331
+The pickup.
+
+00:07:00.911 --> 00:07:02.106
+The two slopes.
+
+00:07:02.686 --> 00:07:04.457
+The open CT detection.
+
+00:07:05.037 --> 00:07:06.807
+The supervision that uses it.
+
+00:07:07.387 --> 00:07:11.462
+All terminals belong to bus zone 1 with the same polarity.
+
+00:07:12.042 --> 00:07:15.157
+The zone supervision is the voltage condition.
+
+00:07:15.737 --> 00:07:19.235
+And the trip equations include the breaker failure trip.
+
+00:07:20.575 --> 00:07:22.090
+And for the B90.
+
+00:07:22.670 --> 00:07:24.121
+The CT data.
+
+00:07:24.701 --> 00:07:25.639
+The pickup.
+
+00:07:26.219 --> 00:07:28.267
+The low slope and its break point.
+
+00:07:28.847 --> 00:07:30.831
+The high slope and its break point.
+
+00:07:31.411 --> 00:07:32.563
+The high set.
+
+00:07:33.143 --> 00:07:35.938
+The trip seals in for 0.4 seconds.
+
+00:07:36.518 --> 00:07:39.227
+The supervision uses the bus voltage.
+
+00:07:39.807 --> 00:07:42.922
+And CT trouble gives an alarm and a block.
+
+00:07:44.262 --> 00:07:46.609
+The DC schematic of System A.
+
+00:07:47.189 --> 00:07:50.261
+The relay does not trip the breakers directly.
+
+00:07:50.501 --> 00:07:55.599
+OUT101 operates the lockout relay 86B-A.
+
+00:07:56.179 --> 00:07:58.611
+The lockout relay has many contacts.
+
+00:07:58.851 --> 00:08:02.307
+One goes to trip coil 1 of each of the four breakers.
+
+00:08:02.887 --> 00:08:05.106
+The relay supply is fused alone.
+
+00:08:05.686 --> 00:08:09.014
+And the self-test alarm closes when the relay is dead.
+
+00:08:10.354 --> 00:08:12.381
+System B is on battery 2.
+
+00:08:12.961 --> 00:08:16.822
+H1 of the B90 operates 86B-B.
+
+00:08:17.402 --> 00:08:20.431
+This lockout trips the second coil of each breaker.
+
+00:08:21.011 --> 00:08:23.763
+The relay supply again has its own fuse.
+
+00:08:24.343 --> 00:08:27.565
+And the critical failure relay raises the alarm.
+
+00:08:28.905 --> 00:08:33.150
+A contact of each lockout is in series with every close coil.
+
+00:08:33.390 --> 00:08:37.998
+After a bus fault nobody can close a breaker, not even the recloser.
+
+00:08:38.578 --> 00:08:42.823
+The trip needs two conditions: the differential and the low voltage.
+
+00:08:43.403 --> 00:08:48.011
+A small differential for 300 cycles means an open CT.
+
+00:08:48.251 --> 00:08:50.406
+The relay gives an alarm and blocks.
+
+00:08:50.986 --> 00:08:55.423
+The lockouts are reset by hand, after someone has inspected the bus.
+
+00:08:56.763 --> 00:08:59.985
+The contacts of the SEL-487B.
+
+00:09:00.565 --> 00:09:03.829
+OUT101 operates the lockout.
+
+00:09:04.409 --> 00:09:07.545
+OUT102 starts breaker failure.
+
+00:09:07.785 --> 00:09:10.259
+A bus trip can also meet a stuck breaker.
+
+00:09:10.839 --> 00:09:14.125
+OUT103 is the CT alarm.
+
+00:09:14.705 --> 00:09:18.203
+OUT108 is the self-test alarm.
+
+00:09:18.783 --> 00:09:21.258
+Four inputs read the breaker positions.
+
+00:09:21.838 --> 00:09:25.358
+IN105 receives a breaker failure trip.
+
+00:09:25.938 --> 00:09:27.815
+And one input is for test.
+
+00:09:28.395 --> 00:09:31.403
+The bus voltage is the second trip condition.
+
+00:09:32.743 --> 00:09:34.749
+The contacts of the B90.
+
+00:09:35.329 --> 00:09:37.953
+H1 operates the second lockout.
+
+00:09:38.533 --> 00:09:40.709
+H2 starts breaker failure.
+
+00:09:41.289 --> 00:09:44.041
+H3 is the CT trouble alarm.
+
+00:09:44.621 --> 00:09:47.863
+The critical failure relay reports a dead relay.
+
+00:09:48.443 --> 00:09:51.067
+The four inputs read the breaker positions.
+
+00:09:51.647 --> 00:09:54.037
+The voltage comes from the second winding.
+
+00:09:55.377 --> 00:10:00.945
+With load on the bus, the operate current must be close to zero in all three phases.
+
+00:10:01.525 --> 00:10:05.663
+Short one CT set at the test block, with the trip isolated.
+
+00:10:05.903 --> 00:10:09.765
+The operate current must now equal the load of that circuit.
+
+00:10:10.345 --> 00:10:16.169
+Operate each lockout relay once, and confirm every trip coil and every close block.
+
+00:10:16.749 --> 00:10:19.565
+And always isolate the trips before any test.
+
+00:10:19.805 --> 00:10:22.663
+A mistake here opens four breakers at once.

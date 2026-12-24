@@ -1,0 +1,385 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.245
+Welcome to Practical Protection Applications.
+
+00:00:03.825 --> 00:00:07.515
+In this course we take one station and protect all of it.
+
+00:00:07.755 --> 00:00:11.254
+We calculate every setting, and we draw every circuit.
+
+00:00:11.834 --> 00:00:16.954
+System A uses SEL relays and System B uses GE relays.
+
+00:00:17.194 --> 00:00:20.053
+The two systems never depend on each other.
+
+00:00:21.393 --> 00:00:23.995
+This is Cedar, our example station.
+
+00:00:24.235 --> 00:00:29.099
+The station is not a real one, but its sizes and impedances are typical.
+
+00:00:29.679 --> 00:00:32.965
+At the top is the 230 kV bus.
+
+00:00:33.205 --> 00:00:34.613
+Two lines leave it.
+
+00:00:34.853 --> 00:00:37.263
+Line 1 goes 50 miles to Birch.
+
+00:00:37.503 --> 00:00:40.234
+Line 2 goes 40 miles to Dogwood.
+
+00:00:40.474 --> 00:00:43.141
+Each line has a source at its far end.
+
+00:00:43.721 --> 00:00:50.569
+A 150 megawatt class generator feeds the same bus through its own step-up transformer.
+
+00:00:51.149 --> 00:01:00.151
+Below the bus is bank T1, a 230 to 115 kV autotransformer rated 200 MVA.
+
+00:01:00.391 --> 00:01:06.706
+It feeds the 115 kV bus and line 3, which runs 20 miles to Aspen.
+
+00:01:07.286 --> 00:01:11.211
+So every fault in this station is fed from more than one side.
+
+00:01:11.451 --> 00:01:15.483
+That is why each piece of equipment needs its own protection zone.
+
+00:01:16.823 --> 00:01:20.535
+Each protection lesson uses the same set of documents.
+
+00:01:20.775 --> 00:01:23.655
+You will find the same set in a real project.
+
+00:01:24.235 --> 00:01:29.099
+The single-line diagram shows the equipment and the breakers that isolate it.
+
+00:01:29.679 --> 00:01:36.165
+The metering and relaying diagram adds the instrument transformers, the relays and the trip paths.
+
+00:01:36.745 --> 00:01:43.145
+The AC schematic shows all three phases, the polarity dots, the test switches and the grounds.
+
+00:01:43.725 --> 00:01:49.890
+The DC schematic shows the battery, the trip contacts, the lockout relay and the trip coils.
+
+00:01:50.470 --> 00:01:54.481
+The control schematic shows closing, reclosing and interlocks.
+
+00:01:55.061 --> 00:01:59.882
+The contact table lists each input and output of the relay, one by one.
+
+00:02:00.462 --> 00:02:03.790
+And the settings sheet gives every value with its reason.
+
+00:02:05.130 --> 00:02:09.354
+A high-voltage station uses two complete protection systems.
+
+00:02:09.594 --> 00:02:13.263
+If one fails, the other still clears the fault at full speed.
+
+00:02:13.843 --> 00:02:17.257
+Each system has its own current transformer core.
+
+00:02:17.837 --> 00:02:22.402
+Each has its own voltage transformer winding, with its own fuses.
+
+00:02:22.982 --> 00:02:24.817
+Each has its own battery.
+
+00:02:25.397 --> 00:02:27.829
+Each has its own trip coil in the breaker.
+
+00:02:28.409 --> 00:02:32.462
+And each has its own communication channel, on a different route.
+
+00:02:33.042 --> 00:02:35.239
+Only the breaker is not doubled.
+
+00:02:35.479 --> 00:02:41.325
+A second breaker in series costs too much, so breaker failure protection covers that risk.
+
+00:02:41.565 --> 00:02:43.335
+We set it in lesson 5.
+
+00:02:44.675 --> 00:02:46.275
+Here are the relay pairs.
+
+00:02:46.515 --> 00:02:54.046
+Two makers are used on purpose, so that one design error or one firmware error can't disable both systems.
+
+00:02:54.626 --> 00:03:03.053
+The 230 kV line gets current differential relays, the SEL-411L and the GE L90.
+
+00:03:03.633 --> 00:03:11.825
+The 115 kV line gets distance relays, the SEL-311C and the GE D60.
+
+00:03:12.405 --> 00:03:17.290
+The bus gets the SEL-487B and the GE B90.
+
+00:03:17.870 --> 00:03:24.057
+Breaker failure and reclosing use the SEL-451 and the GE C60.
+
+00:03:24.637 --> 00:03:29.501
+The bank gets the SEL-487E and the GE T60.
+
+00:03:30.081 --> 00:03:35.201
+The generator gets the SEL-700G and the GE G60.
+
+00:03:35.441 --> 00:03:39.622
+Lesson 8 then covers what happens when a relay itself fails.
+
+00:03:40.962 --> 00:03:42.562
+Now we draw the zones.
+
+00:03:42.802 --> 00:03:47.943
+A zone is the area between the current transformers of one differential scheme.
+
+00:03:48.523 --> 00:03:52.129
+The line differential covers line 1 from Cedar to Birch.
+
+00:03:52.369 --> 00:03:53.926
+Line 2 has the same.
+
+00:03:54.506 --> 00:04:00.287
+The bus differential covers the 230 kV bus and all four breakers on it.
+
+00:04:00.867 --> 00:04:05.369
+The bank differential covers the autotransformer between its two breakers.
+
+00:04:05.949 --> 00:04:09.789
+The generator and its step-up transformer have their own zones.
+
+00:04:10.029 --> 00:04:16.087
+Neighboring zones overlap at each breaker, so no point in the station is without fast protection.
+
+00:04:17.427 --> 00:04:19.710
+The settings are only as good as the data.
+
+00:04:19.950 --> 00:04:24.174
+These are the values for our study, in primary ohms or per unit.
+
+00:04:24.754 --> 00:04:29.319
+Line 1 has 6 plus j39 ohms in positive sequence.
+
+00:04:29.559 --> 00:04:34.914
+Zero sequence is about three times larger, because the return path is the ground.
+
+00:04:35.494 --> 00:04:39.398
+Line 2 has the same construction and is 40 miles long.
+
+00:04:39.978 --> 00:04:43.498
+Line 3 is the 115 kV line.
+
+00:04:44.078 --> 00:04:49.817
+The bank has 8 percent impedance on its base rating of 120 MVA.
+
+00:04:50.057 --> 00:04:53.918
+Its top rating with full cooling is 200 MVA.
+
+00:04:54.498 --> 00:04:57.549
+The generator step-up transformer has 10 percent.
+
+00:04:58.129 --> 00:05:05.745
+The generator has a subtransient reactance of 0.18 per unit on 150 MVA.
+
+00:05:07.085 --> 00:05:12.397
+With this data we calculate the fault current at each bus, with everything in service.
+
+00:05:12.977 --> 00:05:20.507
+At the Cedar 230 kV bus a three-phase fault gives 7292 amperes.
+
+00:05:20.747 --> 00:05:28.982
+A ground fault gives 7312, slightly more, because two grounded transformers stand next to the bus.
+
+00:05:29.562 --> 00:05:38.842
+At the 115 kV bus we get 7126 and 7687 amperes.
+
+00:05:39.422 --> 00:05:45.395
+Birch has a stronger source, so its fault current is 10 819 amperes.
+
+00:05:45.975 --> 00:05:53.485
+And Aspen has 7748 for three phases, and 6213 for ground.
+
+00:05:54.825 --> 00:05:56.787
+Now a very common mistake.
+
+00:05:57.027 --> 00:06:00.227
+A relay does not see the total current of the fault.
+
+00:06:00.467 --> 00:06:03.091
+It sees only the current in its own branch.
+
+00:06:03.671 --> 00:06:11.138
+For the same 230 kV bus fault, line 1 brings 2439 amperes.
+
+00:06:11.718 --> 00:06:15.387
+Line 2 brings 2575.
+
+00:06:15.967 --> 00:06:21.471
+The bank brings 911 amperes from the 115 kV side.
+
+00:06:22.051 --> 00:06:26.041
+And the generator brings 1375.
+
+00:06:26.621 --> 00:06:29.821
+The magnitudes add to 7300.
+
+00:06:30.061 --> 00:06:35.778
+The phasor sum is 7292, because the angles differ slightly.
+
+00:06:36.018 --> 00:06:39.431
+Only the bus differential relay measures the total.
+
+00:06:40.771 --> 00:06:42.990
+A study needs more than one case.
+
+00:06:43.230 --> 00:06:47.027
+The maximum current checks the CTs and the coordination.
+
+00:06:47.607 --> 00:06:51.618
+The minimum current checks that the relay still picks up on a weak system.
+
+00:06:52.198 --> 00:06:59.686
+With everything in service, a fault at the Birch bus sends 1989 amperes through line 1 from Cedar.
+
+00:07:00.266 --> 00:07:07.327
+With the generator and line 2 out of service, the same fault sends only 717 amperes.
+
+00:07:07.567 --> 00:07:10.682
+A line-to-line fault gives 621.
+
+00:07:10.922 --> 00:07:14.869
+That is the smallest phase current our line relays must detect.
+
+00:07:15.449 --> 00:07:24.302
+For the bus, the weakest case is a ground fault of 1634 amperes with the generator, the bank and line 2 out.
+
+00:07:24.882 --> 00:07:29.042
+So always study the system with its worst reasonable outage.
+
+00:07:30.382 --> 00:07:32.473
+Next, the instrument transformers.
+
+00:07:32.713 --> 00:07:38.921
+The CT must carry the full load, and the largest fault should stay below 20 times its rating.
+
+00:07:39.501 --> 00:07:48.909
+Line 1 is rated 1200 amperes, so we choose 1200 to 5, a ratio of 240.
+
+00:07:49.489 --> 00:07:54.758
+The largest fault through line 1 is 4854 amperes.
+
+00:07:54.998 --> 00:07:59.286
+That is 20.2 amperes secondary, far below 100.
+
+00:07:59.866 --> 00:08:06.436
+The 230 kV voltage transformer has a ratio of 2000, so normal
+
+00:08:06.436 --> 00:08:13.114
+voltage is 66.4 volts to neutral, or 115 volts between phases.
+
+00:08:13.694 --> 00:08:22.121
+The 115 kV voltage transformer has a ratio of 1000, and gives the same secondary voltage.
+
+00:08:22.701 --> 00:08:25.282
+All our CTs are class C800.
+
+00:08:25.522 --> 00:08:29.661
+They can produce 800 volts at 20 times rated current.
+
+00:08:31.001 --> 00:08:36.419
+Distance relays are set in secondary ohms, the ohms seen at the relay terminals.
+
+00:08:36.999 --> 00:08:43.143
+Multiply the primary impedance by the CT ratio and divide by the VT ratio.
+
+00:08:43.723 --> 00:08:49.739
+For line 1 the factor is 240 over 2000, or 0.12.
+
+00:08:49.979 --> 00:08:56.294
+The line is 39.46 ohms primary, and 4.74 ohms secondary.
+
+00:08:56.874 --> 00:09:04.703
+For line 3 the factor is 0.24, so 15.69 ohms becomes 3.77.
+
+00:09:05.283 --> 00:09:11.705
+The angle stays the same, 81 degrees for line 1 and 79 degrees for line 3.
+
+00:09:13.045 --> 00:09:15.967
+These are the margins we use again and again.
+
+00:09:16.547 --> 00:09:21.881
+Zone 1 is set at 80 percent, so that errors can't push it past the far bus.
+
+00:09:22.461 --> 00:09:28.455
+Zone 2 is set at 120 percent or more, so that it always covers the whole line.
+
+00:09:29.035 --> 00:09:35.051
+Zone 2 waits until the far station has had time to clear, including a breaker failure.
+
+00:09:35.631 --> 00:09:41.690
+A current detector is set near half of the smallest fault it must see, and above load if possible.
+
+00:09:42.270 --> 00:09:48.286
+Two time-overcurrent relays in series need about 0.3 seconds between them.
+
+00:09:49.626 --> 00:09:51.226
+One more general rule.
+
+00:09:51.466 --> 00:09:56.181
+High load at low voltage looks like a far fault to a distance relay.
+
+00:09:56.761 --> 00:10:04.587
+In North America, standard PRC-023 asks that the relay does not trip at 150 percent of
+
+00:10:04.587 --> 00:10:12.505
+the highest seasonal rating, with 0.85 per unit voltage and a load angle of 30 degrees.
+
+00:10:13.085 --> 00:10:16.861
+For line 1 that is 62.7 ohms primary.
+
+00:10:17.441 --> 00:10:20.449
+In secondary ohms it is 7.52.
+
+00:10:20.689 --> 00:10:24.721
+In lesson 2 we check that zone 2 stays inside this limit.
+
+00:10:26.061 --> 00:10:30.882
+The setting names in this course follow the instruction manuals of the two makers.
+
+00:10:31.462 --> 00:10:34.555
+Names, ranges and defaults change with firmware.
+
+00:10:34.795 --> 00:10:38.763
+Compare every name with the manual for the relay on your panel.
+
+00:10:39.343 --> 00:10:42.245
+The numbers are correct for this example station.
+
+00:10:42.485 --> 00:10:44.831
+Your station needs its own study.
+
+00:10:45.411 --> 00:10:52.046
+And in real work a second engineer always checks the calculation before the relay goes into service.
+
+00:10:53.386 --> 00:10:54.389
+To close.
+
+00:10:54.629 --> 00:11:01.178
+We have one station, two independent protection systems, and one shared breaker at each position.
+
+00:11:01.758 --> 00:11:07.603
+We use the maximum fault currents for CTs and timing, and the minimum for sensitivity.
+
+00:11:08.183 --> 00:11:10.807
+And each relay sees only its own branch.
+
+00:11:11.047 --> 00:11:13.757
+In the next lesson we protect line 1.

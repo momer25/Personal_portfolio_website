@@ -1,0 +1,133 @@
+[
+ {
+  "t": 0.0,
+  "title": "230 kV bus: SEL-487B and GE B90",
+  "sections": []
+ },
+ {
+  "t": 22.85,
+  "title": "Single-line diagram",
+  "sections": [
+   "4.1"
+  ]
+ },
+ {
+  "t": 57.85,
+  "title": "Metering and relaying diagram",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 97.41,
+  "title": "AC schematic, System A",
+  "sections": [
+   "4.3"
+  ]
+ },
+ {
+  "t": 140.67,
+  "title": "AC schematic, System B",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 171.56,
+  "title": "How low-impedance differential works",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 208.94,
+  "title": "CT check for an outside fault",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 251.51,
+  "title": "SEL-487B characteristic",
+  "sections": [
+   "4.7"
+  ]
+ },
+ {
+  "t": 291.12,
+  "title": "An open CT must not trip the bus",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 339.61,
+  "title": "GE B90 characteristic",
+  "sections": [
+   "4.9"
+  ]
+ },
+ {
+  "t": 370.17,
+  "title": "Where the break points come from",
+  "sections": [
+   "4.10"
+  ]
+ },
+ {
+  "t": 409.42,
+  "title": "Settings sheet, SEL-487B",
+  "sections": [
+   "4.11"
+  ]
+ },
+ {
+  "t": 440.13,
+  "title": "Settings sheet, GE B90",
+  "sections": [
+   "4.12"
+  ]
+ },
+ {
+  "t": 463.81,
+  "title": "DC schematic, System A",
+  "sections": [
+   "4.13"
+  ]
+ },
+ {
+  "t": 489.9,
+  "title": "DC schematic, System B",
+  "sections": [
+   "4.14"
+  ]
+ },
+ {
+  "t": 508.45,
+  "title": "Control and logic",
+  "sections": [
+   "4.15"
+  ]
+ },
+ {
+  "t": 536.31,
+  "title": "Contact assignment, SEL-487B",
+  "sections": [
+   "4.16"
+  ]
+ },
+ {
+  "t": 572.29,
+  "title": "Contact assignment, GE B90",
+  "sections": [
+   "4.17"
+  ]
+ },
+ {
+  "t": 594.93,
+  "title": "Checks before release",
+  "sections": [
+   "4.18"
+  ]
+ }
+]

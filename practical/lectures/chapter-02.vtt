@@ -1,0 +1,568 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:01.559
+Lesson 2.
+
+00:00:01.799 --> 00:00:05.981
+We protect the 230 kV line from Cedar to Birch.
+
+00:00:06.561 --> 00:00:09.803
+The main protection is line current differential.
+
+00:00:10.043 --> 00:00:15.462
+Distance zones, ground overcurrent and switch-onto-fault logic stand behind it.
+
+00:00:16.042 --> 00:00:18.965
+System A is the SEL-411L.
+
+00:00:19.205 --> 00:00:21.722
+System B is the GE L90.
+
+00:00:23.062 --> 00:00:25.089
+Line 1 connects two buses.
+
+00:00:25.329 --> 00:00:30.150
+There is a source on each side, so a fault on the line is fed from both ends.
+
+00:00:30.390 --> 00:00:31.905
+Both ends must trip.
+
+00:00:32.485 --> 00:00:38.565
+The positive-sequence impedance is 39.46 ohms at 81 degrees.
+
+00:00:38.805 --> 00:00:43.434
+The zero-sequence impedance is 116.9 ohms.
+
+00:00:44.014 --> 00:00:46.958
+The rating is 1200 amperes.
+
+00:00:47.198 --> 00:00:51.699
+The line capacitance draws 36 amperes of charging current.
+
+00:00:51.939 --> 00:00:58.233
+Behind Birch, the next line goes 30 miles to Elm, with 23.68 ohms.
+
+00:00:58.813 --> 00:01:04.338
+We need this next line, because zone 2 must not reach beyond the zone 1 of that line.
+
+00:01:04.918 --> 00:01:10.209
+The CT ratio is 240 and the VT ratio is 2000.
+
+00:01:10.449 --> 00:01:14.737
+So secondary ohms are primary ohms times 0.12.
+
+00:01:16.077 --> 00:01:17.271
+Now the relays.
+
+00:01:17.511 --> 00:01:21.437
+The breaker 52-L1 stands between the bus and the line.
+
+00:01:22.017 --> 00:01:27.990
+The SEL-411L takes current from CT 1, on the bus side of the breaker.
+
+00:01:28.230 --> 00:01:31.323
+So the breaker itself is inside the line zone.
+
+00:01:31.903 --> 00:01:35.807
+The L90 takes current from CT 2, a separate core.
+
+00:01:36.387 --> 00:01:41.059
+The two bus differential relays use CTs on the line side of the breaker.
+
+00:01:41.299 --> 00:01:46.078
+So the line zone and the bus zone overlap, and the breaker lies in both.
+
+00:01:46.658 --> 00:01:51.501
+The voltage comes from the coupling capacitor voltage transformer on the line.
+
+00:01:51.741 --> 00:01:55.773
+Winding 1 feeds System A, winding 2 feeds System B.
+
+00:01:56.013 --> 00:02:02.903
+The line side is chosen so the relay sees the voltage of the line itself, even when the breaker is open.
+
+00:02:03.483 --> 00:02:10.715
+Each relay trips its own trip coil, starts its own breaker failure relay, and has its own channel to Birch.
+
+00:02:10.955 --> 00:02:14.006
+The channel also carries direct transfer trip.
+
+00:02:15.346 --> 00:02:17.949
+This is the AC schematic of System A.
+
+00:02:18.189 --> 00:02:21.346
+The three phase conductors run down the left side.
+
+00:02:21.926 --> 00:02:23.761
+Each phase has a CT.
+
+00:02:24.001 --> 00:02:27.780
+The polarity dot is toward the bus, so current that flows
+
+00:02:27.780 --> 00:02:31.361
+into the line enters the dotted terminal of the relay.
+
+00:02:31.601 --> 00:02:37.702
+The other CT ends join in one star point, and the circuit is grounded once, at the panel.
+
+00:02:38.282 --> 00:02:41.119
+The voltage transformers connect phase to ground.
+
+00:02:41.359 --> 00:02:44.879
+Each phase gives 66.4 volts to the relay.
+
+00:02:45.119 --> 00:02:49.913
+If a fuse blows, the loss-of-potential logic blocks the distance elements,
+
+00:02:49.913 --> 00:02:54.058
+but the differential keeps working because it uses only current.
+
+00:02:54.638 --> 00:02:56.921
+A test switch sits in every wire.
+
+00:02:57.161 --> 00:03:02.366
+In the current circuit it shorts the CT side before it opens the relay side.
+
+00:03:02.606 --> 00:03:06.830
+An open CT secondary can produce dangerous voltage.
+
+00:03:08.170 --> 00:03:11.690
+System B looks the same on paper, and that is the point.
+
+00:03:11.930 --> 00:03:14.042
+Every part is a second copy.
+
+00:03:14.622 --> 00:03:17.737
+The L90 uses the second CT core.
+
+00:03:17.977 --> 00:03:21.241
+There is no common wire and no common test switch.
+
+00:03:21.821 --> 00:03:26.855
+It uses the second winding of the voltage transformer, with its own fuses.
+
+00:03:27.435 --> 00:03:31.906
+In the GE relay, the CT bank and the VT bank are joined into
+
+00:03:31.906 --> 00:03:37.569
+a source, called source 1, and each element is then assigned to that source.
+
+00:03:38.909 --> 00:03:43.346
+The SEL-411L compares the two ends in a special way.
+
+00:03:43.586 --> 00:03:46.829
+It divides the remote current by the local current.
+
+00:03:47.069 --> 00:03:50.866
+The result is a complex number, drawn here on the alpha plane.
+
+00:03:51.446 --> 00:03:56.310
+When current only passes through the line, what enters one end leaves the other.
+
+00:03:56.550 --> 00:03:58.534
+The ratio is minus 1.
+
+00:03:59.114 --> 00:04:01.738
+Everything near minus 1 is restraint.
+
+00:04:01.978 --> 00:04:07.098
+It leaves room for CT errors, charging current and channel delay differences.
+
+00:04:07.678 --> 00:04:10.921
+For a fault on the line, both ends feed current in.
+
+00:04:11.161 --> 00:04:16.686
+The ratio jumps to the right side, outside the restraint area, and the relay trips.
+
+00:04:17.266 --> 00:04:22.621
+We set the radius to 6 and the blocking angle to 195 degrees.
+
+00:04:22.861 --> 00:04:27.277
+These are recommended values, and they suit most two-terminal lines.
+
+00:04:28.617 --> 00:04:34.633
+The pickup is in per unit of the CT primary rating, 1200 amperes.
+
+00:04:34.873 --> 00:04:43.833
+The charging current is 36 amperes, only 0.03 per unit, so a line this short needs no compensation.
+
+00:04:44.413 --> 00:04:51.005
+We set the phase pickup at 1.20 per unit, 1440 amperes.
+
+00:04:51.245 --> 00:05:00.631
+If one CT opens at full load, 1200 amperes appear as differential, and the phase element still does not trip.
+
+00:05:01.211 --> 00:05:09.382
+The sensitive work is done by the negative-sequence and zero-sequence elements, at 300 and 240 amperes.
+
+00:05:09.962 --> 00:05:16.106
+In the weakest case Cedar alone sends 621 amperes into a phase-to-phase fault.
+
+00:05:16.346 --> 00:05:24.026
+Its negative-sequence current, 3I2, is 1075 amperes, more than three times the pickup.
+
+00:05:24.606 --> 00:05:31.070
+For a three-phase fault the phase element adds both ends, and Birch alone gives thousands of amperes.
+
+00:05:32.410 --> 00:05:35.311
+The L90 uses percentage restraint.
+
+00:05:35.551 --> 00:05:39.355
+The picture is simplified, because the relay compares squared
+
+00:05:39.355 --> 00:05:42.847
+phasors and adapts the restraint to the measured errors.
+
+00:05:43.427 --> 00:05:46.350
+Above the curve it operates, below it restrains.
+
+00:05:46.930 --> 00:05:49.725
+The pickup is 0.25 per unit.
+
+00:05:49.965 --> 00:05:54.103
+The manual asks for at least two and a half times the charging current.
+
+00:05:54.343 --> 00:05:55.837
+We have eight times.
+
+00:05:56.417 --> 00:06:02.006
+The first slope of 20 percent covers normal errors up to twice rated current.
+
+00:06:02.586 --> 00:06:07.962
+The second slope of 40 percent covers saturation during heavy outside faults.
+
+00:06:09.302 --> 00:06:12.886
+If the channel is lost, the distance elements take over.
+
+00:06:13.126 --> 00:06:17.926
+They measure impedance, drawn here with resistance across and reactance up.
+
+00:06:18.506 --> 00:06:22.709
+The whole line is 4.74 ohms at 81 degrees.
+
+00:06:23.289 --> 00:06:29.369
+Zone 1 is 80 percent of the line, 3.79 ohms, and trips without delay.
+
+00:06:29.949 --> 00:06:34.599
+Zone 2 is 125 percent, 5.92 ohms.
+
+00:06:34.839 --> 00:06:39.618
+That reaches 42 percent into the next line, still inside its zone 1.
+
+00:06:39.858 --> 00:06:43.805
+It waits 20 cycles, longer than a breaker failure at Birch.
+
+00:06:44.385 --> 00:06:48.033
+A circular characteristic reaches less at the load angle.
+
+00:06:48.273 --> 00:06:53.158
+At 30 degrees zone 2 reaches only 3.70 ohms.
+
+00:06:53.738 --> 00:06:57.471
+The limit from lesson 1 is 7.52 ohms.
+
+00:06:57.711 --> 00:07:01.359
+The margin is large, so we don't need load encroachment.
+
+00:07:02.699 --> 00:07:06.305
+For a ground fault the current returns through the earth,
+
+00:07:06.305 --> 00:07:09.910
+and the loop impedance is larger than the line impedance.
+
+00:07:10.150 --> 00:07:12.987
+The relay corrects this with the factor k zero.
+
+00:07:13.567 --> 00:07:20.906
+k zero is the difference of zero and positive sequence, divided by three times the positive sequence.
+
+00:07:21.146 --> 00:07:26.095
+For line 1 it is 0.65 at minus 2.4 degrees.
+
+00:07:26.335 --> 00:07:28.319
+This is the SEL setting.
+
+00:07:28.899 --> 00:07:37.091
+The GE relay asks for the plain ratio of Z zero over Z one, 2.96 at minus 2 degrees.
+
+00:07:37.331 --> 00:07:39.187
+Same physics, different setting.
+
+00:07:39.427 --> 00:07:41.411
+Never copy one into the other.
+
+00:07:41.991 --> 00:07:43.954
+We checked this with the fault study.
+
+00:07:44.194 --> 00:07:51.191
+Faults at 50, 80 and 95 percent of the line read the correct distance for all three fault types.
+
+00:07:52.531 --> 00:07:58.505
+For high-resistance ground faults we add a time-overcurrent element on the residual current.
+
+00:07:58.745 --> 00:08:03.438
+The pickup is 240 amperes primary, one ampere secondary.
+
+00:08:04.018 --> 00:08:11.613
+For a ground fault at Birch the relay sees 1142 amperes, 4.8 times pickup.
+
+00:08:11.853 --> 00:08:19.213
+With the very inverse curve U3 and time dial 2.2, it trips in 0.61 seconds.
+
+00:08:19.793 --> 00:08:28.667
+The GE relay uses the IEEE very inverse curve with multiplier 0.43, and gets the same time.
+
+00:08:29.247 --> 00:08:35.007
+Both are slower than zone 2 at 0.33 seconds, so they remain a backup.
+
+00:08:35.587 --> 00:08:39.681
+When a breaker closes onto a bolted fault, the line voltage
+
+00:08:39.681 --> 00:08:43.566
+is still zero, so the distance element has no reference.
+
+00:08:43.806 --> 00:08:51.059
+A plain overcurrent element at 2400 amperes covers this case for the first 10 cycles.
+
+00:08:52.399 --> 00:08:56.005
+Here is the settings sheet for the SEL-411L.
+
+00:08:56.585 --> 00:08:57.993
+First the ratios.
+
+00:08:58.573 --> 00:09:00.877
+The positive-sequence line impedance.
+
+00:09:01.457 --> 00:09:06.427
+The zero-sequence impedance and the line length, which the fault locator needs.
+
+00:09:07.007 --> 00:09:08.927
+The three differential pickups.
+
+00:09:09.507 --> 00:09:10.979
+The restraint area.
+
+00:09:11.559 --> 00:09:13.906
+Zone 1, for phase and for ground.
+
+00:09:14.486 --> 00:09:16.129
+Zone 2 and its delay.
+
+00:09:16.709 --> 00:09:18.885
+The ground time-overcurrent element.
+
+00:09:19.465 --> 00:09:22.878
+And the switch-onto-fault element with its time window.
+
+00:09:24.218 --> 00:09:26.202
+And the sheet for the L90.
+
+00:09:26.782 --> 00:09:29.811
+The CT primary defines one per unit.
+
+00:09:30.391 --> 00:09:31.863
+The differential pickup.
+
+00:09:32.443 --> 00:09:33.638
+The two slopes.
+
+00:09:34.218 --> 00:09:37.653
+The break point, above the largest emergency load.
+
+00:09:38.233 --> 00:09:41.070
+The ground differential, for resistive faults.
+
+00:09:41.650 --> 00:09:43.293
+Zone 1 reach and angle.
+
+00:09:43.873 --> 00:09:45.025
+Zone 2 reach.
+
+00:09:45.265 --> 00:09:51.281
+GE delays are in seconds, so 20 cycles is 0.333 seconds.
+
+00:09:51.861 --> 00:09:53.823
+The zero-sequence ratio.
+
+00:09:54.403 --> 00:09:59.011
+And the ground time-overcurrent element, again 240 amperes.
+
+00:10:00.351 --> 00:10:01.930
+Now the DC side.
+
+00:10:02.170 --> 00:10:05.093
+Positive is on top, negative is below.
+
+00:10:05.333 --> 00:10:07.445
+Everything hangs from battery 1.
+
+00:10:08.025 --> 00:10:16.345
+The relay contact OUT201 closes and feeds trip coil 1 through the breaker contact 52a.
+
+00:10:16.585 --> 00:10:21.001
+The bus lockout and the breaker failure retrip are in parallel with it.
+
+00:10:21.241 --> 00:10:26.873
+The 52a contact opens when the breaker opens, and interrupts the coil current.
+
+00:10:27.113 --> 00:10:30.142
+The coil monitor watches the path all the time.
+
+00:10:30.722 --> 00:10:35.927
+At the same moment OUT202 starts the breaker failure relay.
+
+00:10:36.507 --> 00:10:41.307
+The breaker position comes back to the relay on input IN201.
+
+00:10:41.887 --> 00:10:44.575
+The relay power supply has its own fuse.
+
+00:10:44.815 --> 00:10:47.695
+A blown trip fuse must not turn off the relay.
+
+00:10:48.275 --> 00:10:51.539
+And the last contact is closed when the relay is dead.
+
+00:10:51.779 --> 00:10:56.814
+A failed relay can't close a contact, so the healthy relay must hold it open.
+
+00:10:58.154 --> 00:11:00.586
+System B is fed from battery 2.
+
+00:11:01.166 --> 00:11:05.134
+Output H1 of the L90 energizes trip coil 2.
+
+00:11:05.714 --> 00:11:10.279
+Output H2 starts the breaker failure element in the C60.
+
+00:11:10.859 --> 00:11:14.230
+Input H7a receives the breaker position.
+
+00:11:14.810 --> 00:11:17.519
+The power supply again has its own fuse.
+
+00:11:18.099 --> 00:11:21.534
+And the critical failure relay reports a dead relay.
+
+00:11:21.774 --> 00:11:24.099
+No contact is shared with System A.
+
+00:11:25.439 --> 00:11:26.698
+The close circuit.
+
+00:11:26.938 --> 00:11:33.850
+The close coil gets current from the control switch, from the reclosing relay, or from the standby recloser.
+
+00:11:34.090 --> 00:11:40.810
+In series are the lockout contacts, the gas pressure contact and the breaker contact 52b.
+
+00:11:41.050 --> 00:11:44.271
+If any one of them is open, the breaker can't close.
+
+00:11:44.851 --> 00:11:49.523
+Reclosing starts only for a fast trip: the differential or zone 1.
+
+00:11:50.103 --> 00:11:53.815
+A bus trip, a breaker failure or a transfer trip blocks it.
+
+00:11:54.055 --> 00:11:55.975
+Those faults are not on the line.
+
+00:11:56.555 --> 00:12:00.993
+So the start signal is a fast line trip and no blocking condition.
+
+00:12:01.573 --> 00:12:07.398
+Before Cedar closes, the synchronism check needs a live line, a live
+
+00:12:07.398 --> 00:12:12.453
+bus, an angle below 20 degrees and a slip below 0.05 hertz.
+
+00:12:12.693 --> 00:12:14.805
+Lesson 5 sets these values.
+
+00:12:16.145 --> 00:12:19.814
+The contact assignment for the SEL-411L.
+
+00:12:20.054 --> 00:12:24.193
+Numbers in the 200 range belong to its interface board.
+
+00:12:24.773 --> 00:12:26.906
+OUT201 trips.
+
+00:12:27.486 --> 00:12:30.643
+OUT202 starts breaker failure.
+
+00:12:31.223 --> 00:12:35.895
+OUT203 starts the recloser, for fast trips only.
+
+00:12:36.475 --> 00:12:41.766
+OUT204 is an alarm for lost voltage or a lost channel.
+
+00:12:42.346 --> 00:12:45.738
+OUT208 reports a dead relay.
+
+00:12:46.318 --> 00:12:49.091
+IN201 is the breaker position.
+
+00:12:49.671 --> 00:12:52.743
+IN202 is the trip coil monitor.
+
+00:12:53.323 --> 00:12:59.190
+IN203 receives the lockouts, and the relay sends a transfer trip to Birch.
+
+00:12:59.770 --> 00:13:03.397
+IN204 tells the relay that it is in test.
+
+00:13:04.737 --> 00:13:10.753
+For the L90 we use one module with six outputs and four inputs, in slot H.
+
+00:13:11.333 --> 00:13:12.741
+H1 trips.
+
+00:13:13.321 --> 00:13:15.497
+H2 starts breaker failure.
+
+00:13:16.077 --> 00:13:18.786
+H3 starts the standby recloser.
+
+00:13:19.366 --> 00:13:21.222
+H4 is the alarm.
+
+00:13:21.802 --> 00:13:25.045
+The critical failure relay reports a dead relay.
+
+00:13:25.625 --> 00:13:28.163
+H7a is the breaker position.
+
+00:13:28.743 --> 00:13:31.559
+H7c is the trip coil monitor.
+
+00:13:32.139 --> 00:13:36.299
+H8a receives the lockouts and sends the transfer trip.
+
+00:13:36.879 --> 00:13:39.333
+H8c is the test position.
+
+00:13:40.673 --> 00:13:43.811
+Before the settings are released, check that both ends of
+
+00:13:43.811 --> 00:13:47.499
+the line have matching differential settings and channel addresses.
+
+00:13:48.079 --> 00:13:51.983
+With load on the line, the alpha plane ratio must be close to
+
+00:13:51.983 --> 00:13:56.847
+minus 1, and the differential current must be close to the charging current.
+
+00:13:57.427 --> 00:14:00.563
+If it reads plus 1, one CT is reversed.
+
+00:14:00.803 --> 00:14:04.046
+Never put the differential into service before this check.
+
+00:14:04.626 --> 00:14:07.101
+And test the case with the channel switched off.
+
+00:14:07.341 --> 00:14:11.970
+The line is then protected by distance and ground overcurrent only.

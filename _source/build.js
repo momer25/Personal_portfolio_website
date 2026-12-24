@@ -203,8 +203,10 @@ write('404.html', page({ title: 'Page not found | Power System Protection', desc
 reportUnused();
 moved('dictionary.html', 'dictionary/');
 
-// The other courses: _source/courses/ID/ holds chapters, figures and quizzes.json. Pages go to ID/ and ID/SLUG/, videos are in ID/lectures/.
+// The other courses, listed in courses.js. _source/courses/ID/ holds chapters, figures and quizzes.json. Pages go to ID/ and ID/SLUG/, videos are in ID/lectures/.
 async function buildCourse(course) {
+  const unit = course.unit || 'chapter', Unit = unit[0].toUpperCase() + unit.slice(1);
+  const count = (n) => ['Eight', 'Nine', 'Ten'][n - 8] || n;
   const dir = `courses/${course.id}/`;
   figures = await loadFigures(`${dir}figures`);
   used = new Set();
@@ -219,32 +221,33 @@ async function buildCourse(course) {
 ${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself</h2>${blocks(s.body.slice(at))}</div>`}`;
     }).join('\n');
     const prev = list[c.n - 2], next = list[c.n];
-    moved(`${course.id}/chapters/${pad(c.n)}.html`, `${course.id}/${c.slug}/`);
+    if (course.moved) moved(`${course.id}/chapters/${pad(c.n)}.html`, `${course.id}/${c.slug}/`);
     publish(`${course.id}/${c.slug}/`, {
-      title: `Chapter ${c.n}: ${c.title} | ${course.title}`, desc: c.lead, root: '../../', cls: 'chapter', nav,
-      body: `<main id="main" data-course="${course.id}" data-chapter="${c.n}">
-<div class="intro"><p class="kicker">Chapter ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
+      title: `${Unit} ${c.n}: ${c.title} | ${course.title}`, desc: c.lead, root: '../../', cls: 'chapter', nav,
+      body: `<main id="main" data-course="${course.id}" data-unit="${unit}" data-chapter="${c.n}">
+<div class="intro"><p class="kicker">${Unit} ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
 <div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>This video could not be loaded. The notes below cover the same topics.</p></div>
-<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}<li><a href="#exam">Chapter exam</a></li></ol></nav>
-<article>${body}<section id="exam" class="quiz"><h2>Chapter exam</h2>
-<p>Ten multiple-choice questions, two points each. Select your answers, then check them to see the reasons.</p>
+${course.pdf ? `<p class="files"><a class="btn quiet" href="../${course.pdf[0].replace('NN', pad(c.n))}">${course.pdf[1]}</a></p>
+` : ''}<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}<li><a href="#exam">${Unit} exam</a></li></ol></nav>
+<article>${body}<section id="exam" class="quiz"><h2>${Unit} exam</h2>
+<p>${count(questions[pad(c.n)].length)} multiple-choice questions, two points each. Select your answers, then check them to see the reasons.</p>
 ${quizForm(questions[pad(c.n)])}</section>
-<p class="done"><button type="button" aria-pressed="false">Mark chapter as finished</button></p>
+<p class="done"><button type="button" aria-pressed="false">Mark ${unit} as finished</button></p>
 </article></div>
-<nav class="pager" aria-label="Chapters">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../"><span>End of the course</span>All chapters</a>'}</nav>
+<nav class="pager" aria-label="${Unit}s">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../"><span>End of the course</span>All ${unit}s</a>'}</nav>
 </main>`,
     });
   }
   publish(`${course.id}/`, {
     title: `${course.title}: a complete course`, desc: course.desc, root: '../', cls: 'home', nav,
-    body: `<main id="main" data-course="${course.id}">
+    body: `<main id="main" data-course="${course.id}" data-unit="${unit}">
 <div class="hero"><h1>${esc(course.title)}</h1><p class="lead">${esc(course.lead)}</p>
-<p><a class="btn" id="resume" href="${list[0].slug}/">Start with chapter 1</a></p></div>
+<p><a class="btn" id="resume" href="${list[0].slug}/">Start with ${unit} 1</a></p></div>
 <div id="chapters">${[...new Set(list.map((c) => c.part))].map((p) => `<section class="part"><h2>${esc(p)}</h2><ol>${list.filter((c) => c.part === p).map((c) => `<li data-chapter="${c.n}"><a href="${c.slug}/"><span class="num">${c.n}</span><span class="name">${esc(c.title)}</span><span class="desc">${esc(c.lead)}</span></a></li>`).join('')}</ol></section>`).join('')}</div>
 </main>`,
   });
   reportUnused();
-  console.log(`Built ${course.id}: ${list.length} chapters.`);
+  console.log(`Built ${course.id}: ${list.length} ${unit}s.`);
 }
 for (const course of courses) await buildCourse(course);
 console.log(`Built ${chapters.length} chapters, landing page, course page, exam and 404.`);

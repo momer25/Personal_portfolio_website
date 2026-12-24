@@ -12,6 +12,7 @@
 
   // Each course keeps its own list. The protection course has no data-course.
   const course = document.querySelector('main')?.dataset.course;
+  const unit = document.querySelector('main')?.dataset.unit || 'chapter';
   const key = course ? `${course}-finished` : 'psp-finished';
   let done = [];
   try { done = JSON.parse(localStorage.getItem(key)) || []; } catch { /* storage may be off */ }
@@ -59,6 +60,28 @@
     v.src = `${base}.mp4`;
   });
 
+  // Wide drawings can be opened in full size.
+  const wide = [...document.querySelectorAll('figure svg')].filter((x) => x.viewBox.baseVal.width >= 1200);
+  if (wide.length) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'zoom';
+    dialog.innerHTML = '<form method="dialog"><button class="btn">Close</button></form><div class="sheet" tabindex="0"></div>';
+    document.body.append(dialog);
+    const sheet = dialog.querySelector('.sheet');
+    dialog.addEventListener('close', () => sheet.replaceChildren());
+    for (const drawing of wide) {
+      const figure = drawing.closest('figure');
+      figure.classList.add('wide');
+      const b = Object.assign(document.createElement('button'), { type: 'button', className: 'enlarge', textContent: 'Enlarge drawing' });
+      b.addEventListener('click', () => {
+        sheet.replaceChildren(drawing.cloneNode(true));
+        dialog.setAttribute('aria-label', figure.querySelector('figcaption').textContent);
+        dialog.showModal();
+      });
+      figure.append(b);
+    }
+  }
+
   const main = document.querySelector('main[data-chapter]');
   const button = document.querySelector('.done button');
   if (main && button) {
@@ -66,7 +89,7 @@
     const show = () => {
       const on = done.includes(n);
       button.setAttribute('aria-pressed', on);
-      button.textContent = on ? 'Finished. Select to undo' : 'Mark chapter as finished';
+      button.textContent = on ? 'Finished. Select to undo' : `Mark ${unit} as finished`;
     };
     button.addEventListener('click', () => {
       done = done.includes(n) ? done.filter((x) => x !== n) : [...done, n];
@@ -117,11 +140,11 @@
     const next = items.find((li) => !done.includes(Number(li.dataset.chapter)));
     const exam = document.querySelector('#chapters a[href*="final-exam/"]');
     if (next) {
-      resume.textContent = `Continue with chapter ${next.dataset.chapter}`;
+      resume.textContent = `Continue with ${unit} ${next.dataset.chapter}`;
       resume.href = next.querySelector('a').href;
     } else if (exam) {
       resume.textContent = 'Take the final exam';
       resume.href = exam.href;
-    } else resume.textContent = 'All chapters finished. Read again from chapter 1';
+    } else resume.textContent = `All ${unit}s finished. Read again from ${unit} 1`;
   }
 })();

@@ -1,0 +1,133 @@
+[
+ {
+  "t": 0.0,
+  "title": "Breaker failure and reclosing: SEL-451 and GE C60",
+  "sections": []
+ },
+ {
+  "t": 19.73,
+  "title": "Single-line diagram: who must open",
+  "sections": [
+   "5.1"
+  ]
+ },
+ {
+  "t": 53.34,
+  "title": "Metering and relaying diagram",
+  "sections": [
+   "5.2"
+  ]
+ },
+ {
+  "t": 99.9,
+  "title": "AC schematic, System A",
+  "sections": [
+   "5.3"
+  ]
+ },
+ {
+  "t": 127.5,
+  "title": "AC schematic, System B",
+  "sections": [
+   "5.4"
+  ]
+ },
+ {
+  "t": 143.38,
+  "title": "Breaker failure timing",
+  "sections": [
+   "5.5"
+  ]
+ },
+ {
+  "t": 185.91,
+  "title": "Calculating the timer",
+  "sections": [
+   "5.6"
+  ]
+ },
+ {
+  "t": 233.62,
+  "title": "Current detector",
+  "sections": [
+   "5.7"
+  ]
+ },
+ {
+  "t": 270.25,
+  "title": "Logic",
+  "sections": [
+   "5.8"
+  ]
+ },
+ {
+  "t": 323.81,
+  "title": "Reclosing sequence",
+  "sections": [
+   "5.9"
+  ]
+ },
+ {
+  "t": 358.57,
+  "title": "Reclosing times",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 393.01,
+  "title": "Synchronism check",
+  "sections": [
+   "5.11"
+  ]
+ },
+ {
+  "t": 429.49,
+  "title": "Settings sheet, SEL-451",
+  "sections": [
+   "5.12"
+  ]
+ },
+ {
+  "t": 453.87,
+  "title": "Settings sheet, GE C60",
+  "sections": [
+   "5.13"
+  ]
+ },
+ {
+  "t": 483.42,
+  "title": "DC schematic, System A",
+  "sections": [
+   "5.14"
+  ]
+ },
+ {
+  "t": 508.95,
+  "title": "DC schematic, System B",
+  "sections": [
+   "5.15"
+  ]
+ },
+ {
+  "t": 526.97,
+  "title": "Contact assignment, SEL-451",
+  "sections": [
+   "5.16"
+  ]
+ },
+ {
+  "t": 561.9,
+  "title": "Contact assignment, GE C60",
+  "sections": [
+   "5.17"
+  ]
+ },
+ {
+  "t": 591.2,
+  "title": "Checks before release",
+  "sections": [
+   "5.18"
+  ]
+ }
+]

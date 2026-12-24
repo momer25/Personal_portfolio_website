@@ -1,0 +1,469 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:01.581
+Lesson 3.
+
+00:00:01.821 --> 00:00:06.279
+We protect the 115 kV line from Cedar to Aspen.
+
+00:00:06.859 --> 00:00:09.313
+This line uses distance protection.
+
+00:00:09.553 --> 00:00:14.438
+A simple permissive signal between the two ends makes it fast for the whole line.
+
+00:00:15.018 --> 00:00:17.749
+System A is the SEL-311C.
+
+00:00:17.989 --> 00:00:20.655
+System B is the GE D60.
+
+00:00:21.995 --> 00:00:24.129
+Line 3 is 20 miles long.
+
+00:00:24.369 --> 00:00:28.422
+Bank T1 feeds it at Cedar, and Aspen has its own source.
+
+00:00:28.662 --> 00:00:30.774
+So again both ends feed a fault.
+
+00:00:31.354 --> 00:00:37.327
+The positive-sequence impedance is 15.69 ohms at 79 degrees.
+
+00:00:37.567 --> 00:00:41.855
+The zero-sequence impedance is 49.82 ohms.
+
+00:00:42.435 --> 00:00:44.697
+The rating is 1000 amperes.
+
+00:00:45.277 --> 00:00:51.634
+Behind Aspen the next line runs 15 miles to Fir, with 11.77 ohms.
+
+00:00:52.214 --> 00:00:57.547
+The CT ratio is 240 and the VT ratio is 1000.
+
+00:00:57.787 --> 00:01:02.203
+So secondary ohms are primary ohms times 0.24.
+
+00:01:03.543 --> 00:01:07.277
+The arrangement follows the 230 kV line.
+
+00:01:07.517 --> 00:01:09.586
+The breaker is 52-L3.
+
+00:01:10.166 --> 00:01:13.558
+The SEL-311C uses CT 1.
+
+00:01:13.798 --> 00:01:17.282
+It contains distance, directional ground overcurrent, the
+
+00:01:17.282 --> 00:01:20.582
+permissive scheme, switch-onto-fault and the recloser.
+
+00:01:21.162 --> 00:01:25.151
+The D60 uses CT 2 and has the same functions.
+
+00:01:25.731 --> 00:01:30.638
+The line-side voltage transformer has two windings, one for each relay.
+
+00:01:30.878 --> 00:01:35.635
+One phase of the bus voltage comes in as well, for the synchronism check.
+
+00:01:36.215 --> 00:01:42.871
+Each relay trips its own coil, starts breaker failure, and sends its permissive signal on its own channel.
+
+00:01:44.211 --> 00:01:47.689
+The AC schematic of the SEL-311C.
+
+00:01:48.269 --> 00:01:51.981
+Three CTs, one star point, one ground at the panel.
+
+00:01:52.221 --> 00:01:56.679
+The polarity dots are toward the bus, so forward means into the line.
+
+00:01:57.259 --> 00:02:00.225
+Three voltage transformers in grounded wye.
+
+00:02:00.465 --> 00:02:04.689
+The secondary is again 66.4 volts to neutral.
+
+00:02:05.269 --> 00:02:09.962
+One more voltage comes from one phase of the bus voltage transformer.
+
+00:02:10.202 --> 00:02:14.597
+The relay needs it to compare the bus with the line before it closes.
+
+00:02:15.937 --> 00:02:18.603
+The D60 circuit is a second copy.
+
+00:02:19.183 --> 00:02:21.359
+It uses the second CT core.
+
+00:02:21.939 --> 00:02:25.865
+And it uses the second voltage winding with separate fuses.
+
+00:02:26.445 --> 00:02:33.037
+The bus voltage for the synchronism check comes from the second winding of the bus voltage transformer.
+
+00:02:34.377 --> 00:02:36.062
+We need three zones here.
+
+00:02:36.302 --> 00:02:38.243
+Two look forward into the line.
+
+00:02:38.483 --> 00:02:40.553
+One looks backward into the station.
+
+00:02:41.133 --> 00:02:44.098
+The line is 3.77 ohms secondary.
+
+00:02:44.678 --> 00:02:49.307
+Zone 1 is 80 percent, 3.01 ohms, without delay.
+
+00:02:49.887 --> 00:02:54.730
+Zone 2 is 125 percent, 4.71 ohms.
+
+00:02:54.970 --> 00:02:56.954
+Alone it waits 20 cycles.
+
+00:02:57.194 --> 00:03:00.266
+With permission from the other end it trips at once.
+
+00:03:00.846 --> 00:03:05.497
+Aspen's zone 2 passes Cedar by 0.94 ohms.
+
+00:03:05.737 --> 00:03:12.862
+Our reverse zone must see farther than that, so we set it to twice this value, 1.90 ohms.
+
+00:03:14.202 --> 00:03:18.511
+Our zone 2 reaches 0.94 ohms past Aspen.
+
+00:03:18.751 --> 00:03:25.258
+The next line is 2.82 ohms, so this is one third of it, well inside its zone 1.
+
+00:03:25.838 --> 00:03:32.857
+The load limit, with the same rule as before, is 9.03 ohms secondary at 30 degrees.
+
+00:03:33.437 --> 00:03:38.087
+At that angle zone 2 reaches only 3.09 ohms.
+
+00:03:38.327 --> 00:03:39.714
+Load can't trip it.
+
+00:03:40.294 --> 00:03:46.267
+The delay of 20 cycles is again longer than a breaker failure clearing at the far station.
+
+00:03:47.607 --> 00:03:50.722
+Zone 1 covers only 80 percent from each end.
+
+00:03:50.962 --> 00:03:55.101
+For the last 20 percent we use a permissive overreaching scheme.
+
+00:03:55.681 --> 00:03:58.667
+Zone 2 at each end sees past the other end.
+
+00:03:59.247 --> 00:04:01.445
+Now take a fault close to Aspen.
+
+00:04:02.025 --> 00:04:04.286
+Cedar sees it in zone 2, forward.
+
+00:04:04.526 --> 00:04:06.723
+Aspen sees it forward also.
+
+00:04:06.963 --> 00:04:09.353
+Each end sends permission to the other.
+
+00:04:09.933 --> 00:04:16.098
+Each end has its own zone 2 pickup and the permission from the far end, so both trip at once.
+
+00:04:16.338 --> 00:04:18.791
+The whole line is cleared in a few cycles.
+
+00:04:19.371 --> 00:04:22.273
+For a fault outside, one end looks backward.
+
+00:04:22.513 --> 00:04:25.862
+It does not send permission, so nobody trips fast.
+
+00:04:27.202 --> 00:04:29.122
+The scheme needs two answers.
+
+00:04:29.362 --> 00:04:34.973
+When the Aspen breaker is open, Aspen can't see a fault, and no permission would come.
+
+00:04:35.553 --> 00:04:37.558
+The echo logic solves this.
+
+00:04:37.798 --> 00:04:44.966
+If a relay receives permission, and its own zone 2 and reverse zone see nothing, it returns the signal.
+
+00:04:45.546 --> 00:04:48.746
+The echo waits 2 cycles and lasts 4 cycles.
+
+00:04:48.986 --> 00:04:51.951
+A short pulse can't travel back and forth forever.
+
+00:04:52.531 --> 00:04:56.094
+If the reverse zone sees the fault, the echo is blocked.
+
+00:04:56.674 --> 00:05:00.642
+The block stays 5 more cycles after the reverse zone resets.
+
+00:05:00.882 --> 00:05:05.831
+This covers the moment when a parallel path opens and the current turns around.
+
+00:05:07.171 --> 00:05:11.118
+The ground factor for SEL is 0.73.
+
+00:05:11.358 --> 00:05:15.027
+The GE relay takes the ratio, 3.18.
+
+00:05:15.607 --> 00:05:20.322
+The ground time-overcurrent pickup is 240 amperes primary.
+
+00:05:20.902 --> 00:05:28.369
+A ground fault at the Aspen bus gives 1603 amperes, 6.7 times pickup.
+
+00:05:28.949 --> 00:05:35.562
+SEL curve U3 with time dial 2.8 trips in 0.52 seconds.
+
+00:05:35.802 --> 00:05:40.751
+The GE relay with multiplier 0.55 gives the same.
+
+00:05:41.331 --> 00:05:49.673
+With the generator and line 2 out, the current is 1421 amperes, still about six times pickup.
+
+00:05:51.013 --> 00:05:53.935
+The settings sheet for the SEL-311C.
+
+00:05:54.515 --> 00:05:55.689
+The ratios.
+
+00:05:56.269 --> 00:05:57.783
+The line impedances.
+
+00:05:58.363 --> 00:06:00.326
+Zone 1 for phase and ground.
+
+00:06:00.906 --> 00:06:02.634
+Zone 2 with its delays.
+
+00:06:03.214 --> 00:06:05.027
+Zone 3, set to reverse.
+
+00:06:05.607 --> 00:06:06.909
+The ground factor.
+
+00:06:07.489 --> 00:06:09.665
+The ground time-overcurrent element.
+
+00:06:10.245 --> 00:06:14.703
+The scheme is POTT, and permission arrives on input IN102.
+
+00:06:15.283 --> 00:06:17.779
+The reversal block and the echo times.
+
+00:06:18.359 --> 00:06:20.877
+And one reclose after 60 cycles.
+
+00:06:22.217 --> 00:06:25.545
+The SEL relay uses logic equations.
+
+00:06:25.785 --> 00:06:31.289
+The main trip equation holds zone 1, delayed zone 2 and the ground time element.
+
+00:06:31.869 --> 00:06:34.087
+In the relay it is written like this.
+
+00:06:34.327 --> 00:06:35.842
+The plus sign means OR.
+
+00:06:36.422 --> 00:06:39.174
+The second equation is for the permissive scheme.
+
+00:06:39.414 --> 00:06:44.086
+It holds zone 2 without delay, and the relay itself adds the permission.
+
+00:06:44.666 --> 00:06:49.445
+M2P is phase zone 2, and Z2G is ground zone 2.
+
+00:06:50.025 --> 00:06:54.633
+The third equation works only for 10 cycles after the breaker closes.
+
+00:06:54.873 --> 00:06:58.435
+It holds zone 2 and the plain overcurrent element.
+
+00:06:59.015 --> 00:07:04.370
+It clears a fault that was already on the line, for example forgotten safety grounds.
+
+00:07:05.710 --> 00:07:07.587
+The sheet for the D60.
+
+00:07:08.167 --> 00:07:09.341
+The ratios.
+
+00:07:09.921 --> 00:07:10.902
+Zone 1.
+
+00:07:11.482 --> 00:07:12.485
+Zone 2.
+
+00:07:13.065 --> 00:07:15.241
+Zone 3 in the reverse direction.
+
+00:07:15.821 --> 00:07:17.506
+The impedance ratio.
+
+00:07:18.086 --> 00:07:20.475
+The POTT scheme is enabled, with echo.
+
+00:07:21.055 --> 00:07:24.469
+The transient block timers cover the current reversal.
+
+00:07:25.049 --> 00:07:26.606
+The ground time element.
+
+00:07:27.186 --> 00:07:30.322
+The D60 recloser is only a standby.
+
+00:07:30.562 --> 00:07:34.765
+Two active reclosers on one breaker would work against each other.
+
+00:07:36.105 --> 00:07:38.451
+The DC schematic of System A.
+
+00:07:39.031 --> 00:07:43.981
+OUT101 trips coil 1 through the 52a contact.
+
+00:07:44.221 --> 00:07:49.170
+The 115 kV bus lockout and the retrip are in parallel.
+
+00:07:49.750 --> 00:07:52.886
+OUT102 starts breaker failure.
+
+00:07:53.466 --> 00:07:57.007
+Input IN101 reads the breaker position.
+
+00:07:57.587 --> 00:07:59.913
+The relay supply has its own fuse.
+
+00:08:00.493 --> 00:08:05.613
+OUT108 closes when the relay fails, and raises an alarm.
+
+00:08:06.953 --> 00:08:09.001
+System B, from battery 2.
+
+00:08:09.581 --> 00:08:12.226
+H1 of the D60 trips coil 2.
+
+00:08:12.806 --> 00:08:15.963
+H2 starts the other breaker failure element.
+
+00:08:16.543 --> 00:08:19.317
+H7a reads the breaker position.
+
+00:08:19.897 --> 00:08:22.009
+A separate fuse feeds the relay.
+
+00:08:22.589 --> 00:08:26.023
+And the critical failure contact raises the alarm.
+
+00:08:27.363 --> 00:08:35.150
+The close circuit has the manual switch and OUT103 of the SEL-311C in parallel.
+
+00:08:35.390 --> 00:08:39.998
+The lockouts, the gas pressure and the 52b contact are in series.
+
+00:08:40.578 --> 00:08:44.866
+Fast trip: my own forward element, and permission from the other end.
+
+00:08:45.446 --> 00:08:51.462
+Send permission: my own forward element, and no reverse zone during the last 5 cycles.
+
+00:08:52.042 --> 00:08:56.185
+Reclose once after 60 cycles, if the trip was fast, no
+
+00:08:56.185 --> 00:09:00.405
+lockout operated, the line is dead and the bus is live.
+
+00:09:00.645 --> 00:09:04.058
+Aspen closes later, after its synchronism check.
+
+00:09:05.398 --> 00:09:08.427
+The contacts of the SEL-311C.
+
+00:09:09.007 --> 00:09:11.269
+OUT101 trips.
+
+00:09:11.849 --> 00:09:14.985
+OUT102 starts breaker failure.
+
+00:09:15.565 --> 00:09:17.805
+OUT103 closes.
+
+00:09:18.385 --> 00:09:21.350
+OUT104 sends the permission.
+
+00:09:21.930 --> 00:09:24.661
+OUT105 is an alarm.
+
+00:09:25.241 --> 00:09:27.587
+The last output shows a dead relay.
+
+00:09:28.167 --> 00:09:30.941
+IN101 is the breaker position.
+
+00:09:31.521 --> 00:09:34.102
+IN102 receives permission.
+
+00:09:34.682 --> 00:09:38.202
+IN103 stops reclosing after a lockout.
+
+00:09:38.782 --> 00:09:41.534
+IN104 is the coil monitor.
+
+00:09:42.874 --> 00:09:44.965
+The contacts of the D60.
+
+00:09:45.545 --> 00:09:46.953
+H1 trips.
+
+00:09:47.533 --> 00:09:49.709
+H2 starts breaker failure.
+
+00:09:50.289 --> 00:09:56.923
+H3 can close, but only when the selector switch 43 gives the recloser to System B.
+
+00:09:57.503 --> 00:09:59.359
+H4 sends permission.
+
+00:09:59.939 --> 00:10:02.606
+The critical failure relay is the alarm.
+
+00:10:03.186 --> 00:10:05.725
+H7a is the breaker position.
+
+00:10:06.305 --> 00:10:08.545
+H7c receives permission.
+
+00:10:09.125 --> 00:10:11.386
+H8a blocks the recloser.
+
+00:10:11.966 --> 00:10:14.441
+H8c is the coil monitor.
+
+00:10:15.781 --> 00:10:18.405
+Before release, test the scheme end to end.
+
+00:10:18.645 --> 00:10:21.951
+Inject the same fault at both ends at the same time.
+
+00:10:22.531 --> 00:10:25.667
+A fault at 90 percent must trip both ends fast.
+
+00:10:26.247 --> 00:10:31.026
+A fault behind Cedar must trip neither end fast, and Cedar must not echo.
+
+00:10:31.606 --> 00:10:36.875
+With the channel off, zone 1 still trips fast and zone 2 trips in 20 cycles.

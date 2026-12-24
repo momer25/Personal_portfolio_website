@@ -1,0 +1,451 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:01.538
+Lesson 6.
+
+00:00:01.778 --> 00:00:08.199
+We protect bank T1, the 230 to 115 kV autotransformer.
+
+00:00:08.779 --> 00:00:11.617
+The main protection is the bank differential.
+
+00:00:11.857 --> 00:00:17.937
+A ground differential, overcurrent, overexcitation and the devices on the tank complete it.
+
+00:00:18.517 --> 00:00:21.631
+System A is the SEL-487E.
+
+00:00:21.871 --> 00:00:24.517
+System B is the GE T60.
+
+00:00:25.857 --> 00:00:30.721
+Bank T1 stands between the two buses, with one breaker on each side.
+
+00:00:31.301 --> 00:00:34.479
+It is an autotransformer with a grounded neutral.
+
+00:00:34.719 --> 00:00:37.109
+The delta tertiary carries no load.
+
+00:00:37.349 --> 00:00:41.573
+It only gives a path to third harmonic and zero-sequence current.
+
+00:00:41.813 --> 00:00:43.711
+There is no load tap changer.
+
+00:00:44.291 --> 00:00:47.235
+The base rating is 120 MVA.
+
+00:00:47.475 --> 00:00:51.209
+With all fans and pumps running it is 200 MVA.
+
+00:00:51.789 --> 00:01:03.671
+At 200 MVA the current is 502 amperes on the 230 kV side and 1004 amperes on the 115 kV side.
+
+00:01:04.251 --> 00:01:10.886
+So we choose 1200 to 5 on the high side and 2000 to 5 on the low side.
+
+00:01:12.226 --> 00:01:16.941
+The bank, its two breakers, and the neutral that is common to both windings.
+
+00:01:17.521 --> 00:01:26.523
+The SEL-487E takes three circuits: the high-side CTs, the low-side CTs and one CT in the neutral.
+
+00:01:26.763 --> 00:01:32.331
+The CTs stand on the bus side of the breakers, so both breakers are inside the zone.
+
+00:01:32.911 --> 00:01:36.453
+The T60 has its own CTs on both sides.
+
+00:01:37.033 --> 00:01:42.528
+The tank has its own devices: the sudden pressure relay 63, the
+
+00:01:42.528 --> 00:01:47.849
+oil level 71, and the oil and winding temperatures 26 and 49.
+
+00:01:48.429 --> 00:01:52.333
+Two lockout relays, 86T-A and 86T-B.
+
+00:01:52.573 --> 00:01:55.154
+The sudden pressure relay operates both.
+
+00:01:55.734 --> 00:02:00.918
+Each lockout trips one coil in both breakers, and also starts breaker failure.
+
+00:02:02.258 --> 00:02:05.970
+The AC schematic of the SEL-487E.
+
+00:02:06.550 --> 00:02:09.281
+The high-side CTs go to terminal S.
+
+00:02:09.521 --> 00:02:12.038
+The polarity dots point away from the bank.
+
+00:02:12.618 --> 00:02:15.263
+The low-side CTs go to terminal T.
+
+00:02:15.503 --> 00:02:17.999
+Their dots also point away from the bank.
+
+00:02:18.239 --> 00:02:26.495
+Load current enters at S and leaves at T, so the two currents are 180 degrees apart in the relay and cancel.
+
+00:02:26.735 --> 00:02:28.506
+All CTs are in wye.
+
+00:02:28.746 --> 00:02:31.669
+The relay does the compensation in software.
+
+00:02:32.249 --> 00:02:37.902
+The neutral CT goes to input IY1, for the restricted earth fault element.
+
+00:02:39.242 --> 00:02:41.930
+The T60 is wired in the same way.
+
+00:02:42.510 --> 00:02:47.225
+The high side is CT bank 1, used as source 1 and winding 1.
+
+00:02:47.805 --> 00:02:52.285
+The low side is CT bank 2, used as source 2 and winding 2.
+
+00:02:52.865 --> 00:02:57.067
+And the second neutral CT goes to the ground input IG.
+
+00:02:58.407 --> 00:03:01.735
+The two sides carry different currents for the same power.
+
+00:03:01.975 --> 00:03:04.407
+The relay divides each by its own tap.
+
+00:03:04.987 --> 00:03:08.081
+The tap is the secondary current at full rating.
+
+00:03:08.661 --> 00:03:12.053
+For the high side it is 2.09 amperes.
+
+00:03:12.633 --> 00:03:15.769
+For the low side it is 2.51 amperes.
+
+00:03:16.349 --> 00:03:20.295
+An autotransformer has no phase shift between its windings.
+
+00:03:20.535 --> 00:03:26.381
+But a ground fault outside sends zero-sequence current from the neutral, different on each side.
+
+00:03:26.621 --> 00:03:27.965
+So we remove it.
+
+00:03:28.545 --> 00:03:34.646
+Compensation number 12 removes the zero sequence, and leaves the angle unchanged.
+
+00:03:34.886 --> 00:03:37.105
+Both sides must use the same type.
+
+00:03:38.445 --> 00:03:41.687
+This relay adds both sides for the restraint current.
+
+00:03:41.927 --> 00:03:44.061
+Remember this when you choose a slope.
+
+00:03:44.641 --> 00:03:47.499
+The pickup is 0.3 per unit of tap.
+
+00:03:47.739 --> 00:03:49.851
+Slope 1 is 25 percent.
+
+00:03:50.091 --> 00:03:52.289
+Slope 2 is 75 percent.
+
+00:03:52.869 --> 00:03:57.050
+Slope 2 becomes active when the relay detects an outside fault.
+
+00:03:57.630 --> 00:04:07.529
+For a fault on the 115 kV bus, 4.72 per unit flows on each side, so the restraint is 9.44.
+
+00:04:07.769 --> 00:04:14.553
+A 10 percent CT error gives an operate current of 0.94, far below the line.
+
+00:04:15.133 --> 00:04:18.525
+For a fault inside, all currents point into the bank.
+
+00:04:18.765 --> 00:04:23.586
+The operate current is as large as the restraint, high above both slopes.
+
+00:04:24.926 --> 00:04:30.473
+When we energize the bank, a large magnetizing current flows on one side only.
+
+00:04:30.713 --> 00:04:33.571
+For the differential this looks like an inside fault.
+
+00:04:34.151 --> 00:04:38.930
+But inrush current has a lot of second harmonic, and fault current has little.
+
+00:04:39.510 --> 00:04:43.734
+We use harmonic restraint with 15 percent second harmonic.
+
+00:04:44.314 --> 00:04:47.215
+The fourth harmonic is also 15 percent.
+
+00:04:47.455 --> 00:04:51.317
+The fifth, 35 percent, stands for overexcitation.
+
+00:04:51.897 --> 00:04:57.785
+The unrestrained element at 10 per unit trips immediately for a heavy fault at the bushings.
+
+00:04:58.365 --> 00:05:02.653
+And the negative-sequence differential finds faults between a few turns.
+
+00:05:03.993 --> 00:05:07.961
+A ground fault near the neutral gives very little phase current.
+
+00:05:08.201 --> 00:05:10.505
+But the neutral current is large.
+
+00:05:10.745 --> 00:05:13.625
+That is the reason for a separate ground differential.
+
+00:05:14.205 --> 00:05:18.450
+First a fault outside, on the 115 kV bus.
+
+00:05:18.690 --> 00:05:26.711
+The high side brings 2074 amperes of ground current, and the neutral brings 4820.
+
+00:05:27.291 --> 00:05:34.054
+Together they are 6894 amperes, exactly the current that leaves toward the fault.
+
+00:05:34.294 --> 00:05:37.558
+The balance is zero, and the element does not trip.
+
+00:05:38.138 --> 00:05:42.191
+For a fault inside, the neutral and the lines all feed the fault.
+
+00:05:42.431 --> 00:05:44.394
+The sum is no longer zero.
+
+00:05:44.974 --> 00:05:50.883
+The restricted earth fault element trips, even for a fault close to the neutral end of the winding.
+
+00:05:52.223 --> 00:05:56.575
+An outside fault that isn't cleared heats the bank and shakes the windings.
+
+00:05:57.155 --> 00:06:05.817
+The damage limit follows I squared t equals 1250, on the base rating of 120 MVA.
+
+00:06:06.397 --> 00:06:12.519
+The pickup is 150 percent of the highest rating, 753 amperes.
+
+00:06:12.759 --> 00:06:15.447
+This also satisfies the loadability rule.
+
+00:06:16.027 --> 00:06:23.921
+A fault on the 115 kV bus draws 2371 amperes on the high side.
+
+00:06:24.161 --> 00:06:29.771
+The relay trips in 1.07 seconds, well after zone 2 of line 3.
+
+00:06:30.351 --> 00:06:35.237
+The damage limit at this current is 20 seconds, so there is a wide margin.
+
+00:06:36.577 --> 00:06:39.734
+The settings sheet for the SEL-487E.
+
+00:06:40.314 --> 00:06:41.957
+The CT ratios.
+
+00:06:42.537 --> 00:06:43.667
+The bank data.
+
+00:06:43.907 --> 00:06:46.510
+The relay can calculate the taps from it.
+
+00:06:47.090 --> 00:06:48.007
+The taps.
+
+00:06:48.587 --> 00:06:49.889
+The compensation.
+
+00:06:50.469 --> 00:06:51.770
+The two pickups.
+
+00:06:52.350 --> 00:06:53.331
+The slopes.
+
+00:06:53.911 --> 00:06:55.426
+The harmonic settings.
+
+00:06:56.006 --> 00:06:57.947
+The negative-sequence element.
+
+00:06:58.527 --> 00:07:00.618
+The restricted earth fault pickup.
+
+00:07:01.198 --> 00:07:02.947
+And the backup overcurrent.
+
+00:07:04.287 --> 00:07:06.165
+The sheet for the T60.
+
+00:07:06.745 --> 00:07:12.057
+The T60 chooses the winding with the smallest CT margin as its reference.
+
+00:07:12.297 --> 00:07:15.582
+Here that is the 115 kV side.
+
+00:07:16.162 --> 00:07:23.095
+In per unit of the 2000 ampere CT, 30 percent of full load is 0.15.
+
+00:07:23.675 --> 00:07:29.329
+Slope 1 is 30 percent, because this relay uses the largest current as restraint.
+
+00:07:29.909 --> 00:07:31.871
+Slope 2 covers saturation.
+
+00:07:32.451 --> 00:07:35.587
+The inrush function looks at the second harmonic.
+
+00:07:36.167 --> 00:07:39.090
+The fifth harmonic blocks for overexcitation.
+
+00:07:39.670 --> 00:07:41.974
+The restricted ground fault element.
+
+00:07:42.554 --> 00:07:46.458
+And the phase overcurrent, 753 amperes.
+
+00:07:47.798 --> 00:07:50.145
+The DC schematic of System A.
+
+00:07:50.725 --> 00:07:57.722
+The relay output OUT101 and the sudden pressure contact 63X are in parallel.
+
+00:07:57.962 --> 00:08:01.034
+Each can operate the lockout 86T-A.
+
+00:08:01.614 --> 00:08:04.238
+The lockout trips coil 1 of both breakers.
+
+00:08:04.818 --> 00:08:07.143
+The relay supply has its own fuse.
+
+00:08:07.723 --> 00:08:10.966
+And the self-test alarm reports a failed relay.
+
+00:08:12.306 --> 00:08:14.333
+System B, on battery 2.
+
+00:08:14.913 --> 00:08:21.206
+H1 of the T60 and a second sudden pressure contact operate 86T-B.
+
+00:08:21.786 --> 00:08:24.026
+It trips coil 2 of both breakers.
+
+00:08:24.606 --> 00:08:26.654
+The supply is fused separately.
+
+00:08:27.234 --> 00:08:30.242
+And the critical failure relay gives the alarm.
+
+00:08:31.582 --> 00:08:34.078
+A bank is never reclosed automatically.
+
+00:08:34.318 --> 00:08:40.398
+The close circuit has only the manual switch, and the contacts of all the lockouts in series.
+
+00:08:40.978 --> 00:08:44.355
+The lockout is operated by the differential, the ground
+
+00:08:44.355 --> 00:08:48.039
+differential, the pressure relay and the overcurrent backup.
+
+00:08:48.279 --> 00:08:52.538
+Some companies supervise the pressure relay with a current limit, so
+
+00:08:52.538 --> 00:08:56.045
+that it can't trip falsely during a heavy outside fault.
+
+00:08:56.625 --> 00:09:00.891
+Overexcitation, temperature and oil level give an alarm first.
+
+00:09:01.131 --> 00:09:02.838
+A person can still act.
+
+00:09:03.418 --> 00:09:11.269
+To energize, close the 230 kV side first with the 115 kV breaker open.
+
+00:09:11.509 --> 00:09:16.415
+Then close the 115 kV side with a synchronism check.
+
+00:09:17.755 --> 00:09:20.913
+The contacts of the SEL-487E.
+
+00:09:21.493 --> 00:09:24.309
+OUT101 trips the lockout.
+
+00:09:24.889 --> 00:09:29.177
+OUT102 starts breaker failure on both sides.
+
+00:09:29.757 --> 00:09:34.514
+OUT103 is the overexcitation and thermal alarm.
+
+00:09:35.094 --> 00:09:39.211
+OUT104 starts the fans and pumps at high load.
+
+00:09:39.791 --> 00:09:43.290
+OUT108 is the self-test alarm.
+
+00:09:43.870 --> 00:09:46.025
+Two inputs for the breaker positions.
+
+00:09:46.605 --> 00:09:49.591
+IN103 records the pressure relay.
+
+00:09:50.171 --> 00:09:54.182
+IN104 confirms that the lockout has operated.
+
+00:09:54.762 --> 00:09:57.941
+And IN105 collects the tank alarms.
+
+00:09:59.281 --> 00:10:01.393
+The contacts of the T60.
+
+00:10:01.973 --> 00:10:03.914
+H1 trips the lockout.
+
+00:10:04.494 --> 00:10:06.670
+H2 starts breaker failure.
+
+00:10:07.250 --> 00:10:09.063
+H3 is an alarm.
+
+00:10:09.643 --> 00:10:12.993
+The critical failure relay reports a failed relay.
+
+00:10:13.573 --> 00:10:15.322
+Two inputs for the breakers.
+
+00:10:15.902 --> 00:10:18.590
+H8a records the pressure relay.
+
+00:10:19.170 --> 00:10:21.730
+And H8c confirms the lockout.
+
+00:10:23.070 --> 00:10:30.430
+With load on the bank, the operate current must be near zero and the two currents 180 degrees apart.
+
+00:10:31.010 --> 00:10:35.490
+If the operate current equals the load, one CT set is reversed.
+
+00:10:35.730 --> 00:10:39.975
+If it is smaller but not zero, look at the taps and the compensation.
+
+00:10:40.555 --> 00:10:43.478
+Energize the bank and read the event records.
+
+00:10:43.718 --> 00:10:46.342
+The second harmonic must be above the setting.
+
+00:10:46.922 --> 00:10:48.927
+The neutral CT is special.
+
+00:10:49.167 --> 00:10:55.205
+Balanced load gives no current there, so its polarity must be proven by primary injection.

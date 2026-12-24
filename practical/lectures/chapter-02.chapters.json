@@ -1,0 +1,133 @@
+[
+ {
+  "t": 0.0,
+  "title": "230 kV line: SEL-411L and GE L90",
+  "sections": []
+ },
+ {
+  "t": 22.61,
+  "title": "Single-line diagram",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 75.63,
+  "title": "Metering and relaying diagram",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 134.9,
+  "title": "AC schematic, System A",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 187.72,
+  "title": "AC schematic, System B",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 218.46,
+  "title": "Differential in the SEL-411L: the alpha plane",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 268.17,
+  "title": "Differential pickup",
+  "sections": [
+   "2.6"
+  ]
+ },
+ {
+  "t": 331.96,
+  "title": "Differential in the GE L90",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 368.85,
+  "title": "Distance zones",
+  "sections": [
+   "2.8"
+  ]
+ },
+ {
+  "t": 422.25,
+  "title": "Ground distance needs the k0 factor",
+  "sections": [
+   "2.9"
+  ]
+ },
+ {
+  "t": 472.08,
+  "title": "Ground overcurrent and switch-onto-fault",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 531.95,
+  "title": "Settings sheet, SEL-411L",
+  "sections": [
+   "2.11"
+  ]
+ },
+ {
+  "t": 563.77,
+  "title": "Settings sheet, GE L90",
+  "sections": [
+   "2.12"
+  ]
+ },
+ {
+  "t": 599.9,
+  "title": "DC schematic, System A",
+  "sections": [
+   "2.13"
+  ]
+ },
+ {
+  "t": 657.7,
+  "title": "DC schematic, System B",
+  "sections": [
+   "2.14"
+  ]
+ },
+ {
+  "t": 684.99,
+  "title": "Close circuit and reclose start",
+  "sections": [
+   "2.15"
+  ]
+ },
+ {
+  "t": 735.69,
+  "title": "Contact assignment, SEL-411L",
+  "sections": [
+   "2.16"
+  ]
+ },
+ {
+  "t": 784.29,
+  "title": "Contact assignment, GE L90",
+  "sections": [
+   "2.17"
+  ]
+ },
+ {
+  "t": 820.22,
+  "title": "Checks before release",
+  "sections": [
+   "2.18"
+  ]
+ }
+]

@@ -1,0 +1,810 @@
+{
+ "01": [
+  {
+   "q": "Why does the station use two protection systems from two different makers?",
+   "options": [
+    "Because one maker cannot supply all relay types",
+    "So that one design or firmware error cannot disable both",
+    "To let each system measure half of the current",
+    "Because the two makers' relays must vote before a trip"
+   ],
+   "answer": 1,
+   "why": "Different makers do not share the same hidden error. Each system trips on its own, without a vote.",
+   "section": "1.4"
+  },
+  {
+   "q": "Line 1 has a CT ratio of 240 and a VT ratio of 2000. What is 39.46 Ω primary in secondary ohms?",
+   "options": [
+    "4.74 Ω",
+    "0.33 Ω",
+    "9.47 Ω",
+    "328.8 Ω"
+   ],
+   "answer": 0,
+   "why": "Multiply by CTR/PTR = 240/2000 = 0.12. 39.46 × 0.12 = 4.74 Ω.",
+   "section": "1.11"
+  },
+  {
+   "q": "The 230 kV bus fault current is 7292 A. How much of it does the line 1 relay at Cedar measure?",
+   "options": [
+    "None, because the fault is behind the relay",
+    "All of it, 7292 A",
+    "Only the 2439 A that line 1 brings",
+    "One quarter, 1823 A"
+   ],
+   "answer": 2,
+   "why": "A relay sees only the current in its own branch.",
+   "section": "1.8"
+  },
+  {
+   "q": "Which study result decides if a fault detector is sensitive enough?",
+   "options": [
+    "The minimum fault current with sources out of service",
+    "The maximum fault current with everything in service",
+    "The charging current",
+    "The rated load current"
+   ],
+   "answer": 0,
+   "why": "The relay must still pick up in the weakest reasonable system.",
+   "section": "1.9"
+  },
+  {
+   "q": "Which one part of the scheme is not doubled?",
+   "options": [
+    "The battery",
+    "The circuit breaker",
+    "The CT core",
+    "The trip coil"
+   ],
+   "answer": 1,
+   "why": "A second breaker in series is too expensive, so breaker failure protection covers this risk.",
+   "section": "1.3"
+  },
+  {
+   "q": "What does the North American loadability rule PRC-023 ask of a line relay?",
+   "options": [
+    "No trip at 115% of the rating with full voltage and a 90° angle",
+    "No trip at 85% of the line rating",
+    "A trip at 150% of the line rating",
+    "No trip at 150% of the line rating with 0.85 voltage and a 30° load angle"
+   ],
+   "answer": 3,
+   "why": "The rule keeps line relays from tripping on heavy load during a disturbance.",
+   "section": "1.13"
+  },
+  {
+   "q": "Why do protection zones overlap at a breaker?",
+   "options": [
+    "To double the fault current in the relay",
+    "So that both relays share one CT core",
+    "So that no point of the station is left without fast protection",
+    "To make the breaker trip twice"
+   ],
+   "answer": 2,
+   "why": "The CTs of each zone are placed on the far side of the breaker, so a fault in the breaker is inside both zones.",
+   "section": "1.5"
+  },
+  {
+   "q": "A line carries 1200 A. The largest fault through it is 4854 A. What does a 1200:5 CT deliver for this fault?",
+   "options": [
+    "5 A",
+    "4.05 A",
+    "100 A",
+    "20.2 A"
+   ],
+   "answer": 3,
+   "why": "4854 / 240 = 20.2 A, far below the limit of 100 A for a class C CT.",
+   "section": "1.10"
+  }
+ ],
+ "02": [
+  {
+   "q": "Where is the operating point on the alpha plane for normal load?",
+   "options": [
+    "Near −1",
+    "At the origin",
+    "Far out on the positive real axis",
+    "Near +1"
+   ],
+   "answer": 0,
+   "why": "What enters one end leaves the other, so remote/local current is about −1.",
+   "section": "2.5"
+  },
+  {
+   "q": "Why is 87LPP set at 1.20 pu, above full load?",
+   "options": [
+    "Because the charging current is 1.0 pu",
+    "Because the relay cannot be set lower",
+    "So an open CT at full load does not trip the phase element",
+    "To coordinate with zone 2"
+   ],
+   "answer": 2,
+   "why": "The sensitive 87LQ and 87LG elements find the weak faults. The phase element stays quiet if a CT opens at 1200 A.",
+   "section": "2.6"
+  },
+  {
+   "q": "Line 1 is 4.74 Ω secondary. What is the zone 1 reach at 80%?",
+   "options": [
+    "4.74 Ω",
+    "0.95 Ω",
+    "3.79 Ω",
+    "5.92 Ω"
+   ],
+   "answer": 2,
+   "why": "0.80 × 4.74 = 3.79 Ω.",
+   "section": "2.8"
+  },
+  {
+   "q": "SEL uses k0 = 0.65 at −2.4° for this line. What does the GE relay ask for?",
+   "options": [
+    "The same number, 0.65",
+    "Z0/Z1 = 2.96 at −2°",
+    "3 × k0 = 1.95",
+    "Z0 alone, 14.03 Ω"
+   ],
+   "answer": 1,
+   "why": "Both describe the same ground return. (Z0/Z1 − 1)/3 gives k0. Copying one number into the other relay is an error.",
+   "section": "2.9"
+  },
+  {
+   "q": "The channel of System A fails. What still protects line 1 through the SEL-411L?",
+   "options": [
+    "Nothing",
+    "Only breaker failure",
+    "Only the bus differential",
+    "Distance zones and ground overcurrent"
+   ],
+   "answer": 3,
+   "why": "The distance elements need no channel. The L90 keeps its own differential on channel 2.",
+   "section": "2.18"
+  },
+  {
+   "q": "What is the 52a contact in series with the trip coil for?",
+   "options": [
+    "It blocks the trip while the breaker is closed",
+    "It interrupts the coil current after the breaker opens",
+    "It protects the battery against overvoltage",
+    "It starts the recloser"
+   ],
+   "answer": 1,
+   "why": "52a is closed while the breaker is closed and opens with it, so the relay contact does not have to break the inductive current.",
+   "section": "2.13"
+  },
+  {
+   "q": "Why does zone 2 wait 20 cycles?",
+   "options": [
+    "To let the far station clear first, including a breaker failure",
+    "To wait for the channel",
+    "Because the GE relay counts in seconds",
+    "To let the CTs recover from saturation"
+   ],
+   "answer": 0,
+   "why": "A fault beyond Birch belongs to other relays. 20 cycles is longer than breaker failure clearing there.",
+   "section": "2.8"
+  },
+  {
+   "q": "After first energizing, the ratio on the alpha plane reads +1 with load. What is wrong?",
+   "options": [
+    "One CT is connected backward",
+    "The charging current is too high",
+    "The pickup is too low",
+    "The channel is lost"
+   ],
+   "answer": 0,
+   "why": "A reversed CT turns one current by 180°, and load looks like an internal fault.",
+   "section": "2.18"
+  },
+  {
+   "q": "Why does the self-test alarm use a contact that is closed when the relay is dead?",
+   "options": [
+    "It uses less battery power",
+    "Because SCADA accepts only closed contacts",
+    "To trip the breaker",
+    "A dead relay cannot close a contact"
+   ],
+   "answer": 3,
+   "why": "The healthy relay holds the contact open. Loss of power or a failure lets it close.",
+   "section": "2.13"
+  }
+ ],
+ "03": [
+  {
+   "q": "In a POTT scheme, what does a relay need to trip fast for a fault in zone 2?",
+   "options": [
+    "Only its own zone 2",
+    "Only the received signal",
+    "Its own forward zone 2 and permission from the other end",
+    "Zone 1 at both ends"
+   ],
+   "answer": 2,
+   "why": "Both ends must see the fault in the forward direction. That proves it is on the line.",
+   "section": "3.7"
+  },
+  {
+   "q": "Why is the reverse zone 3 at Cedar set to 1.90 Ω?",
+   "options": [
+    "It must reach the 230 kV bus",
+    "It must equal 40% of the line",
+    "It must cover the whole line backward",
+    "It must see farther back than Aspen's zone 2, which passes Cedar by 0.94 Ω"
+   ],
+   "answer": 3,
+   "why": "The reverse zone has to detect each outside fault for which Aspen sends permission.",
+   "section": "3.5"
+  },
+  {
+   "q": "The Aspen breaker is open and a fault occurs near Aspen. How does Cedar still trip fast?",
+   "options": [
+    "Aspen closes its breaker",
+    "Aspen echoes the permissive signal",
+    "The bus differential trips",
+    "Zone 1 at Cedar covers 100%"
+   ],
+   "answer": 1,
+   "why": "If neither its zone 2 nor its reverse zone picks up, the relay at Aspen returns the received signal.",
+   "section": "3.8"
+  },
+  {
+   "q": "What does Z3RBD = 5 cycles do?",
+   "options": [
+    "It delays reclosing",
+    "It delays zone 3 trips by 5 cycles",
+    "It lengthens the trip signal",
+    "It keeps the echo and the scheme blocked for 5 cycles after the reverse zone resets"
+   ],
+   "answer": 3,
+   "why": "When a parallel path opens, the current can turn around. The block covers this moment.",
+   "section": "3.8"
+  },
+  {
+   "q": "The secondary impedance of line 3 is 3.77 Ω. Which value is its zone 2?",
+   "options": [
+    "4.71 Ω",
+    "3.01 Ω",
+    "1.90 Ω",
+    "9.03 Ω"
+   ],
+   "answer": 0,
+   "why": "125% of 3.77 Ω is about 4.71 Ω.",
+   "section": "3.5"
+  },
+  {
+   "q": "Which equation holds the elements that trip only after the scheme gives permission in the SEL-311C?",
+   "options": [
+    "TRCOMM",
+    "TRSOTF",
+    "TR",
+    "ULTR"
+   ],
+   "answer": 0,
+   "why": "TR holds elements that trip alone. TRSOTF works only after closing.",
+   "section": "3.11"
+  },
+  {
+   "q": "Why is the D60 recloser only a standby?",
+   "options": [
+    "Reclosing is not allowed at 115 kV",
+    "Two active reclosers on one breaker would work against each other",
+    "The D60 has no recloser",
+    "The D60 has no voltage input"
+   ],
+   "answer": 1,
+   "why": "A selector gives the job to one relay at a time.",
+   "section": "3.12"
+  },
+  {
+   "q": "What is the zone 2 reach of line 3 at a 30° load angle?",
+   "options": [
+    "4.71 Ω",
+    "9.03 Ω",
+    "3.09 Ω",
+    "2.35 Ω"
+   ],
+   "answer": 2,
+   "why": "A mho circle reaches Z × cos(difference of the angles): 4.71 × cos 49° = 3.09 Ω. The load limit is 9.03 Ω.",
+   "section": "3.6"
+  }
+ ],
+ "04": [
+  {
+   "q": "What does a low-impedance bus relay use as operate current?",
+   "options": [
+    "The largest single current",
+    "The voltage across a resistor",
+    "The sum of all current sizes",
+    "The size of the phasor sum of all currents"
+   ],
+   "answer": 3,
+   "why": "For a healthy bus the phasor sum is close to zero.",
+   "section": "4.5"
+  },
+  {
+   "q": "The restraint in the B90 is the largest single current. What does the SEL-487B use?",
+   "options": [
+    "The smallest current",
+    "The zero-sequence current",
+    "The average of the currents",
+    "The sum of the sizes of all currents"
+   ],
+   "answer": 3,
+   "why": "So the same slope percentage does not mean the same security in both relays.",
+   "section": "4.5"
+  },
+  {
+   "q": "A CT circuit opens at 1200 A load. Why does our bus relay not trip?",
+   "options": [
+    "The bus voltage is normal, and the trip needs a low voltage too",
+    "The second slope is active",
+    "The lockout is open",
+    "1200 A is below the pickup of 1000 A"
+   ],
+   "answer": 0,
+   "why": "1200 A = 0.60 pu is above the pickup of 0.50 pu. The voltage supervision prevents the trip.",
+   "section": "4.8"
+  },
+  {
+   "q": "Why not simply raise O87P above the load?",
+   "options": [
+    "The CTs would saturate",
+    "The range of the relay ends at 0.5 pu",
+    "The weakest bus fault is only 0.82 pu, so the margin would be lost",
+    "The slope would change"
+   ],
+   "answer": 2,
+   "why": "With 0.50 pu the margin is 1.6. A pickup above load with margin would leave almost none.",
+   "section": "4.7"
+  },
+  {
+   "q": "Why does the bus relay trip through a lockout relay?",
+   "options": [
+    "To measure the breaker current",
+    "To trip all breakers and block closing until someone has inspected the bus",
+    "To make the trip slower",
+    "To save battery power"
+   ],
+   "answer": 1,
+   "why": "The lockout has many contacts and stays operated until it is reset by hand.",
+   "section": "4.15"
+  },
+  {
+   "q": "Bus fault current in one CT is 18.25 A, the burden is 1.7 Ω and X/R is 12. What voltage avoids any saturation?",
+   "options": [
+    "403 V",
+    "31 V",
+    "800 V",
+    "372 V"
+   ],
+   "answer": 0,
+   "why": "V = I × Z × (1 + X/R) = 18.25 × 1.7 × 13 = 403 V. A C800 CT has a margin of two.",
+   "section": "4.6"
+  },
+  {
+   "q": "Where are the bus CTs placed?",
+   "options": [
+    "Between the bus and the breakers",
+    "In the bus itself",
+    "On the far side of each breaker, seen from the bus",
+    "At the far end of the lines"
+   ],
+   "answer": 2,
+   "why": "So the breakers are inside the bus zone, and overlap with the line, bank and generator zones.",
+   "section": "4.1"
+  },
+  {
+   "q": "What does the element S87P at 0.10 pu for 300 cycles detect?",
+   "options": [
+    "A breaker failure",
+    "An open or shorted CT circuit",
+    "An outside fault",
+    "A blown VT fuse"
+   ],
+   "answer": 1,
+   "why": "A small lasting difference is not a fault. It gives an alarm and blocks the differential.",
+   "section": "4.8"
+  }
+ ],
+ "05": [
+  {
+   "q": "The breaker opens in 3 cycles, the current detector resets in 1 and the margin is 4. What is the breaker failure timer?",
+   "options": [
+    "15 cycles",
+    "8 cycles",
+    "12 cycles",
+    "4 cycles"
+   ],
+   "answer": 1,
+   "why": "3 + 1 + 4 = 8 cycles = 0.133 s.",
+   "section": "5.6"
+  },
+  {
+   "q": "Why may the current detector be set below load current?",
+   "options": [
+    "It acts only after a protection trip has started it",
+    "The load never flows through that breaker",
+    "The timer ignores load",
+    "Because the retrip resets it"
+   ],
+   "answer": 0,
+   "why": "The start signal comes from a relay that has already seen a fault. The detector must see the weakest fault, 621 A.",
+   "section": "5.7"
+  },
+  {
+   "q": "What does the retrip do?",
+   "options": [
+    "It trips the neighbors a second time",
+    "It resets the lockout",
+    "It recloses the breaker",
+    "It sends a second trip to the same breaker, on both coils"
+   ],
+   "answer": 3,
+   "why": "If only one trip circuit was broken, the retrip saves the neighboring breakers.",
+   "section": "5.8"
+  },
+  {
+   "q": "Why does Birch reclose first and not Cedar?",
+   "options": [
+    "Cedar has no VT",
+    "Birch has a faster breaker",
+    "Birch has the weaker source",
+    "The generator is at Cedar and should not feel the fault again"
+   ],
+   "answer": 3,
+   "why": "If the fault is still there, the test from Birch stresses the generator less.",
+   "section": "5.9"
+  },
+  {
+   "q": "What must be true before Cedar closes after 5 s?",
+   "options": [
+    "The line is dead",
+    "The bus is dead",
+    "Line and bus are live, with a small angle and a small slip",
+    "The lockout 86BF has operated"
+   ],
+   "answer": 2,
+   "why": "This is the synchronism check: angle below 20° and slip below 0.05 Hz.",
+   "section": "5.11"
+  },
+  {
+   "q": "Which event must block automatic reclosing?",
+   "options": [
+    "A zone 1 trip",
+    "A live line voltage",
+    "Operation of 86BF",
+    "A line differential trip"
+   ],
+   "answer": 2,
+   "why": "Breaker failure, bus, bank and transfer trips are not temporary line faults.",
+   "section": "5.8"
+  },
+  {
+   "q": "A sudden pressure trip starts breaker failure, but the current is very small. How does the relay know that the breaker is still closed?",
+   "options": [
+    "By the breaker contact 52a and a longer timer",
+    "By the line voltage",
+    "It cannot know",
+    "By the current detector set to zero"
+   ],
+   "answer": 0,
+   "why": "Trips with little current use 52a with 12 cycles.",
+   "section": "5.7"
+  },
+  {
+   "q": "The relay takes 2 cycles, the timer 8, the lockout 1 and the neighboring breakers 3. When do the neighbors open?",
+   "options": [
+    "18 cycles",
+    "14 cycles after the fault",
+    "10 cycles",
+    "8 cycles"
+   ],
+   "answer": 1,
+   "why": "2 + 8 + 1 + 3 = 14 cycles. The remote end needs one cycle more for the channel.",
+   "section": "5.5"
+  }
+ ],
+ "06": [
+  {
+   "q": "What is the tap for 200 MVA, 230 kV and a CT ratio of 240?",
+   "options": [
+    "2.51 A",
+    "5.00 A",
+    "2.09 A",
+    "502 A"
+   ],
+   "answer": 2,
+   "why": "200 000 / (√3 × 230 × 240) = 2.09 A.",
+   "section": "6.5"
+  },
+  {
+   "q": "Why must zero-sequence current be removed from the bank differential?",
+   "options": [
+    "The CTs cannot measure it",
+    "It causes inrush",
+    "It has the wrong frequency",
+    "An outside ground fault sends different zero-sequence currents through the two sides"
+   ],
+   "answer": 3,
+   "why": "Part of it flows in the neutral, so the two sides do not balance without compensation.",
+   "section": "6.5"
+  },
+  {
+   "q": "What separates inrush from an internal fault?",
+   "options": [
+    "Second harmonic in the current",
+    "Low voltage",
+    "A high third harmonic voltage",
+    "The neutral current"
+   ],
+   "answer": 0,
+   "why": "Inrush has a large second harmonic. Fault current has very little.",
+   "section": "6.7"
+  },
+  {
+   "q": "Why is there a separate restricted earth fault element?",
+   "options": [
+    "It is faster than all other elements",
+    "It replaces the 87T during maintenance",
+    "It measures the tank pressure",
+    "A fault near the neutral gives little phase current but a large neutral current"
+   ],
+   "answer": 3,
+   "why": "The phase differential is not sensitive there, but the ground differential is.",
+   "section": "6.8"
+  },
+  {
+   "q": "For an outside ground fault, 2074 A comes from the 230 kV side and 4820 A from the neutral. What leaves on the 115 kV side?",
+   "options": [
+    "2746 A",
+    "6894 A",
+    "4820 A",
+    "0 A"
+   ],
+   "answer": 1,
+   "why": "The balance is complete, 2074 + 4820 = 6894 A, so REF does not trip.",
+   "section": "6.8"
+  },
+  {
+   "q": "Why does the T60 use the 115 kV side as reference?",
+   "options": [
+    "Its breaker is faster",
+    "Its CTs have the smallest margin over full load",
+    "It has the higher voltage",
+    "It is winding 1"
+   ],
+   "answer": 1,
+   "why": "2000/1004 = 1.99 is less than 1200/502 = 2.39.",
+   "section": "6.11"
+  },
+  {
+   "q": "May the bank be reclosed automatically after a differential trip?",
+   "options": [
+    "Yes, after 45 cycles",
+    "Only from the 115 kV side",
+    "No, never",
+    "Yes, once after 5 s"
+   ],
+   "answer": 2,
+   "why": "A fault inside a bank is not temporary. Closing again would do more damage.",
+   "section": "6.14"
+  },
+  {
+   "q": "How is the polarity of the neutral CT proven?",
+   "options": [
+    "By primary injection, because balanced load gives no neutral current",
+    "By reading the nameplate",
+    "By the oil temperature",
+    "By the normal load check"
+   ],
+   "answer": 0,
+   "why": "Under balanced load its current is zero, so a wrong polarity stays hidden.",
+   "section": "6.17"
+  }
+ ],
+ "07": [
+  {
+   "q": "Why can the stator differential not see a ground fault in this unit?",
+   "options": [
+    "Ground faults are outside its zone",
+    "The CTs block zero sequence",
+    "The neutral resistor holds the current below about 10 A",
+    "It is blocked by loss of potential"
+   ],
+   "answer": 2,
+   "why": "10 A is far below the pickup of about 720 A. The neutral voltage element finds the fault.",
+   "section": "7.7"
+  },
+  {
+   "q": "The neutral voltage is 173 V for a fault at the terminals. Which part of the winding does an 8.7 V pickup cover?",
+   "options": [
+    "95%, measured from the terminals",
+    "50%",
+    "100%",
+    "5%, near the terminals"
+   ],
+   "answer": 0,
+   "why": "The voltage is proportional to the distance from the neutral. 8.7/173 = 5% near the neutral is not covered.",
+   "section": "7.8"
+  },
+  {
+   "q": "What protects the last part of the winding near the neutral?",
+   "options": [
+    "The third-harmonic element",
+    "Reverse power",
+    "The stator differential",
+    "Loss of field"
+   ],
+   "answer": 0,
+   "why": "A fault there removes the third-harmonic voltage of the neutral.",
+   "section": "7.8"
+  },
+  {
+   "q": "SEL sets zone 1 of loss of field as diameter 17.3 Ω and offset −2.2 Ω. What are the center and radius in the GE relay?",
+   "options": [
+    "15.1 Ω and 17.3 Ω",
+    "8.64 Ω and 10.80 Ω",
+    "17.3 Ω and 2.2 Ω",
+    "10.80 Ω and 8.64 Ω"
+   ],
+   "answer": 3,
+   "why": "Center = D/2 + offset = 8.64 + 2.16. Radius = D/2 = 8.64.",
+   "section": "7.10"
+  },
+  {
+   "q": "With K = 10, how long may the machine carry 50% negative-sequence current?",
+   "options": [
+    "200 s",
+    "40 s",
+    "5 s",
+    "20 s"
+   ],
+   "answer": 1,
+   "why": "t = K / I2² = 10 / 0.25 = 40 s.",
+   "section": "7.11"
+  },
+  {
+   "q": "For a normal stop, why does the relay wait for reverse power before it opens the breaker?",
+   "options": [
+    "It lets the field decay",
+    "It proves that no steam drives the turbine any more",
+    "It charges the battery",
+    "It saves energy"
+   ],
+   "answer": 1,
+   "why": "If a valve sticks open and the breaker opens, the turbine can run too fast.",
+   "section": "7.18"
+  },
+  {
+   "q": "How does the inadvertent energizing element avoid a trip in normal service?",
+   "options": [
+    "It is set above the fault current",
+    "It has a delay of 20 s",
+    "It is armed only after the voltage has been absent",
+    "It is blocked by the field breaker trip"
+   ],
+   "answer": 2,
+   "why": "With normal voltage it is not armed, so its low current pickup is harmless.",
+   "section": "7.13"
+  },
+  {
+   "q": "Why is there a delay of 0.75 s in zone 2 of loss of field?",
+   "options": [
+    "A stable power swing can pass through it",
+    "The CTs saturate",
+    "The field breaker is slow",
+    "It coordinates with the auxiliary transformer"
+   ],
+   "answer": 0,
+   "why": "A swing enters and leaves again. A real loss of field stays inside.",
+   "section": "7.9"
+  },
+  {
+   "q": "What does 86G do that a line trip does not?",
+   "options": [
+    "It trips the bus",
+    "It opens only one phase",
+    "It recloses the breaker",
+    "It also opens the field breaker and stops the turbine"
+   ],
+   "answer": 3,
+   "why": "The machine would keep feeding its own fault until the field is gone.",
+   "section": "7.2"
+  }
+ ],
+ "08": [
+  {
+   "q": "Each system is out of order 1 hour in 1000. How often are both out, if they share nothing?",
+   "options": [
+    "1 hour in 2000",
+    "Never",
+    "1 hour in 1 000 000",
+    "1 hour in 500"
+   ],
+   "answer": 2,
+   "why": "0.001 × 0.001 = 0.000001. A shared part destroys this advantage.",
+   "section": "8.3"
+  },
+  {
+   "q": "Battery 1 is lost during a fault on line 1. What trips the breaker?",
+   "options": [
+    "The SEL-411L with trip coil 1",
+    "The L90 with battery 2 and trip coil 2",
+    "Only the breaker failure relay",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "System B has its own battery, relay and coil.",
+   "section": "8.2"
+  },
+  {
+   "q": "In which order do you isolate a failed relay?",
+   "options": [
+    "Remove the relay, then open the switches",
+    "Open the CT circuit first",
+    "Short the CT circuit first, then remove power, then open the trips",
+    "Open the trip and breaker failure switches first, then short the CT circuit"
+   ],
+   "answer": 3,
+   "why": "The relay must not be able to trip while you work on its circuits. The CT circuit must never be opened without a short.",
+   "section": "8.5"
+  },
+  {
+   "q": "Which error does the load check find?",
+   "options": [
+    "A wrong curve",
+    "A wrong time delay",
+    "A wrong reclose time",
+    "A reversed CT or crossed phases"
+   ],
+   "answer": 3,
+   "why": "The angles between currents and voltages show wrong polarity and wrong phase.",
+   "section": "8.7"
+  },
+  {
+   "q": "Why should each alarm have its own point in SCADA?",
+   "options": [
+    "It is cheaper",
+    "A common alarm hides the second failure behind the first",
+    "SCADA cannot group alarms",
+    "The relay needs it to trip"
+   ],
+   "answer": 1,
+   "why": "If the alarm is already on, a new failure changes nothing on a common point.",
+   "section": "8.4"
+  },
+  {
+   "q": "What can the self-test of a modern relay not detect?",
+   "options": [
+    "A broken wire in the trip circuit outside the relay",
+    "A processor failure",
+    "A failed power supply in the relay",
+    "A memory error"
+   ],
+   "answer": 0,
+   "why": "The wires, lockout relays and trip coils need a trip coil monitor and functional tests.",
+   "section": "8.9"
+  },
+  {
+   "q": "Both protection systems of a line are out of service. What must happen?",
+   "options": [
+    "The line stays on with reduced load",
+    "Zone 2 of the next station is enough",
+    "The line is taken out of service",
+    "Reclosing is switched off"
+   ],
+   "answer": 2,
+   "why": "No equipment stays energized without protection.",
+   "section": "8.5"
+  },
+  {
+   "q": "The 50BF current detector resets at 6 cycles. The timer would end at 10. What happened?",
+   "options": [
+    "The breaker opened correctly",
+    "The relay failed",
+    "The breaker failed",
+    "The neighbors tripped"
+   ],
+   "answer": 0,
+   "why": "The current stopped before the timer ended. The difference of 4 cycles is the margin.",
+   "section": "8.10"
+  }
+ ]
+}

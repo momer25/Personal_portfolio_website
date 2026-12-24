@@ -1,0 +1,154 @@
+[
+ {
+  "t": 0.0,
+  "title": "Generator: SEL-700G and GE G60",
+  "sections": []
+ },
+ {
+  "t": 22.68,
+  "title": "Single-line diagram",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 86.67,
+  "title": "Metering and relaying diagram",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 135.24,
+  "title": "AC schematic: currents, System A",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 164.86,
+  "title": "AC schematic: voltages, System A",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 193.91,
+  "title": "AC schematics, System B",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 212.61,
+  "title": "Voltage circuits, System B",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 226.46,
+  "title": "Stator differential 87",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 271.31,
+  "title": "Stator ground fault 64G",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 314.47,
+  "title": "Loss of field 40",
+  "sections": [
+   "7.9"
+  ]
+ },
+ {
+  "t": 362.39,
+  "title": "Loss of field: two ways to write one circle",
+  "sections": [
+   "7.10"
+  ]
+ },
+ {
+  "t": 399.52,
+  "title": "Unbalance 46",
+  "sections": [
+   "7.11"
+  ]
+ },
+ {
+  "t": 431.43,
+  "title": "Overexcitation 24 and reverse power 32",
+  "sections": [
+   "7.12"
+  ]
+ },
+ {
+  "t": 486.51,
+  "title": "Inadvertent energizing and backup",
+  "sections": [
+   "7.13"
+  ]
+ },
+ {
+  "t": 527.52,
+  "title": "Settings sheet, SEL-700G",
+  "sections": [
+   "7.14"
+  ]
+ },
+ {
+  "t": 552.47,
+  "title": "Settings sheet, GE G60",
+  "sections": [
+   "7.15"
+  ]
+ },
+ {
+  "t": 581.12,
+  "title": "DC schematic, System A",
+  "sections": [
+   "7.16"
+  ]
+ },
+ {
+  "t": 610.53,
+  "title": "DC schematic, System B",
+  "sections": [
+   "7.17"
+  ]
+ },
+ {
+  "t": 629.44,
+  "title": "Two ways to stop a unit",
+  "sections": [
+   "7.18"
+  ]
+ },
+ {
+  "t": 671.29,
+  "title": "Contact assignment, SEL-700G",
+  "sections": [
+   "7.19"
+  ]
+ },
+ {
+  "t": 711.2,
+  "title": "Contact assignment, GE G60",
+  "sections": [
+   "7.20"
+  ]
+ },
+ {
+  "t": 739.73,
+  "title": "Checks before release",
+  "sections": [
+   "7.21"
+  ]
+ }
+]

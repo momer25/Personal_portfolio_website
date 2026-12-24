@@ -1,0 +1,337 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:01.581
+Lesson 8.
+
+00:00:01.821 --> 00:00:03.975
+In lesson 5 the breaker failed.
+
+00:00:04.215 --> 00:00:06.157
+Now the relay itself fails.
+
+00:00:06.737 --> 00:00:13.606
+We see what still works when one part is lost, how we notice it, and how we test everything before service.
+
+00:00:14.186 --> 00:00:16.149
+There is one rule behind it all.
+
+00:00:16.389 --> 00:00:19.695
+One failure must never leave a fault without protection.
+
+00:00:21.035 --> 00:00:23.190
+A protection system is a chain.
+
+00:00:23.430 --> 00:00:25.073
+Every link must work.
+
+00:00:25.653 --> 00:00:29.685
+System A has eight links, from the CT core to the trip coil.
+
+00:00:30.265 --> 00:00:33.934
+System B has the same eight links, and none of them is shared.
+
+00:00:34.514 --> 00:00:36.455
+Both chains end at one breaker.
+
+00:00:37.035 --> 00:00:41.686
+If the breaker does not open, breaker failure protection trips the neighbors.
+
+00:00:43.026 --> 00:00:46.311
+Let's take line 1 and remove one part at a time.
+
+00:00:46.891 --> 00:00:52.033
+If the SEL-411L dies, the L90 still has everything.
+
+00:00:52.273 --> 00:00:54.577
+The alarm contact closes at once.
+
+00:00:55.157 --> 00:01:02.389
+If channel 1 is lost, System B still has its differential, and the 411L continues with distance.
+
+00:01:02.969 --> 00:01:07.427
+A blown voltage fuse blocks the distance elements of one relay.
+
+00:01:07.667 --> 00:01:11.422
+The differential uses only current, so it is not affected.
+
+00:01:12.002 --> 00:01:16.887
+With an open CT core, the 411L must be taken out of service.
+
+00:01:17.127 --> 00:01:19.367
+The L90 is on another core.
+
+00:01:19.947 --> 00:01:24.193
+Without battery 1, System B trips with battery 2 and coil 2.
+
+00:01:24.773 --> 00:01:28.421
+With coil 1 open, coil 2 still opens the breaker.
+
+00:01:29.001 --> 00:01:33.907
+And with a stuck breaker, breaker failure opens the neighbors in 15 cycles.
+
+00:01:35.247 --> 00:01:36.890
+A small calculation.
+
+00:01:37.130 --> 00:01:41.354
+Suppose that each system is out of order one hour in every thousand.
+
+00:01:41.934 --> 00:01:45.454
+The fault is missed only if both are out at the same time.
+
+00:01:46.034 --> 00:01:47.890
+We multiply the two numbers.
+
+00:01:48.130 --> 00:01:49.687
+One hour in a million.
+
+00:01:50.267 --> 00:01:54.961
+But this multiplication is allowed only when the two systems share nothing.
+
+00:01:55.201 --> 00:01:59.425
+If both use one battery, the battery alone decides the result.
+
+00:02:00.005 --> 00:02:07.045
+A shared part that is out only one hour in 5000 makes the total about 200 times worse.
+
+00:02:08.385 --> 00:02:11.713
+A failure is dangerous when nobody knows about it.
+
+00:02:11.953 --> 00:02:13.873
+So every link must report.
+
+00:02:14.113 --> 00:02:16.715
+The alarm circuit has its own supply.
+
+00:02:17.295 --> 00:02:22.671
+The self-test contact of the 411L is held open by the healthy relay.
+
+00:02:22.911 --> 00:02:27.135
+When the relay fails or loses its supply, the contact closes.
+
+00:02:27.715 --> 00:02:31.619
+The critical failure relay of the L90 does the same.
+
+00:02:32.199 --> 00:02:35.762
+An undervoltage relay watches each battery circuit.
+
+00:02:36.342 --> 00:02:39.969
+The coil monitor sends a very small current through the trip coil.
+
+00:02:40.209 --> 00:02:42.875
+If the path is open, it gives an alarm.
+
+00:02:43.455 --> 00:02:45.887
+And the relays report a lost channel.
+
+00:02:46.127 --> 00:02:48.687
+Each alarm has its own point in SCADA.
+
+00:02:48.927 --> 00:02:53.621
+One common alarm for everything hides the second failure behind the first.
+
+00:02:54.961 --> 00:02:57.350
+Suppose the System A alarm comes.
+
+00:02:57.590 --> 00:03:03.201
+First confirm that System B is healthy, with no alarm and with good metering values.
+
+00:03:03.781 --> 00:03:09.093
+Then isolate the outputs of the failed relay, so that it can't trip during the repair.
+
+00:03:09.333 --> 00:03:13.109
+Do not forget the breaker failure start and the transfer trip.
+
+00:03:13.689 --> 00:03:16.249
+Then short the current circuit at the test switch.
+
+00:03:16.829 --> 00:03:18.151
+Replace the relay.
+
+00:03:18.391 --> 00:03:24.066
+Load the approved settings, and compare the file read back from the relay with the approved one.
+
+00:03:24.646 --> 00:03:28.891
+Test it, check the values with load, and close the trip switches last.
+
+00:03:29.471 --> 00:03:33.418
+If both systems are out, the line must be taken out of service.
+
+00:03:33.658 --> 00:03:36.559
+No line stays energized without protection.
+
+00:03:37.899 --> 00:03:40.587
+A new scheme is tested in a fixed order.
+
+00:03:41.167 --> 00:03:43.962
+First, a second engineer reviews the settings.
+
+00:03:44.202 --> 00:03:48.831
+Then the relay is tested on the bench with injected current and voltage.
+
+00:03:49.411 --> 00:03:51.609
+The wiring is checked point to point.
+
+00:03:51.849 --> 00:03:59.145
+The CTs are tested for ratio, polarity and excitation, and the VTs for ratio and polarity.
+
+00:03:59.725 --> 00:04:03.330
+Every output contact must operate its real coil.
+
+00:04:03.570 --> 00:04:09.202
+For a line, both ends are tested together, with test sets started by GPS time.
+
+00:04:09.782 --> 00:04:14.390
+Then the equipment is energized, sometimes with fast temporary settings.
+
+00:04:14.630 --> 00:04:16.849
+The last step is the check with load.
+
+00:04:18.189 --> 00:04:21.794
+The load check finds errors that no other test can find.
+
+00:04:22.034 --> 00:04:23.655
+Start with the voltages.
+
+00:04:23.895 --> 00:04:25.815
+The order must be A, B, C.
+
+00:04:26.395 --> 00:04:27.889
+Now add the currents.
+
+00:04:28.129 --> 00:04:34.166
+With active power going out, each current is close to its own voltage, a little behind it.
+
+00:04:34.746 --> 00:04:38.629
+Compare the megawatts and megavars with an independent meter.
+
+00:04:38.869 --> 00:04:40.767
+The sign must also agree.
+
+00:04:41.347 --> 00:04:45.785
+A current turned by 180 degrees means a reversed CT.
+
+00:04:46.025 --> 00:04:50.419
+A current close to the wrong voltage means that two phases are crossed.
+
+00:04:50.999 --> 00:04:53.325
+Last, read the differential current.
+
+00:04:53.565 --> 00:04:57.767
+For line, bus, bank and generator it must be close to zero.
+
+00:04:59.107 --> 00:05:02.649
+Before release, the second engineer asks these questions.
+
+00:05:03.229 --> 00:05:05.661
+Do the ratios agree with the nameplates?
+
+00:05:06.241 --> 00:05:08.779
+Does zone 1 stay short of the far bus?
+
+00:05:09.359 --> 00:05:12.517
+Does zone 2 cover the line, without touching the load?
+
+00:05:13.097 --> 00:05:15.571
+Is every pickup below the weakest fault?
+
+00:05:16.151 --> 00:05:18.263
+What happens if a CT opens?
+
+00:05:18.843 --> 00:05:21.126
+Is zone 2 slower than breaker failure?
+
+00:05:21.706 --> 00:05:24.202
+Are cycles and seconds not confused?
+
+00:05:24.442 --> 00:05:28.687
+SEL often uses cycles, and GE uses seconds.
+
+00:05:29.267 --> 00:05:31.806
+Is each per-unit value on the right base?
+
+00:05:32.386 --> 00:05:35.458
+Does every contact agree with the DC schematic?
+
+00:05:36.038 --> 00:05:38.278
+And is only one recloser active?
+
+00:05:39.618 --> 00:05:42.519
+Modern relays watch themselves all the time.
+
+00:05:42.759 --> 00:05:47.197
+But they can't see a broken wire outside, or a stuck lockout relay.
+
+00:05:47.777 --> 00:05:54.497
+In North America the standard PRC-005 gives the longest allowed intervals.
+
+00:05:55.077 --> 00:06:02.671
+A relay with self-monitoring and an alarm is tested at least every 12 years, one without it every 6 years.
+
+00:06:03.251 --> 00:06:08.179
+Lockout relays and trip coils must be operated at least every 6 years.
+
+00:06:08.759 --> 00:06:12.535
+Batteries need the most care, with some checks every few months.
+
+00:06:13.115 --> 00:06:18.171
+Standards change, so check the edition in force and the rules of your company.
+
+00:06:18.751 --> 00:06:21.098
+And every real fault is a free test.
+
+00:06:21.338 --> 00:06:24.943
+Read the event records of both systems and compare them.
+
+00:06:25.183 --> 00:06:28.853
+A relay that tripped late, or not at all, shows a hidden error.
+
+00:06:30.193 --> 00:06:34.011
+Let's finish with one fault, and follow it through the whole course.
+
+00:06:34.251 --> 00:06:37.089
+A ground fault hits line 1 close to Cedar.
+
+00:06:37.669 --> 00:06:42.319
+After 2 cycles both line relays trip and start breaker failure.
+
+00:06:42.899 --> 00:06:45.630
+After 5 cycles the breaker is open.
+
+00:06:45.870 --> 00:06:49.582
+The breaker failure element resets before its timer ends.
+
+00:06:50.162 --> 00:06:56.306
+The bus, the bank and the generator relays see the current, but the fault is outside their zones.
+
+00:06:56.546 --> 00:06:57.783
+They restrain.
+
+00:06:58.363 --> 00:07:03.057
+After 0.75 seconds Birch closes and tests the line.
+
+00:07:03.297 --> 00:07:07.755
+After 5 seconds Cedar closes, and the station is back to normal.
+
+00:07:08.335 --> 00:07:12.069
+If the breaker sticks, the neighbors open at 14 cycles.
+
+00:07:12.309 --> 00:07:15.701
+The generator is lost, but the system stays stable.
+
+00:07:17.041 --> 00:07:18.385
+To close the course.
+
+00:07:18.625 --> 00:07:22.507
+Protect each piece of equipment twice, with independent chains.
+
+00:07:23.087 --> 00:07:27.738
+Calculate each setting from the fault study, and always check the weakest case.
+
+00:07:28.318 --> 00:07:32.286
+Draw the circuits, assign each contact, and then test each one.
+
+00:07:32.866 --> 00:07:36.514
+The settings sheets for all twelve relays are on the course page.
+
+00:07:36.754 --> 00:07:38.247
+Thank you for watching.
