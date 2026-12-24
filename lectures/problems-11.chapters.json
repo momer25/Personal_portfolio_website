@@ -1,0 +1,55 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 15.47,
+  "title": "Can an instantaneous relay protect this motor?",
+  "sections": [
+   "11.1"
+  ]
+ },
+ {
+  "t": 89.13,
+  "title": "Add a short delay",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 144.8,
+  "title": "Two smaller motors from the same source",
+  "sections": [
+   "11.3",
+   "11.4"
+  ]
+ },
+ {
+  "t": 210.57,
+  "title": "Motors feed the fault: the question",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 242.29,
+  "title": "Motors feed the fault: the solution",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 316.86,
+  "title": "One fuse opens: what does the motor see?",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 397.72,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

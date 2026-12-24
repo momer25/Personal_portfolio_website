@@ -1,0 +1,319 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.418
+Solved problems for chapter three: phasors and polarity.
+
+00:00:04.658 --> 00:00:06.002
+Four problems.
+
+00:00:06.242 --> 00:00:09.847
+Here there is little arithmetic, but every step needs care.
+
+00:00:10.427 --> 00:00:13.841
+Take a sheet of paper, and draw every phasor yourself.
+
+00:00:14.081 --> 00:00:16.470
+That is the only way to learn this subject.
+
+00:00:17.810 --> 00:00:20.647
+Four boxes are connected to the same bus.
+
+00:00:20.887 --> 00:00:25.538
+One is a generator, one a resistor, one a reactor, and one a capacitor.
+
+00:00:25.778 --> 00:00:30.407
+The arrows on the circuit define each current as positive into the box.
+
+00:00:30.647 --> 00:00:34.381
+The phasor diagram shows the voltage, and the four currents.
+
+00:00:34.621 --> 00:00:36.093
+Which box is which?
+
+00:00:36.333 --> 00:00:37.314
+Pause here.
+
+00:00:37.894 --> 00:00:38.897
+Box one.
+
+00:00:39.137 --> 00:00:41.526
+The current is in phase with the voltage.
+
+00:00:41.766 --> 00:00:43.963
+The box takes active power only.
+
+00:00:44.203 --> 00:00:45.718
+It is the resistor.
+
+00:00:46.298 --> 00:00:47.343
+Box two.
+
+00:00:47.583 --> 00:00:49.845
+The current lags by ninety degrees.
+
+00:00:50.085 --> 00:00:51.514
+No active power.
+
+00:00:51.754 --> 00:00:54.015
+An inductive element: the reactor.
+
+00:00:54.595 --> 00:00:55.726
+Box three.
+
+00:00:55.966 --> 00:00:59.273
+The current leads by ninety degrees: the capacitor.
+
+00:00:59.853 --> 00:01:00.962
+Box four.
+
+00:01:01.202 --> 00:01:04.018
+The current is at one hundred sixty degrees.
+
+00:01:04.258 --> 00:01:08.461
+The cosine is negative, so the power into the box is negative.
+
+00:01:08.701 --> 00:01:10.045
+Power flows out.
+
+00:01:10.285 --> 00:01:11.799
+This is the generator.
+
+00:01:12.379 --> 00:01:17.627
+The lesson: a phasor diagram means nothing without the circuit diagram beside it.
+
+00:01:17.867 --> 00:01:23.094
+If we reverse the arrow of box four, its phasor moves to minus twenty degrees.
+
+00:01:23.334 --> 00:01:25.510
+The machine is still a generator.
+
+00:01:25.750 --> 00:01:27.841
+Only our definition changed.
+
+00:01:29.181 --> 00:01:34.407
+Two transformer banks are fed from the same one hundred thirty-eight kV bus.
+
+00:01:34.647 --> 00:01:38.359
+Bank one is wye-delta, connected to the ANSI standard.
+
+00:01:38.599 --> 00:01:40.178
+Bank two is wye-wye.
+
+00:01:40.418 --> 00:01:42.829
+Their low sides are at the same voltage.
+
+00:01:43.069 --> 00:01:46.141
+Somebody wants to close the tie breaker between them.
+
+00:01:46.721 --> 00:01:47.702
+Bank one.
+
+00:01:47.942 --> 00:01:52.251
+The standard says that the high-voltage side leads by thirty degrees.
+
+00:01:52.491 --> 00:01:54.923
+So the low side is at minus thirty.
+
+00:01:55.503 --> 00:01:57.658
+Bank two, wye-wye, has no shift.
+
+00:01:57.898 --> 00:01:59.135
+Zero degrees.
+
+00:01:59.375 --> 00:02:01.615
+This is true for all three phases.
+
+00:02:02.195 --> 00:02:06.724
+The voltage across the open tie breaker is the difference of two
+
+00:02:06.724 --> 00:02:12.030
+equal phasors, thirty degrees apart: two times the sine of fifteen degrees.
+
+00:02:12.270 --> 00:02:14.190
+Zero point five two per unit.
+
+00:02:14.770 --> 00:02:15.922
+Now close it.
+
+00:02:16.162 --> 00:02:22.184
+With eight percent reactance in each bank, the circulating current is zero point five
+
+00:02:22.184 --> 00:02:27.426
+two over zero point one six: more than three times rated current, forever.
+
+00:02:27.666 --> 00:02:30.375
+So these two banks can never be paralleled.
+
+00:02:30.615 --> 00:02:32.237
+The magnitude was right.
+
+00:02:32.477 --> 00:02:33.927
+The angle was not.
+
+00:02:35.267 --> 00:02:36.633
+The next problem.
+
+00:02:36.873 --> 00:02:40.051
+Two banks, both wye-delta, should run in parallel.
+
+00:02:40.291 --> 00:02:46.393
+But the measurement shows that the low side of bank two leads by thirty degrees, instead of lagging.
+
+00:02:46.633 --> 00:02:48.446
+Why, and how do we correct it?
+
+00:02:49.026 --> 00:02:51.202
+The two are sixty degrees apart.
+
+00:02:51.442 --> 00:02:56.413
+Across the open breaker we have two times the sine of thirty: full voltage.
+
+00:02:56.993 --> 00:02:59.275
+Look at how each delta is closed.
+
+00:02:59.515 --> 00:03:03.761
+In bank one, corner a joins the polarity end of winding a.
+
+00:03:04.001 --> 00:03:11.041
+The winding stands between lines a and b, so V a b is in phase with the high-side voltage of phase A.
+
+00:03:11.281 --> 00:03:14.523
+Then V a to neutral is thirty degrees behind it.
+
+00:03:15.103 --> 00:03:18.474
+In bank two, the delta was closed in the other order.
+
+00:03:18.714 --> 00:03:20.826
+The winding stands between a and c.
+
+00:03:21.066 --> 00:03:23.967
+Then V a to neutral is thirty degrees ahead.
+
+00:03:24.547 --> 00:03:26.851
+The correction is inside the delta.
+
+00:03:27.091 --> 00:03:29.758
+Close it in the same order as in bank one.
+
+00:03:29.998 --> 00:03:35.886
+Exchanging two outgoing leads would only make the phase sequence wrong, and that is worse.
+
+00:03:36.466 --> 00:03:42.823
+And before the first closing, measure the voltage across the open breaker, on all three phases.
+
+00:03:43.063 --> 00:03:44.557
+It must be near zero.
+
+00:03:45.897 --> 00:03:47.198
+The hardest one.
+
+00:03:47.438 --> 00:03:53.241
+Three directional phase relays must look out into a one hundred thirty-eight kV line.
+
+00:03:53.481 --> 00:03:55.678
+The current transformers are on the line.
+
+00:03:55.918 --> 00:04:00.931
+But the only voltage transformers are on the low side of the power transformer.
+
+00:04:01.511 --> 00:04:06.802
+The bank is delta at the high side, wye at the low side, connected to the standard.
+
+00:04:07.042 --> 00:04:09.837
+So the high side leads by thirty degrees.
+
+00:04:10.417 --> 00:04:16.113
+Each relay has maximum torque when its current leads its voltage by thirty degrees.
+
+00:04:16.353 --> 00:04:23.115
+We want the ninety-sixty connection: relay A gets the current of phase A, and the voltage B to C.
+
+00:04:23.695 --> 00:04:30.010
+So the question is: which low-side voltage is a true copy of the high-side voltage V B C?
+
+00:04:30.250 --> 00:04:31.957
+Pause, and draw the phasors.
+
+00:04:33.297 --> 00:04:35.537
+Put the high-side V A N at zero.
+
+00:04:35.777 --> 00:04:38.913
+Then V B C is at minus ninety degrees.
+
+00:04:39.153 --> 00:04:40.859
+That is what relay A needs.
+
+00:04:41.439 --> 00:04:44.042
+The low side is thirty degrees behind.
+
+00:04:44.282 --> 00:04:51.215
+V a n at minus thirty, V b n at minus one hundred fifty, and V c n at plus ninety.
+
+00:04:51.795 --> 00:04:54.270
+Look at V c n: plus ninety.
+
+00:04:54.510 --> 00:05:01.145
+Turn it around, and it is at minus ninety, exactly in phase with V B C of the high side.
+
+00:05:01.385 --> 00:05:05.118
+So relay A receives V c n with its leads reversed.
+
+00:05:05.698 --> 00:05:07.106
+The same for the others.
+
+00:05:07.346 --> 00:05:11.058
+Relay B needs V C A, and gets minus V a n.
+
+00:05:11.298 --> 00:05:15.031
+Relay C needs V A B, and gets minus V b n.
+
+00:05:15.611 --> 00:05:16.891
+One thing remains.
+
+00:05:17.131 --> 00:05:20.737
+These are line-to-neutral voltages, sixty-six volts.
+
+00:05:20.977 --> 00:05:27.334
+Auxiliary transformers with a ratio of one to root three bring them back to one hundred fifteen.
+
+00:05:27.914 --> 00:05:28.938
+Now check.
+
+00:05:29.178 --> 00:05:32.229
+Relay A has its voltage at minus ninety.
+
+00:05:32.469 --> 00:05:37.333
+Maximum torque comes with the current thirty degrees ahead: at minus sixty.
+
+00:05:37.573 --> 00:05:41.839
+A line fault current lags V A N by sixty to eighty degrees.
+
+00:05:42.079 --> 00:05:44.853
+It is near the center of the operating zone.
+
+00:05:45.093 --> 00:05:46.714
+The connection is correct.
+
+00:05:48.054 --> 00:05:49.313
+What should you keep?
+
+00:05:49.553 --> 00:05:53.371
+First: arrows and polarity marks come first, then phasors.
+
+00:05:53.951 --> 00:05:59.413
+Second: the high side leads by thirty degrees, for wye-delta and for delta-wye.
+
+00:05:59.993 --> 00:06:06.563
+Third: across such a bank, a line-to-neutral voltage takes the direction of a line-to-line voltage.
+
+00:06:06.803 --> 00:06:09.363
+That trick solves most connection problems.
+
+00:06:09.943 --> 00:06:12.311
+And last: always finish with a check.
+
+00:06:12.551 --> 00:06:17.181
+Put the fault current where it will really be, and see if the relay operates.
+
+00:06:17.421 --> 00:06:19.554
+Next: symmetrical components.

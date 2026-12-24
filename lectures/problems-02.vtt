@@ -1,0 +1,424 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.546
+Solved problems for chapter two: per-unit and percent values.
+
+00:00:04.786 --> 00:00:08.647
+Seven problems, from a single machine to a complete system.
+
+00:00:09.227 --> 00:00:13.473
+After each question, pause the video and try it with a calculator.
+
+00:00:13.713 --> 00:00:15.718
+Then compare your steps with mine.
+
+00:00:17.058 --> 00:00:23.010
+A wye-connected generator is rated one hundred sixty MVA and eighteen kV.
+
+00:00:23.250 --> 00:00:28.626
+Its subtransient reactance is zero point two two per unit, on its own rating.
+
+00:00:28.866 --> 00:00:30.893
+How many ohms per phase is that?
+
+00:00:31.133 --> 00:00:32.690
+Pause here, and try it.
+
+00:00:33.270 --> 00:00:35.723
+The bases are the nameplate values.
+
+00:00:35.963 --> 00:00:42.747
+Base impedance is kV squared over MVA: eighteen squared, over one hundred sixty.
+
+00:00:42.987 --> 00:00:45.590
+That is two point zero two five ohms.
+
+00:00:46.170 --> 00:00:48.367
+Multiply by the per-unit value.
+
+00:00:48.607 --> 00:00:53.514
+The answer is zero point four four six ohms per phase, line to neutral.
+
+00:00:54.094 --> 00:00:59.162
+The lesson: with line-to-line kilovolts and three-phase megavolt-amperes,
+
+00:00:59.162 --> 00:01:01.731
+the result is already ohms per phase.
+
+00:01:01.971 --> 00:01:04.574
+If you wrote a square root of three, remove it.
+
+00:01:05.914 --> 00:01:09.199
+The same generator is placed in a system study.
+
+00:01:09.439 --> 00:01:14.901
+There, the base is one hundred MVA, and twenty kV at the generator bus.
+
+00:01:15.141 --> 00:01:17.210
+What is its reactance on this base?
+
+00:01:17.450 --> 00:01:19.541
+And do you get the same ohms back?
+
+00:01:20.121 --> 00:01:22.425
+Use the change of base formula.
+
+00:01:22.665 --> 00:01:24.947
+New MVA over old MVA.
+
+00:01:25.187 --> 00:01:28.323
+Then old kV over new kV, squared.
+
+00:01:28.563 --> 00:01:35.262
+Notice that the two ratios are opposite: power goes new over old, voltage goes old over new.
+
+00:01:35.842 --> 00:01:39.106
+The result is zero point one one one four per unit.
+
+00:01:39.346 --> 00:01:43.698
+Smaller, because the base power is smaller, and the base voltage is higher.
+
+00:01:44.278 --> 00:01:45.430
+Now the check.
+
+00:01:45.670 --> 00:01:50.065
+The new base impedance is twenty squared over one hundred: four ohms.
+
+00:01:50.305 --> 00:01:55.467
+Times zero point one one one four: zero point four four six ohms.
+
+00:01:55.707 --> 00:01:58.673
+This is the same as before, as it must be.
+
+00:01:59.253 --> 00:02:02.986
+The lesson: the ohms belong to the machine, and never change.
+
+00:02:03.226 --> 00:02:06.703
+The per-unit value belongs to the base that you chose.
+
+00:02:06.943 --> 00:02:10.741
+Going back to ohms is the fastest check of any base change.
+
+00:02:12.081 --> 00:02:14.491
+We have three single-phase transformers.
+
+00:02:14.731 --> 00:02:22.774
+Each one is rated two MVA, fourteen point four to two point four kV, with five percent reactance.
+
+00:02:23.014 --> 00:02:25.766
+The load is three resistors of four ohms each.
+
+00:02:26.346 --> 00:02:31.637
+The primary, the secondary and the load can each be connected in wye or in delta.
+
+00:02:31.877 --> 00:02:33.413
+That gives eight cases.
+
+00:02:33.653 --> 00:02:35.487
+The base is six MVA.
+
+00:02:35.727 --> 00:02:42.149
+For each case, find the load in per unit, and the total impedance seen from the high side in ohms.
+
+00:02:42.729 --> 00:02:44.435
+First, the base voltage.
+
+00:02:44.675 --> 00:02:46.446
+It is always line to line.
+
+00:02:46.686 --> 00:02:51.593
+A wye connection gives the winding voltage times the square root of three.
+
+00:02:51.833 --> 00:02:54.734
+A delta gives the winding voltage itself.
+
+00:02:55.314 --> 00:02:56.551
+Second, the load.
+
+00:02:56.791 --> 00:02:59.373
+Per unit works on an equivalent wye.
+
+00:02:59.613 --> 00:03:04.583
+So a delta of four ohms becomes one point three three three ohms per phase.
+
+00:03:05.163 --> 00:03:06.849
+Third, the transformer.
+
+00:03:07.089 --> 00:03:10.353
+Its five percent is the same in all eight cases.
+
+00:03:10.593 --> 00:03:13.473
+The connection does not change per-unit impedance.
+
+00:03:14.813 --> 00:03:16.242
+Case one in full.
+
+00:03:16.482 --> 00:03:18.423
+Wye-wye, with the load in wye.
+
+00:03:18.663 --> 00:03:25.341
+The high side is twenty-four point nine four kV, the low side four point one five seven.
+
+00:03:25.921 --> 00:03:29.889
+Base impedance at the low side is two point eight eight ohms.
+
+00:03:30.129 --> 00:03:34.822
+Four ohms divided by that is one point three eight nine per unit.
+
+00:03:35.062 --> 00:03:38.731
+Add j zero point zero five for the transformer.
+
+00:03:38.971 --> 00:03:41.382
+The magnitude is one point three nine.
+
+00:03:41.962 --> 00:03:46.165
+From the high side, the base is one hundred three point seven ohms.
+
+00:03:46.405 --> 00:03:49.221
+The total is one hundred forty-four ohms.
+
+00:03:49.801 --> 00:03:53.598
+Now connect the secondary in delta, and change nothing else.
+
+00:03:53.838 --> 00:03:56.505
+The low side is two point four kV.
+
+00:03:56.745 --> 00:04:00.158
+Base impedance falls to zero point nine six ohms.
+
+00:04:00.398 --> 00:04:04.771
+The same four ohms is now four point one six seven per unit.
+
+00:04:05.011 --> 00:04:08.297
+From the high side: four hundred thirty-two ohms.
+
+00:04:08.877 --> 00:04:14.722
+The same transformers, the same resistors, and the source sees three times the impedance.
+
+00:04:16.062 --> 00:04:17.747
+Here is the full table.
+
+00:04:17.987 --> 00:04:19.459
+Compare it with yours.
+
+00:04:20.039 --> 00:04:23.986
+Wye-wye with a wye load: one hundred forty-four ohms.
+
+00:04:24.566 --> 00:04:28.897
+With a delta load, the resistance is one third: forty-eight ohms.
+
+00:04:29.477 --> 00:04:33.743
+Wye-delta with a wye load is the highest: four hundred thirty-two.
+
+00:04:34.323 --> 00:04:38.675
+Wye-delta with a delta load is again one hundred forty-four.
+
+00:04:39.255 --> 00:04:41.965
+Delta-wye with a wye load: forty-eight.
+
+00:04:42.545 --> 00:04:46.662
+Delta-wye with a delta load is the lowest: sixteen ohms.
+
+00:04:47.242 --> 00:04:50.911
+Delta-delta with a wye load: one hundred forty-four.
+
+00:04:51.491 --> 00:04:54.627
+And delta-delta with a delta load: forty-eight.
+
+00:04:54.867 --> 00:04:58.451
+The lowest and the highest differ by a factor of twenty-seven.
+
+00:04:58.691 --> 00:05:03.065
+This is why the connection must be written on every one-line diagram.
+
+00:05:04.405 --> 00:05:09.339
+A generator feeds three large synchronous motors through a transformer,
+
+00:05:09.339 --> 00:05:13.578
+a hundred and thirty-eight kV line, and a second transformer.
+
+00:05:13.818 --> 00:05:16.037
+All ratings are on the diagram.
+
+00:05:16.617 --> 00:05:23.486
+Convert everything to one hundred MVA, with one hundred thirty-eight kV as base at the line.
+
+00:05:23.726 --> 00:05:25.475
+Pause, and draw the diagram.
+
+00:05:26.055 --> 00:05:28.018
+Start with the voltage bases.
+
+00:05:28.258 --> 00:05:30.562
+The line is at one hundred thirty-eight.
+
+00:05:30.802 --> 00:05:35.922
+Both transformers have a ratio of thirteen point two to one hundred thirty-eight.
+
+00:05:36.162 --> 00:05:41.261
+So the base is thirteen point two kV at the generator and at the motors.
+
+00:05:41.841 --> 00:05:43.334
+And here is the trap.
+
+00:05:43.574 --> 00:05:46.326
+The generator is rated thirteen point eight.
+
+00:05:46.566 --> 00:05:48.678
+Its base is thirteen point two.
+
+00:05:48.918 --> 00:05:50.923
+It needs the voltage correction.
+
+00:05:52.263 --> 00:05:56.392
+The generator: zero point one eight, times one hundred over
+
+00:05:56.392 --> 00:06:01.501
+seventy-five, times thirteen point eight over thirteen point two squared.
+
+00:06:01.741 --> 00:06:03.789
+That is zero point two six two.
+
+00:06:04.369 --> 00:06:11.366
+Transformer one, eleven percent on seventy-five MVA, becomes zero point one four seven.
+
+00:06:11.946 --> 00:06:16.874
+The line has twenty-five kilometers times zero point four: ten ohms.
+
+00:06:17.114 --> 00:06:19.759
+The base is one hundred ninety point four.
+
+00:06:19.999 --> 00:06:22.431
+So zero point zero five three.
+
+00:06:23.011 --> 00:06:28.750
+Transformer two, nine percent on forty MVA: zero point two two five.
+
+00:06:29.330 --> 00:06:32.530
+And the motors: one, two, and two point two five.
+
+00:06:32.770 --> 00:06:36.930
+Small machines have large per-unit reactance on a large base.
+
+00:06:37.170 --> 00:06:40.775
+Now everything is one circuit, with no transformers.
+
+00:06:42.115 --> 00:06:43.438
+The same system.
+
+00:06:43.678 --> 00:06:49.267
+We want one point zero per unit at the motor bus, with all three motors at full load.
+
+00:06:49.507 --> 00:06:53.667
+The total is thirty-eight MVA at zero point nine lagging.
+
+00:06:53.907 --> 00:06:59.689
+What voltage is needed at the generator terminals, and behind its subtransient reactance?
+
+00:07:00.269 --> 00:07:05.495
+Current in per unit equals MVA in per unit, because the voltage is one.
+
+00:07:05.735 --> 00:07:10.045
+Zero point three eight, lagging by twenty-five point eight degrees.
+
+00:07:10.625 --> 00:07:14.390
+Between the generator terminals and the motor bus we have
+
+00:07:14.390 --> 00:07:18.155
+both transformers and the line: zero point four two four.
+
+00:07:18.735 --> 00:07:20.933
+Add the voltage drop as phasors.
+
+00:07:21.173 --> 00:07:24.671
+The terminal voltage is one point zero eight per unit.
+
+00:07:24.911 --> 00:07:29.370
+Times thirteen point two, that is fourteen point two six kV.
+
+00:07:29.950 --> 00:07:35.646
+Behind the subtransient reactance: one point one three eight, or fifteen kV.
+
+00:07:36.226 --> 00:07:41.389
+Fourteen point two six is three point three percent above the generator's rating.
+
+00:07:41.629 --> 00:07:46.109
+That is still within the usual five percent, but with no margin left.
+
+00:07:46.349 --> 00:07:49.335
+In practice, transformer taps would be changed.
+
+00:07:49.575 --> 00:07:54.525
+And notice that adding magnitudes would give one point one six, which is wrong.
+
+00:07:54.765 --> 00:07:56.578
+Voltages add as phasors.
+
+00:07:57.918 --> 00:07:59.518
+A short-circuit test.
+
+00:07:59.758 --> 00:08:06.691
+The unit is single-phase, five hundred kVA, seventy-two hundred to two hundred forty volts.
+
+00:08:06.931 --> 00:08:12.606
+With the secondary shorted, we raise the primary voltage until rated current flows.
+
+00:08:12.846 --> 00:08:15.598
+That happens at three hundred ninety-six volts.
+
+00:08:15.838 --> 00:08:21.363
+Find the impedance in percent and in ohms, and the current for a short circuit in service.
+
+00:08:21.943 --> 00:08:25.890
+Rated primary current is sixty-nine point four amperes.
+
+00:08:26.130 --> 00:08:32.359
+The percent impedance is simply test voltage over rated voltage: five point five percent.
+
+00:08:32.939 --> 00:08:40.427
+In ohms, seen from the primary: three hundred ninety-six over sixty-nine point four, five point seven ohms.
+
+00:08:41.007 --> 00:08:42.927
+The turns ratio is thirty.
+
+00:08:43.167 --> 00:08:47.775
+Divide by thirty squared: about six milliohms, seen from the secondary.
+
+00:08:48.355 --> 00:08:52.565
+With full voltage and a strong source, the fault current is
+
+00:08:52.565 --> 00:08:56.633
+one over zero point zero five five: eighteen times rated.
+
+00:08:56.873 --> 00:08:59.783
+That is twelve hundred sixty-three amperes at the
+
+00:08:59.783 --> 00:09:03.465
+primary, and almost thirty-eight kiloamperes at the secondary.
+
+00:09:04.045 --> 00:09:07.906
+So percent impedance is not only a number on the nameplate.
+
+00:09:08.146 --> 00:09:14.397
+One hundred divided by it gives you the largest through-fault, in multiples of rated current.
+
+00:09:15.737 --> 00:09:16.995
+What should you keep?
+
+00:09:17.235 --> 00:09:20.926
+First: base voltages follow the transformer ratios.
+
+00:09:21.166 --> 00:09:24.153
+Look for machines whose rating differs from the base.
+
+00:09:24.733 --> 00:09:30.642
+Second: in a change of base, power goes new over old, voltage old over new, squared.
+
+00:09:31.222 --> 00:09:36.683
+Third: wye and delta differ by the square root of three in volts, and by three in ohms.
+
+00:09:37.263 --> 00:09:42.853
+And last: return to real units at the end, and ask if the answer is reasonable.
+
+00:09:43.093 --> 00:09:45.141
+Next: phasors and polarity.

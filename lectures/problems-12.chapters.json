@@ -1,0 +1,117 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 14.96,
+  "title": "Coordinate a feeder relay: the question",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 75.06,
+  "title": "First step: put the fuse on the 12.47 kV scale",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 130.35,
+  "title": "Second step: set the relay",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 199.52,
+  "title": "A loop: set the relays in one direction",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 273.89,
+  "title": "Where does an instantaneous relay help in the loop?",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 326.15,
+  "title": "How far does a high-side fuse see?",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 386.54,
+  "title": "Distance zones for line HR: the settings",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 442.65,
+  "title": "Distance zones for line HR: how much load can the line carry?",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 492.49,
+  "title": "Zone 3 turned backward",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 548.81,
+  "title": "Infeed: the relay believes the fault is farther away",
+  "sections": [
+   "12.7"
+  ]
+ },
+ {
+  "t": 632.67,
+  "title": "A fault with arc resistance and two sources: the question",
+  "sections": [
+   "12.8"
+  ]
+ },
+ {
+  "t": 677.04,
+  "title": "A fault with arc resistance and two sources: the solution",
+  "sections": [
+   "12.8"
+  ]
+ },
+ {
+  "t": 749.2,
+  "title": "Looking through a transformer with a tap changer",
+  "sections": [
+   "12.9"
+  ]
+ },
+ {
+  "t": 825.4,
+  "title": "The same bank with a line four times as long",
+  "sections": [
+   "12.10"
+  ]
+ },
+ {
+  "t": 865.97,
+  "title": "How should these ground relays be polarized?",
+  "sections": [
+   "12.11"
+  ]
+ },
+ {
+  "t": 936.4,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

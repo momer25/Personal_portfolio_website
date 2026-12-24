@@ -1,0 +1,47 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 18.95,
+  "title": "The question",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 51.25,
+  "title": "Total impedance and the electrical center",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 91.26,
+  "title": "The path of the swing",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 137.04,
+  "title": "Which zones operate?",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 187.68,
+  "title": "Is it good that zone 1 trips?",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 250.67,
+  "title": "What to remember from this problem",
+  "sections": []
+ }
+]

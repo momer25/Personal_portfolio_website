@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.527
+Solved problems for chapter sixteen: improving protective system performance.
+
+00:00:05.767 --> 00:00:11.698
+Two problems about three-terminal lines, and the loadability rule for transmission relays.
+
+00:00:12.278 --> 00:00:16.782
+The loadability rule, P R C zero two three, asks this: with the
+
+00:00:16.782 --> 00:00:22.143
+voltage at eighty-five percent and a load angle of thirty degrees, does the
+
+00:00:22.143 --> 00:00:27.147
+relay stay quiet at one hundred fifty percent of the four-hour rating?
+
+00:00:27.387 --> 00:00:29.841
+These are the criteria that we use here.
+
+00:00:30.081 --> 00:00:34.027
+For real work, always read the current version of the standard.
+
+00:00:35.367 --> 00:00:38.866
+A two hundred thirty kV line with three terminals.
+
+00:00:39.106 --> 00:00:41.090
+They meet at the tap point D.
+
+00:00:41.330 --> 00:00:45.277
+From B to D there are twenty ohms, and from D to A fifteen.
+
+00:00:45.857 --> 00:00:52.705
+For a fault at station A, station B sends fifteen hundred amperes, and station C one thousand.
+
+00:00:52.945 --> 00:00:55.910
+Together, twenty-five hundred flow from D to A.
+
+00:00:56.490 --> 00:00:59.349
+The zone two relay at B must see this fault.
+
+00:00:59.589 --> 00:01:04.026
+It is set to one hundred twenty-five percent of the impedance that it sees.
+
+00:01:04.266 --> 00:01:11.114
+The line has a four-hour rating of two thousand amperes, and a fifteen-minute rating of twenty-five hundred.
+
+00:01:11.354 --> 00:01:13.893
+Find the setting, and check the loadability.
+
+00:01:15.233 --> 00:01:18.603
+The infeed from C makes the second part look longer.
+
+00:01:18.843 --> 00:01:23.430
+Twenty, plus fifteen times one point six seven: forty-five ohms.
+
+00:01:23.670 --> 00:01:25.761
+The real value is thirty-five.
+
+00:01:26.341 --> 00:01:28.815
+The setting is fifty-six point three ohms.
+
+00:01:29.395 --> 00:01:35.091
+At the load angle of thirty degrees, the mho circle reaches thirty-six point two ohms.
+
+00:01:35.671 --> 00:01:41.901
+With eighty-five percent voltage, the relay would operate at thirty-one hundred twenty-two amperes.
+
+00:01:42.481 --> 00:01:45.979
+The rule demands three thousand, from the four-hour rating.
+
+00:01:46.219 --> 00:01:46.987
+Passed.
+
+00:01:47.227 --> 00:01:52.753
+The alternative with the fifteen-minute rating demands twenty-eight hundred seventy-five.
+
+00:01:52.993 --> 00:01:54.166
+Passed as well.
+
+00:01:54.406 --> 00:01:56.774
+But the margin is only four percent.
+
+00:01:57.354 --> 00:01:58.634
+One more check.
+
+00:01:58.874 --> 00:02:01.989
+When station C is open, there is no infeed.
+
+00:02:02.229 --> 00:02:06.794
+Then the same setting reaches much farther: one hundred sixty-one percent.
+
+00:02:07.034 --> 00:02:10.661
+So coordinate its time with the relays on the next lines.
+
+00:02:12.001 --> 00:02:15.883
+A three hundred forty-five kV line with three terminals.
+
+00:02:16.123 --> 00:02:19.302
+Station A has a strong source, only three ohms.
+
+00:02:19.542 --> 00:02:22.593
+Station B has a weak one, twenty-five ohms.
+
+00:02:22.833 --> 00:02:24.774
+Station C has only load.
+
+00:02:25.354 --> 00:02:27.509
+From A to the tap, twelve ohms.
+
+00:02:27.749 --> 00:02:29.157
+From B, eighteen.
+
+00:02:29.397 --> 00:02:31.253
+From the tap to C, thirty.
+
+00:02:31.833 --> 00:02:34.670
+A three-phase fault at the end of the line, at C.
+
+00:02:34.910 --> 00:02:40.627
+Find the currents, the impedance seen by the relays at A and B, and the zone two settings.
+
+00:02:40.867 --> 00:02:42.510
+Then check the loadability.
+
+00:02:42.750 --> 00:02:46.099
+The four-hour rating is twenty-six hundred amperes.
+
+00:02:47.439 --> 00:02:51.173
+From the sources to the tap: fifteen ohms, and forty-three.
+
+00:02:51.413 --> 00:02:53.631
+In parallel eleven point one.
+
+00:02:53.871 --> 00:02:57.157
+With the thirty ohms to C: forty-one point one.
+
+00:02:57.737 --> 00:03:01.534
+The fault current is forty-eight hundred forty-four amperes.
+
+00:03:01.774 --> 00:03:03.971
+It divides against the impedances.
+
+00:03:04.211 --> 00:03:06.729
+A sends three quarters, B one quarter.
+
+00:03:07.309 --> 00:03:12.791
+The relay at A sees fifty-two and a half ohms, a little more than the real forty-two.
+
+00:03:13.031 --> 00:03:20.391
+But the relay at B, with its small current, sees one hundred thirty-four, almost three times the real value.
+
+00:03:20.971 --> 00:03:26.731
+Twenty-five percent more: sixty-five point six, and one hundred sixty-seven and a half.
+
+00:03:27.311 --> 00:03:28.826
+Now the loadability.
+
+00:03:29.066 --> 00:03:31.775
+A can carry four thousand sixteen amperes.
+
+00:03:32.015 --> 00:03:34.042
+Needed are thirty-nine hundred.
+
+00:03:34.282 --> 00:03:35.370
+A passes.
+
+00:03:35.610 --> 00:03:39.109
+B would already operate at fifteen hundred seventy-three.
+
+00:03:39.349 --> 00:03:41.333
+That is far below its rating.
+
+00:03:41.573 --> 00:03:42.639
+B fails.
+
+00:03:43.219 --> 00:03:46.355
+So at B, a plain mho circle cannot do both.
+
+00:03:47.695 --> 00:03:48.869
+What can be done?
+
+00:03:49.109 --> 00:03:51.562
+First: load encroachment, or blinders.
+
+00:03:51.802 --> 00:03:57.861
+They cut the load area out of the circle, and keep the full reach for faults, near eighty degrees.
+
+00:03:58.441 --> 00:04:00.553
+Second: accept sequential tripping.
+
+00:04:00.793 --> 00:04:02.606
+Set B to a smaller value.
+
+00:04:02.846 --> 00:04:08.414
+When A has opened, the infeed is gone, and B sees only the real forty-eight ohms.
+
+00:04:08.994 --> 00:04:14.263
+A setting of sixty ohms has a load limit of almost forty-four hundred amperes.
+
+00:04:14.503 --> 00:04:15.613
+It passes.
+
+00:04:15.853 --> 00:04:18.925
+But the fault at C is cleared later, in two steps.
+
+00:04:19.505 --> 00:04:23.003
+Third, and best: a three-terminal line differential.
+
+00:04:23.243 --> 00:04:27.510
+It has no reach, no load limit, and it is fast for the whole line.
+
+00:04:27.750 --> 00:04:30.438
+The distance relay remains as a backup.
+
+00:04:31.018 --> 00:04:33.962
+And write down which solution you chose, and why.
+
+00:04:34.202 --> 00:04:36.378
+Loadability is checked in audits.
+
+00:04:37.718 --> 00:04:38.977
+What should you keep?
+
+00:04:39.217 --> 00:04:42.545
+The weak terminal has the largest infeed factor.
+
+00:04:43.125 --> 00:04:45.130
+Reach and load are in conflict.
+
+00:04:45.370 --> 00:04:47.546
+This formula shows it in one line.
+
+00:04:48.126 --> 00:04:52.649
+Check with infeed for sensitivity, and without infeed for selectivity.
+
+00:04:53.229 --> 00:04:57.197
+And when no setting can solve the conflict, change the principle.
+
+00:04:57.437 --> 00:04:59.997
+This was the last set of solved problems.
+
+00:05:00.237 --> 00:05:02.306
+Now try the chapter exams.

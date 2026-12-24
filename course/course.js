@@ -29,7 +29,7 @@
         if (!list.length) return;
         const d = document.createElement('details');
         d.className = 'topics';
-        d.append(Object.assign(document.createElement('summary'), { textContent: 'Topics in this lecture' }));
+        d.append(Object.assign(document.createElement('summary'), { textContent: base.includes('problems-') ? 'Problems in this video' : 'Topics in this lecture' }));
         const ol = document.createElement('ol');
         for (const x of list) {
           const b = Object.assign(document.createElement('button'), { type: 'button' });

@@ -1,0 +1,337 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.482
+Solved problems for chapter five: relay input sources.
+
+00:00:04.722 --> 00:00:09.074
+Five problems about current transformers and voltage transformers.
+
+00:00:09.654 --> 00:00:14.774
+The curves here are simplified, and all values you need are given on the slides.
+
+00:00:16.114 --> 00:00:19.293
+A feeder carries at most one hundred ten amperes.
+
+00:00:19.533 --> 00:00:22.413
+We want a relay pickup of one hundred fifty.
+
+00:00:22.653 --> 00:00:25.127
+The leads have zero point four ohms.
+
+00:00:25.367 --> 00:00:30.466
+The relay takes two point five VA at its tap value, whatever tap we choose.
+
+00:00:31.046 --> 00:00:35.889
+There are two ways to do it, with the same multi-ratio current transformer.
+
+00:00:36.469 --> 00:00:40.650
+Choice A: one hundred fifty to five, and a tap of five amperes.
+
+00:00:40.890 --> 00:00:43.237
+The knee point is thirty-five volts.
+
+00:00:43.817 --> 00:00:47.699
+Choice B: three hundred to five, and two point five amperes.
+
+00:00:47.939 --> 00:00:49.689
+The knee is seventy volts.
+
+00:00:50.269 --> 00:00:54.925
+For each choice, find the real primary current that operates the relay,
+
+00:00:54.925 --> 00:00:59.122
+and the symmetrical fault current where the CT reaches its knee.
+
+00:00:59.362 --> 00:01:00.941
+Which one would you choose?
+
+00:01:02.281 --> 00:01:03.241
+Choice A.
+
+00:01:03.481 --> 00:01:08.814
+The relay resistance is the burden over the current squared: zero point one ohm.
+
+00:01:09.054 --> 00:01:12.595
+With the leads and the winding, zero point five eight.
+
+00:01:13.175 --> 00:01:15.778
+At pickup we need two point nine volts.
+
+00:01:16.018 --> 00:01:20.007
+The curve gives zero point one five amperes of exciting current.
+
+00:01:20.247 --> 00:01:26.413
+So the primary current is five point one five times thirty: one hundred fifty-five amperes.
+
+00:01:26.993 --> 00:01:32.241
+It reaches the knee at thirty-five over zero point five eight, sixty amperes.
+
+00:01:32.481 --> 00:01:34.913
+That is eighteen hundred amperes primary.
+
+00:01:35.493 --> 00:01:36.474
+Choice B.
+
+00:01:36.714 --> 00:01:40.767
+At a lower tap, the relay has more ohms: zero point four.
+
+00:01:41.007 --> 00:01:43.354
+The total is zero point nine five.
+
+00:01:43.594 --> 00:01:50.015
+But the voltage at pickup is only two point four volts, and the exciting current is very small.
+
+00:01:50.255 --> 00:01:52.303
+One hundred fifty-two amperes.
+
+00:01:52.883 --> 00:01:55.486
+The knee is at almost seventy-four amperes.
+
+00:01:55.726 --> 00:01:59.267
+Times sixty: forty-four hundred amperes primary.
+
+00:01:59.847 --> 00:02:01.746
+The sensitivity is the same.
+
+00:02:01.986 --> 00:02:05.335
+But B handles two point four times more fault current.
+
+00:02:05.575 --> 00:02:09.138
+The rule: take the higher ratio, and the lower relay tap.
+
+00:02:10.478 --> 00:02:14.638
+A ground relay has an instantaneous unit set at eight amperes.
+
+00:02:14.878 --> 00:02:18.035
+At that current, it needs three hundred twenty VA.
+
+00:02:18.275 --> 00:02:21.475
+What is the smallest CT ratio that can operate it?
+
+00:02:22.055 --> 00:02:25.959
+The relay needs three hundred twenty over eight: forty volts.
+
+00:02:26.199 --> 00:02:28.674
+And the winding resistance adds a little.
+
+00:02:29.254 --> 00:02:33.777
+The one hundred fifty to five tap must give forty point six volts.
+
+00:02:34.017 --> 00:02:35.681
+Its knee is thirty-six.
+
+00:02:35.921 --> 00:02:37.009
+Not enough.
+
+00:02:37.249 --> 00:02:40.022
+It would saturate before the relay operates.
+
+00:02:40.602 --> 00:02:44.655
+Two hundred to five needs forty point eight, and has forty-eight.
+
+00:02:44.895 --> 00:02:46.837
+This is the smallest that works.
+
+00:02:47.417 --> 00:02:51.833
+The primary pickup is eight times forty: three hundred twenty amperes.
+
+00:02:52.413 --> 00:02:56.189
+The lesson: a lower ratio looks more sensitive on paper.
+
+00:02:56.429 --> 00:03:00.845
+But the CT must have enough voltage to push the current through the burden.
+
+00:03:01.085 --> 00:03:05.202
+A digital relay, with almost no burden, avoids this problem.
+
+00:03:06.542 --> 00:03:11.214
+A six hundred to five CT sees a fault of twelve thousand amperes.
+
+00:03:11.454 --> 00:03:14.526
+An ideal CT would give one hundred amperes.
+
+00:03:14.766 --> 00:03:20.654
+How large is the error with a total burden of one point five ohms, and with three ohms?
+
+00:03:21.234 --> 00:03:24.626
+Three points of the excitation curve are on the drawing.
+
+00:03:24.866 --> 00:03:27.490
+Above two hundred volts it is almost flat.
+
+00:03:28.070 --> 00:03:32.017
+With one point five ohms we need one hundred fifty volts.
+
+00:03:32.257 --> 00:03:34.582
+The exciting current is two amperes.
+
+00:03:34.822 --> 00:03:36.806
+The relay gets about ninety-eight.
+
+00:03:37.046 --> 00:03:38.433
+Two percent error.
+
+00:03:39.013 --> 00:03:43.215
+With three ohms, the ideal current would need three hundred volts.
+
+00:03:43.455 --> 00:03:45.653
+The curve ends near two hundred ten.
+
+00:03:45.893 --> 00:03:51.695
+So we must find the point where the relay current and the exciting current add to one hundred.
+
+00:03:52.275 --> 00:03:54.131
+Try two hundred ten volts.
+
+00:03:54.371 --> 00:03:56.355
+The relay gets seventy amperes.
+
+00:03:56.595 --> 00:03:58.195
+The curve takes thirty.
+
+00:03:58.435 --> 00:04:00.014
+The sum is one hundred.
+
+00:04:00.254 --> 00:04:03.347
+So this is the solution: thirty percent error.
+
+00:04:03.927 --> 00:04:06.679
+Twice the burden gave fifteen times the error.
+
+00:04:06.919 --> 00:04:08.946
+Below the knee, errors are small.
+
+00:04:09.186 --> 00:04:11.191
+Above it, they grow without limit.
+
+00:04:11.431 --> 00:04:15.143
+We added magnitudes here, which is a little pessimistic.
+
+00:04:16.483 --> 00:04:22.435
+A ground relay in the residual circuit of three one hundred to five current transformers.
+
+00:04:22.675 --> 00:04:25.086
+The relay takes three VA at each tap.
+
+00:04:25.326 --> 00:04:27.843
+Which tap gives the lowest primary pickup?
+
+00:04:28.083 --> 00:04:30.430
+Most people answer: the lowest one.
+
+00:04:31.010 --> 00:04:37.538
+But the relay voltage also excites all three CTs, the faulted phase and the two idle ones.
+
+00:04:37.778 --> 00:04:43.730
+So the primary current is the ratio, times the tap plus three times the exciting current.
+
+00:04:44.310 --> 00:04:45.547
+Now the table.
+
+00:04:45.787 --> 00:04:48.817
+The voltage is three VA divided by the tap.
+
+00:04:49.397 --> 00:04:55.093
+At a tap of one half: six volts, zero point three five amperes in each CT.
+
+00:04:55.333 --> 00:04:57.786
+Primary pickup: thirty-one amperes.
+
+00:04:58.366 --> 00:05:02.057
+At zero point six: five volts, and thirty amperes.
+
+00:05:02.297 --> 00:05:03.534
+This is the best.
+
+00:05:04.114 --> 00:05:06.802
+At zero point eight: thirty point four.
+
+00:05:07.382 --> 00:05:09.302
+At one ampere: thirty-two.
+
+00:05:09.882 --> 00:05:12.186
+And at two amperes: forty-seven.
+
+00:05:12.766 --> 00:05:17.502
+Without the exciting currents, you would expect ten amperes at the lowest tap.
+
+00:05:17.742 --> 00:05:19.470
+The truth is thirty-one.
+
+00:05:19.710 --> 00:05:27.518
+This is why sensitive ground relays use one toroidal CT around all three phases, or a digital relay.
+
+00:05:28.858 --> 00:05:35.898
+Three voltage transformers supply phase relays on one secondary, and a ground relay on a broken delta.
+
+00:05:36.138 --> 00:05:38.570
+The phase relays take thirty VA each.
+
+00:05:38.810 --> 00:05:44.207
+The ground relay takes twenty VA at one hundred twenty volts, twenty degrees leading.
+
+00:05:44.447 --> 00:05:49.311
+During a phase a to ground fault, V a falls to zero point two per unit.
+
+00:05:49.551 --> 00:05:52.559
+How much does each voltage transformer carry?
+
+00:05:53.139 --> 00:05:56.126
+The broken delta adds the three voltages.
+
+00:05:56.366 --> 00:06:00.782
+Zero point two, minus one: minus zero point eight per unit.
+
+00:06:01.022 --> 00:06:03.753
+That is fifty-five volts at the ground relay.
+
+00:06:04.333 --> 00:06:07.447
+The relay impedance is seven hundred twenty ohms.
+
+00:06:07.687 --> 00:06:14.066
+So seventy-seven milliamperes flow, and through all three windings, because they are in series.
+
+00:06:14.646 --> 00:06:19.126
+The VT of phase a has almost no voltage, and almost no load.
+
+00:06:19.706 --> 00:06:26.042
+In phase b, five point three VA is added to the thirty, at an angle of forty degrees.
+
+00:06:26.282 --> 00:06:27.967
+The total is thirty-four.
+
+00:06:28.207 --> 00:06:29.914
+In phase c, thirty-one.
+
+00:06:30.494 --> 00:06:32.670
+The largest is thirty-four VA.
+
+00:06:32.910 --> 00:06:35.491
+The next standard size is fifty VA.
+
+00:06:35.731 --> 00:06:40.467
+And notice: the ground relay loads all three transformers, not only one.
+
+00:06:41.807 --> 00:06:43.066
+What should you keep?
+
+00:06:43.306 --> 00:06:49.471
+First: a higher ratio with a lower tap gives the same pickup, and much later saturation.
+
+00:06:50.051 --> 00:06:52.654
+Second: a CT is limited by voltage.
+
+00:06:52.894 --> 00:06:56.179
+Always multiply the current by the total burden.
+
+00:06:56.759 --> 00:07:02.455
+Third: exciting current costs sensitivity, in every CT connected to the relay.
+
+00:07:03.035 --> 00:07:06.257
+And last: below the knee, the error is a few percent.
+
+00:07:06.497 --> 00:07:08.225
+Above it, there is no limit.
+
+00:07:08.465 --> 00:07:10.193
+Next: system grounding.

@@ -1,0 +1,54 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 14.51,
+  "title": "Three machines on a synchronizing bus: the question",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 53.9,
+  "title": "Three machines on a synchronizing bus: the solution",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 122.43,
+  "title": "A unit generator with a high-resistance neutral: the question",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 171.93,
+  "title": "A unit generator with a high-resistance neutral: the solution",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 250.15,
+  "title": "Loss of excitation: from the P\u2013Q plane to R\u2013X",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 336.78,
+  "title": "A radial generator and its overvoltage relay",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 416.8,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

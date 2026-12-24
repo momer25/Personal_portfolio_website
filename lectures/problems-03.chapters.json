@@ -1,0 +1,47 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 17.36,
+  "title": "Four boxes: which is which?",
+  "sections": [
+   "3.1"
+  ]
+ },
+ {
+  "t": 88.73,
+  "title": "Two banks on one bus: can the tie be closed?",
+  "sections": [
+   "3.2"
+  ]
+ },
+ {
+  "t": 154.82,
+  "title": "Correct the connection",
+  "sections": [
+   "3.3"
+  ]
+ },
+ {
+  "t": 225.45,
+  "title": "Directional relays through a transformer: the question",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 272.85,
+  "title": "Directional relays through a transformer: the solution",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 347.6,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

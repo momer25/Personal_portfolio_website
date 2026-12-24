@@ -1,0 +1,514 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.375
+Solved problems for chapter four: symmetrical components.
+
+00:00:04.615 --> 00:00:07.346
+Five problems, and some of them are long.
+
+00:00:07.586 --> 00:00:08.823
+Take your time.
+
+00:00:09.403 --> 00:00:12.027
+After every result, we will do a check.
+
+00:00:12.267 --> 00:00:15.318
+This is a habit worth keeping for your whole career.
+
+00:00:16.658 --> 00:00:20.647
+A phase a to ground fault lies between buses G and H.
+
+00:00:20.887 --> 00:00:22.637
+We know only the currents.
+
+00:00:22.877 --> 00:00:27.698
+From the left: three point five in phase a, and minus one in b and c.
+
+00:00:27.938 --> 00:00:32.653
+From the right: two point five in phase a, and plus one in b and c.
+
+00:00:32.893 --> 00:00:34.535
+What kind of system is this?
+
+00:00:35.115 --> 00:00:36.289
+First the sum.
+
+00:00:36.529 --> 00:00:37.830
+Phase a: six.
+
+00:00:38.070 --> 00:00:40.097
+Phases b and c: zero.
+
+00:00:40.337 --> 00:00:46.182
+So it is a phase a to ground fault, and each sequence current is one third of six: two.
+
+00:00:46.762 --> 00:00:48.234
+Now the left side.
+
+00:00:48.474 --> 00:00:53.445
+Zero sequence is one third of the sum of the phases: zero point five.
+
+00:00:53.685 --> 00:00:58.826
+Positive and negative share the rest of phase a equally: one point five each.
+
+00:00:59.406 --> 00:01:06.105
+The right side: zero sequence one point five, positive and negative only zero point five.
+
+00:01:06.685 --> 00:01:08.370
+So we can read the system.
+
+00:01:08.610 --> 00:01:12.407
+On the left there is a strong source, but little ground current.
+
+00:01:12.647 --> 00:01:15.954
+On the right a weak source, with a strong ground path.
+
+00:01:16.194 --> 00:01:20.973
+For example, a small generator behind a large grounded transformer.
+
+00:01:21.553 --> 00:01:27.611
+The lesson: the sound phases b and c carry one per unit, although nothing is wrong with them.
+
+00:01:27.851 --> 00:01:33.206
+This always happens when zero sequence and positive sequence divide differently.
+
+00:01:33.446 --> 00:01:36.603
+Relays in the sound phases can see a fault, too.
+
+00:01:37.943 --> 00:01:39.991
+A three-winding transformer.
+
+00:01:40.231 --> 00:01:45.927
+One hundred thirty-eight kV and thirteen point eight kV are grounded wyes.
+
+00:01:46.167 --> 00:01:49.922
+The four point one six kV tertiary is a delta.
+
+00:01:50.162 --> 00:01:56.925
+The source has eight hundred MVA of short-circuit power, with the same zero-sequence reactance.
+
+00:01:57.505 --> 00:02:01.067
+The tests give three reactances, each on a different rating.
+
+00:02:01.647 --> 00:02:04.933
+High to low: nine percent on forty MVA.
+
+00:02:05.513 --> 00:02:09.139
+High to tertiary: twenty percent on twenty MVA.
+
+00:02:09.719 --> 00:02:12.770
+Low to tertiary: twelve percent on fifteen.
+
+00:02:13.350 --> 00:02:19.601
+Find the three-phase fault and the phase a to ground fault on the thirteen point eight kV side.
+
+00:02:19.841 --> 00:02:22.166
+Then find every current in the bank.
+
+00:02:22.406 --> 00:02:24.369
+Use forty MVA as base.
+
+00:02:25.709 --> 00:02:28.269
+First put all three on forty MVA.
+
+00:02:28.509 --> 00:02:33.330
+Zero point zero nine, zero point four, and zero point three two.
+
+00:02:33.910 --> 00:02:34.891
+The star.
+
+00:02:35.131 --> 00:02:39.249
+High side: half of the two that include H, minus the third.
+
+00:02:39.489 --> 00:02:41.579
+Zero point zero eight five.
+
+00:02:42.159 --> 00:02:46.469
+Low side: almost nothing, zero point zero zero five.
+
+00:02:46.709 --> 00:02:49.333
+Tertiary: zero point three one five.
+
+00:02:49.573 --> 00:02:53.093
+Check: H plus L is zero point zero nine again.
+
+00:02:53.673 --> 00:02:57.897
+The source is forty over eight hundred: zero point zero five.
+
+00:02:58.137 --> 00:03:02.361
+So positive and negative sequence are zero point one four.
+
+00:03:02.941 --> 00:03:06.994
+In zero sequence, the delta tertiary is a path to reference.
+
+00:03:07.234 --> 00:03:10.605
+It stands in parallel with the high side and its source.
+
+00:03:10.845 --> 00:03:15.581
+With the low side in series, we get zero point zero nine nine five.
+
+00:03:15.821 --> 00:03:18.125
+That is less than the positive sequence.
+
+00:03:19.465 --> 00:03:22.985
+Base current is sixteen hundred seventy-three amperes.
+
+00:03:23.225 --> 00:03:30.094
+The three-phase fault: seven point one four per unit, or eleven thousand nine hundred fifty amperes.
+
+00:03:30.674 --> 00:03:37.330
+For the ground fault, all three networks in series: each sequence current is two point six three five.
+
+00:03:37.910 --> 00:03:44.651
+The fault current is three times that: seven point nine, or thirteen thousand two hundred thirty amperes.
+
+00:03:44.891 --> 00:03:48.049
+It is eleven percent higher than the three-phase fault.
+
+00:03:48.289 --> 00:03:52.534
+Close to a solidly grounded bank with a delta, this is normal.
+
+00:03:53.114 --> 00:03:55.354
+The voltages: phase a is zero.
+
+00:03:55.594 --> 00:03:58.901
+Phases b and c stay at zero point nine five.
+
+00:03:59.141 --> 00:04:03.855
+With X zero smaller than X one, the sound phases do not rise.
+
+00:04:04.095 --> 00:04:05.311
+They fall a little.
+
+00:04:05.891 --> 00:04:09.646
+The lesson: here the ground fault decides the breaker rating.
+
+00:04:10.986 --> 00:04:13.482
+Now divide the zero-sequence current.
+
+00:04:13.722 --> 00:04:18.266
+Seventy percent takes the high-side path: one point eight four five.
+
+00:04:18.506 --> 00:04:22.111
+The tertiary takes the rest: zero point seven nine.
+
+00:04:22.691 --> 00:04:27.342
+The high-side phases, with a base of one hundred sixty-seven amperes.
+
+00:04:27.582 --> 00:04:30.014
+Phase A: eleven hundred ninety-one.
+
+00:04:30.254 --> 00:04:34.862
+Phases B and C: one hundred thirty-two, in the opposite direction.
+
+00:04:35.442 --> 00:04:40.199
+The voltage of phase A at the high side falls to zero point six four.
+
+00:04:40.779 --> 00:04:48.438
+Inside the delta, zero point seven nine per unit circulates: two thousand five hundred thirty-four amperes.
+
+00:04:48.678 --> 00:04:51.729
+Nothing of this appears on the lines of the tertiary.
+
+00:04:52.309 --> 00:04:54.143
+The best check is ampere-turns.
+
+00:04:54.383 --> 00:04:56.687
+Winding voltage stands for turns.
+
+00:04:56.927 --> 00:05:01.493
+High side plus tertiary gives one hundred five thousand four hundred.
+
+00:05:01.733 --> 00:05:03.333
+The low side: the same.
+
+00:05:03.573 --> 00:05:10.421
+And in phase B the high side and the tertiary cancel exactly, because there is no current in the low side.
+
+00:05:10.661 --> 00:05:12.261
+The solution is correct.
+
+00:05:13.601 --> 00:05:16.374
+A twelve point four seven kV feeder.
+
+00:05:16.614 --> 00:05:22.075
+The source has zero point five per unit, and one point five in zero sequence.
+
+00:05:22.315 --> 00:05:24.278
+The line impedances are given.
+
+00:05:24.858 --> 00:05:27.290
+The load is five MVA with motors.
+
+00:05:27.530 --> 00:05:29.706
+Its neutral is not grounded.
+
+00:05:29.946 --> 00:05:35.258
+Its negative-sequence reactance is much lower than its load impedance: j three.
+
+00:05:35.838 --> 00:05:38.291
+Find four things: the load current.
+
+00:05:38.531 --> 00:05:40.942
+A solid ground fault at the load bus.
+
+00:05:41.182 --> 00:05:44.361
+Then phase a breaks at the load, and stays in the air.
+
+00:05:44.941 --> 00:05:50.850
+And last, the broken conductor falls to the ground, on the source side, or on the load side.
+
+00:05:51.090 --> 00:05:53.117
+Which of these can a relay see?
+
+00:05:54.457 --> 00:05:55.737
+The load current.
+
+00:05:55.977 --> 00:05:59.902
+The load is twenty per unit on the one hundred MVA base.
+
+00:06:00.142 --> 00:06:03.171
+Total current: two hundred twenty-five amperes.
+
+00:06:03.411 --> 00:06:06.398
+The load voltage is zero point nine seven.
+
+00:06:06.978 --> 00:06:11.501
+The solid ground fault: three over the sum of the sequence impedances.
+
+00:06:11.741 --> 00:06:13.362
+Three thousand amperes.
+
+00:06:13.602 --> 00:06:15.415
+No problem for any relay.
+
+00:06:15.995 --> 00:06:17.489
+Now open phase a.
+
+00:06:17.729 --> 00:06:22.977
+In general, the negative and zero sequence networks are in parallel at the opening.
+
+00:06:23.217 --> 00:06:26.886
+But the load has no neutral, so zero sequence is open.
+
+00:06:27.126 --> 00:06:29.857
+Positive and negative remain, in series.
+
+00:06:30.437 --> 00:06:34.341
+Positive-sequence current is zero point zero four four.
+
+00:06:34.581 --> 00:06:40.639
+The two sound phases carry the square root of three times that: three hundred fifty-one amperes.
+
+00:06:40.879 --> 00:06:42.607
+There is no ground current.
+
+00:06:43.187 --> 00:06:47.283
+So an open conductor gives one and a half times the load current.
+
+00:06:47.523 --> 00:06:49.614
+A phase relay will not pick up.
+
+00:06:49.854 --> 00:06:51.667
+A ground relay sees zero.
+
+00:06:51.907 --> 00:06:57.561
+Only a negative-sequence element, or the ratio of I two to I one, can find it.
+
+00:06:58.901 --> 00:07:01.141
+The conductor falls on the source side.
+
+00:07:01.381 --> 00:07:04.517
+For the source this is an ordinary ground fault.
+
+00:07:04.757 --> 00:07:07.999
+Three thousand amperes, and the feeder trips at once.
+
+00:07:08.579 --> 00:07:10.222
+It falls on the load side.
+
+00:07:10.462 --> 00:07:12.723
+Now the source has no direct path.
+
+00:07:12.963 --> 00:07:19.449
+Current goes out on phases b and c, through the load, into the broken conductor, and to ground.
+
+00:07:20.029 --> 00:07:26.155
+The calculation in phase quantities gives five hundred fifty-two and three hundred fifty-three
+
+00:07:26.155 --> 00:07:30.717
+amperes in the lines, and only three hundred fifty-four in the ground.
+
+00:07:30.957 --> 00:07:33.730
+That is one eighth of the normal ground fault.
+
+00:07:33.970 --> 00:07:36.701
+And we assumed a perfect contact with earth.
+
+00:07:36.941 --> 00:07:39.138
+On dry soil, it is far less.
+
+00:07:39.718 --> 00:07:42.726
+This is the most important lesson of the problem.
+
+00:07:42.966 --> 00:07:48.641
+A broken conductor on the load side can lie on the ground, alive, with little current.
+
+00:07:48.881 --> 00:07:55.195
+This is why sensitive ground relays, negative-sequence elements, and public warnings are needed.
+
+00:07:56.535 --> 00:08:03.021
+An autotransformer, two hundred thirty to one hundred fifteen kV, with a delta tertiary.
+
+00:08:03.261 --> 00:08:05.117
+The star equivalent is given.
+
+00:08:05.357 --> 00:08:07.426
+One branch is slightly negative.
+
+00:08:07.666 --> 00:08:10.866
+That is normal, and has no physical meaning alone.
+
+00:08:11.446 --> 00:08:13.110
+Both sides have sources.
+
+00:08:13.690 --> 00:08:19.877
+Calculate a ground fault at each terminal, and compare the current in the neutral, and in the tertiary.
+
+00:08:20.117 --> 00:08:24.682
+The question behind it: which of them can polarize a directional relay?
+
+00:08:26.022 --> 00:08:28.326
+Here are the results side by side.
+
+00:08:28.906 --> 00:08:32.234
+First the reduced reactances, seen from each fault.
+
+00:08:32.814 --> 00:08:38.915
+The total fault current: eleven thousand six hundred, and seven thousand four hundred amperes.
+
+00:08:39.495 --> 00:08:42.994
+The zero-sequence current that the bank sends to the fault.
+
+00:08:43.574 --> 00:08:45.558
+And what enters at the other side.
+
+00:08:45.798 --> 00:08:49.147
+Remember that these are amperes at different voltages.
+
+00:08:49.727 --> 00:08:52.522
+The neutral carries the difference, in amperes.
+
+00:08:52.762 --> 00:08:58.117
+For the fault at one hundred fifteen kV, forty-five hundred amperes flow up.
+
+00:08:58.357 --> 00:09:02.410
+For the fault at two hundred thirty: twelve hundred amperes, down.
+
+00:09:02.650 --> 00:09:04.207
+The direction has reversed.
+
+00:09:04.787 --> 00:09:08.627
+The tertiary current has the same direction for both faults.
+
+00:09:09.207 --> 00:09:10.615
+This is the answer.
+
+00:09:10.855 --> 00:09:16.317
+The neutral of an autotransformer reverses, so it cannot be used for polarizing.
+
+00:09:16.557 --> 00:09:18.818
+The tertiary kept its direction here.
+
+00:09:19.058 --> 00:09:24.861
+But with a negative branch and a strong system it can reverse as well, so check it for each case.
+
+00:09:26.201 --> 00:09:27.630
+The last problem.
+
+00:09:27.870 --> 00:09:33.118
+A line with flat spacing, twenty feet between phases, and no ground wires.
+
+00:09:33.358 --> 00:09:35.833
+The reactance matrix per mile is known.
+
+00:09:36.073 --> 00:09:38.142
+Self: one point three six one.
+
+00:09:38.382 --> 00:09:41.475
+Between neighbors: zero point five nine nine.
+
+00:09:41.715 --> 00:09:45.406
+Between the outer phases: zero point five one five.
+
+00:09:45.646 --> 00:09:47.694
+Find X one and X zero.
+
+00:09:48.274 --> 00:09:55.698
+If the line is transposed, each phase sees the average mutual reactance: zero point five seven one.
+
+00:09:56.278 --> 00:09:59.307
+Positive sequence: self minus mutual.
+
+00:09:59.547 --> 00:10:02.875
+The currents in the other phases add to minus one.
+
+00:10:03.115 --> 00:10:05.633
+Zero point seven nine ohms per mile.
+
+00:10:06.213 --> 00:10:11.951
+Zero sequence: self plus twice the mutual, because all three currents help each other.
+
+00:10:12.191 --> 00:10:14.133
+Two and a half ohms per mile.
+
+00:10:14.373 --> 00:10:16.250
+More than three times X one.
+
+00:10:16.830 --> 00:10:19.774
+Now the check with the geometric mean distance.
+
+00:10:20.014 --> 00:10:24.686
+The cube root of twenty, twenty, and forty is twenty-five point two feet.
+
+00:10:24.926 --> 00:10:31.177
+X one is zero point one two one three times the natural logarithm of the ratio.
+
+00:10:31.417 --> 00:10:33.102
+Zero point seven nine.
+
+00:10:33.342 --> 00:10:34.878
+The two methods agree.
+
+00:10:35.458 --> 00:10:39.618
+The lesson: X one depends only on the spacing and the conductor.
+
+00:10:39.858 --> 00:10:41.821
+X zero contains the earth.
+
+00:10:42.061 --> 00:10:45.943
+That is why ground distance settings always need more margin.
+
+00:10:47.283 --> 00:10:48.542
+What should you keep?
+
+00:10:48.782 --> 00:10:52.899
+First: always divide zero and positive sequence separately.
+
+00:10:53.139 --> 00:10:54.846
+They follow different paths.
+
+00:10:55.426 --> 00:10:59.671
+Second: solve in per unit, and check in amperes with ampere-turns.
+
+00:11:00.251 --> 00:11:03.195
+Third: an open conductor gives little current.
+
+00:11:03.435 --> 00:11:05.227
+Look for the negative sequence.
+
+00:11:05.807 --> 00:11:10.159
+And last: the neutral current of an autotransformer can reverse.
+
+00:11:10.399 --> 00:11:12.405
+Next: relay input sources.

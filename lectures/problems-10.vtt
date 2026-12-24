@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.842
+Solved problems for chapter ten: bus protection.
+
+00:00:04.082 --> 00:00:07.581
+Two problems about the high-impedance differential relay.
+
+00:00:07.821 --> 00:00:09.122
+First we set it.
+
+00:00:09.362 --> 00:00:10.749
+Then the bus grows.
+
+00:00:11.329 --> 00:00:14.657
+The second one is what really happens in a substation.
+
+00:00:14.897 --> 00:00:17.115
+Every few years, something is added.
+
+00:00:18.455 --> 00:00:20.119
+A bus has three breakers.
+
+00:00:20.359 --> 00:00:23.687
+All current transformers are twelve hundred to five.
+
+00:00:23.927 --> 00:00:28.215
+The largest fault outside of the zone is fifteen thousand amperes.
+
+00:00:28.455 --> 00:00:34.215
+The CT winding has zero point six ohms, and the longest leads zero point four.
+
+00:00:34.795 --> 00:00:36.481
+What is the dangerous case?
+
+00:00:36.721 --> 00:00:41.755
+An outside fault, where the CT on the faulted line saturates completely.
+
+00:00:41.995 --> 00:00:44.001
+It becomes a simple resistance.
+
+00:00:44.241 --> 00:00:49.126
+The other CTs push their current through it, and a voltage appears at the relay.
+
+00:00:49.706 --> 00:00:51.882
+The setting voltage must be above that.
+
+00:00:52.122 --> 00:00:57.178
+The formula of one relay manufacturer: a margin of one point six.
+
+00:00:57.418 --> 00:01:01.279
+A CT performance factor k, here zero point seven.
+
+00:01:01.519 --> 00:01:07.151
+And p equal to two, because for a ground fault the current uses both lead wires.
+
+00:01:07.731 --> 00:01:10.825
+The relay itself has seventeen hundred ohms.
+
+00:01:11.065 --> 00:01:15.865
+Its voltage-limiting device takes zero point two amperes at the setting.
+
+00:01:16.105 --> 00:01:21.033
+Find the setting voltage, and the smallest internal fault that the relay can see.
+
+00:01:22.373 --> 00:01:23.546
+Put in the numbers.
+
+00:01:23.786 --> 00:01:31.338
+One point six, times zero point seven, times one point four ohms, times sixty-two and a half amperes.
+
+00:01:31.578 --> 00:01:32.965
+Ninety-eight volts.
+
+00:01:33.545 --> 00:01:37.452
+The setting must also be below two thirds of the voltage
+
+00:01:37.452 --> 00:01:41.289
+that the poorest CT can give, four hundred fifty volts.
+
+00:01:41.529 --> 00:01:42.937
+That is three hundred.
+
+00:01:43.177 --> 00:01:44.819
+So there is enough room.
+
+00:01:45.399 --> 00:01:47.021
+Now the sensitivity.
+
+00:01:47.261 --> 00:01:53.853
+At ninety-eight volts, each CT needs an exciting current of zero point zero three amperes.
+
+00:01:54.093 --> 00:01:56.610
+The relay takes zero point zero six.
+
+00:01:57.190 --> 00:02:03.569
+The smallest fault must supply all of them: three CTs, the relay, and the protective device.
+
+00:02:04.149 --> 00:02:06.218
+Eighty-four amperes primary.
+
+00:02:06.458 --> 00:02:07.802
+That is excellent.
+
+00:02:08.042 --> 00:02:13.290
+Much less than full load, and still stable for fifteen thousand amperes outside.
+
+00:02:14.630 --> 00:02:16.251
+Two feeders are added.
+
+00:02:16.491 --> 00:02:23.169
+Now there are five breakers, and with a new transformer the fault level goes up to twenty thousand amperes.
+
+00:02:23.409 --> 00:02:25.755
+The new CTs are of the same type.
+
+00:02:25.995 --> 00:02:27.766
+Must the relay be set again?
+
+00:02:28.346 --> 00:02:31.717
+The setting voltage is proportional to the fault current.
+
+00:02:31.957 --> 00:02:36.522
+Ninety-eight, times twenty over fifteen: one hundred thirty-one volts.
+
+00:02:36.762 --> 00:02:38.554
+The old setting is too low.
+
+00:02:38.794 --> 00:02:42.101
+The relay could trip the whole bus for a fault outside.
+
+00:02:42.681 --> 00:02:47.779
+The sensitivity: five CTs now, at a slightly higher exciting current.
+
+00:02:48.019 --> 00:02:49.769
+One hundred eight amperes.
+
+00:02:50.349 --> 00:02:54.082
+The setting is still far below the limit of three hundred volts.
+
+00:02:54.322 --> 00:02:56.839
+And the sensitivity is still very good.
+
+00:02:57.419 --> 00:03:02.070
+The real difficulty would be a new breaker with another CT ratio.
+
+00:03:02.310 --> 00:03:05.873
+All must use the same ratio, and the full winding.
+
+00:03:06.113 --> 00:03:09.121
+If not, use a low-impedance differential relay.
+
+00:03:09.701 --> 00:03:15.738
+The lesson: every new circuit, and every increase of the fault level, needs a new calculation.
+
+00:03:15.978 --> 00:03:18.026
+Put this in the project checklist.
+
+00:03:19.366 --> 00:03:20.625
+What should you keep?
+
+00:03:20.865 --> 00:03:23.830
+The setting voltage follows the outside fault.
+
+00:03:24.070 --> 00:03:27.035
+The sensitivity follows the number of CTs.
+
+00:03:27.615 --> 00:03:30.325
+Use p equal to two, for ground faults.
+
+00:03:30.905 --> 00:03:35.491
+All CTs: the same ratio, the same class, the full winding.
+
+00:03:36.071 --> 00:03:39.314
+And when the fault level rises, set the relay again.
+
+00:03:39.554 --> 00:03:40.770
+Next: motors.

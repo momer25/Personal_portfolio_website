@@ -1,0 +1,33 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 18.01,
+  "title": "Set a high-impedance bus differential: the question",
+  "sections": [
+   "10.1"
+  ]
+ },
+ {
+  "t": 81.92,
+  "title": "Set a high-impedance bus differential: the solution",
+  "sections": [
+   "10.1"
+  ]
+ },
+ {
+  "t": 134.18,
+  "title": "The bus grows",
+  "sections": [
+   "10.2"
+  ]
+ },
+ {
+  "t": 198.92,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

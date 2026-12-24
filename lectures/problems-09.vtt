@@ -1,0 +1,610 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:06.082
+Solved problems for chapter nine: transformer, reactor and capacitor protection.
+
+00:00:06.322 --> 00:00:09.223
+This is the longest set, with ten problems.
+
+00:00:09.803 --> 00:00:15.478
+Watch how often two things decide the answer: the phase shift, and the zero sequence.
+
+00:00:16.818 --> 00:00:23.495
+A thirty MVA bank, delta at thirteen point eight, grounded wye at sixty-nine kV.
+
+00:00:23.735 --> 00:00:27.319
+The sixty-nine kV system is not connected.
+
+00:00:27.559 --> 00:00:30.482
+Phase a goes to ground at the high-side terminals.
+
+00:00:30.722 --> 00:00:32.749
+What do we see on both sides?
+
+00:00:33.329 --> 00:00:41.179
+Positive and negative sequence have zero point two, zero sequence only the bank: zero point zero nine.
+
+00:00:41.419 --> 00:00:43.851
+The fault is six point one two per unit.
+
+00:00:44.091 --> 00:00:48.870
+With a base of two hundred fifty-one amperes: fifteen hundred thirty-seven.
+
+00:00:49.450 --> 00:00:51.285
+At the fault, V a is zero.
+
+00:00:51.525 --> 00:00:54.127
+The sound phases have ninety-one percent.
+
+00:00:54.707 --> 00:00:57.758
+On the delta side, zero sequence is gone.
+
+00:00:57.998 --> 00:01:02.563
+Two phases carry forty-four hundred amperes, in opposite directions.
+
+00:01:02.803 --> 00:01:04.339
+The third carries nothing.
+
+00:01:04.579 --> 00:01:06.713
+It looks like a phase-to-phase fault.
+
+00:01:07.293 --> 00:01:11.623
+Two of the voltages fall to sixty-nine percent, and one is normal.
+
+00:01:12.203 --> 00:01:17.899
+The lesson: on the other side of the delta, a ground fault becomes a phase-to-phase fault.
+
+00:01:18.139 --> 00:01:20.614
+No ground relay on that side can see it.
+
+00:01:21.954 --> 00:01:25.581
+Now protect this bank with a conventional differential relay.
+
+00:01:25.821 --> 00:01:30.727
+Full load is twelve hundred fifty-five, and two hundred fifty-one amperes.
+
+00:01:30.967 --> 00:01:34.125
+The relay has taps of four, five, six and eight.
+
+00:01:34.365 --> 00:01:37.863
+Choose the CT connections, the ratios, and the taps.
+
+00:01:38.443 --> 00:01:39.873
+The connection first.
+
+00:01:40.113 --> 00:01:46.001
+The CTs on the wye side are connected in delta, and those on the delta side in wye.
+
+00:01:46.241 --> 00:01:50.849
+This removes the thirty degrees, and it also removes the zero sequence.
+
+00:01:51.429 --> 00:01:56.741
+At thirteen point eight, fifteen hundred to five gives four point one eight amperes.
+
+00:01:57.321 --> 00:02:02.527
+At sixty-nine, three hundred to five gives four point one eight as well,
+
+00:02:02.527 --> 00:02:07.155
+but the delta multiplies it by root three: seven point two five.
+
+00:02:07.735 --> 00:02:10.999
+The ratio of the currents is one point seven three.
+
+00:02:11.239 --> 00:02:14.887
+The nearest pair of taps is five and eight: one point six.
+
+00:02:15.127 --> 00:02:17.581
+The mismatch is eight point three percent.
+
+00:02:17.821 --> 00:02:19.293
+This is under ten.
+
+00:02:19.873 --> 00:02:24.918
+And the ground fault of the last problem, inside the zone: fourteen point
+
+00:02:24.918 --> 00:02:29.686
+eight amperes, about three times the tap, in two of the three relays.
+
+00:02:29.926 --> 00:02:30.971
+Both trip.
+
+00:02:32.311 --> 00:02:36.983
+Three single-phase units of five hundred kVA in delta-delta.
+
+00:02:37.223 --> 00:02:43.367
+The relay has ratio taps of one, one point one, one point three, and one point five.
+
+00:02:43.947 --> 00:02:50.582
+Full load of the bank, fifteen hundred kVA, is sixty-three and three hundred sixty-one amperes.
+
+00:02:50.822 --> 00:02:54.683
+In the relay: three point one four, and three point six one.
+
+00:02:55.263 --> 00:02:57.354
+Delta-delta has no phase shift.
+
+00:02:57.594 --> 00:03:00.389
+So both CT groups are connected in wye.
+
+00:03:00.969 --> 00:03:03.187
+The ratio is one point one five.
+
+00:03:03.427 --> 00:03:07.310
+With tap one point one, the mismatch is under five percent.
+
+00:03:07.890 --> 00:03:09.682
+Now one unit is damaged.
+
+00:03:09.922 --> 00:03:11.415
+Can service continue?
+
+00:03:11.655 --> 00:03:12.359
+Yes.
+
+00:03:12.599 --> 00:03:15.650
+Remove it, and close the bank as an open delta.
+
+00:03:15.890 --> 00:03:18.749
+The three line voltages are still complete.
+
+00:03:19.329 --> 00:03:21.291
+But how much load can it carry?
+
+00:03:21.531 --> 00:03:23.942
+Now, line current is winding current.
+
+00:03:24.182 --> 00:03:29.558
+So the capacity is root three times five hundred: eight hundred sixty-six kVA.
+
+00:03:29.798 --> 00:03:33.403
+That is fifty-seven point seven percent, not two thirds.
+
+00:03:33.983 --> 00:03:35.391
+And the differential?
+
+00:03:35.631 --> 00:03:39.770
+It compares line currents, and they are still equal on both sides.
+
+00:03:40.010 --> 00:03:41.482
+No change is needed.
+
+00:03:41.722 --> 00:03:44.879
+Only the overload relay must get a new setting.
+
+00:03:46.219 --> 00:03:52.619
+A forty MVA bank, wye at one hundred fifteen kV, delta at thirteen point eight.
+
+00:03:52.859 --> 00:03:56.189
+To ground the thirteen point eight kV side, a small
+
+00:03:56.189 --> 00:04:00.433
+zigzag bank is connected between the transformer and the breaker.
+
+00:04:00.673 --> 00:04:03.169
+So it is inside the differential zone.
+
+00:04:03.749 --> 00:04:06.394
+The reactance to the bus is twelve percent.
+
+00:04:06.634 --> 00:04:09.386
+The relay picks up at one point eight amperes.
+
+00:04:09.966 --> 00:04:14.595
+How large is the ground fault on the thirteen point eight kV side?
+
+00:04:14.835 --> 00:04:17.779
+Does the differential see it inside of the zone?
+
+00:04:18.019 --> 00:04:20.345
+And is it stable for a fault outside?
+
+00:04:20.585 --> 00:04:21.566
+Pause here.
+
+00:04:21.806 --> 00:04:24.494
+The second question is the interesting one.
+
+00:04:25.834 --> 00:04:28.863
+The zigzag bank has six percent on one MVA.
+
+00:04:29.103 --> 00:04:32.965
+On forty MVA, that is two point four per unit.
+
+00:04:33.545 --> 00:04:36.702
+Each sequence current is zero point three eight.
+
+00:04:36.942 --> 00:04:39.395
+The fault is nineteen hundred amperes.
+
+00:04:39.975 --> 00:04:44.903
+For a fault inside, the high side delivers positive and negative sequence.
+
+00:04:45.143 --> 00:04:48.322
+In phase a that is three point one seven amperes.
+
+00:04:48.562 --> 00:04:51.378
+This is above the pickup, but not by much.
+
+00:04:51.958 --> 00:04:56.883
+For a fault outside, zero sequence comes from the zigzag, inside of
+
+00:04:56.883 --> 00:05:01.366
+the zone, and leaves through the thirteen point eight kV CTs.
+
+00:05:01.606 --> 00:05:03.803
+The high side has nothing equal.
+
+00:05:04.043 --> 00:05:09.227
+One point five eight amperes appear as a false difference, in all three relays.
+
+00:05:09.807 --> 00:05:11.514
+The pickup is one point eight.
+
+00:05:11.754 --> 00:05:13.994
+The margin is only twelve percent.
+
+00:05:14.234 --> 00:05:15.962
+This is not acceptable.
+
+00:05:16.542 --> 00:05:20.827
+The correction is to remove the zero sequence on that side, with
+
+00:05:20.827 --> 00:05:24.777
+a zero-sequence trap or in the settings of a digital relay.
+
+00:05:25.357 --> 00:05:27.981
+And give the zigzag bank its own protection.
+
+00:05:28.221 --> 00:05:34.450
+An overcurrent relay with delta CTs, a neutral overcurrent relay, and sudden pressure.
+
+00:05:34.690 --> 00:05:39.255
+The large differential is not sensitive enough for a one MVA bank.
+
+00:05:40.595 --> 00:05:46.099
+To save money, one one hundred thirty-eight kV breaker feeds two transformers.
+
+00:05:46.339 --> 00:05:49.539
+One goes to sixty-nine kV, wye-wye.
+
+00:05:49.779 --> 00:05:53.598
+The other to thirty-four point five kV, delta-wye.
+
+00:05:53.838 --> 00:05:57.059
+The banks have no CTs of their own at the high side.
+
+00:05:57.639 --> 00:06:02.781
+The solution is one three-winding differential relay for both banks together.
+
+00:06:03.021 --> 00:06:07.202
+One restraint from the common breaker, and one from each low side.
+
+00:06:07.782 --> 00:06:09.446
+What about the phase shifts?
+
+00:06:09.686 --> 00:06:13.995
+We need all three in the same direction, and without zero sequence.
+
+00:06:14.575 --> 00:06:18.693
+The sixty-nine kV side is in phase with the high side.
+
+00:06:18.933 --> 00:06:20.746
+Its CTs are in delta.
+
+00:06:21.326 --> 00:06:26.723
+The one hundred thirty-eight kV CTs are in delta as well, in the same order.
+
+00:06:26.963 --> 00:06:30.739
+So both are shifted by the same angle, thirty degrees back.
+
+00:06:31.319 --> 00:06:36.080
+The thirty-four kV side already lags by thirty degrees, the same
+
+00:06:36.080 --> 00:06:39.575
+shift that the delta CTs give to the other two.
+
+00:06:39.815 --> 00:06:41.778
+So its CTs are in wye.
+
+00:06:42.018 --> 00:06:47.117
+But it is a grounded wye, and its zero sequence must be removed, with a trap.
+
+00:06:47.357 --> 00:06:50.791
+In a digital relay you simply enter the clock numbers.
+
+00:06:51.371 --> 00:06:54.550
+For this solution: fewer CTs, lower cost.
+
+00:06:54.790 --> 00:06:59.859
+Against it: less sensitivity for the smaller bank, two inrush currents at once,
+
+00:06:59.859 --> 00:07:03.387
+and after a trip you do not know which bank has failed.
+
+00:07:03.627 --> 00:07:07.595
+If separate CTs are possible, protect each bank separately.
+
+00:07:08.935 --> 00:07:14.738
+A ground differential compares the neutral current with the residual of the line CTs.
+
+00:07:14.978 --> 00:07:19.885
+The ratios are very different: twelve hundred to five, and two hundred to five.
+
+00:07:20.125 --> 00:07:22.663
+The ground fault is six hundred amperes.
+
+00:07:23.243 --> 00:07:25.867
+The neutral CT gives fifteen amperes.
+
+00:07:26.447 --> 00:07:32.101
+For an outside fault, the line CTs give two point five amperes in the residual.
+
+00:07:32.681 --> 00:07:35.091
+The two must cancel for an outside fault.
+
+00:07:35.331 --> 00:07:39.577
+So an auxiliary CT multiplies the residual by six.
+
+00:07:40.157 --> 00:07:42.845
+Outside: fifteen minus fifteen, zero.
+
+00:07:43.085 --> 00:07:48.162
+Inside: the feeders have no ground source, so the line CTs give nothing.
+
+00:07:48.402 --> 00:07:51.111
+The relay sees fifteen amperes and operates.
+
+00:07:51.691 --> 00:07:58.070
+The lesson: for a resistance-grounded winding, the phase differential hardly sees a ground fault.
+
+00:07:58.310 --> 00:07:59.611
+This relay does.
+
+00:08:00.951 --> 00:08:06.839
+A fifteen hundred kVA transformer supplies a four hundred eighty volt switchboard.
+
+00:08:07.079 --> 00:08:10.301
+It is protected only by fuses on the primary.
+
+00:08:10.541 --> 00:08:13.975
+What happens if an arc burns from one phase to ground?
+
+00:08:14.555 --> 00:08:19.227
+First, a solid ground fault: twenty-eight thousand four hundred amperes.
+
+00:08:19.807 --> 00:08:24.863
+But an arc has a voltage of about one hundred fifty volts, whatever the current.
+
+00:08:25.103 --> 00:08:29.477
+It is in phase with the current, at right angles to the reactance drop.
+
+00:08:29.717 --> 00:08:33.685
+Eighty-four percent remains: almost twenty-four kiloamperes.
+
+00:08:34.265 --> 00:08:35.715
+And on the primary?
+
+00:08:35.955 --> 00:08:42.974
+Divide by the voltage ratio, and by root three, because it is a ground fault through a delta-wye bank.
+
+00:08:43.214 --> 00:08:45.326
+Four hundred eighty amperes only.
+
+00:08:45.906 --> 00:08:51.261
+The fuse clears four hundred amperes in twelve seconds, and five hundred in five.
+
+00:08:51.501 --> 00:08:54.253
+So our arc burns for about six seconds.
+
+00:08:54.833 --> 00:09:00.230
+The energy of the arc: twenty-one megajoules, like five kilograms of explosive.
+
+00:09:00.470 --> 00:09:02.326
+The switchboard is destroyed.
+
+00:09:02.906 --> 00:09:05.039
+The remedy is not a smaller fuse.
+
+00:09:05.279 --> 00:09:11.039
+It is a ground-fault relay at four hundred eighty volts, that trips in a fraction of a second.
+
+00:09:12.379 --> 00:09:19.078
+A capacitor bank of eighteen hundred kilovars is planned on a twelve point four seven kV feeder.
+
+00:09:19.318 --> 00:09:21.643
+The units have fifty kilovars each.
+
+00:09:21.883 --> 00:09:23.974
+How many do we need, and which fuse?
+
+00:09:24.554 --> 00:09:28.799
+Each phase has six hundred kilovars: twelve units in parallel.
+
+00:09:29.379 --> 00:09:32.067
+The normal current is eighty-three amperes.
+
+00:09:32.647 --> 00:09:36.090
+Capacitors draw more than rated current: with higher
+
+00:09:36.090 --> 00:09:40.327
+voltage, with harmonics, and with their manufacturing tolerance.
+
+00:09:40.567 --> 00:09:44.130
+A margin of one hundred thirty-five percent is usual.
+
+00:09:44.370 --> 00:09:46.311
+One hundred twelve and a half.
+
+00:09:46.891 --> 00:09:49.067
+Choose one hundred twenty amperes.
+
+00:09:49.307 --> 00:09:55.494
+Then two checks with the manufacturer's curves: the fuse must blow before a failed unit ruptures.
+
+00:09:55.734 --> 00:09:58.145
+And it must survive the inrush current.
+
+00:09:59.485 --> 00:10:02.429
+A one hundred fifteen kV capacitor bank.
+
+00:10:02.669 --> 00:10:08.130
+Each phase has ten groups in series, with fourteen units in parallel in each group.
+
+00:10:08.370 --> 00:10:10.439
+Every unit has its own fuse.
+
+00:10:10.679 --> 00:10:15.757
+The relay compares the voltage at the middle of the string with half of the bus voltage.
+
+00:10:16.337 --> 00:10:18.790
+In a balanced bank the relay sees zero.
+
+00:10:19.030 --> 00:10:24.214
+For an unbalance, it sees the per-unit difference times one hundred fifteen volts.
+
+00:10:24.794 --> 00:10:27.909
+The rule: give an alarm when the first fuse blows.
+
+00:10:28.149 --> 00:10:33.951
+Trip when the voltage on the units that remain in the group is more than one hundred ten percent.
+
+00:10:34.531 --> 00:10:35.897
+Here is the start.
+
+00:10:36.137 --> 00:10:39.413
+If n units of a group are lost, the impedance of
+
+00:10:39.413 --> 00:10:43.646
+this group rises by the factor fourteen over fourteen minus n.
+
+00:10:43.886 --> 00:10:45.763
+Pause, and find the voltages.
+
+00:10:47.103 --> 00:10:50.709
+The string has nine good groups and one with higher impedance.
+
+00:10:50.949 --> 00:10:53.423
+The voltage divides in proportion.
+
+00:10:53.663 --> 00:10:58.143
+So the voltage on the damaged group is ten q over nine plus q.
+
+00:10:58.723 --> 00:11:04.142
+The tap at the good half of the string has five over nine plus q, instead of one half.
+
+00:11:04.722 --> 00:11:06.237
+Now put in the numbers.
+
+00:11:06.817 --> 00:11:09.846
+One unit lost: one hundred seven percent.
+
+00:11:10.086 --> 00:11:12.859
+The relay sees zero point eight eight volts.
+
+00:11:13.439 --> 00:11:16.362
+Two units lost: one hundred fifteen percent.
+
+00:11:16.602 --> 00:11:17.541
+Too high.
+
+00:11:17.781 --> 00:11:19.615
+One point eight nine volts.
+
+00:11:20.195 --> 00:11:23.225
+Three units: one hundred twenty-four percent.
+
+00:11:23.465 --> 00:11:25.577
+The bank would fail group after group.
+
+00:11:26.157 --> 00:11:30.381
+The alarm: half of the first step, zero point four four volts.
+
+00:11:30.621 --> 00:11:35.506
+The trip: between one and two units, one point four volts, with a short delay.
+
+00:11:35.746 --> 00:11:39.927
+The bank then trips on the second failure, before the others are damaged.
+
+00:11:41.267 --> 00:11:44.723
+The last one is a favorite of commissioning engineers.
+
+00:11:44.963 --> 00:11:46.926
+A standard delta-wye bank.
+
+00:11:47.166 --> 00:11:50.345
+But the line conductors arrive in a different order.
+
+00:11:50.585 --> 00:11:53.785
+A on H one, C on H two, B on H three.
+
+00:11:54.025 --> 00:11:56.627
+The low side is exchanged in the same way.
+
+00:11:57.207 --> 00:12:01.986
+Inside of the bank, winding X one follows H one minus H three.
+
+00:12:02.226 --> 00:12:07.047
+In the normal case, that is V A minus V C: at minus thirty degrees.
+
+00:12:07.287 --> 00:12:08.695
+The low side lags.
+
+00:12:09.275 --> 00:12:11.793
+But here, H three carries phase B.
+
+00:12:12.033 --> 00:12:16.491
+So V X one is V A minus V B: at plus thirty degrees.
+
+00:12:16.731 --> 00:12:18.289
+The low side now leads.
+
+00:12:18.529 --> 00:12:23.990
+The phases seen by the bank are in negative rotation, and this turns the shift around.
+
+00:12:24.570 --> 00:12:30.202
+The low-side currents lead by thirty degrees, so the relay must turn them back by thirty.
+
+00:12:30.442 --> 00:12:35.477
+This is the matrix that does it: a minus c, b minus a, c minus b.
+
+00:12:36.057 --> 00:12:37.763
+Check with balanced currents.
+
+00:12:38.003 --> 00:12:42.033
+Thirty, minus ninety, and one hundred fifty degrees become
+
+00:12:42.033 --> 00:12:45.854
+zero, minus one hundred twenty, and one hundred twenty.
+
+00:12:46.094 --> 00:12:47.651
+It fits the high side.
+
+00:12:48.231 --> 00:12:50.045
+And with the nameplate setting?
+
+00:12:50.285 --> 00:12:52.781
+The matrix turns in the wrong direction.
+
+00:12:53.021 --> 00:12:58.034
+The error is sixty degrees, and the false differential current equals full load.
+
+00:12:58.274 --> 00:13:01.005
+The relay trips as soon as load is applied.
+
+00:13:02.345 --> 00:13:03.603
+What should you keep?
+
+00:13:03.843 --> 00:13:08.985
+First: through a delta-wye bank, a ground fault looks like a phase-to-phase fault.
+
+00:13:09.565 --> 00:13:15.175
+Second: any ground source inside of the differential zone needs zero-sequence removal.
+
+00:13:15.755 --> 00:13:20.897
+Third: primary fuses do not protect a low-voltage switchboard against arcs.
+
+00:13:21.477 --> 00:13:27.514
+And last: the phase shift depends on how the lines are connected, not only on the nameplate.
+
+00:13:27.754 --> 00:13:28.991
+Next: buses.

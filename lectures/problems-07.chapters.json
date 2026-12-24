@@ -1,0 +1,61 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 13.66,
+  "title": "Sequence voltages of an ungrounded system with a ground fault",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 75.54,
+  "title": "From ungrounded to zigzag: the ungrounded system",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 136.92,
+  "title": "From ungrounded to zigzag: sizing the bank",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 217.61,
+  "title": "Zero-sequence voltage from only three VTs",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 299.03,
+  "title": "Limit the ground fault with a neutral reactor or resistor",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 375.15,
+  "title": "Is the directional ground relay connected correctly?",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 449.45,
+  "title": "Proving the connection with load current",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 515.93,
+  "title": "What to remember from these problems",
+  "sections": []
+ }
+]

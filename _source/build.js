@@ -104,6 +104,8 @@ const chapterExam = (n) => `<section id="exam" class="quiz"><h2>Chapter exam</h2
 <p class="files"><a class="btn" href="../exam/chapter-${pad(n)}-exam.pdf">Open the exam (PDF)</a> <a class="btn quiet" href="../exam/chapter-${pad(n)}-solutions.pdf">Open the solutions (PDF)</a></p>
 <form>${quizzes[pad(n)].map((q, i) => `<fieldset data-answer="${q.answer}"><legend><span class="qn">${i + 1}</span> ${inline(q.q)}</legend>${q.options.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> <span>${inline(o)}</span></label>`).join('')}<p class="why" hidden><strong></strong> ${inline(q.why)} <span class="ref">Section ${esc(q.section)}</span></p></fieldset>`).join('')}
 <p class="files"><button class="btn" type="submit">Check answers</button> <button class="btn quiet" type="reset" hidden>Try again</button></p><p class="score" role="status"></p></form></section>`;
+// Chapters with a solved-problems video, lectures/problems-NN.mp4.
+const solved = [2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16];
 const url = (n) => `chapters/${pad(n)}.html`;
 
 for (const c of chapters) {
@@ -121,7 +123,7 @@ ${blocks(text)}</section>${check}`;
     title: `Chapter ${c.n}: ${c.title} | Power System Protection`, desc: c.lead, root: '../', cls: 'chapter',
     body: `<main id="main" data-chapter="${c.n}">
 <div class="intro"><p class="kicker">Chapter ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
-${isProblems ? '' : `<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>The video lecture for this chapter is not available yet. The notes below cover the same topics.</p></div>`}
+${isProblems ? '' : `<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>The video lecture for this chapter is not available yet. The notes below cover the same topics.</p></div>${solved.includes(c.n) ? `<section class="solved"><h2>Solved problems</h2><p>Try each problem on paper first, then watch the solution.</p><div class="lecture" data-video="../lectures/problems-${pad(c.n)}"><p>This video could not be loaded.</p></div></section>` : ''}`}
 <div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}${isProblems ? '' : '<li><a href="#exam">Chapter exam</a></li>'}</ol></nav>
 <article>${body}${isProblems ? '' : chapterExam(c.n)}
 <p class="done"><button type="button" aria-pressed="false">Mark chapter as finished</button></p>

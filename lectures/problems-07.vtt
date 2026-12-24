@@ -1,0 +1,403 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.653
+Solved problems for chapter seven: system-grounding principles.
+
+00:00:04.893 --> 00:00:06.258
+Five problems.
+
+00:00:06.838 --> 00:00:10.337
+Two of them have almost no arithmetic, only phasors.
+
+00:00:10.577 --> 00:00:12.774
+Those are usually the harder ones.
+
+00:00:14.114 --> 00:00:17.421
+An ungrounded thirteen point eight kV system.
+
+00:00:17.661 --> 00:00:19.325
+Phase a touches ground.
+
+00:00:19.565 --> 00:00:24.343
+What are the positive, negative, and zero-sequence voltages at the fault?
+
+00:00:24.923 --> 00:00:28.081
+For a ground fault, the three networks are in series.
+
+00:00:28.321 --> 00:00:35.062
+But the zero-sequence network contains only the line capacitance, and that is a very large impedance.
+
+00:00:35.302 --> 00:00:37.350
+So the current is almost zero.
+
+00:00:37.930 --> 00:00:42.773
+With no current, there is no voltage drop in the positive-sequence network.
+
+00:00:43.013 --> 00:00:47.215
+V one stays at its normal value, almost eight kV.
+
+00:00:47.455 --> 00:00:49.141
+And V two is zero.
+
+00:00:49.721 --> 00:00:53.454
+The whole voltage appears across the zero-sequence network.
+
+00:00:53.694 --> 00:00:56.318
+V zero is minus eight kV.
+
+00:00:56.898 --> 00:00:57.559
+Check.
+
+00:00:57.799 --> 00:01:00.423
+Phase a: plus eight and minus eight, zero.
+
+00:01:00.663 --> 00:01:03.991
+Phase b: full line-to-line voltage to ground.
+
+00:01:04.571 --> 00:01:09.841
+The lesson: the line-to-line voltages are unchanged, and the load continues.
+
+00:01:10.081 --> 00:01:14.646
+Only the ground has moved, from the center of the triangle to one corner.
+
+00:01:15.986 --> 00:01:20.381
+A six point nine kV industrial system is ungrounded.
+
+00:01:20.621 --> 00:01:25.421
+The capacitance to ground is zero point three microfarads per phase.
+
+00:01:25.661 --> 00:01:29.501
+How much current flows in a ground fault, and can we detect it?
+
+00:01:30.081 --> 00:01:35.457
+Normal charging current: omega, times C, times line-to-neutral voltage.
+
+00:01:35.697 --> 00:01:38.449
+Zero point four five amperes per phase.
+
+00:01:39.029 --> 00:01:45.045
+In a ground fault, the sound phases rise to line-to-line voltage, and their currents add.
+
+00:01:45.285 --> 00:01:50.959
+The result is three times the normal charging current: one point three five amperes.
+
+00:01:51.539 --> 00:01:57.811
+A relay at zero point five amperes on one hundred to five CTs needs ten amperes.
+
+00:01:58.051 --> 00:02:01.550
+A ground sensor with a toroidal CT needs five.
+
+00:02:01.790 --> 00:02:03.539
+Neither one sees this fault.
+
+00:02:04.119 --> 00:02:06.509
+So overcurrent relays are useless here.
+
+00:02:06.749 --> 00:02:10.503
+And restriking faults could raise the voltage dangerously.
+
+00:02:10.743 --> 00:02:16.034
+The owner decides to ground the system with a zigzag transformer and a resistor.
+
+00:02:17.374 --> 00:02:22.067
+The source reactance is eight percent on seventy-five hundred kVA.
+
+00:02:22.307 --> 00:02:25.557
+If it should be two percent on the rating of the
+
+00:02:25.557 --> 00:02:30.094
+zigzag bank, that rating must be eighteen hundred seventy-five kVA.
+
+00:02:30.674 --> 00:02:32.487
+The zigzag has six percent.
+
+00:02:32.727 --> 00:02:36.013
+The resistor has zero point zero five per unit.
+
+00:02:36.253 --> 00:02:40.327
+In zero sequence, a neutral resistor counts three times.
+
+00:02:40.907 --> 00:02:47.489
+To keep restriking overvoltage under about two hundred fifty percent, X zero over X one
+
+00:02:47.489 --> 00:02:52.406
+must be no more than twenty, and R zero over X zero at least two.
+
+00:02:52.646 --> 00:02:54.779
+We have three, and two point five.
+
+00:02:55.019 --> 00:02:56.470
+Both are satisfied.
+
+00:02:57.050 --> 00:03:02.405
+The ground fault: three over zero point one five, plus j zero point one.
+
+00:03:02.645 --> 00:03:04.671
+Sixteen point six per unit.
+
+00:03:04.911 --> 00:03:08.431
+On this small base, that is twenty-six hundred amperes.
+
+00:03:09.011 --> 00:03:17.097
+To buy the equipment: a zigzag bank of eighteen hundred seventy-five kVA, ten-second rating, six percent.
+
+00:03:17.337 --> 00:03:23.481
+And a resistor of one point two seven ohms, for twenty-six hundred amperes and ten seconds.
+
+00:03:24.061 --> 00:03:25.255
+And the relay?
+
+00:03:25.495 --> 00:03:29.975
+It now receives one hundred thirty amperes for a pickup of one half.
+
+00:03:30.215 --> 00:03:36.722
+So the detection problem is solved, and we could even choose a larger resistor, to limit the damage.
+
+00:03:38.062 --> 00:03:41.774
+A station has two voltage transformers in open delta.
+
+00:03:42.014 --> 00:03:44.275
+They measure V a b and V b c.
+
+00:03:44.515 --> 00:03:49.166
+For ground detection, only one more is added: from phase a to ground.
+
+00:03:49.406 --> 00:03:52.329
+Can we get three V zero from these three measurements?
+
+00:03:52.569 --> 00:03:53.849
+Pause, and try.
+
+00:03:54.429 --> 00:03:56.093
+Start from the definition.
+
+00:03:56.333 --> 00:04:00.642
+Three V zero is the sum of the three phase-to-ground voltages.
+
+00:04:01.222 --> 00:04:02.758
+We have V a to ground.
+
+00:04:02.998 --> 00:04:06.049
+V b to ground is V a minus V a b.
+
+00:04:06.289 --> 00:04:10.918
+V c to ground is V a, minus V a b, minus V b c.
+
+00:04:11.498 --> 00:04:12.458
+Add them.
+
+00:04:12.698 --> 00:04:17.370
+Three times V a to ground, minus two V a b, minus V b c.
+
+00:04:17.610 --> 00:04:22.986
+So yes: three transformers are enough, with the correct ratios and polarities.
+
+00:04:23.566 --> 00:04:24.441
+Test it.
+
+00:04:24.681 --> 00:04:30.121
+In a healthy system, two V a b plus V b c is exactly three V a n.
+
+00:04:30.361 --> 00:04:31.769
+The result is zero.
+
+00:04:32.349 --> 00:04:37.981
+Ground on phase a: the first term disappears, and we get three times phase voltage.
+
+00:04:38.221 --> 00:04:41.975
+For a ground on b or c, the magnitude is the same.
+
+00:04:42.215 --> 00:04:45.031
+The connection is correct for all three phases.
+
+00:04:45.611 --> 00:04:47.083
+Why do it this way?
+
+00:04:47.323 --> 00:04:53.467
+Only one transformer is connected to ground, and it is rated for more than normal voltage.
+
+00:04:53.707 --> 00:04:58.145
+That reduces the danger of ferroresonance on an ungrounded system.
+
+00:04:59.485 --> 00:05:05.223
+A thirty MVA transformer supplies a twelve point four seven kV system.
+
+00:05:05.463 --> 00:05:08.941
+The ground fault must be limited to three thousand amperes.
+
+00:05:09.181 --> 00:05:13.981
+How many ohms are needed in the neutral, as a reactor, or as a resistor?
+
+00:05:14.561 --> 00:05:16.459
+The base is thirty MVA.
+
+00:05:16.699 --> 00:05:19.089
+The source has zero point zero six.
+
+00:05:19.329 --> 00:05:22.934
+With the transformer, X one is zero point one five.
+
+00:05:23.174 --> 00:05:27.867
+X zero is only the transformer, because the delta blocks the source.
+
+00:05:28.447 --> 00:05:33.162
+Without any impedance, the fault would be ten thousand seven hundred amperes.
+
+00:05:33.742 --> 00:05:37.559
+For three thousand amperes, the total impedance of the three
+
+00:05:37.559 --> 00:05:40.931
+networks must be one point three eight nine per unit.
+
+00:05:41.511 --> 00:05:44.221
+With a reactor, everything adds directly.
+
+00:05:44.461 --> 00:05:49.431
+Three X N is one point three eight nine, minus zero point three nine.
+
+00:05:49.671 --> 00:05:54.877
+So X N is zero point three three three, or one point seven three ohms.
+
+00:05:55.457 --> 00:05:58.230
+With a resistor, they add at right angles.
+
+00:05:58.470 --> 00:06:01.009
+Three R N is one point three three.
+
+00:06:01.249 --> 00:06:03.403
+R N is two point three ohms.
+
+00:06:03.983 --> 00:06:06.159
+The reduction is seventy-two percent.
+
+00:06:06.399 --> 00:06:09.194
+The usual mistake is to forget the three.
+
+00:06:09.434 --> 00:06:14.255
+The neutral carries three times I zero, so its impedance counts three times.
+
+00:06:15.595 --> 00:06:19.478
+A directional ground relay must trip for faults out on the line.
+
+00:06:19.718 --> 00:06:24.817
+It has maximum torque when its current lags its voltage by sixty degrees.
+
+00:06:25.057 --> 00:06:31.905
+It is connected to the broken delta, giving plus three V zero, and to the residual of the CTs.
+
+00:06:32.145 --> 00:06:33.425
+Is this correct?
+
+00:06:34.005 --> 00:06:35.967
+Test it with a fault on phase a.
+
+00:06:36.207 --> 00:06:37.637
+V a becomes small.
+
+00:06:37.877 --> 00:06:43.829
+The sum of the three voltages then points opposite to V a: at one hundred eighty degrees.
+
+00:06:44.409 --> 00:06:47.289
+The current lags V a by about seventy degrees.
+
+00:06:47.869 --> 00:06:52.711
+With plus three V zero, maximum torque is at one hundred twenty degrees.
+
+00:06:52.951 --> 00:06:56.002
+Our current is one hundred ninety degrees away.
+
+00:06:56.242 --> 00:06:59.058
+The relay blocks, for a fault in its own line.
+
+00:06:59.298 --> 00:07:00.834
+The connection is wrong.
+
+00:07:01.414 --> 00:07:03.718
+Now reverse the two voltage leads.
+
+00:07:03.958 --> 00:07:07.115
+Minus three V zero is at zero degrees.
+
+00:07:07.355 --> 00:07:09.873
+Maximum torque is at minus sixty.
+
+00:07:10.113 --> 00:07:14.017
+Our current is at minus seventy: only ten degrees away.
+
+00:07:14.257 --> 00:07:15.686
+Now it is correct.
+
+00:07:16.266 --> 00:07:21.557
+The lesson: with these polarity marks, ground relays use minus three V zero.
+
+00:07:21.797 --> 00:07:28.559
+And in normal service both quantities are zero, so nobody notices a mistake until the first fault.
+
+00:07:29.899 --> 00:07:32.417
+How can we prove the connection without a fault?
+
+00:07:32.657 --> 00:07:33.958
+We use the load.
+
+00:07:34.198 --> 00:07:40.193
+We take away the voltage of phase a from the broken delta: lead open, winding shorted.
+
+00:07:40.433 --> 00:07:46.107
+And we short the CTs of two phases, so the residual contains only one phase.
+
+00:07:46.687 --> 00:07:51.061
+The broken delta gives V b plus V c, that is minus V a.
+
+00:07:51.301 --> 00:07:55.098
+With reversed leads, the relay sees V a, at zero degrees.
+
+00:07:55.338 --> 00:07:57.855
+Maximum torque is at minus sixty.
+
+00:07:58.435 --> 00:08:03.790
+With only the CT of phase a: the current is at zero degrees, sixty away.
+
+00:08:04.030 --> 00:08:07.529
+The relay operates, with half of its maximum torque.
+
+00:08:08.109 --> 00:08:13.421
+With only phase b: minus one hundred twenty, sixty degrees on the other side.
+
+00:08:13.661 --> 00:08:15.090
+It operates too.
+
+00:08:15.670 --> 00:08:19.147
+With only phase c: one hundred eighty degrees away.
+
+00:08:19.387 --> 00:08:21.691
+The relay must block, and strongly.
+
+00:08:22.271 --> 00:08:26.858
+Do always both: one test that must operate, and one that must block.
+
+00:08:27.098 --> 00:08:29.082
+Together they prove the polarity.
+
+00:08:29.322 --> 00:08:35.039
+Remember that the load must flow out into the line, and restore every connection when you are done.
+
+00:08:36.379 --> 00:08:37.638
+What should you keep?
+
+00:08:37.878 --> 00:08:41.965
+First: in an ungrounded system, there are only a few amperes,
+
+00:08:41.965 --> 00:08:45.515
+but root three times the voltage on the sound phases.
+
+00:08:46.095 --> 00:08:48.762
+Second: neutral impedance counts three times.
+
+00:08:49.342 --> 00:08:52.777
+Third: resistance adds at right angles to reactance.
+
+00:08:53.357 --> 00:08:58.583
+And last: prove directional relays with load, one test in each direction.
+
+00:08:58.823 --> 00:09:00.253
+Next: generators.

@@ -5,7 +5,7 @@ GitHub Pages publishes the repository root at momer25.com. Folders whose names s
 - `_source/chapters/NN.md`: chapter notes. `## Title [1.1 1.2]` starts a topic and lists the section numbers it covers. `$...$` is math, `! ` a key point, `? ` a question and `= ` its answer. `### ` starts a subheading, `@name` places a diagram, `| a | b |` is a table row (first row is the header), and `>> Example 1.1: title` or `>> Scenario: title` to `<<` is a boxed example.
 - `_source/figures/NN.js`: diagrams by chapter, with shared drawing helpers in `lib.js`. `_source/quizzes.json`: chapter exam questions. `_source/oneline.svg`: the home page diagram. `_source/exam.json`: exam facts.
 - `course/`: styles, script and fonts.
-- `lectures/chapter-NN.mp4`: lecture videos, with optional `.jpg` poster, `.vtt` captions and `.chapters.json` topic list. They appear on the chapter page once the file exists. Keep each file under 100 MB (GitHub limit) and the site under 1 GB.
+- `lectures/chapter-NN.mp4`: lecture videos, with optional `.jpg` poster, `.vtt` captions and `.chapters.json` topic list. They appear on the chapter page once the file exists. `lectures/problems-NN.mp4` (same extras) is the solved-problems video; list its chapter in `solved` in `build.js`. Keep each file under 100 MB (GitHub limit) and the site under 1 GB.
 - `exam/chapter-NN-exam.pdf`, `exam/chapter-NN-solutions.pdf`: chapter exams. `exam/final-exam.pdf`, `exam/final-exam-solutions.pdf`: the final exam.
 - `dictionary.html`: the Mini Gharo dictionary, formerly the home page.
 - `_previous-site/`: copy of the files before the course replaced them (kept locally, not committed).
