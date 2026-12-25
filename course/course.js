@@ -25,6 +25,9 @@
     v.controls = true;
     v.preload = 'metadata';
     v.playsInline = true;
+    // No download button and no "save video" menu. The files themselves stay public on this kind of hosting.
+    v.setAttribute('controlslist', 'nodownload');
+    v.addEventListener('contextmenu', (e) => e.preventDefault());
     v.addEventListener('loadedmetadata', () => {
       box.replaceChildren(v);
       box.classList.add('ready');

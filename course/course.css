@@ -136,3 +136,4 @@ fieldset .right{background:color-mix(in srgb,var(--z1) 16%,var(--bg))}fieldset .
 @media(max-width:45rem){.wide svg{min-width:56rem}}
 pre{margin:1.5rem 0;padding:1rem 1.1rem;overflow-x:auto;background:var(--panel);border:1px solid var(--rule);border-radius:.4rem;font:400 .85rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
 pre code{font:inherit}
+.lecture video{-webkit-touch-callout:none}
