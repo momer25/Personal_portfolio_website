@@ -1,0 +1,727 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.375
+Welcome to chapter seven, steady-state performance of lines.
+
+00:00:04.955 --> 00:00:07.259
+We know the load at one end of a line.
+
+00:00:07.499 --> 00:00:11.105
+What are the voltage, the current and the power at the other end?
+
+00:00:11.345 --> 00:00:16.123
+The answer grows from a simple series impedance to hyperbolic functions.
+
+00:00:16.363 --> 00:00:20.267
+It ends with the limits that decide how much a line can carry.
+
+00:00:20.847 --> 00:00:26.095
+These are sections seven point one to seven point eight, with seven worked examples.
+
+00:00:27.435 --> 00:00:31.830
+All models represent one phase to neutral of a balanced line.
+
+00:00:32.070 --> 00:00:34.033
+We choose the model by the length.
+
+00:00:34.613 --> 00:00:37.151
+Up to eighty kilometers, the line is short.
+
+00:00:37.391 --> 00:00:39.589
+We use only its series impedance.
+
+00:00:40.169 --> 00:00:43.966
+From eighty to two hundred forty kilometers, it is medium.
+
+00:00:44.206 --> 00:00:46.830
+Half of the shunt admittance stands at each end.
+
+00:00:47.070 --> 00:00:49.246
+This is the nominal pi circuit.
+
+00:00:49.826 --> 00:00:51.362
+Above that, it is long.
+
+00:00:51.602 --> 00:00:55.698
+The parameters are spread evenly, and we need the exact solution.
+
+00:00:56.278 --> 00:00:59.371
+Computers use the exact form for every length.
+
+00:00:59.611 --> 00:01:04.155
+The simpler forms remain valuable for understanding, and for quick checks.
+
+00:01:05.495 --> 00:01:10.701
+Every model connects the two ends by four constants, A, B, C and D.
+
+00:01:10.941 --> 00:01:14.333
+S is the sending end, and R the receiving end.
+
+00:01:14.913 --> 00:01:16.705
+The constants have a clear meaning.
+
+00:01:16.945 --> 00:01:21.083
+A is the ratio of the two voltages with the far end open.
+
+00:01:21.323 --> 00:01:24.822
+It tells how the voltage rises on an unloaded line.
+
+00:01:25.402 --> 00:01:30.437
+B is the sending voltage over the receiving current with the far end shorted.
+
+00:01:30.677 --> 00:01:32.597
+It is the transfer impedance.
+
+00:01:33.177 --> 00:01:35.673
+A D minus B C is always one.
+
+00:01:35.913 --> 00:01:38.878
+This is an excellent check of a calculation.
+
+00:01:39.118 --> 00:01:42.105
+And a symmetrical line has A equal to D.
+
+00:01:42.685 --> 00:01:49.127
+When several networks follow one another, we multiply their matrices, in order from the sending end.
+
+00:01:49.367 --> 00:01:51.671
+We will use this for compensation.
+
+00:01:53.011 --> 00:01:56.446
+In the short line, only the series impedance remains.
+
+00:01:56.686 --> 00:01:58.819
+The current is the same at both ends.
+
+00:01:59.399 --> 00:02:04.070
+Voltage regulation tells how much the receiving voltage rises when the
+
+00:02:04.070 --> 00:02:08.274
+full load is removed, while the sending voltage stays constant.
+
+00:02:08.514 --> 00:02:10.349
+For the short line, A is one.
+
+00:02:10.929 --> 00:02:14.619
+The three drawings show the same current at three power factors.
+
+00:02:14.859 --> 00:02:20.534
+With a lagging current, the drop across the reactance lies nearly in line with the voltage.
+
+00:02:20.774 --> 00:02:23.355
+The sending voltage must be much higher.
+
+00:02:23.935 --> 00:02:27.093
+With a leading current, the drop turns the other way.
+
+00:02:27.333 --> 00:02:31.301
+The sending voltage can even be lower than the receiving voltage.
+
+00:02:31.541 --> 00:02:33.781
+Then the regulation is negative.
+
+00:02:34.361 --> 00:02:38.158
+So the power factor of the load matters more than its size.
+
+00:02:39.498 --> 00:02:41.397
+Example seven point one.
+
+00:02:41.637 --> 00:02:46.091
+Forty kilometers of our two hundred thirty kilovolt line supply
+
+00:02:46.091 --> 00:02:50.405
+one hundred twenty megawatts at power factor zero point nine.
+
+00:02:50.645 --> 00:02:53.717
+Multiply the impedance per kilometer by the length.
+
+00:02:54.297 --> 00:02:59.066
+Per phase, the voltage is one hundred thirty-two point eight kilovolts,
+
+00:02:59.066 --> 00:03:04.238
+and the current three hundred thirty-five amperes, twenty-six degrees behind.
+
+00:03:04.818 --> 00:03:05.991
+Add the drop.
+
+00:03:06.231 --> 00:03:11.351
+The sending voltage is one hundred thirty-six point nine kilovolts to neutral.
+
+00:03:11.931 --> 00:03:15.430
+That is two hundred thirty-seven kilovolts line to line.
+
+00:03:15.670 --> 00:03:18.273
+The regulation is three point one percent.
+
+00:03:18.853 --> 00:03:22.431
+The sending end supplies one hundred twenty-one point
+
+00:03:22.431 --> 00:03:26.213
+one megawatts, so the efficiency is ninety-nine percent.
+
+00:03:27.553 --> 00:03:32.779
+For the medium line, we collect the capacitance in two places, half at each end.
+
+00:03:33.359 --> 00:03:38.202
+With the far end open, the current through Z is that of the far half of Y.
+
+00:03:38.442 --> 00:03:39.573
+This gives A.
+
+00:03:40.153 --> 00:03:44.057
+With the far end shorted, only Z remains, so B is Z.
+
+00:03:44.297 --> 00:03:48.435
+C follows from the condition that A D minus B C is one.
+
+00:03:49.015 --> 00:03:51.597
+Z is almost j, and Y is j.
+
+00:03:51.837 --> 00:03:56.615
+So their product is nearly real and negative, and A is a little less than one.
+
+00:03:56.855 --> 00:04:00.653
+This is why an open line has a higher voltage at its end.
+
+00:04:01.993 --> 00:04:03.849
+Example seven point two.
+
+00:04:04.089 --> 00:04:07.694
+The same line, now one hundred sixty kilometers long.
+
+00:04:07.934 --> 00:04:10.302
+Multiply both constants by the length.
+
+00:04:10.882 --> 00:04:15.895
+A is zero point nine eight, and C about five hundred five microsiemens.
+
+00:04:16.475 --> 00:04:22.833
+With the same load, the sending voltage is now two hundred fifty-six kilovolts, line to line.
+
+00:04:23.413 --> 00:04:24.906
+And look at the current.
+
+00:04:25.146 --> 00:04:27.045
+It is less than the load current!
+
+00:04:27.285 --> 00:04:31.551
+The line itself supplies a part of the reactive power of the load.
+
+00:04:32.131 --> 00:04:34.926
+The regulation is nearly fourteen percent.
+
+00:04:35.166 --> 00:04:37.406
+Do not forget to divide by A here.
+
+00:04:37.986 --> 00:04:43.810
+Two hundred fifty-six kilovolts is too high for a two hundred thirty kilovolt system.
+
+00:04:44.050 --> 00:04:46.397
+So this load cannot be served in this way.
+
+00:04:46.637 --> 00:04:50.263
+The load end needs reactive support, such as capacitors.
+
+00:04:51.603 --> 00:04:55.337
+On a real line, z and y are spread along every meter.
+
+00:04:55.577 --> 00:04:58.222
+Let x be the distance from the receiving end.
+
+00:04:58.462 --> 00:05:04.990
+A short piece of line changes the voltage by z times I, and the current by y times V.
+
+00:05:05.230 --> 00:05:08.195
+Together they give this equation of second order.
+
+00:05:08.775 --> 00:05:11.634
+Its solution consists of two exponentials.
+
+00:05:11.874 --> 00:05:16.098
+The constants follow from the voltage and current at the receiving end.
+
+00:05:16.678 --> 00:05:18.342
+Two new constants appear.
+
+00:05:18.582 --> 00:05:21.355
+Z c is the characteristic impedance.
+
+00:05:21.595 --> 00:05:27.675
+Gamma is the propagation constant, with a real part alpha and an imaginary part beta.
+
+00:05:28.255 --> 00:05:30.922
+Alpha is the attenuation per kilometer.
+
+00:05:31.162 --> 00:05:33.530
+Beta is the phase shift per kilometer.
+
+00:05:34.110 --> 00:05:37.673
+From beta we get the wavelength, two pi over beta.
+
+00:05:37.913 --> 00:05:41.027
+Frequency times wavelength is the velocity.
+
+00:05:42.367 --> 00:05:43.989
+What do the two terms mean?
+
+00:05:44.229 --> 00:05:48.879
+The first grows, and turns ahead, as we go from the load toward the source.
+
+00:05:49.119 --> 00:05:51.317
+Now look in the direction of the power.
+
+00:05:51.557 --> 00:05:55.887
+It is a wave that travels to the load, and becomes weaker on the way.
+
+00:05:56.127 --> 00:05:58.047
+This is the incident wave.
+
+00:05:58.627 --> 00:06:03.555
+The second term is a wave that travels back from the load, the reflected wave.
+
+00:06:04.135 --> 00:06:07.122
+The voltage that we measure is the sum of both.
+
+00:06:07.702 --> 00:06:11.606
+If the load is equal to Z c, the second term is zero.
+
+00:06:11.846 --> 00:06:13.425
+There is no reflection.
+
+00:06:13.665 --> 00:06:16.715
+The line behaves as if it were infinitely long.
+
+00:06:16.955 --> 00:06:18.662
+This is called a flat line.
+
+00:06:20.002 --> 00:06:22.903
+Example seven point three, for our line.
+
+00:06:23.143 --> 00:06:27.697
+In polar form, z is zero point five two ohms at eighty-one
+
+00:06:27.697 --> 00:06:32.957
+degrees, and y three point one nine microsiemens at ninety degrees.
+
+00:06:33.537 --> 00:06:35.435
+Multiply, and take the root.
+
+00:06:35.675 --> 00:06:37.915
+The attenuation is very small.
+
+00:06:38.155 --> 00:06:43.147
+The phase shift is one point two eight thousandths of a radian per kilometer.
+
+00:06:43.727 --> 00:06:47.560
+The characteristic impedance is four hundred three ohms, with
+
+00:06:47.560 --> 00:06:50.639
+a small negative angle because of the resistance.
+
+00:06:51.219 --> 00:06:54.249
+The wavelength is almost five thousand kilometers.
+
+00:06:54.829 --> 00:06:58.327
+The velocity is ninety-eight percent of the speed of light.
+
+00:06:58.907 --> 00:07:02.277
+So even a line of four hundred kilometers is only
+
+00:07:02.277 --> 00:07:06.609
+eight percent of a wavelength: an angle of twenty-nine degrees.
+
+00:07:07.949 --> 00:07:11.810
+Combine the exponentials, and hyperbolic functions appear.
+
+00:07:12.050 --> 00:07:14.781
+A is the hyperbolic cosine of gamma l.
+
+00:07:15.361 --> 00:07:21.334
+B is Z c times the hyperbolic sine, and C the hyperbolic sine over Z c.
+
+00:07:21.914 --> 00:07:26.415
+A pi circuit can also represent the ends of a long line exactly.
+
+00:07:26.655 --> 00:07:28.895
+We only have to correct its elements.
+
+00:07:29.475 --> 00:07:33.955
+The series impedance gets the factor sinh of gamma l over gamma l.
+
+00:07:34.195 --> 00:07:38.611
+The shunt admittance gets the hyperbolic tangent of half, over half.
+
+00:07:38.851 --> 00:07:43.438
+For short lines, both factors are one, and the nominal pi is back.
+
+00:07:44.778 --> 00:07:48.959
+How do we compute the hyperbolic function of a complex number?
+
+00:07:49.199 --> 00:07:53.615
+Split it into its real part and its imaginary part, in radians.
+
+00:07:54.195 --> 00:07:56.478
+This is the formula for the cosine.
+
+00:07:57.058 --> 00:07:59.597
+And this is the formula for the sine.
+
+00:08:00.177 --> 00:08:07.942
+For four hundred kilometers of our line, beta l is zero point five one radians, or twenty-nine degrees.
+
+00:08:08.182 --> 00:08:10.913
+Set your calculator to radians, or convert.
+
+00:08:11.493 --> 00:08:15.973
+The cosine then has the magnitude zero point eight seven two four.
+
+00:08:16.213 --> 00:08:18.325
+That is the constant A of the line.
+
+00:08:19.665 --> 00:08:21.606
+Example seven point four.
+
+00:08:21.846 --> 00:08:26.070
+We compute the line of four hundred kilometers with all three models.
+
+00:08:26.310 --> 00:08:31.451
+The load is one hundred twenty megawatts at power factor zero point nine five.
+
+00:08:32.031 --> 00:08:37.642
+The constant A is one in the short model, and about zero point eight seven in the others.
+
+00:08:38.222 --> 00:08:42.275
+The exact transfer impedance is four percent smaller than Z.
+
+00:08:42.855 --> 00:08:46.333
+The short model demands almost three hundred kilovolts.
+
+00:08:46.573 --> 00:08:49.367
+The exact value is two hundred sixty-nine.
+
+00:08:49.947 --> 00:08:53.446
+The sending current is two hundred seventy-six amperes.
+
+00:08:54.026 --> 00:08:56.650
+The reactive power shows the largest error.
+
+00:08:56.890 --> 00:09:01.285
+One hundred one megavars in the short model, and eleven in truth.
+
+00:09:01.865 --> 00:09:04.595
+And the regulation is thirty-four percent.
+
+00:09:05.175 --> 00:09:07.181
+The short model is useless here.
+
+00:09:07.421 --> 00:09:11.709
+The nominal pi is only one point four percent off in voltage.
+
+00:09:13.049 --> 00:09:14.947
+Neglect the losses for a moment.
+
+00:09:15.187 --> 00:09:19.155
+Then Z c is a pure resistance, the root of L over C.
+
+00:09:19.395 --> 00:09:21.294
+It is called the surge impedance.
+
+00:09:21.874 --> 00:09:27.613
+A load of this value draws the surge impedance loading, or natural load, of the line.
+
+00:09:28.193 --> 00:09:33.020
+At this load, the reactive power that the inductance consumes is equal to
+
+00:09:33.020 --> 00:09:38.113
+the reactive power that the capacitance produces, at every point of the line.
+
+00:09:38.353 --> 00:09:40.571
+The voltage is the same everywhere.
+
+00:09:41.151 --> 00:09:45.055
+Below the natural load, the line is a source of reactive power.
+
+00:09:45.295 --> 00:09:49.199
+The voltage rises toward the middle, or toward the open end.
+
+00:09:49.779 --> 00:09:54.942
+Above the natural load, the line consumes reactive power, and the voltage sags.
+
+00:09:56.282 --> 00:09:58.053
+These are typical values.
+
+00:09:58.293 --> 00:09:59.829
+They are worth remembering.
+
+00:10:00.409 --> 00:10:03.993
+One hundred thirty-eight kilovolts: fifty megawatts.
+
+00:10:04.573 --> 00:10:08.519
+Two hundred thirty kilovolts: about one hundred thirty-five.
+
+00:10:09.099 --> 00:10:12.939
+Three hundred forty-five kilovolts: about four hundred.
+
+00:10:13.519 --> 00:10:16.485
+Five hundred kilovolts: nearly a thousand.
+
+00:10:17.065 --> 00:10:22.078
+And seven hundred sixty-five kilovolts: about twenty-three hundred megawatts.
+
+00:10:22.658 --> 00:10:26.899
+By its natural load, one line of seven hundred sixty-five
+
+00:10:26.899 --> 00:10:31.661
+kilovolts replaces about five lines of three hundred forty-five.
+
+00:10:31.901 --> 00:10:34.717
+This is the main argument for higher voltage.
+
+00:10:36.057 --> 00:10:37.998
+Example seven point five.
+
+00:10:38.238 --> 00:10:42.867
+We energize the four hundred kilometer line with its far end open.
+
+00:10:43.107 --> 00:10:47.523
+The receiving voltage is the sending voltage divided by A.
+
+00:10:48.103 --> 00:10:53.735
+That is two hundred sixty-four kilovolts, fifteen percent too high, without any load.
+
+00:10:54.315 --> 00:10:57.493
+The line draws a charging current of one hundred
+
+00:10:57.493 --> 00:11:01.995
+eighty-six amperes, and pushes eighty-five megavars into the source.
+
+00:11:02.575 --> 00:11:07.653
+For a line without losses, the rise is one over the cosine of beta l.
+
+00:11:07.893 --> 00:11:11.455
+At three hundred kilometers it is seven and a half percent.
+
+00:11:11.695 --> 00:11:14.213
+At six hundred, thirty-seven percent.
+
+00:11:14.793 --> 00:11:17.289
+It grows roughly with the square of the length.
+
+00:11:17.529 --> 00:11:19.321
+This is the Ferranti effect.
+
+00:11:20.661 --> 00:11:25.845
+Now fix the voltages at both ends, and let the angle delta between them vary.
+
+00:11:26.085 --> 00:11:29.861
+Here alpha is the angle of A, and beta the angle of B.
+
+00:11:30.101 --> 00:11:32.703
+This is the real power at the receiving end.
+
+00:11:33.283 --> 00:11:36.398
+The reactive power has the same form, with sines.
+
+00:11:36.978 --> 00:11:39.794
+In the plane of P and Q, this is a circle.
+
+00:11:40.034 --> 00:11:43.639
+Its radius is the product of the voltages over B.
+
+00:11:43.879 --> 00:11:47.122
+The angle delta moves the point along the circle.
+
+00:11:47.702 --> 00:11:51.435
+The largest power occurs when delta is equal to beta.
+
+00:11:52.015 --> 00:11:57.508
+Without losses, the well-known formula of chapter three returns: voltage
+
+00:11:57.508 --> 00:12:01.018
+times voltage over X, times the sine of delta.
+
+00:12:02.358 --> 00:12:04.278
+Example seven point six.
+
+00:12:04.518 --> 00:12:08.123
+Two hundred thirty kilovolts at both ends of the long line.
+
+00:12:08.363 --> 00:12:11.691
+The radius is two hundred sixty-seven megawatts.
+
+00:12:12.271 --> 00:12:18.607
+At ten degrees, the line delivers forty-five megawatts, and also twenty-four megavars.
+
+00:12:19.187 --> 00:12:23.817
+At twenty degrees, eighty-eight megawatts, and almost no reactive power.
+
+00:12:24.397 --> 00:12:28.023
+At thirty degrees, one hundred twenty-seven megawatts.
+
+00:12:28.263 --> 00:12:33.853
+But now the receiving end must supply twenty megavars to the line, to hold its voltage.
+
+00:12:34.433 --> 00:12:39.979
+The theoretical maximum is two hundred twenty-seven, at eighty-one and a half degrees.
+
+00:12:40.559 --> 00:12:44.165
+But a safe angle is only thirty to thirty-five degrees.
+
+00:12:44.405 --> 00:12:50.762
+This allows one hundred twenty-seven to one hundred forty-five megawatts, close to the natural load.
+
+00:12:52.102 --> 00:12:54.534
+Three limits decide the load of a line.
+
+00:12:54.774 --> 00:13:01.515
+Short lines, below eighty kilometers, are limited by heat: the temperature and the sag of the conductor.
+
+00:13:01.755 --> 00:13:04.934
+They often carry two to three times the natural load.
+
+00:13:05.514 --> 00:13:10.335
+From eighty to three hundred twenty kilometers, the voltage drop is the limit.
+
+00:13:10.575 --> 00:13:12.623
+It should stay near five percent.
+
+00:13:13.203 --> 00:13:15.593
+Long lines are limited by stability.
+
+00:13:15.833 --> 00:13:22.723
+The angle across the line and the systems must leave a margin, commonly thirty to thirty-five percent.
+
+00:13:23.303 --> 00:13:28.914
+Expressed in multiples of the natural load, one curve is valid for all voltages.
+
+00:13:29.154 --> 00:13:35.917
+Three at eighty kilometers, one point three near three hundred twenty, and one near four hundred eighty.
+
+00:13:37.257 --> 00:13:40.286
+Two kinds of compensation shape a long line.
+
+00:13:40.526 --> 00:13:44.345
+Shunt reactors at the ends cancel a part of the capacitance.
+
+00:13:44.585 --> 00:13:47.507
+They hold the voltage down when the load is light.
+
+00:13:48.087 --> 00:13:52.247
+The degree of compensation is usually sixty to eighty percent.
+
+00:13:52.827 --> 00:13:56.902
+Series capacitors cancel a part of the inductive reactance.
+
+00:13:57.142 --> 00:13:59.617
+They make the line electrically shorter.
+
+00:14:00.197 --> 00:14:03.311
+The usual degree is thirty to seventy percent.
+
+00:14:03.551 --> 00:14:09.311
+They raise the power limit, reduce the angle, and balance the load between parallel lines.
+
+00:14:09.891 --> 00:14:11.427
+They have side effects.
+
+00:14:11.667 --> 00:14:18.110
+During a fault, a high voltage appears across them, so they need varistors and bypass gaps.
+
+00:14:18.350 --> 00:14:20.291
+They confuse distance relays.
+
+00:14:20.531 --> 00:14:24.158
+And they can resonate with turbine shafts below sixty hertz.
+
+00:14:24.398 --> 00:14:26.425
+This is subsynchronous resonance.
+
+00:14:27.765 --> 00:14:29.706
+Example seven point seven.
+
+00:14:29.946 --> 00:14:31.610
+First the shunt reactors.
+
+00:14:31.850 --> 00:14:35.839
+They compensate seventy percent of the charging, half at each end.
+
+00:14:36.079 --> 00:14:40.005
+We multiply three matrices: reactor, line, reactor.
+
+00:14:40.585 --> 00:14:47.710
+With forty-seven megavars in total, A rises from zero point eight seven to zero point nine six.
+
+00:14:48.290 --> 00:14:54.029
+The open-end voltage falls from two hundred sixty-four to two hundred forty kilovolts.
+
+00:14:54.609 --> 00:14:59.537
+Now the series capacitors, fifty percent of the reactance, half at each end.
+
+00:14:59.777 --> 00:15:03.915
+B falls from one hundred ninety-eight to one hundred eight ohms.
+
+00:15:04.495 --> 00:15:08.020
+The radius of the power circle grows from two hundred
+
+00:15:08.020 --> 00:15:13.007
+sixty-seven to four hundred eighty-nine megawatts, by eighty-three percent.
+
+00:15:13.247 --> 00:15:15.701
+This is much cheaper than a second line.
+
+00:15:17.041 --> 00:15:19.067
+A scenario from operation.
+
+00:15:19.307 --> 00:15:22.993
+At four in the morning, an operator prepared a four hundred
+
+00:15:22.993 --> 00:15:27.179
+kilometer line for the morning load, and opened the reactors first.
+
+00:15:27.759 --> 00:15:29.807
+The load came only an hour later.
+
+00:15:30.387 --> 00:15:35.806
+In the meantime, the voltage at the open end stood at one point one five per unit.
+
+00:15:36.386 --> 00:15:39.970
+A surge arrester at the far end overheated, and failed.
+
+00:15:40.550 --> 00:15:43.665
+The order matters: load first, then reactors off.
+
+00:15:43.905 --> 00:15:50.198
+On long lines, the reactors are often connected without breakers, for exactly this reason.
+
+00:15:51.538 --> 00:15:52.669
+To summarize.
+
+00:15:52.909 --> 00:15:56.685
+We have three models, with limits at eighty and two hundred
+
+00:15:56.685 --> 00:16:00.717
+forty kilometers, and four constants that describe any of them.
+
+00:16:01.297 --> 00:16:07.121
+The exact line needs only the characteristic impedance and the propagation constant.
+
+00:16:07.701 --> 00:16:10.239
+The natural load separates two worlds.
+
+00:16:10.479 --> 00:16:13.125
+Below it, the line supplies reactive power.
+
+00:16:13.365 --> 00:16:15.242
+Above it, the line consumes it.
+
+00:16:15.822 --> 00:16:22.201
+Short lines are limited by heat, medium lines by voltage, and long lines by stability.
+
+00:16:22.781 --> 00:16:27.175
+And reactors help at light load, series capacitors at heavy load.
+
+00:16:27.415 --> 00:16:30.018
+The practice problems are on the chapter page.
+
+00:16:30.258 --> 00:16:35.101
+In the next chapter, we leave the steady state and follow waves along the line.

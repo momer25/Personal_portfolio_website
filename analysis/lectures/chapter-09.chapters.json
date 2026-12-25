@@ -1,0 +1,131 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 25.92,
+  "title": "Branches, nodes and building blocks",
+  "sections": [
+   "9.1"
+  ]
+ },
+ {
+  "t": 71.54,
+  "title": "The bus admittance matrix",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 125.1,
+  "title": "Example 9.1: a four-bus network",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 161.53,
+  "title": "Example 9.1: matrix and solution",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 190.24,
+  "title": "Mutually coupled branches",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 227.67,
+  "title": "Example 9.2: two coupled lines that meet",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 281.75,
+  "title": "Changing the network",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 325.86,
+  "title": "The incidence matrix",
+  "sections": [
+   "9.5"
+  ]
+ },
+ {
+  "t": 378.05,
+  "title": "Successive elimination",
+  "sections": [
+   "9.6"
+  ]
+ },
+ {
+  "t": 408.16,
+  "title": "What elimination does to the network",
+  "sections": [
+   "9.6"
+  ]
+ },
+ {
+  "t": 439.53,
+  "title": "Kron reduction",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 466.99,
+  "title": "Example 9.5: reduction to the generator buses",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 510.35,
+  "title": "Triangular factorization",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 545.54,
+  "title": "Example 9.6: factors of the four-bus network",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 576.39,
+  "title": "Sparsity and the order of elimination",
+  "sections": [
+   "9.9"
+  ]
+ },
+ {
+  "t": 634.26,
+  "title": "Transformers with off-nominal taps",
+  "sections": [
+   "9.10"
+  ]
+ },
+ {
+  "t": 667.81,
+  "title": "Example 9.8: a tap at 1.05",
+  "sections": [
+   "9.10"
+  ]
+ },
+ {
+  "t": 708.01,
+  "title": "Summary",
+  "sections": []
+ }
+]

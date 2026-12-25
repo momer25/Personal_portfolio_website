@@ -1,0 +1,166 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.45,
+  "title": "The ideal transformer",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 71.32,
+  "title": "Dots and polarity",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 124.45,
+  "title": "Example 2.1: referring an impedance",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 175.85,
+  "title": "Magnetically coupled coils",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 241.61,
+  "title": "The real transformer",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 285.24,
+  "title": "Two tests give all the parameters",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 321.77,
+  "title": "Example 2.3: tests on a 50 kVA transformer",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 398.9,
+  "title": "Voltage regulation",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 447.57,
+  "title": "Efficiency and the whole day",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 506.38,
+  "title": "Per unit in transformer circuits",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 560.28,
+  "title": "Example 2.6: three units in a bank",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 611.24,
+  "title": "Three-phase connections",
+  "sections": [
+   "2.6"
+  ]
+ },
+ {
+  "t": 664.29,
+  "title": "Why a delta is wanted. Open delta",
+  "sections": [
+   "2.6"
+  ]
+ },
+ {
+  "t": 723.31,
+  "title": "Phase shift in wye-delta transformers",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 774.02,
+  "title": "Example 2.7: voltage and current on both sides",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 821.52,
+  "title": "The autotransformer",
+  "sections": [
+   "2.8"
+  ]
+ },
+ {
+  "t": 895.62,
+  "title": "Three-winding transformers",
+  "sections": [
+   "2.9"
+  ]
+ },
+ {
+  "t": 942.14,
+  "title": "Example 2.9: a transmission transformer with a tertiary",
+  "sections": [
+   "2.9"
+  ]
+ },
+ {
+  "t": 983.57,
+  "title": "Tap changers",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1046.05,
+  "title": "Two ways of regulating",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1072.73,
+  "title": "Example 2.11: two transformers in parallel",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1125.23,
+  "title": "Why per unit is worth the trouble",
+  "sections": [
+   "2.11"
+  ]
+ },
+ {
+  "t": 1165.74,
+  "title": "Summary",
+  "sections": []
+ }
+]

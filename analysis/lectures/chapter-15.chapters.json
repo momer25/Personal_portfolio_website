@@ -1,0 +1,145 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 26.17,
+  "title": "Cost curves",
+  "sections": [
+   "15.1"
+  ]
+ },
+ {
+  "t": 67.21,
+  "title": "The three units of this chapter",
+  "sections": [
+   "15.1"
+  ]
+ },
+ {
+  "t": 97.33,
+  "title": "Dispatch without losses",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 128.29,
+  "title": "Example 15.1: 900 MW from three units",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 157.01,
+  "title": "Limits",
+  "sections": [
+   "15.2"
+  ]
+ },
+ {
+  "t": 216.53,
+  "title": "Participation factors",
+  "sections": [
+   "15.3"
+  ]
+ },
+ {
+  "t": 247.38,
+  "title": "Dispatch with losses",
+  "sections": [
+   "15.4"
+  ]
+ },
+ {
+  "t": 277.11,
+  "title": "The loss equation",
+  "sections": [
+   "15.5"
+  ]
+ },
+ {
+  "t": 325.51,
+  "title": "B coefficients for a general network",
+  "sections": [
+   "15.5"
+  ]
+ },
+ {
+  "t": 369.59,
+  "title": "Classical dispatch with losses",
+  "sections": [
+   "15.6"
+  ]
+ },
+ {
+  "t": 421.72,
+  "title": "From penalty factors to market prices",
+  "sections": [
+   "15.6"
+  ]
+ },
+ {
+  "t": 452.11,
+  "title": "Governors and frequency",
+  "sections": [
+   "15.7"
+  ]
+ },
+ {
+  "t": 493.97,
+  "title": "Example 15.5: two governors",
+  "sections": [
+   "15.7"
+  ]
+ },
+ {
+  "t": 528.41,
+  "title": "Automatic generation control",
+  "sections": [
+   "15.8"
+  ]
+ },
+ {
+  "t": 569.74,
+  "title": "Example 15.6: who has to help?",
+  "sections": [
+   "15.8"
+  ]
+ },
+ {
+  "t": 620.82,
+  "title": "Unit commitment",
+  "sections": [
+   "15.9"
+  ]
+ },
+ {
+  "t": 664.75,
+  "title": "Dynamic programming",
+  "sections": [
+   "15.10"
+  ]
+ },
+ {
+  "t": 712.31,
+  "title": "Example 15.7: production costs",
+  "sections": [
+   "15.10"
+  ]
+ },
+ {
+  "t": 749.48,
+  "title": "Example 15.7: forward calculation",
+  "sections": [
+   "15.10"
+  ]
+ },
+ {
+  "t": 811.9,
+  "title": "Summary",
+  "sections": []
+ }
+]

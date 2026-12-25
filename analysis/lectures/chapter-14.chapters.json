@@ -1,0 +1,145 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 24.59,
+  "title": "The method",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 71.41,
+  "title": "The three faults",
+  "sections": [
+   "14.1"
+  ]
+ },
+ {
+  "t": 101.62,
+  "title": "Single line-to-ground fault",
+  "sections": [
+   "14.2"
+  ]
+ },
+ {
+  "t": 141.4,
+  "title": "Example 14.1: ground fault at bus 2",
+  "sections": [
+   "14.2"
+  ]
+ },
+ {
+  "t": 185.87,
+  "title": "Example 14.2: what the lines carry",
+  "sections": [
+   "14.2"
+  ]
+ },
+ {
+  "t": 236.33,
+  "title": "Line-to-line fault",
+  "sections": [
+   "14.3"
+  ]
+ },
+ {
+  "t": 271.73,
+  "title": "Example 14.3: line-to-line at bus 2",
+  "sections": [
+   "14.3"
+  ]
+ },
+ {
+  "t": 310.6,
+  "title": "Double line-to-ground fault",
+  "sections": [
+   "14.4"
+  ]
+ },
+ {
+  "t": 342.66,
+  "title": "Example 14.4: double line-to-ground at bus 2",
+  "sections": [
+   "14.4"
+  ]
+ },
+ {
+  "t": 375.67,
+  "title": "Comparison of all faults",
+  "sections": [
+   "14.5"
+  ]
+ },
+ {
+  "t": 419.73,
+  "title": "The ratio decides",
+  "sections": [
+   "14.5"
+  ]
+ },
+ {
+  "t": 456.95,
+  "title": "Effectively grounded, and fault resistance",
+  "sections": [
+   "14.5"
+  ]
+ },
+ {
+  "t": 514.36,
+  "title": "Faults seen through a transformer",
+  "sections": [
+   "14.6"
+  ]
+ },
+ {
+  "t": 557.08,
+  "title": "Two rules of protection",
+  "sections": [
+   "14.6"
+  ]
+ },
+ {
+  "t": 602.71,
+  "title": "Ground faults without a grounded neutral",
+  "sections": [
+   "14.7"
+  ]
+ },
+ {
+  "t": 664.05,
+  "title": "Open conductors",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 697.16,
+  "title": "Example 14.6: how much power still flows?",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 744.12,
+  "title": "Scenario: open conductor with load",
+  "sections": [
+   "14.8"
+  ]
+ },
+ {
+  "t": 773.01,
+  "title": "Computer calculation",
+  "sections": [
+   "14.9"
+  ]
+ },
+ {
+  "t": 821.54,
+  "title": "Summary",
+  "sections": []
+ }
+]

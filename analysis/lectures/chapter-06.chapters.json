@@ -1,0 +1,103 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 22.24,
+  "title": "The nature of line capacitance",
+  "sections": [
+   "6.1"
+  ]
+ },
+ {
+  "t": 67.41,
+  "title": "Field and potential of a charged wire",
+  "sections": [
+   "6.2"
+  ]
+ },
+ {
+  "t": 112.01,
+  "title": "The two-wire line",
+  "sections": [
+   "6.3"
+  ]
+ },
+ {
+  "t": 145.19,
+  "title": "Example 6.1: a railway feeder",
+  "sections": [
+   "6.3"
+  ]
+ },
+ {
+  "t": 188.3,
+  "title": "Three-phase lines",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 227.32,
+  "title": "Example 6.2: the 230 kV line",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 278.81,
+  "title": "The effect of the earth",
+  "sections": [
+   "6.5"
+  ]
+ },
+ {
+  "t": 322.8,
+  "title": "Example 6.3: does the earth matter?",
+  "sections": [
+   "6.5"
+  ]
+ },
+ {
+  "t": 369.07,
+  "title": "Bundles and parallel circuits",
+  "sections": [
+   "6.6"
+  ]
+ },
+ {
+  "t": 412.89,
+  "title": "Inductance and capacitance side by side",
+  "sections": [
+   "6.6"
+  ]
+ },
+ {
+  "t": 454.91,
+  "title": "Surface field and corona",
+  "sections": [
+   "6.7"
+  ]
+ },
+ {
+  "t": 496.96,
+  "title": "Example 6.5: why 500 kV lines have bundles",
+  "sections": [
+   "6.7"
+  ]
+ },
+ {
+  "t": 533.46,
+  "title": "What charging power means in operation",
+  "sections": [
+   "6.8"
+  ]
+ },
+ {
+  "t": 581.54,
+  "title": "Summary",
+  "sections": []
+ }
+]

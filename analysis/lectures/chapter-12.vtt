@@ -1,0 +1,502 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.479
+Welcome to chapter twelve, symmetrical faults.
+
+00:00:04.059 --> 00:00:08.923
+A three-phase short circuit is the rarest fault, and usually the most severe.
+
+00:00:09.163 --> 00:00:11.531
+It is also the easiest to calculate.
+
+00:00:11.771 --> 00:00:16.379
+And it decides the rating of every circuit breaker and every bus bar.
+
+00:00:16.959 --> 00:00:22.122
+These are sections twelve point one to twelve point six, with six worked examples.
+
+00:00:23.462 --> 00:00:25.937
+How often do the different faults occur?
+
+00:00:26.177 --> 00:00:28.865
+These are typical shares on overhead lines.
+
+00:00:29.445 --> 00:00:32.879
+Seven or eight of ten faults are from one line to ground.
+
+00:00:33.459 --> 00:00:36.339
+Ten to fifteen percent are between two lines.
+
+00:00:36.919 --> 00:00:40.269
+Five to ten percent involve two lines and ground.
+
+00:00:40.849 --> 00:00:43.857
+And only three to five percent are three-phase faults.
+
+00:00:44.437 --> 00:00:50.623
+A fault study delivers the largest currents, for breakers, bus bars and grounding grids.
+
+00:00:50.863 --> 00:00:55.215
+It delivers the smallest currents, for the sensitivity of the relays.
+
+00:00:55.795 --> 00:01:00.553
+It delivers the voltages during the fault, for motors and sensitive loads.
+
+00:01:00.793 --> 00:01:05.443
+And the strength of each bus, for motor starting, converters and harmonics.
+
+00:01:06.023 --> 00:01:08.327
+In this chapter the faults are balanced.
+
+00:01:08.567 --> 00:01:12.727
+All three phases carry equal currents, and one phase is enough.
+
+00:01:14.067 --> 00:01:18.042
+At a fault, a sinusoidal voltage is suddenly connected to a
+
+00:01:18.042 --> 00:01:21.747
+resistance and an inductance: the path up to the fault.
+
+00:01:21.987 --> 00:01:23.417
+This is the current.
+
+00:01:23.997 --> 00:01:26.514
+The first term is the final A C current.
+
+00:01:27.094 --> 00:01:29.483
+The second term is the D C offset.
+
+00:01:29.723 --> 00:01:34.609
+It makes the current start from zero, because an inductor does not permit a jump.
+
+00:01:35.189 --> 00:01:38.175
+It decays with the time constant L over R.
+
+00:01:38.415 --> 00:01:41.807
+So the ratio of X to R tells how long it lasts.
+
+00:01:42.387 --> 00:01:44.457
+Its size depends on the moment.
+
+00:01:44.697 --> 00:01:48.345
+If the voltage is near its zero, the offset is greatest.
+
+00:01:48.585 --> 00:01:51.977
+If the voltage is near its peak, there is hardly any.
+
+00:01:52.557 --> 00:01:56.610
+In a three-phase fault, the three voltages are at different points.
+
+00:01:56.850 --> 00:01:59.773
+So at least two phases always have an offset.
+
+00:02:01.113 --> 00:02:03.054
+Example twelve point one.
+
+00:02:03.294 --> 00:02:07.030
+With full offset, these are the RMS value of the total
+
+00:02:07.030 --> 00:02:10.974
+current half a cycle after the fault, and the first peak.
+
+00:02:11.554 --> 00:02:14.626
+Both depend only on the ratio of X to R.
+
+00:02:14.866 --> 00:02:19.154
+All values are multiples of the symmetrical RMS current.
+
+00:02:19.734 --> 00:02:26.006
+With a ratio of ten, the total is one point four four, and the peak two point four five.
+
+00:02:26.586 --> 00:02:30.341
+With fifteen, one point five two, and two point five six.
+
+00:02:30.921 --> 00:02:34.675
+With twenty-five, one point six, and two point six six.
+
+00:02:35.255 --> 00:02:39.031
+With forty, one point six five, and two point seven two.
+
+00:02:39.611 --> 00:02:43.537
+The theoretical limit of the peak is two times the root of two.
+
+00:02:43.777 --> 00:02:48.001
+For breakers at sixty hertz, the usual factor is two point six.
+
+00:02:49.341 --> 00:02:53.266
+A synchronous machine delivers its subtransient current first.
+
+00:02:53.506 --> 00:02:59.458
+If it was loaded before the fault, use the internal voltage behind the subtransient reactance.
+
+00:02:59.698 --> 00:03:02.535
+Plus for a generator, and minus for a motor.
+
+00:03:03.115 --> 00:03:06.806
+Synchronous motors feed the fault as well as generators do.
+
+00:03:07.046 --> 00:03:11.291
+Their rotors keep turning for a while, and their fields are still excited.
+
+00:03:11.871 --> 00:03:16.437
+Induction motors contribute too, but only for the first few cycles.
+
+00:03:17.017 --> 00:03:18.425
+There are two methods.
+
+00:03:18.665 --> 00:03:21.715
+The first uses all the internal voltages.
+
+00:03:21.955 --> 00:03:28.782
+The second uses Thévenin's theorem: the voltage before the fault, over the impedance seen from the fault.
+
+00:03:30.122 --> 00:03:32.021
+Example twelve point two.
+
+00:03:32.261 --> 00:03:34.842
+A generator feeds a motor through a line.
+
+00:03:35.082 --> 00:03:39.007
+The motor takes eighty percent at power factor zero point nine.
+
+00:03:39.247 --> 00:03:42.767
+Then a three-phase fault occurs at the terminals of the motor.
+
+00:03:43.347 --> 00:03:45.673
+Method one, internal voltages.
+
+00:03:45.913 --> 00:03:50.097
+The load current gives an internal voltage of one point one four
+
+00:03:50.097 --> 00:03:53.955
+for the generator, and zero point nine three for the motor.
+
+00:03:54.535 --> 00:03:59.101
+The generator sends three point eight, and the motor sends three point seven.
+
+00:03:59.681 --> 00:04:04.118
+Together, seven point three three, exactly ninety degrees behind.
+
+00:04:04.698 --> 00:04:06.255
+Method two, Thévenin.
+
+00:04:06.495 --> 00:04:09.439
+Seen from the fault, both paths are in parallel.
+
+00:04:09.679 --> 00:04:15.162
+One over the parallel reactance gives the same seven point three three, in one line.
+
+00:04:15.742 --> 00:04:22.078
+The Thévenin method gives the change: three point three from the generator, and four from the motor.
+
+00:04:22.318 --> 00:04:26.478
+Add the load current, and you have the exact values of method one.
+
+00:04:27.058 --> 00:04:33.266
+So the fault current itself does not depend on the load, if the voltage before the fault is known.
+
+00:04:33.506 --> 00:04:35.895
+Load current is usually neglected.
+
+00:04:36.135 --> 00:04:39.762
+It is small, and nearly at right angles to the fault current.
+
+00:04:41.102 --> 00:04:43.854
+How do we compute a fault in a large network?
+
+00:04:44.094 --> 00:04:50.131
+Replace the fault by two sources that cancel: the original voltage, and minus V f.
+
+00:04:50.711 --> 00:04:54.338
+By superposition, the original state stays as it was.
+
+00:04:54.578 --> 00:05:01.149
+Only the source minus V f acts on the dead network, and draws the fault current out of bus k.
+
+00:05:01.729 --> 00:05:08.321
+The fault current is the voltage before the fault, over the diagonal element, plus the fault impedance.
+
+00:05:08.901 --> 00:05:14.362
+The voltage at every other bus falls by its transfer impedance times the fault current.
+
+00:05:14.942 --> 00:05:20.169
+And the current in every line is the difference of the voltages over its impedance.
+
+00:05:20.749 --> 00:05:25.372
+The usual assumptions are: all voltages one before the fault, no
+
+00:05:25.372 --> 00:05:30.285
+load current, no shunts, and no resistance in high-voltage networks.
+
+00:05:31.625 --> 00:05:33.566
+Example twelve point three.
+
+00:05:33.806 --> 00:05:40.803
+Chapters twelve to fourteen use this same system: two hundred thirty kilovolts, one hundred M V A.
+
+00:05:41.043 --> 00:05:46.505
+Generator one with its transformer has ten percent, generator two fifteen percent.
+
+00:05:47.085 --> 00:05:49.133
+Three lines form a triangle.
+
+00:05:49.713 --> 00:05:53.318
+This is the impedance matrix, built as in chapter ten.
+
+00:05:53.898 --> 00:05:59.893
+A fault at bus two draws one over zero point one one five: eight point seven per unit.
+
+00:06:00.133 --> 00:06:06.213
+The base current is two hundred fifty-one amperes, so this is two point one nine kiloamperes.
+
+00:06:06.793 --> 00:06:12.275
+The voltage of bus one falls to forty-nine percent, and bus three to forty-six.
+
+00:06:13.615 --> 00:06:15.151
+Now the line currents.
+
+00:06:15.391 --> 00:06:20.277
+Line one two brings four point nine, line two three brings three point eight.
+
+00:06:20.517 --> 00:06:23.311
+Together eight point seven, as it must be.
+
+00:06:23.891 --> 00:06:30.035
+Line one three carries almost nothing, because both of its ends have nearly the same voltage.
+
+00:06:31.375 --> 00:06:32.975
+Repeat it for each bus.
+
+00:06:33.555 --> 00:06:37.843
+At bus one, fourteen per unit, or fourteen hundred M V A.
+
+00:06:38.423 --> 00:06:40.258
+At bus two, less than nine.
+
+00:06:40.498 --> 00:06:43.890
+It is the weakest bus, far from both generators.
+
+00:06:44.470 --> 00:06:46.006
+At bus three, twelve.
+
+00:06:46.246 --> 00:06:51.153
+And look at the voltages: one fault pulls down the voltage in the whole region.
+
+00:06:51.733 --> 00:06:56.469
+The fault level is largest near the generators, and smallest far from them.
+
+00:06:57.809 --> 00:06:59.046
+A scenario.
+
+00:06:59.286 --> 00:07:04.001
+A fault lies on line one two, just outside the breaker at bus one.
+
+00:07:04.581 --> 00:07:09.338
+Electrically it is at bus one, and draws fourteen point two per unit.
+
+00:07:09.918 --> 00:07:14.206
+But one point seven of this comes over line one two from the other end.
+
+00:07:14.446 --> 00:07:17.390
+The breaker at bus one does not carry this part.
+
+00:07:17.970 --> 00:07:20.317
+It interrupts only twelve and a half.
+
+00:07:20.897 --> 00:07:25.697
+If the breaker at bus two has opened first, the current changes once more.
+
+00:07:26.277 --> 00:07:30.586
+So always calculate the current through the breaker, and for the worst case.
+
+00:07:31.926 --> 00:07:35.873
+The strength of a bus is often given as short-circuit M V A.
+
+00:07:36.113 --> 00:07:43.494
+The base power, divided by this number, is the reactance of the entire network behind the bus, in per unit.
+
+00:07:44.074 --> 00:07:45.994
+Example twelve point four.
+
+00:07:46.234 --> 00:07:50.650
+The utility gives a short-circuit level of twenty-five hundred M V A.
+
+00:07:50.890 --> 00:07:53.813
+On a base of one hundred, this is four percent.
+
+00:07:54.393 --> 00:07:58.574
+The plant has a transformer of thirty M V A with nine percent.
+
+00:07:58.814 --> 00:08:00.990
+On our base that is thirty percent.
+
+00:08:01.230 --> 00:08:05.091
+A fault behind it draws one over zero point three four.
+
+00:08:05.671 --> 00:08:10.557
+That is twelve point three kiloamperes, or two hundred ninety-four M V A.
+
+00:08:11.137 --> 00:08:13.014
+The transformer dominates.
+
+00:08:13.254 --> 00:08:19.227
+Even an infinitely strong utility would raise the value only to three hundred thirty-three.
+
+00:08:19.807 --> 00:08:24.006
+If a study needs two buses, a small equivalent is enough: a
+
+00:08:24.006 --> 00:08:28.703
+T circuit with these arms, and the transfer impedance as its stem.
+
+00:08:30.043 --> 00:08:33.222
+A breaker needs a rating for each stage of the fault.
+
+00:08:33.802 --> 00:08:39.455
+First, the highest operating voltage, and the load current with emergency overload.
+
+00:08:40.035 --> 00:08:43.342
+The closing and latching rating covers the first peak.
+
+00:08:43.582 --> 00:08:46.739
+Use the subtransient reactance for all machines.
+
+00:08:47.319 --> 00:08:52.311
+The symmetrical interrupting rating covers the A C current when the contacts part.
+
+00:08:52.551 --> 00:08:55.613
+Here synchronous motors count with one and a half
+
+00:08:55.613 --> 00:08:59.613
+times their reactance, and small induction motors are neglected.
+
+00:09:00.193 --> 00:09:04.566
+And the interrupting time runs from the trip signal to the end of the arc.
+
+00:09:05.906 --> 00:09:07.933
+The simple method has three steps.
+
+00:09:08.173 --> 00:09:13.442
+First, compute the symmetrical current, E over X, with the proper reactances.
+
+00:09:14.022 --> 00:09:17.998
+Second, if it is not more than eighty percent of the rating,
+
+00:09:17.998 --> 00:09:21.510
+the breaker is good, whatever the ratio of X to R is.
+
+00:09:21.750 --> 00:09:25.611
+For line-to-ground faults, the usual limit is seventy percent.
+
+00:09:26.191 --> 00:09:29.933
+Third, if it is higher, find X over R, and correct the
+
+00:09:29.933 --> 00:09:34.298
+current for the D C offset that remains when the contacts part.
+
+00:09:35.638 --> 00:09:37.622
+Example twelve point five.
+
+00:09:37.862 --> 00:09:42.065
+A bus has a calculated fault current of thirty-four kiloamperes.
+
+00:09:42.305 --> 00:09:46.166
+The simple limit of a forty kiloampere breaker is thirty-two.
+
+00:09:46.406 --> 00:09:48.582
+So the simple check is not enough.
+
+00:09:49.162 --> 00:09:54.303
+X over R is twenty-five, and the contacts part after three cycles.
+
+00:09:54.543 --> 00:09:58.575
+The D C part is still forty-seven percent of the A C peak.
+
+00:09:59.155 --> 00:10:05.705
+The total RMS current is one point two times thirty-four: forty point eight kiloamperes.
+
+00:10:06.285 --> 00:10:07.735
+Now the other side.
+
+00:10:07.975 --> 00:10:10.962
+The breaker was tested for a ratio of seventeen.
+
+00:10:11.202 --> 00:10:16.002
+There the D C part is thirty-three percent, and the factor one point one.
+
+00:10:16.242 --> 00:10:19.527
+So it can interrupt forty-four kiloamperes in total.
+
+00:10:20.107 --> 00:10:23.350
+It passes, but with a margin of only seven percent.
+
+00:10:23.590 --> 00:10:27.451
+The next generator that is connected nearby will use it up.
+
+00:10:28.791 --> 00:10:31.970
+What can we do when the fault level becomes too high?
+
+00:10:32.550 --> 00:10:37.201
+Stronger breakers, which often also need new bus bars and grounding.
+
+00:10:37.781 --> 00:10:38.933
+Splitting a bus.
+
+00:10:39.173 --> 00:10:40.815
+This costs reliability.
+
+00:10:41.395 --> 00:10:43.934
+Reactors, which cause a voltage drop.
+
+00:10:44.514 --> 00:10:47.287
+Or a higher voltage level for new plants.
+
+00:10:47.867 --> 00:10:49.723
+Example twelve point six.
+
+00:10:49.963 --> 00:10:52.438
+A bus has twelve point three kiloamperes.
+
+00:10:52.678 --> 00:10:54.705
+One feeder may have at most eight.
+
+00:10:55.285 --> 00:10:58.485
+The total reactance must be zero point five two.
+
+00:10:58.725 --> 00:11:04.399
+So the reactor needs zero point one eight per unit, or zero point three five ohms.
+
+00:11:04.979 --> 00:11:10.313
+At a load of six hundred amperes, it costs only about one percent of voltage.
+
+00:11:10.553 --> 00:11:12.025
+That is a good bargain.
+
+00:11:13.365 --> 00:11:14.495
+To summarize.
+
+00:11:14.735 --> 00:11:19.258
+The D C offset is largest if the fault occurs at voltage zero.
+
+00:11:19.498 --> 00:11:22.101
+It decays with the ratio of X to R.
+
+00:11:22.681 --> 00:11:28.526
+Machines are voltages behind their subtransient reactance, and motors feed the fault too.
+
+00:11:29.106 --> 00:11:34.439
+One column of the impedance matrix gives the fault current, and all voltages.
+
+00:11:35.019 --> 00:11:38.625
+The short-circuit M V A measures the strength of a bus.
+
+00:11:39.205 --> 00:11:42.426
+And breakers are checked with the eighty percent rule first.
+
+00:11:42.666 --> 00:11:45.269
+The practice problems are on the chapter page.
+
+00:11:45.509 --> 00:11:47.343
+Most faults are not balanced.
+
+00:11:47.583 --> 00:11:50.911
+For them we need a new tool: symmetrical components.

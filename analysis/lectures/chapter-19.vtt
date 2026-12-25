@@ -1,0 +1,724 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.671
+Welcome to chapter nineteen, voltage stability.
+
+00:00:04.251 --> 00:00:07.665
+Some blackouts happen without a loss of synchronism.
+
+00:00:07.905 --> 00:00:10.038
+The voltages sink slowly, for minutes.
+
+00:00:10.278 --> 00:00:12.902
+Every automatic device tries to help.
+
+00:00:13.142 --> 00:00:15.147
+And then all of them fail together.
+
+00:00:15.387 --> 00:00:18.886
+We look at the mechanism, and at how to stay away from it.
+
+00:00:19.466 --> 00:00:25.077
+These are sections nineteen point one to nineteen point ten, with seven worked examples.
+
+00:00:26.417 --> 00:00:33.435
+A system is voltage stable if it can hold acceptable voltages at all buses after a disturbance.
+
+00:00:33.675 --> 00:00:35.254
+There is a simple test.
+
+00:00:35.494 --> 00:00:40.486
+In a stable system, more reactive power at a bus raises its voltage.
+
+00:00:40.726 --> 00:00:45.334
+If at any bus more reactive power lowers it, the system is unstable.
+
+00:00:45.914 --> 00:00:52.335
+Voltage instability is the process: voltages fall progressively, and cannot be controlled.
+
+00:00:52.575 --> 00:00:57.887
+Voltage collapse is the end: a large area has very low voltage, or none.
+
+00:00:58.467 --> 00:01:02.307
+The main cause is a lack of reactive power where it is needed.
+
+00:01:02.887 --> 00:01:04.935
+Reactive power travels badly.
+
+00:01:05.175 --> 00:01:10.381
+Transporting it lowers the voltage, and its losses grow with the square of the current.
+
+00:01:10.961 --> 00:01:16.891
+A heavily loaded line, which supplies reactive power at night, is then a large consumer.
+
+00:01:18.231 --> 00:01:23.287
+Compare voltage stability with the rotor angle stability of the last chapter.
+
+00:01:23.867 --> 00:01:28.411
+Here the question is whether the loads can be supplied with reactive power.
+
+00:01:28.991 --> 00:01:33.173
+The important elements are loads and tap changers, not rotors.
+
+00:01:33.753 --> 00:01:37.550
+The typical place is a load area far from generation.
+
+00:01:37.790 --> 00:01:42.334
+For angle stability it is the opposite: a plant far from the load.
+
+00:01:42.914 --> 00:01:44.365
+The time is longer.
+
+00:01:44.945 --> 00:01:49.595
+And the first sign is falling voltages, with generators at their limits.
+
+00:01:50.175 --> 00:01:53.034
+In a real event, the two often come together.
+
+00:01:53.274 --> 00:01:59.098
+Low voltages reduce the transfer of power, and swinging angles lower the voltages.
+
+00:02:00.438 --> 00:02:05.153
+Take the simplest case: a load that is fed from a source through a reactance.
+
+00:02:05.393 --> 00:02:08.251
+Raise the load slowly, and plot the voltage.
+
+00:02:08.831 --> 00:02:11.818
+The voltage follows from the power flow equations.
+
+00:02:12.058 --> 00:02:15.215
+There are two solutions, a high one and a low one.
+
+00:02:15.795 --> 00:02:17.822
+They meet at the nose of the curve.
+
+00:02:18.062 --> 00:02:20.814
+Normal operation is on the upper branch.
+
+00:02:21.394 --> 00:02:23.207
+This is the maximum power.
+
+00:02:23.447 --> 00:02:27.714
+It falls with the reactance, and it depends strongly on the power factor.
+
+00:02:28.294 --> 00:02:31.323
+And this is the critical voltage, at the nose.
+
+00:02:32.663 --> 00:02:34.669
+Example nineteen point one.
+
+00:02:34.909 --> 00:02:38.471
+A source of one, behind a reactance of forty percent.
+
+00:02:39.051 --> 00:02:44.235
+With a power factor of zero point nine, the maximum is seventy-eight percent.
+
+00:02:44.815 --> 00:02:47.205
+With zero point nine five, ninety.
+
+00:02:47.785 --> 00:02:50.195
+At unity, one hundred twenty-five.
+
+00:02:50.775 --> 00:02:53.911
+And with a leading load, one hundred seventy-three.
+
+00:02:54.491 --> 00:02:58.587
+So compensation at the load almost doubles the possible power.
+
+00:02:59.167 --> 00:03:00.874
+But look at the last column.
+
+00:03:01.114 --> 00:03:05.189
+The critical voltage climbs to eighty-five percent, near normal.
+
+00:03:05.429 --> 00:03:08.970
+A voltage that looks good is then no sign of safety.
+
+00:03:10.310 --> 00:03:12.209
+Example nineteen point two.
+
+00:03:12.449 --> 00:03:16.758
+The load is eighty percent, at power factor zero point nine five.
+
+00:03:16.998 --> 00:03:23.270
+The voltage is seventy-eight percent, and there is a margin of ten and a half percent to the maximum.
+
+00:03:23.850 --> 00:03:26.410
+Then one of several parallel lines trips.
+
+00:03:26.650 --> 00:03:29.039
+The reactance rises to fifty percent.
+
+00:03:29.619 --> 00:03:32.179
+The new maximum is seventy-two percent.
+
+00:03:32.419 --> 00:03:34.019
+That is less than the load.
+
+00:03:34.599 --> 00:03:36.157
+No solution exists.
+
+00:03:36.397 --> 00:03:40.450
+The voltage will fall, until loads change, or are disconnected.
+
+00:03:41.030 --> 00:03:44.708
+So the margin must be measured after the worst credible
+
+00:03:44.708 --> 00:03:48.987
+contingency: from the operating point to the nose, in megawatts.
+
+00:03:49.567 --> 00:03:53.667
+A common planning rule demands five percent after the loss of one
+
+00:03:53.667 --> 00:03:56.821
+element, and two and a half after the loss of two.
+
+00:03:58.161 --> 00:04:01.019
+The second important curve belongs to one bus.
+
+00:04:01.259 --> 00:04:08.086
+Imagine a source of reactive power that sets the voltage to any desired value, while P stays constant.
+
+00:04:08.326 --> 00:04:10.438
+Plot the reactive power that it needs.
+
+00:04:11.018 --> 00:04:13.983
+For our simple system, this is the formula.
+
+00:04:14.563 --> 00:04:18.766
+Where the curve crosses zero, the bus operates without the source.
+
+00:04:19.346 --> 00:04:23.101
+On the right side, more reactive power gives more voltage.
+
+00:04:23.341 --> 00:04:24.557
+This is stable.
+
+00:04:24.797 --> 00:04:26.610
+The left side is unstable.
+
+00:04:27.190 --> 00:04:29.302
+The bottom is the stability limit.
+
+00:04:29.542 --> 00:04:32.998
+Its distance from the axis is the reactive margin.
+
+00:04:34.338 --> 00:04:36.322
+Example nineteen point three.
+
+00:04:36.562 --> 00:04:41.319
+The same system, with three loads at power factor zero point nine five.
+
+00:04:41.899 --> 00:04:46.017
+At sixty percent, there is a margin of twenty-eight megavars.
+
+00:04:46.597 --> 00:04:49.690
+At ninety percent, we are practically at the limit.
+
+00:04:50.270 --> 00:04:54.409
+At one hundred twenty percent, the whole curve lies above zero.
+
+00:04:54.649 --> 00:04:59.811
+Without at least thirty-five megavars from outside, no operating point exists.
+
+00:05:00.391 --> 00:05:06.685
+To hold full voltage at a load of ninety percent, a source must deliver forty-six megavars.
+
+00:05:07.265 --> 00:05:10.294
+A shunt capacitor is a parabola in this picture.
+
+00:05:10.534 --> 00:05:12.987
+At low voltage, it supplies little.
+
+00:05:13.567 --> 00:05:20.181
+A static var compensator, or a synchronous machine, is an almost vertical line, up to its limit.
+
+00:05:21.521 --> 00:05:22.993
+There are three kinds.
+
+00:05:23.233 --> 00:05:29.462
+The long-term kind comes from load growth, large transfers, and outages in a wide area.
+
+00:05:29.702 --> 00:05:33.606
+The reserves are used up step by step, over minutes to hours.
+
+00:05:34.186 --> 00:05:40.629
+The classical kind has the same mechanism, but it is started by one event, in a limited area.
+
+00:05:40.869 --> 00:05:42.810
+It takes one to five minutes.
+
+00:05:43.390 --> 00:05:47.721
+The transient kind follows a fault near many motors or converters.
+
+00:05:47.961 --> 00:05:51.566
+Motors stall, and draw five to six times their current.
+
+00:05:51.806 --> 00:05:53.449
+It takes only seconds.
+
+00:05:54.029 --> 00:05:56.887
+The drawing shows the time scales of the devices.
+
+00:05:57.127 --> 00:06:00.498
+Which of them can help depends on how fast the event is.
+
+00:06:01.838 --> 00:06:05.038
+What happens after a disturbance depends on the loads.
+
+00:06:05.278 --> 00:06:09.161
+The exponent n describes how a load answers to the voltage.
+
+00:06:09.741 --> 00:06:15.095
+Zero is constant power, one is constant current, and two is constant impedance.
+
+00:06:15.675 --> 00:06:20.902
+When the voltage falls, a voltage-dependent load takes less, and gives relief.
+
+00:06:21.142 --> 00:06:23.105
+But the relief does not last.
+
+00:06:23.685 --> 00:06:29.189
+Tap changers restore the distribution voltage, after thirty seconds to some minutes.
+
+00:06:29.429 --> 00:06:31.093
+With it, the load returns.
+
+00:06:31.673 --> 00:06:37.283
+Thermostats keep heaters on for a longer time, until the same energy has been delivered.
+
+00:06:37.523 --> 00:06:40.638
+And motors always demand nearly constant power.
+
+00:06:41.978 --> 00:06:44.005
+Example nineteen point four.
+
+00:06:44.245 --> 00:06:48.853
+A load of constant impedance draws eighty percent behind a transformer.
+
+00:06:49.093 --> 00:06:53.743
+A line trips, and the reactance rises from forty to sixty percent.
+
+00:06:54.323 --> 00:06:57.203
+Before the outage, the load has full voltage.
+
+00:06:57.783 --> 00:07:00.813
+After the outage, it has eighty-six percent.
+
+00:07:01.053 --> 00:07:03.506
+The tap changer sees that this is too low.
+
+00:07:04.086 --> 00:07:10.358
+After some steps, the load voltage has risen a little, but the transmission voltage has fallen.
+
+00:07:10.938 --> 00:07:13.327
+From here, every step makes it worse.
+
+00:07:13.907 --> 00:07:15.422
+Eighty-five percent,
+
+00:07:16.002 --> 00:07:20.802
+seventy-six percent, with a transmission voltage of only thirty-five.
+
+00:07:21.382 --> 00:07:24.966
+The higher current in the network costs more than the tap gains.
+
+00:07:25.206 --> 00:07:29.814
+But the controller only sees that the voltage is too low, and continues.
+
+00:07:30.054 --> 00:07:33.233
+In such a case, the tap changers must be blocked.
+
+00:07:34.573 --> 00:07:38.818
+As long as generators hold their voltage, the network is strong.
+
+00:07:39.398 --> 00:07:43.284
+When a generator reaches its field limit, the voltage is no
+
+00:07:43.284 --> 00:07:47.697
+longer held at its terminals, but behind its synchronous reactance.
+
+00:07:48.277 --> 00:07:52.693
+The electrical distance to a fixed voltage becomes suddenly longer.
+
+00:07:52.933 --> 00:07:55.749
+The network is weaker from one moment to the next.
+
+00:07:56.329 --> 00:08:00.446
+Then the next generator must help, and reaches its own limit sooner.
+
+00:08:00.686 --> 00:08:02.926
+This chain is typical for a collapse.
+
+00:08:04.266 --> 00:08:06.314
+Example nineteen point five.
+
+00:08:06.554 --> 00:08:11.994
+We take the four-bus system of chapter eleven, and multiply all loads by k.
+
+00:08:12.234 --> 00:08:15.903
+Generator two can deliver at most one point five.
+
+00:08:16.483 --> 00:08:18.531
+This is the power flow that we know.
+
+00:08:19.111 --> 00:08:20.797
+Twenty percent more load.
+
+00:08:21.377 --> 00:08:22.763
+Forty percent more.
+
+00:08:23.003 --> 00:08:24.625
+Bus two is still held.
+
+00:08:25.205 --> 00:08:28.682
+At fifty percent, generator two reaches its limit.
+
+00:08:29.262 --> 00:08:33.870
+Now all voltages fall, and generator one must deliver much more.
+
+00:08:34.450 --> 00:08:36.178
+It delivers more than four,
+
+00:08:36.758 --> 00:08:38.081
+and almost six.
+
+00:08:38.321 --> 00:08:39.793
+We are close to the end.
+
+00:08:41.133 --> 00:08:45.015
+The nose lies at two point zero two times the normal load.
+
+00:08:45.255 --> 00:08:49.885
+Without the limit of generator two, it would lie at two point two seven.
+
+00:08:50.465 --> 00:08:53.366
+Look at the reactive power of generator one.
+
+00:08:53.606 --> 00:08:58.406
+For the first forty percent of load, it rises by forty-six megavars.
+
+00:08:58.986 --> 00:09:02.591
+For the last ten percent, by one hundred forty-seven.
+
+00:09:03.171 --> 00:09:08.121
+So rapidly growing reactive generation is a better alarm than the voltage.
+
+00:09:08.361 --> 00:09:12.051
+A control center should watch the reserves of its generators.
+
+00:09:13.391 --> 00:09:15.077
+How do we find the limit?
+
+00:09:15.317 --> 00:09:22.293
+Near the nose, the ordinary power flow fails, because its Jacobian becomes singular exactly there.
+
+00:09:22.873 --> 00:09:28.035
+The first method simply repeats the power flow, with smaller and smaller steps of load.
+
+00:09:28.615 --> 00:09:31.410
+The second is the continuation power flow.
+
+00:09:31.650 --> 00:09:34.445
+A predictor follows the tangent of the curve.
+
+00:09:34.685 --> 00:09:39.634
+A corrector solves the power flow, with one voltage fixed instead of the load.
+
+00:09:39.874 --> 00:09:43.735
+So it passes around the nose, and finds the lower branch too.
+
+00:09:44.315 --> 00:09:46.342
+The third is modal analysis.
+
+00:09:46.582 --> 00:09:51.403
+Reduce the Jacobian to the relation between reactive power and voltage.
+
+00:09:51.983 --> 00:09:56.357
+If its smallest eigenvalue is positive, the system is stable.
+
+00:09:56.597 --> 00:09:58.111
+Zero is the limit.
+
+00:09:58.351 --> 00:10:04.090
+The participation factors of this eigenvalue show which buses belong to the weak area.
+
+00:10:05.430 --> 00:10:07.457
+Example nineteen point six.
+
+00:10:07.697 --> 00:10:10.065
+The same system, with growing load.
+
+00:10:10.645 --> 00:10:13.930
+At normal load, the eigenvalue is almost ten.
+
+00:10:14.510 --> 00:10:17.049
+At forty-five percent more, still eight.
+
+00:10:17.629 --> 00:10:24.007
+Then generator two loses its voltage control, and the eigenvalue jumps down to five.
+
+00:10:24.587 --> 00:10:26.721
+Four at seventy-five percent more,
+
+00:10:27.301 --> 00:10:28.623
+three at ninety,
+
+00:10:29.203 --> 00:10:30.867
+one point four at two,
+
+00:10:31.447 --> 00:10:33.325
+and almost zero at the nose.
+
+00:10:33.565 --> 00:10:39.175
+The last column shows how strongly the voltage of bus three reacts to reactive power.
+
+00:10:39.415 --> 00:10:41.122
+At the end, it explodes.
+
+00:10:41.702 --> 00:10:45.969
+The participation factors of buses three and four are the largest.
+
+00:10:46.209 --> 00:10:48.129
+That is where support is needed.
+
+00:10:49.469 --> 00:10:51.986
+A classical event proceeds in phases.
+
+00:10:52.566 --> 00:10:57.622
+Before it, there is a hot day with high load, and one line is out for maintenance.
+
+00:10:57.862 --> 00:11:00.379
+All capacitors are already switched on.
+
+00:11:00.959 --> 00:11:01.983
+Phase one.
+
+00:11:02.223 --> 00:11:04.463
+A line or generator is lost.
+
+00:11:04.703 --> 00:11:06.282
+The neighbors take over.
+
+00:11:06.522 --> 00:11:09.445
+Voltages fall, and the load falls with them.
+
+00:11:09.685 --> 00:11:13.695
+Generators raise their excitation above the permanent limit.
+
+00:11:14.275 --> 00:11:15.363
+Phase two.
+
+00:11:15.603 --> 00:11:20.190
+Tap changers restore the distribution voltage, and the load returns.
+
+00:11:20.430 --> 00:11:22.798
+Transmission voltages fall further.
+
+00:11:23.038 --> 00:11:27.945
+Capacitors deliver less, because their output depends on the voltage squared.
+
+00:11:28.525 --> 00:11:29.698
+Phase three.
+
+00:11:29.938 --> 00:11:34.909
+Limiters bring one generator after another back to its rated field current.
+
+00:11:35.489 --> 00:11:37.558
+Phase four takes only seconds.
+
+00:11:37.798 --> 00:11:38.993
+Motors stall.
+
+00:11:39.233 --> 00:11:45.185
+Distance relays see low voltage and high current as a fault in zone three, and trip lines.
+
+00:11:45.425 --> 00:11:46.918
+The area is dark.
+
+00:11:47.498 --> 00:11:50.527
+In phase two, everything looks almost stable.
+
+00:11:50.767 --> 00:11:54.842
+This is the time in which an operator can still save the system.
+
+00:11:55.082 --> 00:11:58.026
+After phase three, it is usually too late.
+
+00:11:59.366 --> 00:12:03.249
+The torque of an induction motor varies with the voltage squared.
+
+00:12:03.489 --> 00:12:08.246
+After a fault, the motor has slowed down, and draws a high reactive current.
+
+00:12:08.486 --> 00:12:10.257
+This keeps the voltage low.
+
+00:12:10.837 --> 00:12:14.335
+If its torque is now below that of its load, it stalls.
+
+00:12:14.915 --> 00:12:21.571
+Small air conditioners stall within three to five cycles, when the voltage is below about sixty percent.
+
+00:12:21.811 --> 00:12:27.486
+They remain connected until their thermal protection acts, after five to twenty seconds.
+
+00:12:28.066 --> 00:12:31.565
+This is called fault-induced delayed voltage recovery.
+
+00:12:32.145 --> 00:12:37.355
+Here only fast devices help: static compensators, faster fault clearing,
+
+00:12:37.355 --> 00:12:41.190
+and undervoltage load shedding within a second or so.
+
+00:12:42.530 --> 00:12:43.767
+A scenario.
+
+00:12:44.007 --> 00:12:49.149
+A fault on a line of one hundred fifteen kilovolts is cleared in five cycles.
+
+00:12:49.389 --> 00:12:51.394
+But the voltage does not return.
+
+00:12:51.634 --> 00:12:58.162
+It stays at sixty-five percent for twelve seconds, because thousands of air conditioners have stalled.
+
+00:12:58.742 --> 00:13:00.769
+Then their thermal switches open.
+
+00:13:01.009 --> 00:13:06.001
+The load drops by a quarter, and the voltage jumps to one hundred twelve percent.
+
+00:13:06.581 --> 00:13:13.258
+The capacitors that were switched on during the low voltage are now too many, and some trip by overvoltage.
+
+00:13:13.838 --> 00:13:17.998
+When the motors come back after some minutes, the voltage falls again.
+
+00:13:18.578 --> 00:13:20.498
+The planners add a STATCOM.
+
+00:13:20.738 --> 00:13:26.818
+It can supply one hundred megavars during the event, and absorb as much immediately afterward.
+
+00:13:27.058 --> 00:13:29.042
+A capacitor cannot do that.
+
+00:13:30.382 --> 00:13:32.686
+Finally, how do we prevent a collapse?
+
+00:13:33.266 --> 00:13:36.061
+Keep a reactive reserve in the generators.
+
+00:13:36.301 --> 00:13:39.735
+Use capacitors for the base, and keep the machines free.
+
+00:13:40.315 --> 00:13:44.667
+Switch capacitors early, because their output falls with the voltage.
+
+00:13:45.247 --> 00:13:47.893
+Static compensators act within cycles.
+
+00:13:48.473 --> 00:13:53.465
+The output of series capacitors rises with the current, just when it is needed.
+
+00:13:54.045 --> 00:13:58.205
+Block the tap changers, and accept a lower voltage at the customer.
+
+00:13:58.785 --> 00:14:01.259
+Move generation nearer to the load.
+
+00:14:01.839 --> 00:14:06.031
+And the last defense is undervoltage load shedding, for example
+
+00:14:06.031 --> 00:14:09.690
+in steps of five percent, after three to eight seconds.
+
+00:14:11.030 --> 00:14:13.057
+Example nineteen point seven.
+
+00:14:13.297 --> 00:14:15.579
+We put shunt capacitors at the load.
+
+00:14:15.819 --> 00:14:20.235
+Seen from the load, the source becomes higher, but its reactance larger.
+
+00:14:20.815 --> 00:14:25.103
+The maximum power rises by one over one minus X B.
+
+00:14:25.683 --> 00:14:29.950
+For our simple system, with power factor zero point nine five:
+
+00:14:30.530 --> 00:14:32.813
+without capacitors, ninety percent,
+
+00:14:33.393 --> 00:14:36.123
+with twenty-five megavars, one hundred,
+
+00:14:36.703 --> 00:14:39.733
+and with fifty megavars, one hundred thirteen.
+
+00:14:40.313 --> 00:14:43.769
+Fifty megavars give twenty-five percent more power.
+
+00:14:44.009 --> 00:14:47.529
+Yet the critical voltage climbs toward the normal range.
+
+00:14:47.769 --> 00:14:51.118
+So capacitors help, but they also hide the danger.
+
+00:14:52.458 --> 00:14:53.930
+A last scenario.
+
+00:14:54.170 --> 00:14:58.863
+An area with two thousand megawatts loses its most important line.
+
+00:14:59.103 --> 00:15:02.965
+The study shows that ninety megawatts of margin are missing.
+
+00:15:03.545 --> 00:15:10.329
+If one hundred fifty megawatts are shed within five seconds, the voltage returns to ninety-six percent.
+
+00:15:10.909 --> 00:15:16.114
+After half an hour, with gas turbines running, all customers have supply again.
+
+00:15:16.694 --> 00:15:20.257
+Without shedding, the tap changers would restore the load.
+
+00:15:20.497 --> 00:15:24.657
+In four minutes, the entire two thousand megawatts would be lost.
+
+00:15:25.237 --> 00:15:27.199
+And perhaps for ten hours.
+
+00:15:28.539 --> 00:15:29.670
+To summarize.
+
+00:15:29.910 --> 00:15:32.513
+Reactive power is needed where the load is.
+
+00:15:33.093 --> 00:15:35.631
+The nose of the P V curve is the limit.
+
+00:15:35.871 --> 00:15:39.007
+Measure the margin after the worst contingency.
+
+00:15:39.587 --> 00:15:42.190
+Good voltage is no proof of safety.
+
+00:15:42.430 --> 00:15:44.179
+Watch the reactive reserves.
+
+00:15:44.759 --> 00:15:49.965
+Tap changers can make things worse, and generators at their limit weaken the network.
+
+00:15:50.545 --> 00:15:53.787
+The last defense is undervoltage load shedding.
+
+00:15:54.027 --> 00:15:56.630
+The practice problems are on the chapter page.
+
+00:15:56.870 --> 00:16:01.606
+The last chapter shows the fast devices that power electronics gives us.

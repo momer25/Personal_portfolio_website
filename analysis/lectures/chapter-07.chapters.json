@@ -1,0 +1,159 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 26.99,
+  "title": "Three models by length",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 65.05,
+  "title": "The ABCD constants",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 112.56,
+  "title": "The short line",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 159.05,
+  "title": "Example 7.1: 40 km of 230 kV line",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 207.1,
+  "title": "The medium line: nominal \u03c0",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 241.54,
+  "title": "Example 7.2: the same line, 160 km long",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 291.15,
+  "title": "The long line: exact solution",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 341.92,
+  "title": "What the two terms mean",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 379.55,
+  "title": "Example 7.3: constants of the 230 kV line",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 427.5,
+  "title": "Hyperbolic form and equivalent \u03c0",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 464.33,
+  "title": "Computing with a complex argument",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 499.21,
+  "title": "Example 7.4: 400 km by three methods",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 552.6,
+  "title": "Surge impedance loading",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 595.83,
+  "title": "Typical values",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 635.61,
+  "title": "Example 7.5: the open line, the Ferranti effect",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 680.21,
+  "title": "Power flow through a line",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 721.91,
+  "title": "Example 7.6: how much can 400 km carry?",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 771.65,
+  "title": "Three limits of a line",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 816.81,
+  "title": "Reactive compensation",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 867.31,
+  "title": "Example 7.7: both kinds on the 400 km line",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 916.59,
+  "title": "Scenario: the reactor switched out too early",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 951.09,
+  "title": "Summary",
+  "sections": []
+ }
+]

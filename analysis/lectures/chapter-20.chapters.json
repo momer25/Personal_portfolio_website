@@ -1,0 +1,180 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 25.27,
+  "title": "The idea of FACTS",
+  "sections": [
+   "20.1"
+  ]
+ },
+ {
+  "t": 66.32,
+  "title": "Which limit restricts the line?",
+  "sections": [
+   "20.1"
+  ]
+ },
+ {
+  "t": 96.76,
+  "title": "Two families",
+  "sections": [
+   "20.2"
+  ]
+ },
+ {
+  "t": 140.73,
+  "title": "Switched and controlled elements",
+  "sections": [
+   "20.3"
+  ]
+ },
+ {
+  "t": 182.73,
+  "title": "The thyristor-controlled reactor",
+  "sections": [
+   "20.3"
+  ]
+ },
+ {
+  "t": 228.33,
+  "title": "The static var compensator",
+  "sections": [
+   "20.4"
+  ]
+ },
+ {
+  "t": 277.35,
+  "title": "Example 20.1: how far does it hold the voltage?",
+  "sections": [
+   "20.4"
+  ]
+ },
+ {
+  "t": 332.08,
+  "title": "The voltage-source converter",
+  "sections": [
+   "20.5"
+  ]
+ },
+ {
+  "t": 378.32,
+  "title": "Three phases, and better waves",
+  "sections": [
+   "20.5"
+  ]
+ },
+ {
+  "t": 425.12,
+  "title": "Two technologies for HVDC",
+  "sections": [
+   "20.5"
+  ]
+ },
+ {
+  "t": 466.01,
+  "title": "The STATCOM",
+  "sections": [
+   "20.6"
+  ]
+ },
+ {
+  "t": 504.87,
+  "title": "Example 20.2: 12% moves everything",
+  "sections": [
+   "20.6"
+  ]
+ },
+ {
+  "t": 548.68,
+  "title": "Control in d and q",
+  "sections": [
+   "20.6"
+  ]
+ },
+ {
+  "t": 599.93,
+  "title": "Hybrid solutions and coordination",
+  "sections": [
+   "20.7"
+  ]
+ },
+ {
+  "t": 650.53,
+  "title": "Unbalanced voltages and the current limit",
+  "sections": [
+   "20.8"
+  ]
+ },
+ {
+  "t": 700.88,
+  "title": "Series compensation: the TCSC",
+  "sections": [
+   "20.9"
+  ]
+ },
+ {
+  "t": 745.66,
+  "title": "Example 20.4: a module of 15 \u03a9",
+  "sections": [
+   "20.9"
+  ]
+ },
+ {
+  "t": 799.62,
+  "title": "The SSSC",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 848.98,
+  "title": "The dynamic voltage restorer",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 913.66,
+  "title": "The unified power flow controller",
+  "sections": [
+   "20.11"
+  ]
+ },
+ {
+  "t": 946.44,
+  "title": "Example 20.7: a circle of operating points",
+  "sections": [
+   "20.11"
+  ]
+ },
+ {
+  "t": 991.51,
+  "title": "Related converters",
+  "sections": [
+   "20.11"
+  ]
+ },
+ {
+  "t": 1022.42,
+  "title": "Choosing a device",
+  "sections": [
+   "20.12"
+  ]
+ },
+ {
+  "t": 1064.89,
+  "title": "Scenario: a wind farm behind a weak line",
+  "sections": [
+   "20.12"
+  ]
+ },
+ {
+  "t": 1112.69,
+  "title": "Summary",
+  "sections": []
+ }
+]

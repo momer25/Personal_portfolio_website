@@ -1,0 +1,553 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.079
+Welcome to chapter thirteen, symmetrical components and sequence networks.
+
+00:00:05.659 --> 00:00:08.603
+Three unequal phasors are hard to handle.
+
+00:00:08.843 --> 00:00:10.763
+Three balanced sets are easy.
+
+00:00:11.003 --> 00:00:12.923
+We replace one by the other.
+
+00:00:13.163 --> 00:00:16.854
+Then we find how each piece of equipment answers to each set.
+
+00:00:17.434 --> 00:00:22.917
+These are sections thirteen point one to thirteen point eight, with seven worked examples.
+
+00:00:24.257 --> 00:00:28.331
+Any three phasors can be written as the sum of three balanced sets.
+
+00:00:28.571 --> 00:00:36.273
+The positive sequence has equal magnitudes, one hundred twenty degrees apart, in the normal order a, b, c.
+
+00:00:36.853 --> 00:00:41.482
+The negative sequence is the same, but in the reversed order a, c, b.
+
+00:00:42.062 --> 00:00:47.438
+The zero sequence consists of three equal phasors that point in the same direction.
+
+00:00:48.018 --> 00:00:53.202
+By V zero, V one and V two we always mean the components of phase a.
+
+00:00:53.442 --> 00:00:56.599
+Those of the other phases follow by rotation.
+
+00:00:57.939 --> 00:01:02.291
+The operator a rotates a phasor by one hundred twenty degrees.
+
+00:01:02.531 --> 00:01:05.710
+Used twice, it rotates by two hundred forty.
+
+00:01:05.950 --> 00:01:08.254
+One plus a plus a squared is zero.
+
+00:01:08.834 --> 00:01:10.391
+This is the synthesis.
+
+00:01:10.631 --> 00:01:13.554
+Phase a is simply the sum of the three components.
+
+00:01:13.794 --> 00:01:15.949
+For the others, we rotate them first.
+
+00:01:16.529 --> 00:01:18.342
+And this is the analysis.
+
+00:01:18.582 --> 00:01:21.035
+V zero is one third of the sum.
+
+00:01:21.275 --> 00:01:28.507
+For V one, rotate phase b forward by one hundred twenty degrees, and phase c by two hundred forty.
+
+00:01:28.747 --> 00:01:30.774
+For V two, the other way round.
+
+00:01:31.354 --> 00:01:33.573
+Currents use the same matrices.
+
+00:01:34.913 --> 00:01:36.769
+There are direct consequences.
+
+00:01:37.009 --> 00:01:39.825
+The neutral current is three times I zero.
+
+00:01:40.065 --> 00:01:45.441
+In a three-wire circuit without a neutral path, there is no zero sequence current.
+
+00:01:46.021 --> 00:01:49.157
+Line-to-line voltages always add to zero.
+
+00:01:49.397 --> 00:01:51.743
+So they never contain a zero sequence.
+
+00:01:52.323 --> 00:01:55.886
+And the components are not only a tool for calculation.
+
+00:01:56.126 --> 00:01:57.278
+They are real.
+
+00:01:57.518 --> 00:02:01.849
+Negative sequence current heats the rotors of generators and motors.
+
+00:02:02.429 --> 00:02:09.426
+And relays measure I zero and I two directly, because in normal operation both are almost zero.
+
+00:02:10.766 --> 00:02:12.793
+Example thirteen point one.
+
+00:02:13.033 --> 00:02:19.945
+Three unequal currents: one hundred, eighty, and ninety amperes, with angles that are not quite regular.
+
+00:02:20.525 --> 00:02:23.618
+One third of the sum is nine point eight amperes.
+
+00:02:23.858 --> 00:02:25.522
+That is the zero sequence.
+
+00:02:26.102 --> 00:02:30.262
+Rotate and add: the positive sequence is ninety amperes.
+
+00:02:30.842 --> 00:02:35.045
+Rotate the other way: the negative sequence is five point four.
+
+00:02:35.625 --> 00:02:38.078
+In the neutral flow twenty-nine amperes.
+
+00:02:38.658 --> 00:02:42.114
+The negative sequence is six percent of the positive.
+
+00:02:42.354 --> 00:02:48.093
+That is already near the continuous limit of a generator, usually five to ten percent.
+
+00:02:49.433 --> 00:02:51.353
+Example thirteen point two.
+
+00:02:51.593 --> 00:02:54.942
+A heater without a neutral, and phase c is open.
+
+00:02:55.182 --> 00:02:58.190
+The current flows in through a, and back through b.
+
+00:02:58.770 --> 00:03:01.607
+There is no neutral, so no zero sequence.
+
+00:03:02.187 --> 00:03:06.667
+Positive and negative sequence are equal: fifty-eight amperes each.
+
+00:03:07.247 --> 00:03:09.594
+In phase c, they cancel each other.
+
+00:03:09.834 --> 00:03:11.967
+That is why no current flows there.
+
+00:03:12.547 --> 00:03:17.006
+So a single-phase load is, seen in this way, half negative sequence.
+
+00:03:17.586 --> 00:03:21.213
+And this is why a motor overheats when one fuse blows.
+
+00:03:22.553 --> 00:03:28.334
+The power of the three phases is three times the sum of the powers of the three sequences.
+
+00:03:28.914 --> 00:03:30.749
+There are no mixed products.
+
+00:03:30.989 --> 00:03:33.378
+Each sequence carries its own power.
+
+00:03:33.958 --> 00:03:38.118
+In per unit, on the three-phase base, the factor three disappears.
+
+00:03:38.698 --> 00:03:42.090
+Example thirteen point three, a check with numbers.
+
+00:03:42.330 --> 00:03:45.957
+Three unequal voltages, and three unequal currents.
+
+00:03:46.537 --> 00:03:52.830
+Added phase by phase, the power is two point four six, plus j one point zero two.
+
+00:03:53.410 --> 00:03:57.186
+Compute the components, multiply them in pairs, and add.
+
+00:03:57.426 --> 00:04:00.370
+Three times the sum is again the same number.
+
+00:04:01.710 --> 00:04:04.611
+Now we ask how equipment answers to each set.
+
+00:04:04.851 --> 00:04:08.457
+Take a balanced wye load, with an impedance in the neutral.
+
+00:04:08.697 --> 00:04:14.649
+The neutral current, three I zero, causes a voltage that appears in all three phases.
+
+00:04:15.229 --> 00:04:21.181
+So the neutral impedance counts three times in the zero sequence, and not at all in the others.
+
+00:04:21.761 --> 00:04:25.067
+The connection decides the zero sequence impedance.
+
+00:04:25.647 --> 00:04:27.973
+Solidly grounded: the same Z.
+
+00:04:28.553 --> 00:04:32.009
+Grounded through an impedance: Z plus three Z n.
+
+00:04:32.589 --> 00:04:34.317
+Ungrounded: infinite.
+
+00:04:34.897 --> 00:04:38.182
+And a delta: also infinite, seen from outside.
+
+00:04:38.762 --> 00:04:41.109
+This is the whole secret of the method.
+
+00:04:41.349 --> 00:04:44.378
+Balanced equipment does not mix the sequences.
+
+00:04:44.618 --> 00:04:47.839
+Three coupled equations become three separate ones.
+
+00:04:49.179 --> 00:04:54.769
+A transposed line has equal self impedances, and equal mutual impedances.
+
+00:04:55.349 --> 00:05:00.426
+In the positive and the negative sequence, the mutual impedance is subtracted.
+
+00:05:00.666 --> 00:05:03.333
+In the zero sequence, it is added twice.
+
+00:05:03.913 --> 00:05:04.617
+Why?
+
+00:05:04.857 --> 00:05:09.891
+In a balanced set, the currents of the other two phases weaken the flux of the first.
+
+00:05:10.131 --> 00:05:14.697
+In zero sequence, all three flow in the same direction, and strengthen it.
+
+00:05:15.277 --> 00:05:20.290
+So on overhead lines, X zero is two to three and a half times X one.
+
+00:05:20.530 --> 00:05:23.218
+The capacitance behaves the other way round.
+
+00:05:23.798 --> 00:05:25.761
+Example thirteen point four.
+
+00:05:26.001 --> 00:05:32.323
+A self impedance of zero point five, and a mutual impedance of zero point two, give
+
+00:05:32.323 --> 00:05:38.417
+a positive sequence of zero point three, and a zero sequence of zero point nine.
+
+00:05:38.997 --> 00:05:46.442
+And this factor, here zero point six seven, is the zero sequence compensation of ground distance relays.
+
+00:05:47.782 --> 00:05:51.473
+Three separate circuits describe the machine at its terminals.
+
+00:05:52.053 --> 00:05:56.490
+The positive sequence network is the only one with a voltage source.
+
+00:05:56.730 --> 00:05:59.439
+Machines are built to generate a balanced set.
+
+00:05:59.679 --> 00:06:02.687
+The reactance depends on the time that interests us.
+
+00:06:03.267 --> 00:06:07.982
+In negative sequence, the field runs against the rotor at twice the speed.
+
+00:06:08.222 --> 00:06:10.057
+The flux cannot enter the rotor.
+
+00:06:10.297 --> 00:06:13.625
+So X two is close to the subtransient reactance.
+
+00:06:14.205 --> 00:06:19.666
+In zero sequence, the three equal currents almost cancel their flux in the air gap.
+
+00:06:19.906 --> 00:06:21.677
+So X zero is small.
+
+00:06:21.917 --> 00:06:25.181
+The neutral impedance comes in series, three times.
+
+00:06:26.521 --> 00:06:28.291
+These are typical values.
+
+00:06:28.871 --> 00:06:36.551
+For turbine generators, X two is equal to the subtransient reactance, and X zero is only a few percent.
+
+00:06:37.131 --> 00:06:40.630
+Hydro generators have somewhat larger values.
+
+00:06:41.210 --> 00:06:43.258
+And large motors are similar.
+
+00:06:43.838 --> 00:06:45.886
+Example thirteen point five.
+
+00:06:46.126 --> 00:06:48.473
+A generator with these reactances.
+
+00:06:48.713 --> 00:06:52.937
+A three-phase fault at its terminals draws five point five six.
+
+00:06:53.517 --> 00:06:57.954
+A line-to-ground fault, with a solid neutral, draws seven point one.
+
+00:06:58.194 --> 00:07:01.458
+That is higher, and the windings are not built for it.
+
+00:07:02.038 --> 00:07:06.409
+With a small reactor in the neutral, X zero becomes zero point
+
+00:07:06.409 --> 00:07:10.145
+two one, and the current falls to five point two six.
+
+00:07:10.385 --> 00:07:12.305
+That is what the reactor is for.
+
+00:07:13.645 --> 00:07:19.405
+In positive and negative sequence, every transformer is just its leakage reactance.
+
+00:07:19.645 --> 00:07:23.911
+Only the phase shift of wye-delta units has opposite signs.
+
+00:07:24.151 --> 00:07:27.714
+In zero sequence, the connection decides everything.
+
+00:07:27.954 --> 00:07:30.279
+Three rules explain all cases.
+
+00:07:30.859 --> 00:07:31.862
+Rule one.
+
+00:07:32.102 --> 00:07:37.777
+In a wye winding, zero sequence current can flow only if the neutral is grounded.
+
+00:07:38.357 --> 00:07:39.445
+Rule two.
+
+00:07:39.685 --> 00:07:43.439
+Current in one winding needs a balancing current in the other.
+
+00:07:44.019 --> 00:07:45.171
+Rule three.
+
+00:07:45.411 --> 00:07:51.001
+In a delta, zero sequence current can circulate, but it does not leave to the lines.
+
+00:07:52.341 --> 00:07:53.898
+Now apply the rules.
+
+00:07:54.138 --> 00:07:58.959
+Grounded wye, grounded wye: the current passes through, from line to line.
+
+00:07:59.539 --> 00:08:05.406
+Grounded wye, ungrounded wye: the second winding cannot carry a balancing current.
+
+00:08:05.646 --> 00:08:07.289
+So the circuit is open.
+
+00:08:07.869 --> 00:08:12.839
+Grounded wye, delta: the delta balances the current by circulation.
+
+00:08:13.079 --> 00:08:16.706
+So seen from the wye side, there is a path to the reference.
+
+00:08:16.946 --> 00:08:19.463
+On the delta side, the circuit is open.
+
+00:08:20.043 --> 00:08:23.222
+Without a grounded neutral, both sides are open.
+
+00:08:23.802 --> 00:08:27.535
+An impedance in the neutral adds three times its value.
+
+00:08:28.115 --> 00:08:29.225
+Remember this.
+
+00:08:29.465 --> 00:08:33.113
+A grounded wye, delta transformer is a ground source.
+
+00:08:33.353 --> 00:08:39.049
+It supplies ground fault current on its wye side, even with no generation behind it.
+
+00:08:40.389 --> 00:08:41.477
+Two cautions.
+
+00:08:41.717 --> 00:08:45.390
+In three-phase units with a core of three legs, the zero
+
+00:08:45.390 --> 00:08:49.589
+sequence flux must leave the core, and returns through the tank.
+
+00:08:50.169 --> 00:08:53.390
+The tank acts like a delta winding of high reactance.
+
+00:08:53.630 --> 00:08:56.809
+So X zero is a little smaller than X one.
+
+00:08:57.049 --> 00:09:02.425
+And even a unit with one ungrounded wye lets some zero sequence current through.
+
+00:09:03.005 --> 00:09:07.536
+For three-winding transformers, use the T circuit of chapter two
+
+00:09:07.536 --> 00:09:11.218
+in all sequences, and connect each arm by the rules.
+
+00:09:11.798 --> 00:09:16.289
+The usual autotransformer with a delta tertiary has two arms to
+
+00:09:16.289 --> 00:09:20.139
+the lines, and its tertiary arm goes to the reference.
+
+00:09:21.479 --> 00:09:24.402
+For each sequence, we draw a complete equivalent.
+
+00:09:24.642 --> 00:09:29.250
+The positive sequence network is the one of chapter twelve, with sources.
+
+00:09:29.830 --> 00:09:35.846
+The negative sequence network is the same, but without sources, and with X two for the machines.
+
+00:09:36.426 --> 00:09:40.550
+For the zero sequence network, go from element to element, and
+
+00:09:40.550 --> 00:09:43.743
+ask at each one whether a path to ground exists.
+
+00:09:44.323 --> 00:09:48.462
+Lines enter with Z zero, and neutral impedances threefold.
+
+00:09:49.802 --> 00:09:51.743
+Example thirteen point six.
+
+00:09:51.983 --> 00:09:56.869
+We extend the three-bus system of chapter twelve by its zero sequence data.
+
+00:09:57.449 --> 00:10:00.030
+Generator one is solidly grounded.
+
+00:10:00.610 --> 00:10:06.413
+Its transformer has the delta on the generator side, and the grounded wye on the high side.
+
+00:10:06.993 --> 00:10:08.251
+Generator two,
+
+00:10:08.831 --> 00:10:11.349
+and its transformer of the same kind.
+
+00:10:11.929 --> 00:10:16.665
+The lines have a zero sequence reactance three times the positive one.
+
+00:10:17.245 --> 00:10:18.546
+Line two three,
+
+00:10:19.126 --> 00:10:20.619
+and line one three.
+
+00:10:21.199 --> 00:10:25.551
+In positive sequence, generator and transformer are in series.
+
+00:10:25.791 --> 00:10:28.821
+We get the ten and fifteen percent of chapter twelve.
+
+00:10:30.161 --> 00:10:32.379
+This is the zero sequence network.
+
+00:10:32.619 --> 00:10:35.499
+The generators stand behind delta windings.
+
+00:10:35.739 --> 00:10:37.446
+They do not appear at all.
+
+00:10:38.026 --> 00:10:45.045
+The paths to the reference are the two transformers: four percent at bus one, and five percent at bus three.
+
+00:10:45.625 --> 00:10:47.673
+This is its impedance matrix.
+
+00:10:48.253 --> 00:10:51.815
+Compare the diagonal with that of the positive sequence.
+
+00:10:52.395 --> 00:10:56.705
+Near the grounded transformers, Z zero is smaller than Z one.
+
+00:10:56.945 --> 00:10:59.611
+In the middle of the lines, it is larger.
+
+00:10:59.851 --> 00:11:02.646
+Chapter fourteen shows what follows from this.
+
+00:11:03.986 --> 00:11:07.933
+How do we follow a fault current through a wye-delta transformer?
+
+00:11:08.173 --> 00:11:11.863
+Shift the sequences separately, and then combine them again.
+
+00:11:12.443 --> 00:11:17.643
+If the high side leads by thirty degrees in positive sequence, then on the way
+
+00:11:17.643 --> 00:11:23.643
+to the low side the positive sequence turns back, and the negative sequence turns forward.
+
+00:11:23.883 --> 00:11:26.017
+The zero sequence does not pass.
+
+00:11:26.597 --> 00:11:28.623
+Example thirteen point seven.
+
+00:11:28.863 --> 00:11:34.218
+For a ground fault on the high side, these sequence currents flow through transformer one.
+
+00:11:34.798 --> 00:11:40.750
+On the high side, that is a large current in phase a, and almost nothing in b and c.
+
+00:11:41.330 --> 00:11:45.670
+On the generator side, phase a carries two point four four, phase
+
+00:11:45.670 --> 00:11:49.543
+b the same in the opposite direction, and phase c nothing.
+
+00:11:50.123 --> 00:11:55.841
+A line-to-ground fault on the wye side looks like a line-to-line current on the delta side.
+
+00:11:56.081 --> 00:11:59.131
+A relay there sees no ground current at all.
+
+00:12:00.471 --> 00:12:01.602
+To summarize.
+
+00:12:01.842 --> 00:12:04.637
+Three balanced sets replace any three phasors.
+
+00:12:04.877 --> 00:12:07.693
+The neutral current is three times I zero.
+
+00:12:08.273 --> 00:12:10.513
+Balanced equipment does not mix them.
+
+00:12:11.093 --> 00:12:14.186
+Only the positive sequence network has sources.
+
+00:12:14.766 --> 00:12:20.569
+In zero sequence, look for the path to ground, and count neutral impedances three times.
+
+00:12:21.149 --> 00:12:24.797
+A grounded wye, delta transformer is a ground source.
+
+00:12:25.037 --> 00:12:27.639
+The practice problems are on the chapter page.
+
+00:12:27.879 --> 00:12:33.426
+In the next chapter, we connect the three networks, and compute every unsymmetrical fault.

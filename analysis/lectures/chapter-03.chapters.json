@@ -1,0 +1,124 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 24.69,
+  "title": "Construction",
+  "sections": [
+   "3.1"
+  ]
+ },
+ {
+  "t": 82.04,
+  "title": "Where the field current comes from",
+  "sections": [
+   "3.1"
+  ]
+ },
+ {
+  "t": 125.0,
+  "title": "Speed, frequency and induced voltage",
+  "sections": [
+   "3.2"
+  ]
+ },
+ {
+  "t": 198.31,
+  "title": "Armature reaction and the synchronous reactance",
+  "sections": [
+   "3.3"
+  ]
+ },
+ {
+  "t": 253.24,
+  "title": "Reading the phasor diagram",
+  "sections": [
+   "3.3"
+  ]
+ },
+ {
+  "t": 299.41,
+  "title": "Tests: open circuit and short circuit",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 362.3,
+  "title": "Example 3.3: from test data to reactances",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 417.2,
+  "title": "Power and torque",
+  "sections": [
+   "3.5"
+  ]
+ },
+ {
+  "t": 466.68,
+  "title": "Two handles on an infinite bus",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 507.52,
+  "title": "Example 3.4: turning each handle",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 581.31,
+  "title": "The capability diagram",
+  "sections": [
+   "3.7"
+  ]
+ },
+ {
+  "t": 631.45,
+  "title": "Example 3.5: the limits of a real rating",
+  "sections": [
+   "3.7"
+  ]
+ },
+ {
+  "t": 697.12,
+  "title": "Synchronizing",
+  "sections": [
+   "3.8"
+  ]
+ },
+ {
+  "t": 767.18,
+  "title": "Synchronous motors and condensers",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 819.18,
+  "title": "Example 3.7: one motor, three field currents",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 850.52,
+  "title": "Example 3.8: a motor instead of a capacitor bank",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 907.85,
+  "title": "Summary",
+  "sections": []
+ }
+]

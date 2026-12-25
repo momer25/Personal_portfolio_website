@@ -24,6 +24,6 @@ export default [
     text: 'How real stations are protected: single-line, AC, DC and control drawings and settings for lines, buses, banks and generators, with System A and System B relays.' },
   { id: 'automation', url: 'automation/', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters, 14 lectures, 54 worked examples',
     text: 'How a grid is measured, controlled and connected: station networks, DNP3 and IEC 61850, fiber, radio and carrier channels, precise time, control centers and security.' },
-  { id: 'analysis', url: 'analysis/', art: analysis, title: 'Power System Analysis', meta: '20 chapters, 146 worked examples, 207 solved problems',
+  { id: 'analysis', url: 'analysis/', art: analysis, title: 'Power System Analysis', meta: '20 chapters, 20 lectures, 146 worked examples',
     text: 'How a grid is calculated: per unit, transformers, machines and lines, power flow, faults, economic operation, state estimation, stability, voltage collapse and FACTS.' },
 ];

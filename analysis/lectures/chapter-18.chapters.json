@@ -1,0 +1,159 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 29.51,
+  "title": "The stability problem",
+  "sections": [
+   "18.1"
+  ]
+ },
+ {
+  "t": 77.06,
+  "title": "The swing equation",
+  "sections": [
+   "18.2"
+  ]
+ },
+ {
+  "t": 126.86,
+  "title": "Example 18.1: a generator loses its load",
+  "sections": [
+   "18.2"
+  ]
+ },
+ {
+  "t": 171.98,
+  "title": "Machines on a common base",
+  "sections": [
+   "18.3"
+  ]
+ },
+ {
+  "t": 215.54,
+  "title": "The power-angle equation",
+  "sections": [
+   "18.4"
+  ]
+ },
+ {
+  "t": 266.34,
+  "title": "Example 18.3: the three curves",
+  "sections": [
+   "18.4"
+  ]
+ },
+ {
+  "t": 311.45,
+  "title": "Synchronizing power and small oscillations",
+  "sections": [
+   "18.5"
+  ]
+ },
+ {
+  "t": 370.16,
+  "title": "The equal-area criterion",
+  "sections": [
+   "18.6"
+  ]
+ },
+ {
+  "t": 407.34,
+  "title": "The critical clearing angle",
+  "sections": [
+   "18.6"
+  ]
+ },
+ {
+  "t": 441.39,
+  "title": "Example 18.5: critical clearing time",
+  "sections": [
+   "18.6"
+  ]
+ },
+ {
+  "t": 489.23,
+  "title": "Other faults and disturbances",
+  "sections": [
+   "18.7"
+  ]
+ },
+ {
+  "t": 537.05,
+  "title": "Example 18.6: severity by type of fault",
+  "sections": [
+   "18.7"
+  ]
+ },
+ {
+  "t": 572.85,
+  "title": "The classical multimachine model",
+  "sections": [
+   "18.8"
+  ]
+ },
+ {
+  "t": 615.15,
+  "title": "Example 18.7: two generators, one infinite bus",
+  "sections": [
+   "18.8"
+  ]
+ },
+ {
+  "t": 656.28,
+  "title": "Example 18.7: the swing curves",
+  "sections": [
+   "18.8"
+  ]
+ },
+ {
+  "t": 697.73,
+  "title": "Step-by-step solution",
+  "sections": [
+   "18.9"
+  ]
+ },
+ {
+  "t": 743.21,
+  "title": "Example 18.8: the table",
+  "sections": [
+   "18.9"
+  ]
+ },
+ {
+  "t": 782.38,
+  "title": "The swing curves",
+  "sections": [
+   "18.9"
+  ]
+ },
+ {
+  "t": 810.54,
+  "title": "Computer programs",
+  "sections": [
+   "18.10"
+  ]
+ },
+ {
+  "t": 859.92,
+  "title": "What improves transient stability",
+  "sections": [
+   "18.11"
+  ]
+ },
+ {
+  "t": 907.73,
+  "title": "Scenario: a plant at the end of two lines",
+  "sections": [
+   "18.11"
+  ]
+ },
+ {
+  "t": 950.85,
+  "title": "Summary",
+  "sections": []
+ }
+]

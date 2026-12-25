@@ -1,0 +1,667 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.503
+Welcome to chapter three, the synchronous machine in steady state.
+
+00:00:05.083 --> 00:00:08.561
+Nearly all large generators are synchronous machines.
+
+00:00:08.801 --> 00:00:13.796
+In steady state, one voltage behind one reactance explains how they make
+
+00:00:13.796 --> 00:00:18.166
+real power with the turbine, and reactive power with the field.
+
+00:00:18.746 --> 00:00:23.802
+These are sections three point one to three point nine, with eight worked examples.
+
+00:00:25.142 --> 00:00:27.382
+A synchronous machine has two parts.
+
+00:00:27.622 --> 00:00:29.947
+The stator, or armature, is fixed.
+
+00:00:30.187 --> 00:00:33.878
+Its slots hold a three-phase winding that carries the power.
+
+00:00:34.458 --> 00:00:38.319
+The rotor carries the field winding, fed with direct current.
+
+00:00:38.559 --> 00:00:40.885
+It is an electromagnet that turns.
+
+00:00:41.465 --> 00:00:44.366
+Steam and gas turbines drive round rotors.
+
+00:00:44.606 --> 00:00:47.887
+They are long and thin, with two or four poles, and
+
+00:00:47.887 --> 00:00:52.649
+they run at thirty-six hundred or eighteen hundred revolutions per minute.
+
+00:00:52.889 --> 00:00:54.638
+The air gap is uniform.
+
+00:00:55.218 --> 00:00:56.967
+Water turbines are slow.
+
+00:00:57.207 --> 00:01:01.090
+They need many poles, and the coils sit on projecting poles.
+
+00:01:01.330 --> 00:01:05.042
+The air gap is small at the pole and large between the poles.
+
+00:01:05.282 --> 00:01:07.394
+Chapter four shows what that does.
+
+00:01:07.974 --> 00:01:14.075
+Rotors usually also carry damper bars, short-circuited like the cage of an induction motor.
+
+00:01:14.315 --> 00:01:17.750
+At exactly synchronous speed nothing is induced in them.
+
+00:01:17.990 --> 00:01:21.147
+When the rotor swings, their currents oppose the swing.
+
+00:01:22.487 --> 00:01:24.386
+The field needs direct current.
+
+00:01:24.626 --> 00:01:26.738
+There are four ways to supply it.
+
+00:01:27.318 --> 00:01:30.049
+Slip rings and brushes bring it from outside.
+
+00:01:30.289 --> 00:01:31.782
+Simple, but they wear.
+
+00:01:32.362 --> 00:01:37.141
+A brushless exciter is an A C machine on the main shaft, built inside out.
+
+00:01:37.381 --> 00:01:40.602
+Its field stands still, and its armature turns.
+
+00:01:40.842 --> 00:01:44.042
+Rectifiers on the shaft feed the main field directly.
+
+00:01:44.622 --> 00:01:50.809
+A pilot exciter with permanent magnets makes the unit independent of any outside supply.
+
+00:01:51.389 --> 00:01:55.655
+And a static exciter takes power from the terminals through thyristors.
+
+00:01:55.895 --> 00:01:57.389
+It is the fastest.
+
+00:01:57.969 --> 00:02:04.113
+An automatic voltage regulator adjusts the excitation, to hold the terminal voltage.
+
+00:02:05.453 --> 00:02:09.890
+Each pair of poles that passes a coil induces one full cycle.
+
+00:02:10.130 --> 00:02:15.122
+So the frequency is the number of pole pairs times the revolutions per second.
+
+00:02:15.702 --> 00:02:17.537
+We count angles in two ways.
+
+00:02:17.777 --> 00:02:22.063
+One turn of the shaft is three hundred sixty mechanical degrees,
+
+00:02:22.063 --> 00:02:25.947
+but it is that times the pole pairs in electrical degrees.
+
+00:02:26.527 --> 00:02:28.405
+Example three point one.
+
+00:02:28.645 --> 00:02:34.656
+At sixty hertz, two poles run at thirty-six hundred, four poles at eighteen hundred, and
+
+00:02:34.656 --> 00:02:40.805
+a hydro generator with forty-eight poles at only one hundred fifty revolutions per minute.
+
+00:02:41.045 --> 00:02:45.333
+There, one mechanical degree is twenty-four electrical degrees.
+
+00:02:45.913 --> 00:02:50.786
+The RMS voltage of one phase is four point four four, times
+
+00:02:50.786 --> 00:02:56.899
+frequency, times turns, times the winding factor, times the flux per pole.
+
+00:02:57.139 --> 00:03:03.667
+The winding factor, about zero point nine, accounts for coils that are spread over several slots.
+
+00:03:04.247 --> 00:03:06.039
+Example three point two.
+
+00:03:06.279 --> 00:03:12.850
+Eighteen turns and one point eight webers give seven thousand nine hundred forty-one volts per phase.
+
+00:03:13.090 --> 00:03:17.421
+In wye, that is thirteen point seven five kilovolts line to line.
+
+00:03:18.761 --> 00:03:22.409
+With no load, only the field winding produces flux.
+
+00:03:22.649 --> 00:03:26.574
+The terminal voltage equals the excitation voltage, E f.
+
+00:03:27.154 --> 00:03:32.082
+When current flows, the three stator currents together produce a field of their own.
+
+00:03:32.322 --> 00:03:35.479
+It has constant strength and turns at synchronous speed.
+
+00:03:35.719 --> 00:03:38.450
+So it stands still, relative to the rotor.
+
+00:03:38.690 --> 00:03:40.567
+This is armature reaction.
+
+00:03:40.807 --> 00:03:42.749
+It adds to the rotor field.
+
+00:03:43.329 --> 00:03:46.017
+Its effect is exactly that of a reactance.
+
+00:03:46.257 --> 00:03:51.291
+Together with the leakage reactance, it forms the synchronous reactance, X s.
+
+00:03:51.871 --> 00:03:56.074
+And the whole machine becomes one voltage behind one impedance.
+
+00:03:56.314 --> 00:03:59.151
+This is the most useful circuit of the chapter.
+
+00:03:59.731 --> 00:04:04.851
+For turbine generators, X s is between one and two point two per unit.
+
+00:04:05.091 --> 00:04:06.329
+That is large.
+
+00:04:06.569 --> 00:04:12.350
+The resistance is below one percent of it, and we drop it, except when we compute losses.
+
+00:04:13.690 --> 00:04:15.781
+Now read the phasor diagrams.
+
+00:04:16.021 --> 00:04:22.421
+When the generator supplies reactive power, its current lags, and it weakens the field of the rotor.
+
+00:04:22.661 --> 00:04:25.690
+The machine needs a large excitation voltage.
+
+00:04:25.930 --> 00:04:27.743
+We call it overexcited.
+
+00:04:28.323 --> 00:04:33.059
+When it absorbs reactive power, the current leads and strengthens the field.
+
+00:04:33.299 --> 00:04:35.241
+A small excitation is enough.
+
+00:04:35.481 --> 00:04:37.614
+The machine is underexcited.
+
+00:04:38.194 --> 00:04:45.063
+Delta, the angle by which the excitation voltage is ahead of the terminal voltage, is the power angle.
+
+00:04:45.643 --> 00:04:48.481
+And it is not only a mathematical angle.
+
+00:04:48.721 --> 00:04:52.960
+It is the real geometric angle, in electrical degrees, between
+
+00:04:52.960 --> 00:04:56.379
+the rotor and the field that the terminals impose.
+
+00:04:56.619 --> 00:04:58.518
+With a strobe lamp, you can see it.
+
+00:04:59.858 --> 00:05:01.629
+Two tests measure the machine.
+
+00:05:01.869 --> 00:05:08.909
+For the open-circuit characteristic, run at rated speed with open terminals, and raise the field current.
+
+00:05:09.149 --> 00:05:16.167
+The voltage follows a straight line at first, the air-gap line, and then bends, because the iron saturates.
+
+00:05:16.747 --> 00:05:21.057
+For the short-circuit characteristic, short the terminals through ammeters.
+
+00:05:21.297 --> 00:05:22.726
+The curve is straight.
+
+00:05:22.966 --> 00:05:28.470
+In a short circuit, the total flux is very small, and the iron does not saturate.
+
+00:05:29.050 --> 00:05:32.600
+At the same field current, the ratio of open-circuit
+
+00:05:32.600 --> 00:05:37.242
+phase voltage to short-circuit current is the synchronous impedance.
+
+00:05:37.822 --> 00:05:42.302
+With the voltage from the air-gap line you get the unsaturated value.
+
+00:05:42.542 --> 00:05:45.908
+With the voltage from the curve at rated voltage,
+
+00:05:45.908 --> 00:05:50.030
+you get an approximate saturated value, closer to operation.
+
+00:05:50.610 --> 00:05:55.389
+The short-circuit ratio is the reciprocal of the saturated reactance.
+
+00:05:55.629 --> 00:06:01.410
+A low ratio means a small, cheap machine that needs large changes of field current.
+
+00:06:02.750 --> 00:06:04.606
+Example three point three.
+
+00:06:04.846 --> 00:06:06.958
+A fifty M V A generator.
+
+00:06:07.198 --> 00:06:13.434
+At five hundred amperes of field current, we read thirteen point eight kilovolts on the curve,
+
+00:06:13.434 --> 00:06:19.273
+fifteen point two on the air-gap line, and sixteen hundred amperes in the short circuit.
+
+00:06:19.853 --> 00:06:24.674
+The base is two thousand ninety-two amperes, and three point eight one ohms.
+
+00:06:25.254 --> 00:06:32.102
+Unsaturated: fifteen thousand two hundred volts, over root three, over sixteen hundred amperes.
+
+00:06:32.342 --> 00:06:36.715
+That is five point five ohms, or one point four four per unit.
+
+00:06:37.295 --> 00:06:42.287
+Saturated: four point nine eight ohms, or one point three one per unit.
+
+00:06:42.867 --> 00:06:48.606
+For rated current in a short circuit we would need six hundred fifty-four amperes of field.
+
+00:06:48.846 --> 00:06:56.313
+So the short-circuit ratio is zero point seven six five, and that is indeed one over one point three one.
+
+00:06:57.653 --> 00:06:59.146
+Neglect the resistance.
+
+00:06:59.386 --> 00:07:04.271
+The real power is E times V over X s, times the sine of delta.
+
+00:07:04.851 --> 00:07:10.249
+The reactive power is V over X s, times E cosine delta minus V.
+
+00:07:10.489 --> 00:07:13.923
+These two equations are the most important in this chapter.
+
+00:07:14.503 --> 00:07:18.855
+The power grows with delta, up to a maximum at ninety degrees.
+
+00:07:19.095 --> 00:07:21.570
+This is the steady-state stability limit.
+
+00:07:21.810 --> 00:07:27.655
+Beyond it, more turbine torque makes the rotor run ahead, while the electrical power falls.
+
+00:07:27.895 --> 00:07:29.751
+The machine pulls out of step.
+
+00:07:30.331 --> 00:07:33.446
+Raising the excitation raises the whole curve.
+
+00:07:33.686 --> 00:07:35.499
+The machine becomes stiffer.
+
+00:07:36.079 --> 00:07:41.285
+The machine supplies reactive power when E cosine delta is larger than V.
+
+00:07:41.525 --> 00:07:45.791
+In per unit at synchronous speed, torque and power are the same number.
+
+00:07:47.131 --> 00:07:54.449
+Connect the generator to a system so large that nothing it does changes the voltage or the frequency.
+
+00:07:54.689 --> 00:07:56.459
+This is an infinite bus.
+
+00:07:56.699 --> 00:07:58.854
+The operator now has two handles.
+
+00:07:59.434 --> 00:08:01.525
+The first is the turbine valve.
+
+00:08:01.765 --> 00:08:06.373
+More steam moves the rotor ahead, until the electrical power matches.
+
+00:08:06.613 --> 00:08:10.431
+E stays the same, and the reactive power falls slightly.
+
+00:08:11.011 --> 00:08:12.910
+The second is the field current.
+
+00:08:13.150 --> 00:08:15.966
+It changes E and the reactive power.
+
+00:08:16.206 --> 00:08:19.875
+The real power stays, because the turbine has not changed.
+
+00:08:20.455 --> 00:08:23.463
+Notice that the speed does not change in steady state.
+
+00:08:23.703 --> 00:08:26.626
+More steam gives more power, not more speed.
+
+00:08:27.966 --> 00:08:29.865
+Example three point four.
+
+00:08:30.105 --> 00:08:36.057
+A generator with X s of one point six per unit is connected to an infinite bus.
+
+00:08:36.297 --> 00:08:38.878
+We turn each handle, one at a time.
+
+00:08:39.458 --> 00:08:44.023
+At the start it delivers zero point eight plus j zero point five.
+
+00:08:44.263 --> 00:08:47.463
+E is one plus j one point six times the current.
+
+00:08:47.703 --> 00:08:51.053
+That gives two point two one, at thirty-five degrees.
+
+00:08:51.633 --> 00:08:53.702
+Close the valve to sixty percent.
+
+00:08:53.942 --> 00:08:57.995
+Delta falls to twenty-six degrees, and Q rises a little.
+
+00:08:58.575 --> 00:09:01.989
+Back at the start, raise the field by fifteen percent.
+
+00:09:02.229 --> 00:09:04.298
+P stays at zero point eight.
+
+00:09:04.538 --> 00:09:06.991
+Q rises to seventy-five percent.
+
+00:09:07.571 --> 00:09:11.305
+Now reduce the field until the reactive power is zero.
+
+00:09:11.545 --> 00:09:13.806
+Delta grows to fifty-two degrees.
+
+00:09:14.386 --> 00:09:18.759
+Reduce it further, and at one point two eight we reach ninety degrees.
+
+00:09:18.999 --> 00:09:24.055
+The machine still produces eighty percent, but it hangs on the peak of its power curve.
+
+00:09:24.295 --> 00:09:27.005
+The smallest disturbance would pull it out of step.
+
+00:09:27.585 --> 00:09:32.939
+Plot the armature current against the field current at constant power, and you get a V.
+
+00:09:33.179 --> 00:09:35.547
+The lowest point is unity power factor.
+
+00:09:35.787 --> 00:09:40.417
+To the right the machine supplies reactive power, to the left it absorbs it.
+
+00:09:41.757 --> 00:09:44.210
+What can the generator deliver safely?
+
+00:09:44.450 --> 00:09:47.607
+All its limits fit in one diagram of P and Q.
+
+00:09:47.847 --> 00:09:50.045
+The first is the armature current.
+
+00:09:50.285 --> 00:09:56.023
+Stator heating limits the apparent power to one per unit: a circle around the origin.
+
+00:09:56.603 --> 00:09:58.502
+The second is the field current.
+
+00:09:58.742 --> 00:10:00.321
+Rotor heating limits E.
+
+00:10:00.561 --> 00:10:06.705
+From the two power equations this is again a circle, with its center on the negative Q axis.
+
+00:10:07.285 --> 00:10:11.658
+The third limit is the turbine, a straight line at maximum power.
+
+00:10:12.238 --> 00:10:14.563
+The fourth is the underexcited limit.
+
+00:10:14.803 --> 00:10:20.798
+At low excitation, the ends of the stator heat up, and the stability margin is lost.
+
+00:10:21.038 --> 00:10:23.406
+A limiter keeps the machine away from it.
+
+00:10:23.986 --> 00:10:26.375
+The two circles meet at the rated point.
+
+00:10:26.615 --> 00:10:30.562
+Only there are stator and rotor fully used at the same time.
+
+00:10:31.902 --> 00:10:33.779
+Example three point five.
+
+00:10:34.019 --> 00:10:40.526
+Two hundred M V A, rated power factor zero point eight five, X s one point six.
+
+00:10:41.106 --> 00:10:45.565
+At the rated point the excitation voltage is two point two nine.
+
+00:10:45.805 --> 00:10:48.365
+This is the largest that the rotor allows.
+
+00:10:48.945 --> 00:10:56.262
+The field circle has its center at minus zero point six two five, and a radius of one point four three.
+
+00:10:56.842 --> 00:10:59.978
+With no real power, the rotor allows one hundred
+
+00:10:59.978 --> 00:11:04.159
+sixty-one megavars, although the stator could carry two hundred.
+
+00:11:04.739 --> 00:11:10.307
+At sixty percent real power, the rotor allows one hundred thirty-five megavars.
+
+00:11:10.887 --> 00:11:18.845
+And at sixty percent real power, absorbing forty percent reactive power, delta is already sixty-nine degrees.
+
+00:11:19.085 --> 00:11:22.626
+The stator allows it, but the stability margin is small.
+
+00:11:23.206 --> 00:11:25.745
+People say that reactive power is free.
+
+00:11:25.985 --> 00:11:27.798
+This is a dangerous saying.
+
+00:11:28.038 --> 00:11:32.371
+A generator that must supply more reactive power than its rating
+
+00:11:32.371 --> 00:11:36.230
+allows has to reduce its real power, and that is revenue.
+
+00:11:37.570 --> 00:11:43.543
+Before the breaker of a generator is closed onto a live system, four conditions must be met.
+
+00:11:44.123 --> 00:11:45.745
+The same phase sequence.
+
+00:11:45.985 --> 00:11:48.075
+It is checked once, at commissioning.
+
+00:11:48.655 --> 00:11:50.426
+Nearly equal voltage.
+
+00:11:50.666 --> 00:11:53.567
+Otherwise a surge of reactive current flows.
+
+00:11:54.147 --> 00:11:58.115
+Nearly equal frequency, with the generator slightly fast.
+
+00:11:58.355 --> 00:12:00.873
+Otherwise the power swings after closing.
+
+00:12:01.453 --> 00:12:03.117
+And a small phase angle.
+
+00:12:03.357 --> 00:12:06.130
+Otherwise the shaft receives a sudden torque.
+
+00:12:06.710 --> 00:12:08.523
+Example three point six.
+
+00:12:08.763 --> 00:12:13.265
+The generator voltage is four percent high and twelve degrees ahead.
+
+00:12:13.505 --> 00:12:17.238
+The voltage across the open breaker is twenty-two percent.
+
+00:12:17.478 --> 00:12:23.579
+With a total reactance of zero point three, a current of zero point seven two flows.
+
+00:12:23.819 --> 00:12:25.206
+That is tolerable.
+
+00:12:25.786 --> 00:12:30.501
+Closing at one hundred eighty degrees would drive six point seven per unit.
+
+00:12:30.741 --> 00:12:33.877
+That is worse than a bolted fault at the terminals.
+
+00:12:34.457 --> 00:12:36.142
+And the breaker needs time.
+
+00:12:36.382 --> 00:12:41.438
+With a slip of a tenth of a hertz, the angle moves thirty-six degrees per second.
+
+00:12:41.678 --> 00:12:46.286
+A breaker that needs eighty milliseconds must be commanded three degrees early.
+
+00:12:47.626 --> 00:12:51.189
+Put a mechanical load on the shaft instead of a turbine.
+
+00:12:51.429 --> 00:12:57.445
+The rotor falls behind the stator field, delta becomes negative, and the machine is a motor.
+
+00:12:58.025 --> 00:13:02.547
+Count the current into the machine, and the sign in the equation changes.
+
+00:13:03.127 --> 00:13:06.425
+The speed is exactly constant, from no load up to
+
+00:13:06.425 --> 00:13:10.530
+the pull-out torque, usually two to three times rated torque.
+
+00:13:11.110 --> 00:13:13.563
+Its power factor is set by its field.
+
+00:13:13.803 --> 00:13:18.463
+An overexcited motor takes leading current, and supplies reactive power
+
+00:13:18.463 --> 00:13:21.547
+to the plant while it does its mechanical work.
+
+00:13:22.127 --> 00:13:27.013
+A machine without any load and with a strong field is a synchronous condenser.
+
+00:13:27.253 --> 00:13:32.821
+It is a smooth source of reactive power, and it also adds short-circuit strength and inertia.
+
+00:13:33.061 --> 00:13:38.287
+With many solar and wind plants on the grid, such machines are being built again.
+
+00:13:39.627 --> 00:13:41.505
+Example three point seven.
+
+00:13:41.745 --> 00:13:46.225
+One motor takes eighty percent power, with three different field currents.
+
+00:13:46.805 --> 00:13:52.437
+With a weak field, the motor absorbs reactive power, and the current is one per unit.
+
+00:13:52.677 --> 00:13:56.709
+The rotor is seventy-four degrees behind, not far from pull-out.
+
+00:13:57.289 --> 00:14:01.513
+With more field, the power factor is one, and the current is smallest.
+
+00:14:02.093 --> 00:14:06.423
+With a strong field, it supplies forty-four percent reactive power.
+
+00:14:06.663 --> 00:14:09.629
+This motor corrects the power factor of its neighbors.
+
+00:14:10.969 --> 00:14:12.825
+Example three point eight.
+
+00:14:13.065 --> 00:14:17.865
+A plant takes eight megawatts at a power factor of zero point seven eight.
+
+00:14:18.105 --> 00:14:21.219
+It needs a new drive of one and a half megawatts.
+
+00:14:21.799 --> 00:14:25.191
+We choose a synchronous motor at zero point eight leading.
+
+00:14:25.431 --> 00:14:28.482
+It supplies one point one two five megavars.
+
+00:14:29.062 --> 00:14:33.713
+The new total is nine and a half megawatts and five point three megavars.
+
+00:14:34.293 --> 00:14:39.263
+The real power rises by nineteen percent, but the current by only six.
+
+00:14:39.843 --> 00:14:46.265
+A synchronous motor has no starting torque, because the stator field sweeps past the rotor too fast.
+
+00:14:46.505 --> 00:14:53.929
+Either a converter raises the frequency slowly from zero, or the damper cage starts it as an induction motor.
+
+00:14:54.509 --> 00:14:58.434
+In that case, the field winding must be closed through a resistor.
+
+00:14:58.674 --> 00:15:02.407
+An open field would see a dangerous induced voltage.
+
+00:15:02.647 --> 00:15:06.957
+Near synchronous speed the field is excited, and the rotor locks in.
+
+00:15:08.297 --> 00:15:09.427
+To summarize.
+
+00:15:09.667 --> 00:15:15.001
+A round rotor machine in steady state is one voltage behind one reactance.
+
+00:15:15.581 --> 00:15:20.765
+The turbine controls the real power, and the field controls the reactive power.
+
+00:15:21.345 --> 00:15:26.401
+The power follows the sine of the power angle, with the limit at ninety degrees.
+
+00:15:26.981 --> 00:15:33.103
+Four limits form the capability diagram: stator, rotor, turbine, and underexcitation.
+
+00:15:33.683 --> 00:15:39.187
+And before closing the breaker, check the sequence, the voltage, the frequency and the angle.
+
+00:15:39.427 --> 00:15:42.179
+Try the practice problems on the chapter page.
+
+00:15:42.419 --> 00:15:49.310
+In chapter four we ask what happens when the rotor is not round, and when the current changes suddenly.

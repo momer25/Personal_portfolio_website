@@ -1,0 +1,117 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.01,
+  "title": "Why faults are calculated",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 73.62,
+  "title": "The transient in an RL circuit",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 120.66,
+  "title": "Example 12.1: how high is the first peak?",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 168.89,
+  "title": "Machines under load",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 209.67,
+  "title": "Example 12.2: generator, line and motor",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 280.65,
+  "title": "Faults with the impedance matrix",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 331.17,
+  "title": "Example 12.3: the three-bus system",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 373.17,
+  "title": "Example 12.3: line currents",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 390.93,
+  "title": "Example 12.3: faults at all buses",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 417.36,
+  "title": "Scenario: which current does the breaker see?",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 451.48,
+  "title": "Equivalent circuits and fault level",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 509.59,
+  "title": "Selecting circuit breakers",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 545.46,
+  "title": "The simple E/X method",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 575.19,
+  "title": "Example 12.5: is a 40 kA breaker enough?",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 628.34,
+  "title": "When the fault level becomes too high",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 672.91,
+  "title": "Summary",
+  "sections": []
+ }
+]

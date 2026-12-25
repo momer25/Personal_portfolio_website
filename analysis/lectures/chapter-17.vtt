@@ -1,0 +1,574 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.693
+Welcome to chapter seventeen, state estimation.
+
+00:00:04.273 --> 00:00:07.473
+Thousands of meters report every few seconds.
+
+00:00:07.713 --> 00:00:11.659
+All are slightly wrong, some are very wrong, and some are missing.
+
+00:00:11.899 --> 00:00:17.595
+The state estimator turns them into one consistent picture, which all other programs need.
+
+00:00:18.175 --> 00:00:24.191
+These are sections seventeen point one to seventeen point nine, with five worked examples.
+
+00:00:25.531 --> 00:00:30.054
+A power flow needs exactly as many inputs as it has unknowns.
+
+00:00:30.294 --> 00:00:34.454
+If one of them is wrong, everything is wrong, and nobody notices.
+
+00:00:35.034 --> 00:00:38.767
+State estimation uses more measurements than unknowns.
+
+00:00:39.007 --> 00:00:41.119
+The surplus is called redundancy.
+
+00:00:41.699 --> 00:00:44.067
+Redundancy makes three things possible.
+
+00:00:44.307 --> 00:00:46.846
+Small random errors are averaged out.
+
+00:00:47.086 --> 00:00:49.241
+Gross errors are found and removed.
+
+00:00:49.481 --> 00:00:52.531
+And quantities without meters are calculated.
+
+00:00:53.111 --> 00:00:57.890
+The state consists of the voltage magnitudes and angles of all buses.
+
+00:00:58.130 --> 00:01:00.583
+If they are known, every flow follows.
+
+00:01:00.823 --> 00:01:04.514
+With N buses, there are two N minus one variables.
+
+00:01:05.094 --> 00:01:09.510
+Typical systems have one and a half to three times as many measurements.
+
+00:01:10.850 --> 00:01:14.135
+Let z be the measurements, and x the unknown state.
+
+00:01:14.375 --> 00:01:16.573
+First we assume a linear relation.
+
+00:01:16.813 --> 00:01:20.418
+The vector e contains the errors, which nobody knows.
+
+00:01:20.998 --> 00:01:23.686
+No state fits all measurements exactly.
+
+00:01:23.926 --> 00:01:27.787
+So choose the one with the smallest weighted sum of squared errors.
+
+00:01:28.367 --> 00:01:32.378
+Set the derivatives to zero, and you get the normal equations.
+
+00:01:32.618 --> 00:01:34.602
+G is called the gain matrix.
+
+00:01:35.182 --> 00:01:37.657
+Good meters should count more than bad ones.
+
+00:01:37.897 --> 00:01:41.203
+The best weight is one over the variance of the error.
+
+00:01:41.443 --> 00:01:44.707
+Then the estimate has the smallest possible variance.
+
+00:01:46.047 --> 00:01:48.223
+Example seventeen point one.
+
+00:01:48.463 --> 00:01:52.261
+Three voltmeters on the same bus show three different values.
+
+00:01:52.501 --> 00:01:54.975
+The first is twice as good as the others.
+
+00:01:55.555 --> 00:01:59.758
+So it gets four times the weight: four hundred, against one hundred.
+
+00:02:00.338 --> 00:02:05.373
+The estimate is the weighted average: thirteen point eight six five kilovolts.
+
+00:02:05.613 --> 00:02:07.639
+It lies close to the best meter.
+
+00:02:08.219 --> 00:02:11.163
+Its standard deviation is forty-one volts.
+
+00:02:11.403 --> 00:02:13.579
+That is better than the best single meter.
+
+00:02:13.819 --> 00:02:16.145
+Even poor meters improve the result.
+
+00:02:16.725 --> 00:02:18.367
+The sum of squares is four.
+
+00:02:18.607 --> 00:02:21.146
+We will soon see whether this is suspicious.
+
+00:02:22.486 --> 00:02:26.130
+The errors of a healthy meter chain are assumed to be
+
+00:02:26.130 --> 00:02:30.187
+random, with a normal distribution, and an average of zero.
+
+00:02:30.767 --> 00:02:35.141
+The standard deviation sigma tells how wide the distribution is.
+
+00:02:35.721 --> 00:02:38.814
+Two thirds of all errors are within one sigma.
+
+00:02:39.394 --> 00:02:41.335
+Ninety-five percent within two.
+
+00:02:41.915 --> 00:02:43.686
+And nearly all within three.
+
+00:02:43.926 --> 00:02:48.470
+Often three sigma is taken as the stated accuracy of a meter.
+
+00:02:49.050 --> 00:02:51.482
+Statistics gives two important results.
+
+00:02:51.722 --> 00:02:56.074
+The inverse of the gain matrix tells how accurate the estimate is.
+
+00:02:56.314 --> 00:02:59.919
+And R prime tells how large the residuals should be.
+
+00:03:00.159 --> 00:03:02.783
+R contains the variances of the meters.
+
+00:03:03.363 --> 00:03:07.609
+The residual is the measured value minus the estimated value.
+
+00:03:07.849 --> 00:03:09.641
+It is not the true error.
+
+00:03:10.981 --> 00:03:14.010
+Now a small network, with the D C model.
+
+00:03:14.250 --> 00:03:15.935
+Bus one is the reference.
+
+00:03:16.175 --> 00:03:19.269
+The unknowns are the angles of buses two and three.
+
+00:03:19.849 --> 00:03:22.366
+The three lines have these reactances.
+
+00:03:22.946 --> 00:03:26.765
+There are five meters: three line flows, and two injections.
+
+00:03:27.345 --> 00:03:30.139
+Each meter gives one row of the matrix H.
+
+00:03:30.719 --> 00:03:36.650
+For example, the flow from one to two is the difference of the angles over zero point one.
+
+00:03:36.890 --> 00:03:39.343
+This is minus ten times delta two.
+
+00:03:39.583 --> 00:03:41.781
+So the row is minus ten, zero.
+
+00:03:42.361 --> 00:03:46.307
+The injection at bus two is the sum of the flows that leave it.
+
+00:03:46.547 --> 00:03:48.787
+Its row is fourteen, minus four.
+
+00:03:50.127 --> 00:03:52.197
+Example seventeen point two.
+
+00:03:52.437 --> 00:03:54.250
+These are the five measurements.
+
+00:03:54.830 --> 00:03:59.225
+The flow from one to two is negative: power flows toward bus one.
+
+00:03:59.805 --> 00:04:01.426
+The flow from one to three.
+
+00:04:02.006 --> 00:04:03.627
+The flow from two to three.
+
+00:04:04.207 --> 00:04:07.621
+The injection at bus two, with a less accurate meter.
+
+00:04:08.201 --> 00:04:09.865
+And the load at bus three.
+
+00:04:10.445 --> 00:04:15.309
+With the weights ten thousand and twenty-five hundred, this is the gain matrix.
+
+00:04:15.889 --> 00:04:22.459
+The solution: bus two is zero point seven degrees ahead, and bus three six degrees behind.
+
+00:04:23.799 --> 00:04:28.791
+From the two angles, compute all five quantities, and compare them with the meters.
+
+00:04:29.371 --> 00:04:32.315
+The first differs by zero point four megawatts.
+
+00:04:32.895 --> 00:04:34.815
+The second by zero point three.
+
+00:04:35.395 --> 00:04:36.910
+The third by one half.
+
+00:04:37.490 --> 00:04:41.202
+The injection at bus two differs most, by two megawatts.
+
+00:04:41.442 --> 00:04:43.554
+But its meter is less accurate.
+
+00:04:44.134 --> 00:04:48.571
+The last column divides each residual by its expected size.
+
+00:04:48.811 --> 00:04:50.539
+All are near one or below.
+
+00:04:51.119 --> 00:04:54.810
+The estimated values obey all laws of the network.
+
+00:04:55.050 --> 00:04:58.591
+What flows out of bus two is exactly its injection.
+
+00:04:59.171 --> 00:05:00.878
+The measured values did not.
+
+00:05:02.218 --> 00:05:04.394
+When is a sum of squares suspicious?
+
+00:05:04.634 --> 00:05:08.965
+If all errors are normal, f follows a chi-square distribution.
+
+00:05:09.205 --> 00:05:12.746
+It depends only on the number of surplus measurements, k.
+
+00:05:12.986 --> 00:05:14.415
+Its average is k.
+
+00:05:14.995 --> 00:05:22.270
+For each k there is a limit, which good data exceed only rarely, for example in one percent of all cases.
+
+00:05:22.850 --> 00:05:24.237
+These are the limits.
+
+00:05:24.817 --> 00:05:28.550
+For two degrees of freedom, nine point two at one percent.
+
+00:05:29.130 --> 00:05:31.114
+For three, eleven point three.
+
+00:05:31.694 --> 00:05:33.102
+For five, fifteen.
+
+00:05:33.682 --> 00:05:35.453
+And for ten, twenty-three.
+
+00:05:36.793 --> 00:05:38.969
+Example seventeen point three.
+
+00:05:39.209 --> 00:05:44.713
+Our network had a sum of squares of one point five three, with three degrees of freedom.
+
+00:05:44.953 --> 00:05:46.531
+The limit is eleven.
+
+00:05:46.771 --> 00:05:48.371
+The result is accepted.
+
+00:05:48.951 --> 00:05:53.709
+The three voltmeters had four point zero three, with two degrees of freedom.
+
+00:05:53.949 --> 00:05:55.847
+The limit is nine point two.
+
+00:05:56.087 --> 00:05:57.474
+Also accepted.
+
+00:05:58.054 --> 00:06:01.766
+If f is above the limit, at least one measurement is bad.
+
+00:06:02.006 --> 00:06:03.158
+But which one?
+
+00:06:03.738 --> 00:06:09.221
+Compute the normalized residuals: each residual over its expected size.
+
+00:06:09.461 --> 00:06:13.215
+Remove the measurement with the largest one, and begin again.
+
+00:06:13.795 --> 00:06:16.270
+Always remove only one at a time.
+
+00:06:17.610 --> 00:06:19.765
+Example seventeen point four.
+
+00:06:20.005 --> 00:06:24.997
+The meter of the flow from one to three fails, and shows ten megawatts too little.
+
+00:06:25.237 --> 00:06:27.519
+The sum of squares jumps to fifty-one.
+
+00:06:27.759 --> 00:06:28.783
+Bad data!
+
+00:06:29.363 --> 00:06:30.793
+Which meter is it?
+
+00:06:31.033 --> 00:06:32.569
+Look at the residuals.
+
+00:06:33.149 --> 00:06:35.090
+Four point four for the first,
+
+00:06:35.670 --> 00:06:37.611
+seven point zero for the second,
+
+00:06:38.191 --> 00:06:39.407
+two point six,
+
+00:06:39.987 --> 00:06:41.289
+one point five,
+
+00:06:41.869 --> 00:06:43.938
+and three point nine for the last.
+
+00:06:44.178 --> 00:06:49.533
+But notice: the largest plain residual belongs to the last one, a good meter!
+
+00:06:49.773 --> 00:06:53.527
+Only after normalizing does the guilty one stand out.
+
+00:06:54.107 --> 00:06:58.161
+Without the bad meter, the sum of squares falls to one point three.
+
+00:06:58.401 --> 00:07:03.201
+And the true flow is known, without its meter: fifty-two and a half megawatts.
+
+00:07:04.541 --> 00:07:05.991
+The method has limits.
+
+00:07:06.231 --> 00:07:10.626
+A critical measurement is the only one that determines some variable.
+
+00:07:10.866 --> 00:07:13.170
+Its residual is always zero.
+
+00:07:13.410 --> 00:07:15.671
+An error there cannot be detected.
+
+00:07:16.251 --> 00:07:20.283
+Two errors that agree with each other can make a good meter look bad.
+
+00:07:20.863 --> 00:07:25.340
+And a wrong topology, such as a line that is reported as closed
+
+00:07:25.340 --> 00:07:30.314
+but is open in reality, gives large residuals at all meters around it.
+
+00:07:31.654 --> 00:07:35.878
+A network is observable if the measurements determine the whole state.
+
+00:07:36.118 --> 00:07:38.358
+Then the gain matrix can be inverted.
+
+00:07:38.938 --> 00:07:42.117
+The number of meters alone does not decide this.
+
+00:07:42.357 --> 00:07:46.645
+Ten meters at one end of the system say nothing about the other end.
+
+00:07:47.225 --> 00:07:51.130
+Where measurements are missing, pseudo-measurements fill the gap:
+
+00:07:51.130 --> 00:07:54.734
+load forecasts, or scheduled generation, with small weights.
+
+00:07:55.314 --> 00:08:00.135
+And buses without load and generation give perfect information for free.
+
+00:08:00.375 --> 00:08:01.997
+Their injection is zero.
+
+00:08:02.237 --> 00:08:04.178
+This gets a very large weight.
+
+00:08:05.518 --> 00:08:10.787
+With real voltages, reactive power and losses, the relation is not linear.
+
+00:08:11.367 --> 00:08:13.821
+As in Newton's method, we linearize.
+
+00:08:14.061 --> 00:08:17.943
+H x contains the derivatives of all measured quantities.
+
+00:08:18.523 --> 00:08:20.593
+Solve for the correction of the state.
+
+00:08:20.833 --> 00:08:25.121
+Then compute new derivatives, and repeat, until the correction is small.
+
+00:08:25.701 --> 00:08:27.834
+Example seventeen point five.
+
+00:08:28.074 --> 00:08:30.079
+A line joins two buses.
+
+00:08:30.319 --> 00:08:34.181
+Both voltages are measured, and P and Q at both ends.
+
+00:08:34.761 --> 00:08:37.257
+We have six measurements for three unknowns.
+
+00:08:38.597 --> 00:08:40.325
+We begin with a flat start.
+
+00:08:40.905 --> 00:08:43.635
+All voltages one, all angles zero.
+
+00:08:44.215 --> 00:08:47.031
+After one iteration, we are almost there.
+
+00:08:47.611 --> 00:08:50.406
+After the second, nothing changes any more.
+
+00:08:50.646 --> 00:08:54.806
+The sum of squares is three point three, with three degrees of freedom.
+
+00:08:55.046 --> 00:08:56.177
+This is good.
+
+00:08:56.757 --> 00:08:59.679
+Compare the measured and the estimated values.
+
+00:09:00.259 --> 00:09:01.838
+These are the six meters,
+
+00:09:02.418 --> 00:09:04.061
+and these the estimates.
+
+00:09:04.641 --> 00:09:08.843
+We had made the measurements from a known true state, with small errors.
+
+00:09:09.083 --> 00:09:13.478
+The estimate comes within one thousandth, closer than any single meter.
+
+00:09:14.818 --> 00:09:17.207
+Each measurement gives one row of H.
+
+00:09:17.447 --> 00:09:21.373
+For a flow, we differentiate this formula for the real power,
+
+00:09:21.953 --> 00:09:23.979
+and this one for the reactive power.
+
+00:09:24.559 --> 00:09:26.330
+The rows are mostly empty.
+
+00:09:26.910 --> 00:09:28.830
+A voltage has a single one.
+
+00:09:29.410 --> 00:09:31.607
+A line flow has four elements.
+
+00:09:32.187 --> 00:09:38.331
+An injection involves the bus and all of its neighbors, as in the Jacobian of the power flow.
+
+00:09:38.571 --> 00:09:40.321
+So injections add fill.
+
+00:09:40.901 --> 00:09:44.079
+As in the power flow, P and Q can be decoupled.
+
+00:09:44.319 --> 00:09:47.455
+And very different weights cause numerical problems.
+
+00:09:47.695 --> 00:09:51.066
+An orthogonal factorization is more robust.
+
+00:09:52.406 --> 00:09:57.299
+Phasor measurement units measure voltage and current phasors with G
+
+00:09:57.299 --> 00:10:00.513
+P S time, thirty to sixty times each second.
+
+00:10:01.093 --> 00:10:03.141
+The angle is measured directly.
+
+00:10:03.381 --> 00:10:08.586
+If there are only such units, the problem is linear, and no iteration is needed.
+
+00:10:09.166 --> 00:10:12.281
+Their errors are small, so they get large weights.
+
+00:10:12.861 --> 00:10:17.255
+And the estimate can follow slow dynamics, not only the steady state.
+
+00:10:17.835 --> 00:10:24.171
+One unit that measures all line currents of its bus makes all neighboring buses observable too.
+
+00:10:24.411 --> 00:10:27.846
+So about one quarter to one third of the buses need one.
+
+00:10:29.186 --> 00:10:30.423
+A scenario.
+
+00:10:30.663 --> 00:10:36.701
+A disconnect switch was operated by hand, and its status in the computer was not changed.
+
+00:10:37.281 --> 00:10:41.441
+The estimator reports a sum of squares ten times over the limit.
+
+00:10:42.021 --> 00:10:47.845
+It removes one good measurement after another around the station, and the sum hardly falls.
+
+00:10:48.425 --> 00:10:51.795
+An experienced engineer recognizes the pattern.
+
+00:10:52.035 --> 00:10:56.409
+Many bad meters at one place mean a wrong model, not bad meters.
+
+00:10:56.989 --> 00:11:03.307
+In August two thousand three, the estimator of a control center in the American Midwest did
+
+00:11:03.307 --> 00:11:08.722
+not work for hours, partly because of a line outage that was not in the model.
+
+00:11:08.962 --> 00:11:14.125
+So contingency analysis was missing, on the afternoon when it was needed most.
+
+00:11:15.465 --> 00:11:16.595
+To summarize.
+
+00:11:16.835 --> 00:11:21.913
+Use more measurements than unknowns, and weight each with one over its variance.
+
+00:11:22.493 --> 00:11:25.330
+The normal equations give the best estimate.
+
+00:11:25.910 --> 00:11:32.630
+The chi-square test tells whether something is wrong, and the largest normalized residual tells which one.
+
+00:11:33.210 --> 00:11:35.493
+Meters must be in the right places.
+
+00:11:36.073 --> 00:11:39.891
+And many bad meters at one place mean a wrong topology.
+
+00:11:40.131 --> 00:11:42.734
+The practice problems are on the chapter page.
+
+00:11:42.974 --> 00:11:47.283
+In the next chapter the state is no longer steady: we study stability.

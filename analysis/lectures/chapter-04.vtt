@@ -1,0 +1,643 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.674
+Welcome to chapter four, two-axis theory and machine transients.
+
+00:00:05.254 --> 00:00:08.262
+A salient-pole rotor has two different axes.
+
+00:00:08.502 --> 00:00:12.086
+And a sudden short circuit wakes up windings that were asleep.
+
+00:00:12.326 --> 00:00:14.609
+One transformation explains both.
+
+00:00:14.849 --> 00:00:20.310
+It gives the reactances that we use in every fault study and every stability study.
+
+00:00:20.890 --> 00:00:26.181
+These are sections four point one to four point ten, with nine worked examples.
+
+00:00:26.421 --> 00:00:29.621
+This is the most demanding chapter of the first part.
+
+00:00:29.861 --> 00:00:31.098
+Take your time.
+
+00:00:32.438 --> 00:00:39.563
+A salient-pole rotor offers the stator field an easy path along its poles, and a hard path between them.
+
+00:00:39.803 --> 00:00:45.265
+So the same stator current produces different flux, depending on where the rotor stands.
+
+00:00:45.505 --> 00:00:49.430
+One synchronous reactance can no longer describe the machine.
+
+00:00:50.010 --> 00:00:55.151
+The remedy is to split every stator quantity along two directions fixed to the rotor.
+
+00:00:55.391 --> 00:01:01.258
+The direct axis, d, points along the pole, in the direction of the field winding's flux.
+
+00:01:01.838 --> 00:01:06.083
+The quadrature axis, q, is ninety electrical degrees away.
+
+00:01:06.323 --> 00:01:10.974
+In this course it is ahead of the d-axis, in the direction of rotation.
+
+00:01:11.554 --> 00:01:13.474
+The axes turn with the rotor.
+
+00:01:13.714 --> 00:01:19.965
+So along each axis the geometry never changes, and each axis has a constant reactance.
+
+00:01:20.205 --> 00:01:24.109
+X d along the poles, and the smaller X q between them.
+
+00:01:24.689 --> 00:01:29.787
+In hydro machines, X q is about sixty to seventy percent of X d.
+
+00:01:30.027 --> 00:01:32.843
+In round rotors the two are nearly equal.
+
+00:01:34.183 --> 00:01:38.151
+This transformation moves the three phase currents to the rotor.
+
+00:01:38.391 --> 00:01:42.637
+Theta is the angle from the axis of phase a to the d-axis.
+
+00:01:42.877 --> 00:01:48.402
+The first row projects the currents onto the d-axis, the second onto the q-axis.
+
+00:01:48.642 --> 00:01:51.906
+The third row is the average, the zero component.
+
+00:01:52.486 --> 00:01:57.009
+Voltages and flux linkages are transformed with the same matrix.
+
+00:01:57.589 --> 00:02:03.647
+The factor two thirds makes the length of the d q phasor equal to the peak of the phase quantity.
+
+00:02:03.887 --> 00:02:09.071
+Some texts use the root of two thirds, which keeps the power unchanged instead.
+
+00:02:09.311 --> 00:02:11.957
+Always check which form a formula assumes.
+
+00:02:12.537 --> 00:02:16.035
+In complex notation the idea is even simpler.
+
+00:02:16.275 --> 00:02:18.963
+The three phases form one space vector.
+
+00:02:19.203 --> 00:02:21.977
+To see it from the rotor, turn it back by theta.
+
+00:02:23.317 --> 00:02:25.258
+Example four point one.
+
+00:02:25.498 --> 00:02:27.674
+Balanced currents with a peak of one.
+
+00:02:27.914 --> 00:02:31.583
+The rotor turns at synchronous speed, thirty degrees ahead.
+
+00:02:32.163 --> 00:02:39.950
+The transformation gives a d current of zero point eight six six, and a q current of minus zero point five.
+
+00:02:40.190 --> 00:02:41.747
+The time has disappeared.
+
+00:02:42.327 --> 00:02:44.887
+At every instant the values are the same.
+
+00:02:45.127 --> 00:02:48.818
+Three alternating currents have become two direct currents.
+
+00:02:49.398 --> 00:02:52.619
+The length is still one, the peak of the phase current.
+
+00:02:52.859 --> 00:02:56.635
+The zero component is zero, because the set is balanced.
+
+00:02:57.215 --> 00:02:59.306
+This is the great simplification.
+
+00:02:59.546 --> 00:03:03.365
+In the rotor frame, a balanced steady state is a constant state.
+
+00:03:03.605 --> 00:03:09.279
+Equations with rotating coefficients turn into equations with constant coefficients.
+
+00:03:10.619 --> 00:03:17.147
+The machine has five windings: d and q of the stator, the field, and one damper on each axis.
+
+00:03:17.387 --> 00:03:19.542
+These are the two stator equations.
+
+00:03:19.782 --> 00:03:22.406
+Here we count currents into each winding.
+
+00:03:22.986 --> 00:03:25.567
+And these are the three rotor equations.
+
+00:03:25.807 --> 00:03:29.434
+The dampers are short-circuited, so their voltage is zero.
+
+00:03:30.014 --> 00:03:32.361
+Two kinds of voltage appear in the stator.
+
+00:03:32.601 --> 00:03:35.331
+The derivatives are transformer voltages.
+
+00:03:35.571 --> 00:03:39.902
+They exist only while the flux changes, and vanish in steady state.
+
+00:03:40.482 --> 00:03:43.469
+The products with omega are speed voltages.
+
+00:03:43.709 --> 00:03:47.933
+They come from the flux of the other axis, sweeping past the winding.
+
+00:03:48.173 --> 00:03:50.541
+They are what the generator lives by.
+
+00:03:51.121 --> 00:03:52.657
+Notice what is missing.
+
+00:03:52.897 --> 00:03:56.161
+No flux connects the d windings with the q windings.
+
+00:03:56.401 --> 00:03:58.555
+The axes stand at right angles.
+
+00:03:59.895 --> 00:04:05.421
+Each flux linkage has a leakage part, and a part that all windings of the axis share.
+
+00:04:05.661 --> 00:04:09.757
+In the d-axis, three windings share the inductance L m d.
+
+00:04:10.337 --> 00:04:14.909
+So the d-axis can be drawn as a circuit, like a transformer with one
+
+00:04:14.909 --> 00:04:19.617
+winding on the stator and two on the rotor: the field, and the damper.
+
+00:04:20.197 --> 00:04:23.781
+The q-axis has only one rotor winding, its damper.
+
+00:04:24.361 --> 00:04:27.753
+The synchronous inductance is leakage plus mutual.
+
+00:04:27.993 --> 00:04:32.174
+In per unit, at rated speed, X and L have the same number.
+
+00:04:32.754 --> 00:04:39.879
+A more exact model adds one more leakage, shared by field and damper, often called the Canay inductance.
+
+00:04:40.119 --> 00:04:45.709
+It matters when we need the field current during a transient, and has little effect on the stator.
+
+00:04:47.049 --> 00:04:48.926
+Example four point two.
+
+00:04:49.166 --> 00:04:52.515
+We look into the circuits from the stator, with these data.
+
+00:04:53.095 --> 00:04:58.343
+If no rotor winding acts, we see leakage plus mutual: one point seven.
+
+00:04:58.923 --> 00:05:03.574
+If the field winding holds its flux, its leakage lies in parallel.
+
+00:05:03.814 --> 00:05:06.417
+The reactance falls to zero point two eight.
+
+00:05:06.657 --> 00:05:08.641
+This is the transient reactance.
+
+00:05:09.221 --> 00:05:13.445
+If the damper holds its flux too, a third branch is in parallel.
+
+00:05:13.685 --> 00:05:17.461
+We get zero point two one, the subtransient reactance.
+
+00:05:18.041 --> 00:05:21.497
+The same in the q-axis gives zero point two six.
+
+00:05:21.737 --> 00:05:24.851
+One machine, and three very different reactances.
+
+00:05:25.091 --> 00:05:27.651
+The next sections show when each applies.
+
+00:05:28.991 --> 00:05:33.834
+In steady state, the transformer voltages and the damper currents are zero.
+
+00:05:34.074 --> 00:05:40.346
+For a generator, with the current now counted out of the machine, only these two equations remain.
+
+00:05:40.926 --> 00:05:45.491
+I d is the part of the current that is ninety degrees behind E f.
+
+00:05:45.731 --> 00:05:47.843
+I q is in phase with E f.
+
+00:05:48.083 --> 00:05:53.737
+But to split the current, we need the direction of the q-axis, and we do not know it yet.
+
+00:05:54.317 --> 00:05:55.746
+A trick finds it.
+
+00:05:55.986 --> 00:06:02.450
+The terminal voltage plus j X q times the whole current lies exactly on the q-axis.
+
+00:06:02.690 --> 00:06:06.445
+Its length has no direct meaning, but its angle is delta.
+
+00:06:07.025 --> 00:06:10.779
+With the direction known, split the current, and compute E f.
+
+00:06:12.119 --> 00:06:14.061
+Example four point three.
+
+00:06:14.301 --> 00:06:20.679
+A hydro generator with X d of one, X q of zero point six, at rated load.
+
+00:06:21.259 --> 00:06:24.715
+Step one: E Q has an angle of twenty-three degrees.
+
+00:06:24.955 --> 00:06:26.193
+That is delta.
+
+00:06:26.773 --> 00:06:32.490
+Step two: the current is delta plus theta behind the q-axis, forty-nine degrees.
+
+00:06:32.730 --> 00:06:34.543
+Sine and cosine split it.
+
+00:06:35.123 --> 00:06:37.363
+Step three: add along the q-axis.
+
+00:06:37.603 --> 00:06:40.142
+The excitation is one point six seven.
+
+00:06:40.722 --> 00:06:46.845
+Step four, the check: V d is the sine of delta, and it equals X q times I q.
+
+00:06:47.425 --> 00:06:50.762
+If we had treated the machine as a round rotor, the
+
+00:06:50.762 --> 00:06:55.147
+excitation would be nearly right, but the angle nine degrees wrong.
+
+00:06:56.487 --> 00:06:59.367
+The power of a salient machine has two terms.
+
+00:06:59.607 --> 00:07:01.634
+The second is reluctance power.
+
+00:07:01.874 --> 00:07:04.007
+It does not contain the excitation.
+
+00:07:04.247 --> 00:07:11.458
+A salient rotor lines up with the stator field even without excitation, like a piece of iron with a magnet.
+
+00:07:12.038 --> 00:07:13.979
+Example four point four.
+
+00:07:14.219 --> 00:07:20.022
+In our hydro machine, the first term gives sixty-six percent, and the second twenty-four.
+
+00:07:20.262 --> 00:07:22.843
+Together ninety percent, as it must be.
+
+00:07:23.083 --> 00:07:25.878
+More than a quarter comes from the shape of the rotor.
+
+00:07:26.458 --> 00:07:30.406
+The maximum of the total curve is one point seven nine, at
+
+00:07:30.406 --> 00:07:35.375
+seventy-one and a half degrees: higher and earlier than without saliency.
+
+00:07:35.955 --> 00:07:40.841
+Even if the field is lost, the machine can still carry one third of its rating.
+
+00:07:42.181 --> 00:07:43.823
+Now we shake the machine.
+
+00:07:44.063 --> 00:07:46.282
+One law governs the first moments.
+
+00:07:46.522 --> 00:07:52.047
+The flux linkage of a closed winding without much resistance cannot change suddenly.
+
+00:07:52.287 --> 00:07:57.429
+If something tries to change it, a current starts in the winding, and holds the flux.
+
+00:07:57.669 --> 00:08:00.591
+Then the current dies away, through the resistance.
+
+00:08:01.171 --> 00:08:05.737
+A short circuit at the terminals makes a large demagnetizing current.
+
+00:08:05.977 --> 00:08:08.750
+The rotor windings answer one after the other.
+
+00:08:09.330 --> 00:08:13.682
+In the subtransient period, field and dampers both hold their flux.
+
+00:08:13.922 --> 00:08:16.247
+The stator sees the smallest reactance.
+
+00:08:16.827 --> 00:08:21.990
+In the transient period, the dampers have given up, and only the field still holds.
+
+00:08:22.570 --> 00:08:27.882
+In the end, no winding holds, and the stator sees the large synchronous reactance.
+
+00:08:28.462 --> 00:08:30.766
+Why is the reactance small at first?
+
+00:08:31.006 --> 00:08:33.502
+The stator's flux cannot enter the rotor.
+
+00:08:33.742 --> 00:08:36.942
+It is pushed into leakage paths with high reluctance.
+
+00:08:37.182 --> 00:08:41.235
+High reluctance means small reactance, and a large current.
+
+00:08:42.575 --> 00:08:47.866
+Each winding decays with inductance over resistance, as seen from that winding.
+
+00:08:48.106 --> 00:08:50.602
+These are the open-circuit time constants.
+
+00:08:51.182 --> 00:08:56.281
+With the stator shorted, the decay is faster, by the ratio of the reactances.
+
+00:08:56.861 --> 00:08:59.847
+Example four point five, the same machine.
+
+00:09:00.087 --> 00:09:04.759
+The field has an open-circuit time constant of five point six seconds.
+
+00:09:04.999 --> 00:09:08.349
+With the stator shorted, it is less than one second.
+
+00:09:08.929 --> 00:09:13.771
+The damper has only fifty milliseconds, and thirty-seven with the stator shorted.
+
+00:09:14.351 --> 00:09:17.338
+The q-axis damper: forty-two milliseconds.
+
+00:09:17.918 --> 00:09:22.377
+So the field reacts about twenty-five times more slowly than the dampers.
+
+00:09:22.617 --> 00:09:25.177
+This separation makes three clean periods.
+
+00:09:26.517 --> 00:09:30.271
+Typical values are worth remembering, to check data sheets.
+
+00:09:30.851 --> 00:09:36.867
+X d is one to two point three for turbine generators, and lower for hydro machines.
+
+00:09:37.447 --> 00:09:43.421
+X q is nearly the same in a turbine generator, and clearly smaller in a hydro machine.
+
+00:09:44.001 --> 00:09:49.121
+The transient reactance is fifteen to forty percent, and a little higher for hydro.
+
+00:09:49.701 --> 00:09:53.541
+The subtransient reactance is twelve to twenty-five percent.
+
+00:09:54.121 --> 00:09:57.897
+The field's open-circuit time constant is several seconds.
+
+00:09:58.477 --> 00:10:02.786
+And the subtransient time constant is only one to three cycles.
+
+00:10:04.126 --> 00:10:08.371
+The behavior in time can be packed into one expression per axis.
+
+00:10:08.611 --> 00:10:12.025
+We take the q-axis, because it has only the damper.
+
+00:10:12.265 --> 00:10:18.601
+In the Laplace domain, we solve the damper equation for its current, and put it into the stator flux.
+
+00:10:19.181 --> 00:10:21.613
+The rotor winding disappears from view.
+
+00:10:21.853 --> 00:10:25.821
+It survives only as an inductance that depends on frequency.
+
+00:10:26.401 --> 00:10:29.558
+For slow changes we get the synchronous value.
+
+00:10:29.798 --> 00:10:32.849
+For sudden changes, the subtransient value.
+
+00:10:33.089 --> 00:10:35.969
+So the operational inductance contains both.
+
+00:10:36.549 --> 00:10:40.986
+The ratio of the two time constants is the leakage factor, sigma.
+
+00:10:41.566 --> 00:10:43.465
+Example four point six.
+
+00:10:43.705 --> 00:10:48.625
+With our data sigma is about sixteen percent, and the subtransient value
+
+00:10:48.625 --> 00:10:52.451
+is zero point two six one, the same as from the circuit.
+
+00:10:53.031 --> 00:10:58.685
+The d-axis has two rotor windings, so it has two time constants above and two below.
+
+00:10:58.925 --> 00:11:05.175
+Manufacturers measure them by feeding the standing machine with currents of variable frequency.
+
+00:11:06.515 --> 00:11:08.691
+Three phases are shorted at once.
+
+00:11:08.931 --> 00:11:11.662
+The A C part of the current has three terms.
+
+00:11:11.902 --> 00:11:13.779
+The first dies with the dampers.
+
+00:11:14.019 --> 00:11:15.875
+The second dies with the field.
+
+00:11:16.115 --> 00:11:17.331
+The third stays.
+
+00:11:17.911 --> 00:11:23.223
+In addition, each phase has a D C offset, because its current cannot jump.
+
+00:11:23.463 --> 00:11:26.023
+The three offsets always add to zero.
+
+00:11:26.603 --> 00:11:32.811
+The offset decays with the armature time constant, typically a tenth to three tenths of a second.
+
+00:11:33.391 --> 00:11:37.957
+Which phase gets the largest offset depends on the moment of the fault.
+
+00:11:38.197 --> 00:11:42.378
+You cannot choose it, so breakers must be selected for the worst case.
+
+00:11:43.718 --> 00:11:45.723
+Example four point seven.
+
+00:11:45.963 --> 00:11:50.894
+A one hundred M V A generator at thirteen point eight kilovolts,
+
+00:11:50.894 --> 00:11:56.673
+with reactances of sixteen percent, twenty-six percent, and one point five.
+
+00:11:57.253 --> 00:12:02.970
+At time zero, the A C part is six and a quarter per unit, twenty-six kiloamperes.
+
+00:12:03.210 --> 00:12:06.730
+With the largest offset, the total is almost eleven.
+
+00:12:07.310 --> 00:12:12.793
+After three cycles, when a breaker opens, the A C part has fallen by a third.
+
+00:12:13.373 --> 00:12:16.509
+After a tenth of a second, the dampers are finished.
+
+00:12:17.089 --> 00:12:20.246
+After half a second, the offset has almost gone.
+
+00:12:20.826 --> 00:12:25.647
+And after five seconds only zero point six nine per unit remains.
+
+00:12:26.227 --> 00:12:32.307
+The highest instantaneous peak comes half a cycle after the fault: sixty-nine kiloamperes.
+
+00:12:32.547 --> 00:12:35.854
+It decides the mechanical strength of the bus bars.
+
+00:12:36.434 --> 00:12:38.354
+And notice the end of the table.
+
+00:12:38.594 --> 00:12:42.029
+After some seconds the current is below rated current.
+
+00:12:42.269 --> 00:12:46.087
+An overcurrent relay that waits too long would never operate.
+
+00:12:47.427 --> 00:12:49.795
+The formula also works backward.
+
+00:12:50.035 --> 00:12:54.217
+Record a short-circuit test and draw the upper and lower envelope.
+
+00:12:54.457 --> 00:12:59.427
+Half their difference is the peak of the A C part, and their average is the offset.
+
+00:13:00.007 --> 00:13:02.567
+The steady value at the end gives X d.
+
+00:13:03.147 --> 00:13:07.670
+Subtract the steady value, and plot the rest on a logarithmic scale.
+
+00:13:07.910 --> 00:13:10.939
+After the first few cycles it is a straight line.
+
+00:13:11.179 --> 00:13:15.403
+Continue it back to time zero, and you get the transient reactance.
+
+00:13:15.643 --> 00:13:17.670
+Its slope gives the time constant.
+
+00:13:18.250 --> 00:13:19.957
+Subtract this line too.
+
+00:13:20.197 --> 00:13:26.298
+What remains in the first cycles is again a straight line, and gives the subtransient values.
+
+00:13:26.878 --> 00:13:28.798
+Example four point eight.
+
+00:13:29.038 --> 00:13:33.542
+The envelope starts at six point four, the transient line starts at
+
+00:13:33.542 --> 00:13:37.507
+three point nine, and the steady value is zero point seven.
+
+00:13:37.747 --> 00:13:40.414
+The reciprocals are the three reactances.
+
+00:13:41.754 --> 00:13:45.487
+In a loaded machine, the load has already set the fluxes.
+
+00:13:45.727 --> 00:13:50.207
+The voltages behind the reactances stay constant at the first instant.
+
+00:13:50.447 --> 00:13:53.242
+For a motor, the sign of the current changes.
+
+00:13:53.822 --> 00:13:55.806
+Example four point nine.
+
+00:13:56.046 --> 00:14:00.819
+One machine at rated load has three internal voltages: one point
+
+00:14:00.819 --> 00:14:04.473
+one, one point one eight, and two point two five.
+
+00:14:05.053 --> 00:14:09.170
+A short circuit now begins ten percent higher than from no load.
+
+00:14:09.750 --> 00:14:12.374
+And this table tells you which one to use.
+
+00:14:12.954 --> 00:14:17.391
+For the duty of breakers in the first cycles: the subtransient model.
+
+00:14:17.971 --> 00:14:22.110
+For transient stability in the first second: the transient model.
+
+00:14:22.690 --> 00:14:25.357
+For the steady state: the synchronous model.
+
+00:14:25.937 --> 00:14:31.697
+And for detailed stability, the full two-axis equations, with exciter and governor.
+
+00:14:33.037 --> 00:14:34.167
+To summarize.
+
+00:14:34.407 --> 00:14:39.165
+The d-axis lies along the pole, and the q-axis ninety degrees ahead.
+
+00:14:39.405 --> 00:14:42.391
+Seen from the rotor, the steady state is constant.
+
+00:14:42.971 --> 00:14:46.918
+In a salient machine, first find the q-axis with X q.
+
+00:14:47.498 --> 00:14:50.186
+The flux in a closed winding cannot jump.
+
+00:14:50.426 --> 00:14:53.626
+That gives three reactances, one for each period.
+
+00:14:54.206 --> 00:14:58.878
+The fault current decays in three stages, with a D C offset on top.
+
+00:14:59.458 --> 00:15:02.679
+And you choose the model by the time that interests you.
+
+00:15:02.919 --> 00:15:06.141
+The practice problems for this chapter are on its page.
+
+00:15:06.381 --> 00:15:09.687
+With this, the machines are done, and we turn to the lines.

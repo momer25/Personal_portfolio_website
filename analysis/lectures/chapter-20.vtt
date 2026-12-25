@@ -1,0 +1,826 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.869
+Welcome to chapter twenty, the last chapter: flexible A C transmission systems.
+
+00:00:06.449 --> 00:00:09.798
+Power follows the laws of physics, not contracts.
+
+00:00:10.038 --> 00:00:14.404
+Power electronics lets us change the voltage, the impedance and the
+
+00:00:14.404 --> 00:00:18.379
+angle within milliseconds, and so tell the power where to go.
+
+00:00:18.959 --> 00:00:24.378
+These are sections twenty point one to twenty point twelve, with seven worked examples.
+
+00:00:25.718 --> 00:00:30.070
+We have used this formula in the whole course: the power through a line.
+
+00:00:30.310 --> 00:00:32.422
+Each quantity in it can be influenced.
+
+00:00:33.002 --> 00:00:34.602
+These are the controllers.
+
+00:00:35.182 --> 00:00:40.238
+The voltage, by shunt devices: the static var compensator, and the STATCOM.
+
+00:00:40.818 --> 00:00:44.722
+The reactance, by a thyristor-controlled series capacitor.
+
+00:00:45.302 --> 00:00:48.737
+The voltage drop along the line, by a series converter.
+
+00:00:49.317 --> 00:00:52.410
+The angle, by a thyristor-controlled phase shifter.
+
+00:00:52.990 --> 00:00:56.467
+And all together, by the unified power flow controller.
+
+00:00:57.047 --> 00:01:01.404
+Compared with mechanical switches, these controllers are fast, can
+
+00:01:01.404 --> 00:01:05.431
+operate any number of times, and are continuously adjustable.
+
+00:01:06.771 --> 00:01:10.718
+Before you choose a device, ask which limit restricts the line.
+
+00:01:10.958 --> 00:01:13.475
+We know the three limits from chapter seven.
+
+00:01:14.055 --> 00:01:16.146
+A short line has a thermal limit.
+
+00:01:16.386 --> 00:01:17.666
+Nothing can raise it.
+
+00:01:17.906 --> 00:01:20.445
+But we can shift power to parallel lines.
+
+00:01:21.025 --> 00:01:23.457
+A medium line has a voltage limit.
+
+00:01:23.697 --> 00:01:25.446
+Shunt compensation helps.
+
+00:01:26.026 --> 00:01:28.351
+And a long line has a stability limit.
+
+00:01:28.591 --> 00:01:32.773
+Series compensation helps, and fast shunt devices, and damping.
+
+00:01:33.353 --> 00:01:35.870
+The best device for the wrong limit does nothing.
+
+00:01:37.210 --> 00:01:39.450
+There are two families of controllers.
+
+00:01:40.030 --> 00:01:44.233
+The first uses thyristors, which switch capacitors and reactors.
+
+00:01:44.473 --> 00:01:47.139
+It behaves like a variable impedance.
+
+00:01:47.379 --> 00:01:52.350
+The second uses converters, and behaves like a controllable voltage source.
+
+00:01:52.930 --> 00:01:57.837
+A thyristor can be turned on at will, but turns off only at the current zero.
+
+00:01:58.077 --> 00:02:01.575
+The valves of the second family can also be turned off.
+
+00:02:02.155 --> 00:02:05.462
+At low voltage, the first family becomes weak.
+
+00:02:05.702 --> 00:02:07.409
+The second keeps its current.
+
+00:02:07.989 --> 00:02:14.197
+With a source or a storage on the D C side, a converter can even exchange real power.
+
+00:02:14.777 --> 00:02:16.739
+Its losses are a little higher.
+
+00:02:17.319 --> 00:02:19.837
+And it needs only about half the space.
+
+00:02:21.177 --> 00:02:24.121
+These are the building blocks of shunt compensation.
+
+00:02:24.361 --> 00:02:29.182
+A mechanically switched capacitor has a breaker, for a few operations a day.
+
+00:02:29.422 --> 00:02:31.918
+It is cheap, and serves the base load.
+
+00:02:32.498 --> 00:02:37.063
+A thyristor-switched capacitor is on or off, for whole half cycles.
+
+00:02:37.303 --> 00:02:41.229
+It is switched on when the voltage across the valve is zero.
+
+00:02:41.469 --> 00:02:43.282
+So there is no transient.
+
+00:02:43.862 --> 00:02:46.913
+A thyristor-switched reactor works in the same way.
+
+00:02:47.153 --> 00:02:48.838
+It makes no harmonics.
+
+00:02:49.418 --> 00:02:53.887
+A thyristor-controlled reactor is fired later in each half cycle,
+
+00:02:53.887 --> 00:02:57.738
+with an angle from ninety to one hundred eighty degrees.
+
+00:02:57.978 --> 00:03:01.839
+So it is continuously adjustable, but it makes harmonics.
+
+00:03:03.179 --> 00:03:09.025
+When the firing is delayed, the current starts later in each half cycle, and becomes smaller.
+
+00:03:09.265 --> 00:03:12.571
+The fundamental susceptance follows this formula.
+
+00:03:12.811 --> 00:03:16.182
+Alpha is measured from the zero crossing of the voltage.
+
+00:03:16.762 --> 00:03:19.706
+At ninety degrees, the reactor is fully on.
+
+00:03:19.946 --> 00:03:23.167
+At one hundred ten, it has fifty-seven percent.
+
+00:03:23.407 --> 00:03:25.733
+At one hundred thirty, twenty-four.
+
+00:03:25.973 --> 00:03:28.106
+At one hundred fifty, only six.
+
+00:03:28.346 --> 00:03:30.522
+And at one hundred eighty, nothing.
+
+00:03:31.102 --> 00:03:33.257
+The current is no longer a sine.
+
+00:03:33.497 --> 00:03:35.566
+It contains odd harmonics.
+
+00:03:36.146 --> 00:03:42.034
+The third harmonic and its multiples circulate in the delta connection of the three phases.
+
+00:03:42.614 --> 00:03:47.435
+The fifth and the seventh are filtered, or canceled by a twelve-pulse connection.
+
+00:03:48.775 --> 00:03:52.357
+A static var compensator combines a controlled reactor
+
+00:03:52.357 --> 00:03:56.071
+with switched or fixed capacitors, behind a transformer.
+
+00:03:56.311 --> 00:04:00.365
+The controlled reactor fills the gap between the capacitor steps.
+
+00:04:00.945 --> 00:04:07.473
+A voltage regulator calculates the needed susceptance, and a table converts it to the firing angle.
+
+00:04:08.053 --> 00:04:13.642
+In steady state, its characteristic has a small slope, usually one to five percent.
+
+00:04:13.882 --> 00:04:16.378
+The current is positive when it is inductive.
+
+00:04:16.958 --> 00:04:19.923
+The slope lets parallel devices share the load.
+
+00:04:20.163 --> 00:04:24.963
+And the compensator does not run to its limit at each small deviation.
+
+00:04:25.543 --> 00:04:30.066
+Outside its control range, it is only a capacitor or a reactor.
+
+00:04:30.306 --> 00:04:33.869
+At half voltage, only a quarter of its power is left.
+
+00:04:34.109 --> 00:04:36.455
+It is weakest when it is most needed.
+
+00:04:37.795 --> 00:04:39.737
+Example twenty point one.
+
+00:04:39.977 --> 00:04:45.246
+A bus has a short-circuit level of two thousand M V A, which is five percent.
+
+00:04:45.486 --> 00:04:48.238
+The compensator has a slope of two percent.
+
+00:04:48.818 --> 00:04:54.493
+When load is added, the voltage without the compensator would fall to ninety-four percent.
+
+00:04:55.073 --> 00:04:59.787
+The operating point is where the line of the system meets the characteristic.
+
+00:05:00.027 --> 00:05:01.926
+Two equations, two unknowns.
+
+00:05:02.166 --> 00:05:06.539
+The current is minus zero point eight six, that is, capacitive.
+
+00:05:07.119 --> 00:05:13.669
+The compensator delivers eighty-six megavars, and only one point seven percent of the drop remain.
+
+00:05:14.249 --> 00:05:18.515
+If the voltage without it were three percent too high, it would
+
+00:05:18.515 --> 00:05:23.187
+absorb forty-three megavars, and hold it at one point zero zero nine.
+
+00:05:23.767 --> 00:05:31.191
+And at its limit: a unit of one hundred fifty megavars delivers only ninety-six at eighty percent voltage.
+
+00:05:32.531 --> 00:05:34.217
+Now the second family.
+
+00:05:34.457 --> 00:05:38.871
+In a single-phase bridge, switches one and two connect the D C voltage
+
+00:05:38.871 --> 00:05:43.097
+to the output with one polarity, and three and four with the other.
+
+00:05:43.677 --> 00:05:49.159
+Each switch has a diode in the opposite direction, so that current can flow both ways.
+
+00:05:49.739 --> 00:05:56.566
+When voltage and current have the same sign, the switches conduct, and power flows from D C to A C.
+
+00:05:57.146 --> 00:06:01.647
+When they have opposite signs, the diodes conduct, and power flows back.
+
+00:06:02.227 --> 00:06:08.414
+If they are ninety degrees apart, the four intervals are equal, and the average power is zero.
+
+00:06:08.654 --> 00:06:12.281
+Then the capacitor supplies only the ripple and the losses.
+
+00:06:12.521 --> 00:06:17.427
+That is why a converter can make reactive power with only a small capacitor.
+
+00:06:18.767 --> 00:06:23.456
+In the three-phase bridge with six switches, each phase is connected to
+
+00:06:23.456 --> 00:06:27.749
+the positive or the negative side for one hundred eighty degrees.
+
+00:06:28.329 --> 00:06:32.948
+The line-to-line voltage consists of blocks: plus V d for one
+
+00:06:32.948 --> 00:06:37.417
+hundred twenty degrees, zero for sixty, and then minus V d.
+
+00:06:37.997 --> 00:06:44.034
+Its fundamental has an RMS value of seventy-eight percent of the D C voltage.
+
+00:06:44.274 --> 00:06:48.946
+It also contains the fifth, seventh, eleventh and thirteenth harmonics.
+
+00:06:49.526 --> 00:06:56.139
+Pulse-width modulation switches many times per cycle, and moves the harmonics to high frequencies.
+
+00:06:56.719 --> 00:07:04.229
+Modern modular multilevel converters build the wave from hundreds of small steps, and need almost no filters.
+
+00:07:05.569 --> 00:07:08.875
+With this, we can complete the comparison of chapter eight.
+
+00:07:09.115 --> 00:07:13.702
+Line-commutated or voltage-source converters for H V D C?
+
+00:07:14.282 --> 00:07:16.415
+The first needs a strong network.
+
+00:07:16.655 --> 00:07:20.026
+The second works everywhere, and can start a dead network.
+
+00:07:20.606 --> 00:07:24.425
+The first consumes reactive power, the second controls it.
+
+00:07:25.005 --> 00:07:28.482
+The first reverses the voltage, the second the current.
+
+00:07:29.062 --> 00:07:33.243
+The largest links use thyristors, with twelve thousand megawatts.
+
+00:07:33.823 --> 00:07:36.191
+Thyristors can stop a D C fault.
+
+00:07:36.431 --> 00:07:39.439
+The others need breakers, or special modules.
+
+00:07:40.019 --> 00:07:45.118
+But D C grids with many terminals are built with voltage-source converters.
+
+00:07:46.458 --> 00:07:51.279
+A STATCOM is a converter that is connected to the bus through a reactance.
+
+00:07:51.519 --> 00:07:54.805
+Its voltage E is in phase with the bus voltage.
+
+00:07:55.385 --> 00:07:59.801
+The reactive power depends only on the difference of the two voltages.
+
+00:08:00.381 --> 00:08:04.434
+If E is higher, it delivers reactive power, like a capacitor.
+
+00:08:04.674 --> 00:08:07.682
+If E is lower, it absorbs, like a reactor.
+
+00:08:08.262 --> 00:08:15.985
+A small angle between them lets in just enough real power to cover the losses, and to hold the D C voltage.
+
+00:08:16.565 --> 00:08:18.677
+The current of the valves is the limit.
+
+00:08:18.917 --> 00:08:21.029
+It does not depend on the voltage.
+
+00:08:21.269 --> 00:08:23.978
+So the reactive power falls only linearly.
+
+00:08:25.318 --> 00:08:27.153
+Example twenty point two.
+
+00:08:27.393 --> 00:08:29.313
+The reactance is fifteen percent.
+
+00:08:29.553 --> 00:08:35.633
+For eighty percent of capacitive current, the converter needs a voltage of one point one two.
+
+00:08:36.213 --> 00:08:39.498
+For eighty percent inductive, zero point eight eight.
+
+00:08:39.738 --> 00:08:42.746
+So a change of twelve percent moves everything.
+
+00:08:43.326 --> 00:08:48.041
+To cover one percent of losses, the angle is less than a tenth of a degree.
+
+00:08:48.621 --> 00:08:51.885
+Now compare the two compensators at low voltage.
+
+00:08:52.465 --> 00:08:54.726
+At full voltage, they are equal.
+
+00:08:55.306 --> 00:08:59.786
+At eighty percent, ninety-six against one hundred twenty megavars.
+
+00:09:00.366 --> 00:09:03.523
+At sixty percent, fifty-four against ninety.
+
+00:09:04.103 --> 00:09:07.794
+At half voltage, the STATCOM delivers twice as much.
+
+00:09:09.134 --> 00:09:10.755
+How is it controlled?
+
+00:09:10.995 --> 00:09:15.070
+First, a phase-locked loop finds the angle of the bus voltage.
+
+00:09:15.650 --> 00:09:21.986
+Second, the currents are transformed into a rotating frame, with the transformation of chapter four.
+
+00:09:22.226 --> 00:09:26.706
+Now i d carries the real power, and i q the reactive power.
+
+00:09:26.946 --> 00:09:29.186
+In steady state, both are constants.
+
+00:09:29.766 --> 00:09:32.219
+Third, the outer loops give the references.
+
+00:09:32.459 --> 00:09:35.595
+The controller of the D C voltage sets i d.
+
+00:09:35.835 --> 00:09:38.779
+The controller of the A C voltage sets i q.
+
+00:09:39.359 --> 00:09:42.965
+Fourth, two fast inner loops calculate the converter voltage.
+
+00:09:43.205 --> 00:09:48.239
+The coupling terms are added, so that both axes can be controlled independently.
+
+00:09:48.819 --> 00:09:52.446
+Fifth, the result is transformed back, and modulated.
+
+00:09:52.686 --> 00:09:59.043
+The inner loop responds in one to two milliseconds, and the entire device within one or two cycles.
+
+00:10:00.383 --> 00:10:05.183
+A STATCOM is expensive per megavar, and a switched capacitor is cheap.
+
+00:10:05.423 --> 00:10:06.746
+So combine them.
+
+00:10:07.326 --> 00:10:12.726
+A STATCOM of plus and minus one hundred megavars, with a switched capacitor of
+
+00:10:12.726 --> 00:10:18.611
+one hundred, covers a range from minus one hundred to plus two hundred, continuously.
+
+00:10:19.191 --> 00:10:22.733
+In a station with switched banks, the coordination is this.
+
+00:10:22.973 --> 00:10:26.151
+The fast device answers a disturbance at once.
+
+00:10:26.731 --> 00:10:29.163
+A slow controller watches its output.
+
+00:10:29.403 --> 00:10:33.478
+If it stays above fifty percent for a minute, a bank is switched on.
+
+00:10:34.058 --> 00:10:39.605
+The fast device returns toward zero, and its full range is free for the next event.
+
+00:10:40.185 --> 00:10:44.195
+Fast vars are for events, slow vars for the daily cycle.
+
+00:10:44.435 --> 00:10:49.641
+A compensator that stands at its limit in steady state is worth nothing in a fault.
+
+00:10:50.981 --> 00:10:55.887
+At an unsymmetrical fault, the network has a negative sequence voltage.
+
+00:10:56.127 --> 00:10:59.480
+The STATCOM can use positive sequence current to raise
+
+00:10:59.480 --> 00:11:03.018
+the voltage, and negative sequence current to balance it.
+
+00:11:03.258 --> 00:11:05.391
+But no valve may exceed its limit.
+
+00:11:05.971 --> 00:11:11.582
+The amplitude in each phase depends on both currents, and on the angle phi between them.
+
+00:11:12.162 --> 00:11:14.061
+Example twenty point three.
+
+00:11:14.301 --> 00:11:18.226
+Eighty percent positive, and thirty percent negative sequence.
+
+00:11:18.466 --> 00:11:22.583
+With an angle of zero, phase a carries one hundred ten percent.
+
+00:11:22.823 --> 00:11:24.061
+That is too much.
+
+00:11:24.641 --> 00:11:29.313
+With an angle of sixty degrees, two phases carry ninety-nine percent.
+
+00:11:29.553 --> 00:11:30.833
+All are allowed.
+
+00:11:31.413 --> 00:11:35.210
+A simple safe rule is that the sum must not exceed the limit.
+
+00:11:35.450 --> 00:11:39.994
+A smarter control uses the angle, and gains up to fifteen percent.
+
+00:11:41.334 --> 00:11:43.126
+Now the series devices.
+
+00:11:43.366 --> 00:11:49.702
+A fixed series capacitor reduces the reactance of the line, and raises the maximum power.
+
+00:11:50.282 --> 00:11:55.893
+The thyristor-controlled series capacitor adds a small controlled reactor in parallel.
+
+00:11:56.133 --> 00:12:01.423
+Together, a capacitor and an inductive branch make a larger capacitive reactance.
+
+00:12:02.003 --> 00:12:05.310
+With blocked thyristors, we have only the capacitor.
+
+00:12:05.550 --> 00:12:11.139
+With late firing, the capacitive reactance rises to two or three times this value.
+
+00:12:11.719 --> 00:12:14.770
+In between lies a resonance, which is forbidden.
+
+00:12:15.010 --> 00:12:18.338
+With early firing, the module becomes inductive.
+
+00:12:18.918 --> 00:12:22.822
+And with the thyristors always on, it is small and inductive.
+
+00:12:23.062 --> 00:12:24.769
+This is used during faults.
+
+00:12:26.109 --> 00:12:28.029
+Example twenty point four.
+
+00:12:28.269 --> 00:12:32.279
+A capacitor of fifteen ohms, with a reactor of two ohms.
+
+00:12:32.519 --> 00:12:36.039
+The resonance lies at one hundred forty-seven degrees.
+
+00:12:36.619 --> 00:12:37.963
+Look at the reactance.
+
+00:12:38.543 --> 00:12:42.938
+At one hundred eighty degrees, minus fifteen: the capacitor alone.
+
+00:12:43.518 --> 00:12:46.313
+At one hundred sixty, minus eighteen.
+
+00:12:46.893 --> 00:12:50.263
+At one hundred fifty-five, minus twenty-four.
+
+00:12:50.843 --> 00:12:53.958
+At one hundred fifty-two, minus thirty-four.
+
+00:12:54.198 --> 00:12:56.246
+Now we are close to the resonance.
+
+00:12:56.826 --> 00:12:58.959
+On the other side, it is inductive.
+
+00:12:59.539 --> 00:13:02.889
+And at ninety degrees, only two point three ohms.
+
+00:13:03.469 --> 00:13:05.154
+There are two more benefits.
+
+00:13:05.394 --> 00:13:10.066
+The reactance can be modulated in the rhythm of a power swing, to damp it.
+
+00:13:10.306 --> 00:13:14.238
+And at frequencies below sixty hertz, the module behaves
+
+00:13:14.238 --> 00:13:18.733
+inductively, and removes the danger of subsynchronous resonance.
+
+00:13:20.073 --> 00:13:26.195
+The static synchronous series compensator inserts a voltage at right angles to the line current.
+
+00:13:26.435 --> 00:13:28.953
+Its size does not depend on the current.
+
+00:13:29.193 --> 00:13:31.454
+This gives a second term in the power.
+
+00:13:32.034 --> 00:13:33.975
+Example twenty point five.
+
+00:13:34.215 --> 00:13:36.775
+A line with a reactance of forty percent.
+
+00:13:37.355 --> 00:13:43.051
+At five degrees, a capacitor raises the power from twenty-two to twenty-nine percent.
+
+00:13:43.291 --> 00:13:46.299
+The series converter raises it to forty-seven.
+
+00:13:46.539 --> 00:13:50.230
+Or, with the opposite sign, it even reverses the flow.
+
+00:13:50.810 --> 00:13:53.263
+At ten degrees, the picture is similar.
+
+00:13:53.843 --> 00:13:56.702
+At twenty degrees, both give about the same.
+
+00:13:57.282 --> 00:13:59.223
+At thirty, the capacitor wins.
+
+00:13:59.803 --> 00:14:05.542
+So a capacitor multiplies the power, but the converter adds an almost constant amount.
+
+00:14:05.782 --> 00:14:08.086
+No capacitor can reverse the flow.
+
+00:14:09.426 --> 00:14:14.802
+The dynamic voltage restorer uses the same circuit in distribution networks.
+
+00:14:15.042 --> 00:14:21.506
+During a voltage sag, it adds the missing voltage in series, and protects a sensitive plant.
+
+00:14:22.086 --> 00:14:23.771
+There are three strategies.
+
+00:14:24.351 --> 00:14:28.298
+Pre-fault: restore the old voltage in magnitude and phase.
+
+00:14:28.538 --> 00:14:32.655
+The load notices nothing, but this needs the largest voltage.
+
+00:14:33.235 --> 00:14:35.283
+In-phase: add only magnitude.
+
+00:14:35.523 --> 00:14:39.491
+This needs the smallest voltage, but the phase jump remains.
+
+00:14:40.071 --> 00:14:43.719
+Minimum energy: inject at right angles to the current.
+
+00:14:43.959 --> 00:14:48.290
+This needs only reactive power, but works only for small sags.
+
+00:14:48.870 --> 00:14:50.726
+Example twenty point six.
+
+00:14:50.966 --> 00:14:56.385
+The voltage falls to seventy percent, with a phase jump of minus fifteen degrees.
+
+00:14:56.625 --> 00:15:01.787
+The first strategy needs thirty-seven percent of voltage, the second only thirty.
+
+00:15:02.367 --> 00:15:07.487
+But the real power is fifteen percent in the first case, and twenty-four in the second.
+
+00:15:07.727 --> 00:15:10.565
+So the smaller converter needs more energy.
+
+00:15:10.805 --> 00:15:12.767
+It is worth calculating both.
+
+00:15:14.107 --> 00:15:18.267
+The most general device is the unified power flow controller.
+
+00:15:18.507 --> 00:15:21.686
+A shunt and a series converter share one D C link.
+
+00:15:22.266 --> 00:15:28.303
+The series converter injects a voltage of any magnitude up to its limit, and of any angle.
+
+00:15:28.883 --> 00:15:32.403
+The real power that it needs for this is taken from the
+
+00:15:32.403 --> 00:15:36.627
+bus by the shunt converter, which also controls the voltage there.
+
+00:15:37.207 --> 00:15:43.266
+So the real and the reactive power of the line can be set independently, and the voltage as well.
+
+00:15:43.506 --> 00:15:45.554
+Three quantities with one device.
+
+00:15:46.894 --> 00:15:48.814
+Example twenty point seven.
+
+00:15:49.054 --> 00:15:53.513
+A line carries eighty-six percent of real power at its receiving end.
+
+00:15:53.753 --> 00:15:57.379
+We inject fifteen percent of voltage, at different angles.
+
+00:15:57.959 --> 00:16:01.714
+The last column is the real power of the series converter.
+
+00:16:02.294 --> 00:16:06.006
+At zero degrees, mainly the reactive power rises.
+
+00:16:06.586 --> 00:16:11.237
+At ninety degrees, the real power rises to one hundred twenty percent.
+
+00:16:11.817 --> 00:16:14.995
+At one hundred eighty, the reactive power falls.
+
+00:16:15.575 --> 00:16:19.522
+And at two hundred seventy, the real power falls to one half.
+
+00:16:20.102 --> 00:16:23.686
+All points lie on a circle around the original point.
+
+00:16:23.926 --> 00:16:30.625
+An injection of fifteen percent moves the power between forty-eight and one hundred twenty-three percent.
+
+00:16:31.965 --> 00:16:33.117
+Two relatives.
+
+00:16:33.357 --> 00:16:38.297
+The interline power flow controller connects the series converters of several
+
+00:16:38.297 --> 00:16:41.826
+lines through one D C link, and balances their loading.
+
+00:16:42.406 --> 00:16:47.483
+The nine-switch converter combines the shunt and the series function in one bridge.
+
+00:16:48.063 --> 00:16:53.013
+Each leg has three switches, instead of the four that two separate bridges need.
+
+00:16:53.253 --> 00:16:55.322
+It saves a quarter of the switches.
+
+00:16:55.902 --> 00:17:01.534
+But both outputs share the D C voltage, and the middle switches carry the current of both.
+
+00:17:02.874 --> 00:17:04.986
+Which device for which problem?
+
+00:17:05.566 --> 00:17:09.299
+Slow daily changes: switched capacitors and reactors.
+
+00:17:09.539 --> 00:17:10.691
+They are cheap.
+
+00:17:11.271 --> 00:17:15.453
+Fast support in a strong network: a static var compensator.
+
+00:17:15.693 --> 00:17:18.829
+For the flicker of a steel furnace, a STATCOM.
+
+00:17:19.409 --> 00:17:23.974
+A weak area with many motors: a STATCOM, because it keeps its current.
+
+00:17:24.554 --> 00:17:28.330
+A long line at its stability limit: series capacitors.
+
+00:17:28.910 --> 00:17:34.073
+Parallel lines with unequal load: a phase shifter, or a series converter.
+
+00:17:34.653 --> 00:17:37.682
+A sensitive factory: a voltage restorer.
+
+00:17:38.262 --> 00:17:44.001
+And offshore wind: a voltage-source D C link, or a STATCOM for the A C cable.
+
+00:17:45.341 --> 00:17:46.813
+A last scenario.
+
+00:17:47.053 --> 00:17:51.959
+A wind farm of two hundred megawatts is connected by a line of one
+
+00:17:51.959 --> 00:17:56.717
+hundred fifteen kilovolts, to a bus with only six hundred M V A.
+
+00:17:57.297 --> 00:18:00.177
+The voltage swings by four percent with the gusts.
+
+00:18:00.417 --> 00:18:05.131
+And during faults, the turbines must stay connected, and support the voltage.
+
+00:18:05.711 --> 00:18:08.399
+Fixed capacitors would only shift the voltage.
+
+00:18:08.979 --> 00:18:14.142
+A static var compensator of eighty megavars solves the daily variation.
+
+00:18:14.382 --> 00:18:19.715
+But in a fault, with thirty percent of the voltage remaining, it delivers only seven.
+
+00:18:20.295 --> 00:18:26.461
+A STATCOM of sixty megavars delivers eighteen at the same moment, and more for a short time.
+
+00:18:27.041 --> 00:18:31.798
+The planners take the STATCOM, with one switched bank of forty megavars.
+
+00:18:33.138 --> 00:18:34.269
+To summarize.
+
+00:18:34.509 --> 00:18:39.415
+These controllers change the voltage, the reactance, or the angle, within cycles.
+
+00:18:39.995 --> 00:18:43.259
+Thyristor devices are variable impedances.
+
+00:18:43.499 --> 00:18:45.803
+Converters are voltage sources.
+
+00:18:46.383 --> 00:18:52.506
+The static var compensator falls with the voltage squared, the STATCOM only with the voltage.
+
+00:18:53.086 --> 00:18:58.111
+The series capacitor multiplies the power, the series converter adds to
+
+00:18:58.111 --> 00:19:02.217
+it, and the unified controller sets P and Q independently.
+
+00:19:02.797 --> 00:19:06.103
+And first of all, ask which limit restricts the line.
+
+00:19:06.343 --> 00:19:08.946
+The practice problems are on the chapter page.
+
+00:19:09.526 --> 00:19:11.467
+With this, the course is complete.
+
+00:19:11.707 --> 00:19:15.086
+It has led us from phasors, through machines, lines,
+
+00:19:15.086 --> 00:19:18.790
+networks and faults, to operation, stability and control.
+
+00:19:19.030 --> 00:19:22.678
+Use the exam on each chapter page to check yourself.
+
+00:19:22.918 --> 00:19:24.411
+Thank you for watching.

@@ -1,0 +1,131 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 25.08,
+  "title": "Why not simply use the measurements?",
+  "sections": [
+   "17.1"
+  ]
+ },
+ {
+  "t": 70.4,
+  "title": "Weighted least squares",
+  "sections": [
+   "17.2"
+  ]
+ },
+ {
+  "t": 105.6,
+  "title": "Example 17.1: three meters, one voltage",
+  "sections": [
+   "17.2"
+  ]
+ },
+ {
+  "t": 142.04,
+  "title": "Measurement errors and statistics",
+  "sections": [
+   "17.3"
+  ]
+ },
+ {
+  "t": 190.53,
+  "title": "A network with the linear model",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 229.68,
+  "title": "Example 17.2: the measurements",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 263.35,
+  "title": "Example 17.2: estimated values",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 301.77,
+  "title": "The test for bad data",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 336.34,
+  "title": "Example 17.3: is it good?",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 377.16,
+  "title": "Example 17.4: a failed transducer",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 424.09,
+  "title": "Limits of the method",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 451.2,
+  "title": "Observability",
+  "sections": [
+   "17.6"
+  ]
+ },
+ {
+  "t": 485.07,
+  "title": "The nonlinear problem",
+  "sections": [
+   "17.7"
+  ]
+ },
+ {
+  "t": 518.15,
+  "title": "Example 17.5: a complete AC estimate",
+  "sections": [
+   "17.7"
+  ]
+ },
+ {
+  "t": 554.37,
+  "title": "Structure and formation of H",
+  "sections": [
+   "17.8"
+  ]
+ },
+ {
+  "t": 591.96,
+  "title": "Phasor measurement units",
+  "sections": [
+   "17.9"
+  ]
+ },
+ {
+  "t": 628.74,
+  "title": "Scenario: a wrong breaker status",
+  "sections": [
+   "17.9"
+  ]
+ },
+ {
+  "t": 675.01,
+  "title": "Summary",
+  "sections": []
+ }
+]

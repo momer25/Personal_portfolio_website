@@ -1,0 +1,145 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.89,
+  "title": "The N\u22121 question",
+  "sections": [
+   "16.1"
+  ]
+ },
+ {
+  "t": 84.7,
+  "title": "Scenario: why operators care",
+  "sections": [
+   "16.1"
+  ]
+ },
+ {
+  "t": 125.4,
+  "title": "Compensating currents",
+  "sections": [
+   "16.2"
+  ]
+ },
+ {
+  "t": 182.2,
+  "title": "Several lines at once",
+  "sections": [
+   "16.2"
+  ]
+ },
+ {
+  "t": 211.52,
+  "title": "Joining subsystems piece by piece",
+  "sections": [
+   "16.3"
+  ]
+ },
+ {
+  "t": 245.96,
+  "title": "Example 16.2: two systems, two ties",
+  "sections": [
+   "16.3"
+  ]
+ },
+ {
+  "t": 280.81,
+  "title": "The linear model for real power",
+  "sections": [
+   "16.4"
+  ]
+ },
+ {
+  "t": 315.45,
+  "title": "Base flows and the matrix X",
+  "sections": [
+   "16.4"
+  ]
+ },
+ {
+  "t": 346.65,
+  "title": "Generation shift factors",
+  "sections": [
+   "16.5"
+  ]
+ },
+ {
+  "t": 393.02,
+  "title": "Example 16.3: a generator trips",
+  "sections": [
+   "16.5"
+  ]
+ },
+ {
+  "t": 436.98,
+  "title": "Line outage distribution factors",
+  "sections": [
+   "16.6"
+  ]
+ },
+ {
+  "t": 470.81,
+  "title": "The factors of our system",
+  "sections": [
+   "16.6"
+  ]
+ },
+ {
+  "t": 505.4,
+  "title": "Example 16.4: line 2\u20134 trips",
+  "sections": [
+   "16.6"
+  ]
+ },
+ {
+  "t": 542.81,
+  "title": "Example 16.5: the complete N\u22121 table",
+  "sections": [
+   "16.6"
+  ]
+ },
+ {
+  "t": 592.99,
+  "title": "Two events at once",
+  "sections": [
+   "16.7"
+  ]
+ },
+ {
+  "t": 650.11,
+  "title": "Two line outages",
+  "sections": [
+   "16.7"
+  ]
+ },
+ {
+  "t": 677.04,
+  "title": "Network reduction",
+  "sections": [
+   "16.8"
+  ]
+ },
+ {
+  "t": 724.65,
+  "title": "Example 16.7: bus 4 is eliminated",
+  "sections": [
+   "16.8"
+  ]
+ },
+ {
+  "t": 760.25,
+  "title": "From calculation to operation",
+  "sections": [
+   "16.9"
+  ]
+ },
+ {
+  "t": 802.81,
+  "title": "Summary",
+  "sections": []
+ }
+]

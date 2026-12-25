@@ -1,0 +1,625 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.013
+Welcome to chapter sixteen, contingency analysis.
+
+00:00:04.593 --> 00:00:06.790
+What happens if this line trips now?
+
+00:00:07.030 --> 00:00:12.299
+A control center asks this question about thousands of elements, every few minutes.
+
+00:00:12.539 --> 00:00:16.806
+We will find the answers without solving a single new power flow.
+
+00:00:17.386 --> 00:00:22.997
+These are sections sixteen point one to sixteen point nine, with seven worked examples.
+
+00:00:24.337 --> 00:00:29.804
+A system is operated securely if any single element can be lost, a line, a
+
+00:00:29.804 --> 00:00:36.454
+transformer or a generator, and all remaining flows and voltages stay within their limits.
+
+00:00:36.694 --> 00:00:39.297
+This is the N minus one criterion.
+
+00:00:39.877 --> 00:00:41.754
+We distinguish four states.
+
+00:00:42.334 --> 00:00:47.369
+Normal and secure: nothing is violated, not even after a contingency.
+
+00:00:47.949 --> 00:00:54.135
+Normal but insecure: everything is good now, but some contingency would cause a violation.
+
+00:00:54.375 --> 00:00:56.978
+The operator acts before anything happens.
+
+00:00:57.558 --> 00:01:00.395
+Emergency: a limit is violated now.
+
+00:01:00.635 --> 00:01:02.555
+The operator has only minutes.
+
+00:01:03.135 --> 00:01:07.957
+Restoration: parts of the system are dark, and are rebuilt step by step.
+
+00:01:08.537 --> 00:01:12.995
+A full power flow for every contingency would be accurate, but slow.
+
+00:01:13.235 --> 00:01:14.899
+So we work in two steps.
+
+00:01:15.139 --> 00:01:19.790
+Screening with fast linear methods for all cases, which is this chapter.
+
+00:01:20.030 --> 00:01:23.806
+And then full power flows, only for the dangerous ones.
+
+00:01:25.146 --> 00:01:26.383
+A scenario.
+
+00:01:26.623 --> 00:01:29.930
+On a hot afternoon, line A is out for maintenance.
+
+00:01:30.170 --> 00:01:32.751
+Line B is loaded to eighty-five percent.
+
+00:01:32.991 --> 00:01:34.677
+Everything looks normal.
+
+00:01:35.257 --> 00:01:41.785
+The contingency program reports that losing line C would load B to one hundred forty percent.
+
+00:01:42.365 --> 00:01:44.733
+Nobody has seen anything unusual.
+
+00:01:44.973 --> 00:01:49.623
+But the operator already lowers a generator by one hundred megawatts.
+
+00:01:50.203 --> 00:01:53.489
+Two hours later, line C touches a tree and trips.
+
+00:01:53.729 --> 00:01:57.739
+Line B goes to ninety-eight percent, and nothing else happens.
+
+00:01:58.319 --> 00:02:04.506
+Many large blackouts began because this calculation was not running, or used wrong data.
+
+00:02:05.846 --> 00:02:08.918
+We assume that the injected currents are constant.
+
+00:02:09.158 --> 00:02:14.683
+Then adding a line between buses m and n has the same effect as two injections.
+
+00:02:14.923 --> 00:02:18.443
+Minus I a at bus m, and plus I a at bus n.
+
+00:02:18.683 --> 00:02:20.795
+These are the compensating currents.
+
+00:02:21.375 --> 00:02:26.243
+The current follows from Thévenin's theorem: the voltage difference before
+
+00:02:26.243 --> 00:02:30.058
+the change, over the Thévenin impedance plus the new line.
+
+00:02:30.638 --> 00:02:36.590
+And every voltage changes by the difference of two transfer impedances, times this current.
+
+00:02:37.170 --> 00:02:39.815
+To remove a line, use minus Z a.
+
+00:02:40.055 --> 00:02:42.189
+We use only the old matrix.
+
+00:02:42.429 --> 00:02:44.370
+Nothing has to be refactorized.
+
+00:02:44.950 --> 00:02:46.977
+Example sixteen point one.
+
+00:02:47.217 --> 00:02:52.678
+In chapter ten, we closed a line between buses one and four, and found this current.
+
+00:02:53.258 --> 00:02:58.421
+The voltage of bus four changes by less than one percent, and mostly in angle.
+
+00:02:58.661 --> 00:03:01.306
+Bus four is lifted closer to bus one.
+
+00:03:02.646 --> 00:03:07.101
+For several lines, use the incidence matrix of chapter nine, but
+
+00:03:07.101 --> 00:03:10.582
+only for the changed lines, with one row for each.
+
+00:03:11.162 --> 00:03:15.429
+The compensating currents follow from a small system of equations.
+
+00:03:16.009 --> 00:03:19.486
+And the voltage changes follow from the impedance matrix.
+
+00:03:20.066 --> 00:03:25.271
+The matrix in parentheses is only as large as the number of changed lines.
+
+00:03:25.511 --> 00:03:30.631
+Three lines in a network of ten thousand buses need a three by three matrix.
+
+00:03:31.971 --> 00:03:35.406
+Interconnected companies each know their own network.
+
+00:03:35.646 --> 00:03:39.913
+The whole can still be solved, in pieces, by tearing the tie lines.
+
+00:03:40.153 --> 00:03:43.993
+First, each system solves its own network with open ties.
+
+00:03:44.573 --> 00:03:50.631
+Second, a small matrix contains the ties, and what each system looks like at its boundary.
+
+00:03:51.211 --> 00:03:53.430
+Third, solve it for the tie currents.
+
+00:03:54.010 --> 00:03:58.085
+Fourth, each system corrects its own voltages with these currents.
+
+00:03:58.665 --> 00:04:01.801
+No company has to give away its complete network.
+
+00:04:02.041 --> 00:04:05.070
+Only a few numbers at the boundary are exchanged.
+
+00:04:06.410 --> 00:04:08.373
+Example sixteen point two.
+
+00:04:08.613 --> 00:04:10.767
+Two systems, with two buses each.
+
+00:04:11.007 --> 00:04:13.482
+Each knows its own impedance matrix.
+
+00:04:14.062 --> 00:04:15.619
+Two ties join them.
+
+00:04:15.859 --> 00:04:19.507
+Before that, system B is five to six degrees behind.
+
+00:04:20.087 --> 00:04:21.943
+The small matrix is a sum.
+
+00:04:22.183 --> 00:04:25.874
+On the diagonal: system A, system B, and the tie.
+
+00:04:26.114 --> 00:04:29.570
+Beside it: the transfer impedances of both systems.
+
+00:04:30.150 --> 00:04:33.521
+The tie currents are twenty-four, and fifteen percent.
+
+00:04:34.101 --> 00:04:39.925
+And the corrected voltages show that the two systems have moved toward each other in angle.
+
+00:04:41.265 --> 00:04:44.763
+Contingencies of lines concern mainly real power.
+
+00:04:45.003 --> 00:04:49.121
+For this, the D C power flow of chapter eleven is good enough.
+
+00:04:49.701 --> 00:04:52.666
+The matrix X is the inverse of B prime.
+
+00:04:52.906 --> 00:04:57.941
+It is the counterpart of the impedance matrix: it turns powers into angles.
+
+00:04:58.521 --> 00:05:00.697
+This is the system of the chapter.
+
+00:05:00.937 --> 00:05:07.742
+Five buses, with generation of one point five at the slack bus, and one point two at bus two.
+
+00:05:08.322 --> 00:05:10.925
+The loads are at buses three, four and five.
+
+00:05:11.505 --> 00:05:14.555
+The angles fall toward bus four and bus five.
+
+00:05:15.895 --> 00:05:19.309
+These are the lines, their ratings, and the present flows.
+
+00:05:19.889 --> 00:05:22.257
+Line one two carries fifty megawatts.
+
+00:05:22.837 --> 00:05:24.821
+Line one three, one hundred.
+
+00:05:25.401 --> 00:05:27.470
+Line two three, seventy-four.
+
+00:05:28.050 --> 00:05:29.949
+Line two four, ninety-six.
+
+00:05:30.529 --> 00:05:32.555
+Line three five, eighty-four.
+
+00:05:33.135 --> 00:05:35.567
+And line four five almost nothing.
+
+00:05:35.807 --> 00:05:37.898
+All are well below their ratings.
+
+00:05:38.478 --> 00:05:41.998
+And this is the matrix X, for buses two to five.
+
+00:05:42.238 --> 00:05:45.758
+For the slack bus, add a row and a column of zeros.
+
+00:05:47.098 --> 00:05:49.039
+Now the first kind of factor.
+
+00:05:49.279 --> 00:05:53.313
+How much does the flow in a line change if one more unit
+
+00:05:53.313 --> 00:05:57.130
+is injected at bus p, and taken out at the slack bus?
+
+00:05:57.370 --> 00:06:02.063
+The answer needs only two elements of X, and the reactance of the line.
+
+00:06:02.643 --> 00:06:06.142
+These are the generation shift factors of our system.
+
+00:06:06.722 --> 00:06:12.802
+For example, one megawatt at bus two relieves line one two by zero point seven eight.
+
+00:06:13.382 --> 00:06:17.009
+And line one three by the rest, zero point two two.
+
+00:06:17.589 --> 00:06:20.341
+Line two three gets sixteen percent more.
+
+00:06:20.921 --> 00:06:25.102
+Line two four is relieved most by generation at bus four.
+
+00:06:25.682 --> 00:06:28.711
+Line three five by generation at bus five.
+
+00:06:29.291 --> 00:06:32.129
+And the last line reacts in both directions.
+
+00:06:33.469 --> 00:06:35.517
+Example sixteen point three.
+
+00:06:35.757 --> 00:06:37.954
+The generator at bus two trips.
+
+00:06:38.194 --> 00:06:40.477
+The slack bus replaces its power.
+
+00:06:41.057 --> 00:06:49.185
+Line one three: minus zero point two two four, times minus one point two, is plus twenty-seven megawatts.
+
+00:06:49.425 --> 00:06:51.771
+It now carries one hundred twenty-six.
+
+00:06:52.351 --> 00:06:57.365
+Line one two rises by ninety-three, to one hundred forty-four megawatts.
+
+00:06:57.605 --> 00:06:59.717
+That is ninety percent of its rating.
+
+00:07:00.297 --> 00:07:04.634
+If the replacement comes from several units, and not from the slack
+
+00:07:04.634 --> 00:07:09.747
+bus, add their contributions with the participation factors of chapter fifteen.
+
+00:07:10.327 --> 00:07:16.087
+The sum of all changes is then zero, and the choice of the slack bus has no influence.
+
+00:07:17.427 --> 00:07:19.070
+The second kind of factor.
+
+00:07:19.310 --> 00:07:20.654
+Line k trips.
+
+00:07:20.894 --> 00:07:22.686
+Its flow looks for other ways.
+
+00:07:22.926 --> 00:07:24.803
+Which share goes to line l?
+
+00:07:25.383 --> 00:07:28.647
+The answer is the line outage distribution factor.
+
+00:07:29.227 --> 00:07:31.702
+It follows from the compensating currents.
+
+00:07:31.942 --> 00:07:35.590
+It contains only elements of X and two reactances.
+
+00:07:35.830 --> 00:07:40.971
+In the denominator, you recognize the Thévenin reactance between the two ends.
+
+00:07:41.551 --> 00:07:45.306
+The factors depend only on the network, not on the flows.
+
+00:07:45.546 --> 00:07:49.919
+They are computed once, and are valid until the topology changes.
+
+00:07:51.259 --> 00:07:52.987
+This is the complete table.
+
+00:07:53.227 --> 00:07:57.878
+Each column is an outage, and each row shows what the line takes over.
+
+00:07:58.458 --> 00:08:02.191
+If line one three trips, line one two takes everything.
+
+00:08:02.431 --> 00:08:05.631
+The generator at bus one has no other way out.
+
+00:08:06.211 --> 00:08:07.449
+And the reverse.
+
+00:08:08.029 --> 00:08:11.527
+Line two three takes sixty percent of line two four.
+
+00:08:12.107 --> 00:08:15.521
+Line two four takes everything from line three five.
+
+00:08:16.101 --> 00:08:19.066
+And line three five everything from two four.
+
+00:08:19.646 --> 00:08:24.510
+A negative sign means that the flow goes against the direction we have chosen.
+
+00:08:25.850 --> 00:08:27.941
+Example sixteen point four.
+
+00:08:28.181 --> 00:08:31.487
+Line two four trips, with ninety-six megawatts.
+
+00:08:31.727 --> 00:08:36.101
+Line three five takes all of it, and rises to one hundred eighty.
+
+00:08:36.681 --> 00:08:41.651
+Line four five now brings one hundred megawatts to bus four, the whole load.
+
+00:08:42.231 --> 00:08:45.581
+Line two three rises to one hundred thirty-two.
+
+00:08:46.161 --> 00:08:50.150
+Bus four now depends entirely on the path through three and five.
+
+00:08:50.730 --> 00:08:55.743
+A new D C power flow without this line gives exactly the same numbers.
+
+00:08:55.983 --> 00:08:59.909
+So these factors are not an approximation of the linear model.
+
+00:09:00.149 --> 00:09:01.919
+They are its exact answer.
+
+00:09:03.259 --> 00:09:05.350
+Example sixteen point five.
+
+00:09:05.590 --> 00:09:09.100
+This is what a control center wants to see: the loading
+
+00:09:09.100 --> 00:09:12.737
+of each line after each outage, in percent of its rating.
+
+00:09:13.317 --> 00:09:18.351
+Line one two is at thirty-two percent now, and at ninety-four in the worst case.
+
+00:09:18.931 --> 00:09:21.662
+Line one three reaches ninety-four too.
+
+00:09:22.242 --> 00:09:24.055
+Line two three, ninety-two.
+
+00:09:24.635 --> 00:09:30.097
+But line two four would be loaded to one hundred thirty-eight percent, if three five trips.
+
+00:09:30.677 --> 00:09:35.029
+And line three five to one hundred twenty-nine, if two four trips.
+
+00:09:35.609 --> 00:09:38.382
+Line four five just reaches its limit.
+
+00:09:38.962 --> 00:09:41.565
+Two of six outages overload a line.
+
+00:09:41.805 --> 00:09:47.330
+The system is insecure, although no line is above seventy-four percent at present.
+
+00:09:47.570 --> 00:09:49.341
+The present loading says little.
+
+00:09:49.581 --> 00:09:52.098
+What counts is the flow after the outage.
+
+00:09:53.438 --> 00:09:58.110
+If line k is out, and generation is shifted, the factors combine.
+
+00:09:58.350 --> 00:10:03.961
+The flow changes directly, and also through the share that it has taken over from line k.
+
+00:10:04.541 --> 00:10:06.567
+Example sixteen point six.
+
+00:10:06.807 --> 00:10:11.405
+After the outage of line two four, line three five is overloaded:
+
+00:10:11.405 --> 00:10:16.002
+one hundred eighty megawatts, with a rating of one hundred forty.
+
+00:10:16.242 --> 00:10:17.266
+What helps?
+
+00:10:17.846 --> 00:10:21.707
+Moving generation between buses one and two gives zero.
+
+00:10:21.947 --> 00:10:23.249
+It is useless.
+
+00:10:23.489 --> 00:10:28.971
+All load of buses four and five must pass through this line, wherever the power comes from.
+
+00:10:29.551 --> 00:10:33.370
+Generation at bus four has a factor of minus one.
+
+00:10:33.610 --> 00:10:35.765
+Each megawatt there helps fully.
+
+00:10:36.005 --> 00:10:39.887
+The same is true for bus five, or for a reduction of the load.
+
+00:10:40.127 --> 00:10:41.962
+We need forty megawatts.
+
+00:10:42.542 --> 00:10:45.806
+The formula says at once which remedies are useless.
+
+00:10:46.046 --> 00:10:49.225
+This is often more valuable than the number itself.
+
+00:10:50.565 --> 00:10:55.749
+For two line outages, k and q, first find how much each loads the other.
+
+00:10:55.989 --> 00:10:58.506
+These are two equations with two unknowns.
+
+00:10:59.086 --> 00:11:01.753
+Then every other line gets its share of both.
+
+00:11:02.333 --> 00:11:07.410
+If this expression is zero, the two outages cut the network into two parts.
+
+00:11:07.990 --> 00:11:11.105
+Lines two four and four five are such a pair.
+
+00:11:11.345 --> 00:11:13.542
+The product of their factors is one.
+
+00:11:13.782 --> 00:11:16.150
+Without both, bus four is an island.
+
+00:11:17.490 --> 00:11:21.370
+A control center knows its neighbors only in outline, and
+
+00:11:21.370 --> 00:11:24.978
+does not want to calculate with fifty thousand buses.
+
+00:11:25.218 --> 00:11:29.954
+The external system is replaced by an equivalent at the boundary buses.
+
+00:11:30.534 --> 00:11:33.307
+This is the Kron reduction of chapter nine.
+
+00:11:33.547 --> 00:11:38.283
+But now the external buses have currents, and these move to the boundary too.
+
+00:11:38.863 --> 00:11:43.004
+The result is new branches between the boundary buses, shunts,
+
+00:11:43.004 --> 00:11:48.079
+and equivalent injections, which represent the external generation and load.
+
+00:11:48.319 --> 00:11:50.730
+This is known as a Ward equivalent.
+
+00:11:51.310 --> 00:11:52.547
+It has limits.
+
+00:11:52.787 --> 00:11:58.206
+A change in the external system is not seen, and its reactive support is lost.
+
+00:11:58.446 --> 00:12:03.758
+Good practice keeps some large generators near the boundary as real buses.
+
+00:12:05.098 --> 00:12:07.210
+Example sixteen point seven.
+
+00:12:07.450 --> 00:12:09.263
+We eliminate bus four.
+
+00:12:09.503 --> 00:12:15.669
+It is joined to bus two with a susceptance of four, and to bus five with a susceptance of five.
+
+00:12:16.249 --> 00:12:19.513
+Between buses two and five, a new branch appears.
+
+00:12:19.753 --> 00:12:24.809
+Its reactance is zero point four five: simply both lines in series.
+
+00:12:25.389 --> 00:12:28.354
+The load of bus four is split between the neighbors.
+
+00:12:28.594 --> 00:12:30.343
+Bus two takes four ninths.
+
+00:12:30.923 --> 00:12:32.779
+Bus five takes five ninths.
+
+00:12:33.359 --> 00:12:36.773
+The angles of the other buses are the same as before.
+
+00:12:37.013 --> 00:12:39.359
+All internal flows remain correct.
+
+00:12:40.699 --> 00:12:42.683
+How does all this work together?
+
+00:12:42.923 --> 00:12:48.982
+The state estimator, our next chapter, delivers the present state every one to five minutes.
+
+00:12:49.562 --> 00:12:56.175
+The screening ranks the cases, for example with this index, in which overloaded lines count heavily.
+
+00:12:56.755 --> 00:13:02.217
+Full power flows for the worst cases also check voltages and reactive power.
+
+00:13:02.797 --> 00:13:05.511
+Violations go to the operator, or to a
+
+00:13:05.511 --> 00:13:11.010
+security-constrained dispatch, which computes the cheapest preventive action.
+
+00:13:11.590 --> 00:13:13.297
+Three ratings are common.
+
+00:13:13.537 --> 00:13:17.729
+After a contingency, a flow may lie between the normal and the
+
+00:13:17.729 --> 00:13:21.921
+short-term rating, if the operators can bring it down in time.
+
+00:13:23.261 --> 00:13:24.391
+To summarize.
+
+00:13:24.631 --> 00:13:28.109
+A system is secure if any single loss is harmless.
+
+00:13:28.689 --> 00:13:32.721
+Changes of the network are represented by compensating currents.
+
+00:13:33.301 --> 00:13:38.783
+Shift factors tell what generation does, and outage factors what a lost line does.
+
+00:13:39.363 --> 00:13:42.265
+The present loading says little about security.
+
+00:13:42.845 --> 00:13:44.871
+And equivalents replace the neighbors.
+
+00:13:45.111 --> 00:13:47.714
+The practice problems are on the chapter page.
+
+00:13:47.954 --> 00:13:51.239
+All of this needs a correct picture of the present state.
+
+00:13:51.479 --> 00:13:54.274
+That is state estimation, the next chapter.

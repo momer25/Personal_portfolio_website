@@ -1,0 +1,131 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 25.17,
+  "title": "Why lines have transients",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 83.46,
+  "title": "The wave equations",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 117.75,
+  "title": "The surge impedance",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 180.61,
+  "title": "Reflection",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 217.57,
+  "title": "Junctions",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 271.04,
+  "title": "Example 8.2: from line to cable and back",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 319.65,
+  "title": "The lattice diagram",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 354.09,
+  "title": "Example 8.3: a DC source is switched on",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 407.15,
+  "title": "Source resistance and end resistance",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 471.21,
+  "title": "Surge arresters",
+  "sections": [
+   "8.5"
+  ]
+ },
+ {
+  "t": 544.65,
+  "title": "Why direct current",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 605.17,
+  "title": "Configurations",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 669.64,
+  "title": "Line-commutated converters",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 742.41,
+  "title": "Example 8.8: one pole of a rectifier",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 789.4,
+  "title": "Example 8.9: the whole link, and its control",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 840.73,
+  "title": "Voltage-source converters",
+  "sections": [
+   "8.8"
+  ]
+ },
+ {
+  "t": 895.33,
+  "title": "Scenario: a commutation failure",
+  "sections": [
+   "8.8"
+  ]
+ },
+ {
+  "t": 936.69,
+  "title": "Summary",
+  "sections": []
+ }
+]

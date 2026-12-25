@@ -1,0 +1,1015 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:02.711
+Welcome to power system analysis.
+
+00:00:02.951 --> 00:00:06.279
+This is chapter one: phasors, power, and per unit.
+
+00:00:06.859 --> 00:00:11.543
+Every study in this course reduces a grid of machines, transformers
+
+00:00:11.543 --> 00:00:14.689
+and lines to one circuit in one set of units.
+
+00:00:14.929 --> 00:00:22.011
+In this lecture we build the notation, the power relations, and the per-unit system that make this possible.
+
+00:00:22.591 --> 00:00:27.861
+We cover sections one point one to one point eleven, with eight worked examples.
+
+00:00:28.101 --> 00:00:33.114
+Have a calculator next to you, and stop the video whenever you want to check a number.
+
+00:00:34.454 --> 00:00:36.630
+A power system has four parts.
+
+00:00:36.870 --> 00:00:40.369
+Generation converts other energy to electricity.
+
+00:00:40.609 --> 00:00:44.961
+Transmission moves bulk power at one hundred kilovolts and above.
+
+00:00:45.201 --> 00:00:48.913
+Subtransmission and distribution bring it to the customers.
+
+00:00:49.153 --> 00:00:50.582
+And the loads use it.
+
+00:00:51.162 --> 00:00:52.933
+Almost nothing is stored.
+
+00:00:53.173 --> 00:00:56.330
+So production must match consumption at every instant.
+
+00:00:56.570 --> 00:01:03.141
+Analysis tells the engineer whether the system can do that safely, today, and after the next failure.
+
+00:01:03.721 --> 00:01:05.641
+All studies share one method.
+
+00:01:05.881 --> 00:01:11.769
+Each piece of equipment is replaced by a model, usually a few impedances and sources.
+
+00:01:12.009 --> 00:01:18.899
+The models are joined into a network, the network is written as equations, and the equations are solved.
+
+00:01:19.139 --> 00:01:21.529
+Chapters one to eight build the models.
+
+00:01:21.769 --> 00:01:23.817
+The rest build and solve the networks.
+
+00:01:25.157 --> 00:01:27.823
+These are the questions the course will answer.
+
+00:01:28.403 --> 00:01:31.411
+What are the voltages and flows for a given load?
+
+00:01:31.651 --> 00:01:33.166
+That is the power flow.
+
+00:01:33.746 --> 00:01:36.029
+How much current flows into a fault?
+
+00:01:36.269 --> 00:01:37.890
+The short circuit study.
+
+00:01:38.130 --> 00:01:40.477
+It selects breakers and sets relays.
+
+00:01:41.057 --> 00:01:44.470
+Which generators should carry the load, and how much each?
+
+00:01:44.710 --> 00:01:46.331
+Economic dispatch.
+
+00:01:46.911 --> 00:01:49.983
+Can the system survive the loss of any one element?
+
+00:01:50.223 --> 00:01:51.994
+Contingency analysis.
+
+00:01:52.574 --> 00:01:55.625
+What is the true state behind imperfect measurements?
+
+00:01:55.865 --> 00:01:57.337
+State estimation.
+
+00:01:57.917 --> 00:02:00.925
+Will the machines stay in step after a disturbance?
+
+00:02:01.165 --> 00:02:02.189
+Stability.
+
+00:02:02.769 --> 00:02:05.457
+And can the network supply the reactive power?
+
+00:02:05.697 --> 00:02:07.041
+Voltage stability.
+
+00:02:07.281 --> 00:02:13.469
+One thing to remember: the same generator is a constant power in a load study, a voltage
+
+00:02:13.469 --> 00:02:19.377
+behind a small reactance in a fault study, and a rotating mass in a stability study.
+
+00:02:19.617 --> 00:02:24.246
+A good model is simple enough to solve, and accurate enough for the question.
+
+00:02:25.586 --> 00:02:30.706
+In steady state, every voltage and current is a sine wave of one frequency.
+
+00:02:30.946 --> 00:02:35.106
+Such a wave is fixed by two numbers: its size and its phase.
+
+00:02:35.346 --> 00:02:38.269
+A phasor holds both in one complex number.
+
+00:02:38.849 --> 00:02:42.198
+In this course, magnitudes are RMS values.
+
+00:02:42.438 --> 00:02:47.238
+Lowercase letters are instantaneous values, and capitals are phasors.
+
+00:02:47.818 --> 00:02:50.271
+A voltage exists between two points.
+
+00:02:50.511 --> 00:02:54.693
+V a b is the voltage of point a with respect to point b.
+
+00:02:54.933 --> 00:02:58.154
+When it is positive, a is at the higher potential.
+
+00:02:58.394 --> 00:03:00.847
+The subscripts chain together like dominoes.
+
+00:03:01.087 --> 00:03:05.866
+V a n plus V n b gives V a b, because the inner n's cancel.
+
+00:03:06.446 --> 00:03:10.758
+When all voltages have the same reference, one subscript is enough,
+
+00:03:10.758 --> 00:03:14.041
+but then the current needs an arrow on the drawing.
+
+00:03:14.281 --> 00:03:20.937
+For a generator that delivers current, the terminal voltage is the internal voltage minus the drop.
+
+00:03:21.177 --> 00:03:24.462
+For a motor that receives current, the sign changes.
+
+00:03:25.802 --> 00:03:29.301
+Three-phase work uses one special phasor, called a.
+
+00:03:29.541 --> 00:03:33.701
+Its length is one and its angle is one hundred twenty degrees.
+
+00:03:34.281 --> 00:03:40.766
+If you multiply any phasor by a, it turns forward by one hundred twenty degrees and keeps its length.
+
+00:03:41.346 --> 00:03:45.485
+Multiply by a twice, and it turns two hundred forty degrees.
+
+00:03:45.725 --> 00:03:48.455
+Three times, and it is back where it started.
+
+00:03:49.035 --> 00:03:52.875
+And the three phasors one, a, and a squared add to zero.
+
+00:03:53.115 --> 00:03:58.833
+This little sum is the reason why balanced three-phase systems need no return wire.
+
+00:03:59.073 --> 00:04:03.169
+We will use it again in the chapter on symmetrical components.
+
+00:04:04.509 --> 00:04:08.498
+Multiply the voltage across a load by the current into it.
+
+00:04:08.738 --> 00:04:11.106
+The product separates into two parts.
+
+00:04:11.686 --> 00:04:13.990
+The first part is never negative.
+
+00:04:14.230 --> 00:04:16.811
+It is the power taken by the resistance.
+
+00:04:17.051 --> 00:04:20.187
+Its average is P, the real power, in watts.
+
+00:04:20.767 --> 00:04:23.349
+The second part has an average of zero.
+
+00:04:23.589 --> 00:04:30.202
+It is energy that swings into the magnetic or electric field and back out, twice in every cycle.
+
+00:04:30.442 --> 00:04:33.578
+Its peak is Q, the reactive power, in vars.
+
+00:04:34.158 --> 00:04:37.891
+Theta is the angle by which the current lags the voltage.
+
+00:04:38.131 --> 00:04:40.201
+Its cosine is the power factor.
+
+00:04:40.441 --> 00:04:44.155
+The cosine is the same for plus and minus, so you must
+
+00:04:44.155 --> 00:04:49.038
+always add the word lagging, for inductive, or leading, for capacitive.
+
+00:04:49.618 --> 00:04:51.581
+Reactive power does no work.
+
+00:04:51.821 --> 00:04:54.594
+But it is not imaginary to the equipment.
+
+00:04:54.834 --> 00:04:59.570
+It is carried by real current, which heats conductors and drops voltage.
+
+00:05:00.910 --> 00:05:05.262
+Real and reactive power are the two parts of one complex number.
+
+00:05:05.502 --> 00:05:09.086
+It is the voltage times the conjugate of the current.
+
+00:05:09.666 --> 00:05:11.181
+Why the conjugate?
+
+00:05:11.421 --> 00:05:15.602
+Because only the difference between the two angles has a physical meaning.
+
+00:05:15.842 --> 00:05:19.981
+With this definition, an inductive load absorbs positive Q.
+
+00:05:20.561 --> 00:05:22.267
+Two shortcuts are useful.
+
+00:05:22.507 --> 00:05:27.179
+If you know the current through an impedance, S is current squared times Z.
+
+00:05:27.419 --> 00:05:33.627
+If you know the voltage across it, S is voltage squared divided by the conjugate of Z.
+
+00:05:34.967 --> 00:05:36.802
+Example one point one.
+
+00:05:37.042 --> 00:05:42.546
+One hundred twenty volts is applied to an impedance of eight plus j six ohms.
+
+00:05:42.786 --> 00:05:46.178
+That is ten ohms at thirty-six point eight seven degrees.
+
+00:05:46.758 --> 00:05:50.683
+The current is twelve amperes, lagging by the impedance angle.
+
+00:05:51.263 --> 00:05:53.226
+Multiply by the conjugate.
+
+00:05:53.466 --> 00:05:57.050
+The magnitude is fourteen hundred forty volt-amperes.
+
+00:05:57.290 --> 00:06:04.415
+The real part is eleven hundred fifty-two watts, and the reactive part is eight hundred sixty-four vars.
+
+00:06:04.995 --> 00:06:06.510
+Check it with the current.
+
+00:06:06.750 --> 00:06:10.291
+Twelve squared times eight is eleven hundred fifty-two.
+
+00:06:10.531 --> 00:06:14.051
+Twelve squared times six is eight hundred sixty-four.
+
+00:06:14.291 --> 00:06:15.273
+Both agree.
+
+00:06:15.853 --> 00:06:18.839
+The power factor is zero point eight, lagging.
+
+00:06:19.419 --> 00:06:23.127
+And the instantaneous power swings between two thousand five
+
+00:06:23.127 --> 00:06:27.206
+hundred ninety-two watts and minus two hundred eighty-eight watts.
+
+00:06:27.446 --> 00:06:31.926
+For a part of each cycle, the load really returns energy to the source.
+
+00:06:33.266 --> 00:06:37.255
+P, Q and the magnitude of S form a right triangle.
+
+00:06:37.495 --> 00:06:39.479
+The angle at the left is theta.
+
+00:06:40.059 --> 00:06:45.691
+For loads in parallel, add their real powers, and add their reactive powers, separately.
+
+00:06:45.931 --> 00:06:50.774
+Never add apparent powers directly, because they point in different directions.
+
+00:06:51.354 --> 00:06:55.599
+A capacitor bank supplies reactive power right next to the load.
+
+00:06:55.839 --> 00:06:58.485
+So the line no longer has to carry it.
+
+00:06:58.725 --> 00:07:04.591
+In the triangle, the vertical side becomes shorter while the horizontal side stays the same.
+
+00:07:05.931 --> 00:07:13.547
+A mill at thirteen point eight kilovolts draws five megawatts at a power factor of zero point seven five.
+
+00:07:13.787 --> 00:07:16.539
+The utility asks for zero point nine six.
+
+00:07:16.779 --> 00:07:18.827
+Which capacitor bank is needed?
+
+00:07:19.407 --> 00:07:25.935
+Before, the reactive power is five times the tangent of the angle, four point four one megavars.
+
+00:07:26.175 --> 00:07:32.959
+The apparent power is six point six seven M V A, and the current two hundred seventy-nine amperes.
+
+00:07:33.539 --> 00:07:37.294
+After, only one point four six megavars may remain.
+
+00:07:37.534 --> 00:07:40.265
+The current falls to two hundred eighteen amperes.
+
+00:07:40.845 --> 00:07:44.668
+The bank must supply the difference: two point nine five
+
+00:07:44.668 --> 00:07:48.354
+megavars, or a little less than one megavar per phase.
+
+00:07:48.934 --> 00:07:56.294
+In delta, each leg sees the full thirteen point eight kilovolts and needs thirteen point seven microfarads.
+
+00:07:56.534 --> 00:08:01.014
+In wye, each leg sees less voltage and needs three times as much.
+
+00:08:01.594 --> 00:08:03.877
+The current falls by twenty-two percent.
+
+00:08:04.117 --> 00:08:08.127
+The losses go with the square, so they fall by thirty-nine percent.
+
+00:08:08.367 --> 00:08:11.226
+And the mill still receives the same real power.
+
+00:08:12.566 --> 00:08:17.110
+With voltage and current marked on a circuit, how do we know who generates?
+
+00:08:17.350 --> 00:08:23.366
+If the current is marked leaving the positive terminal, V I conjugate is the power delivered.
+
+00:08:23.946 --> 00:08:30.261
+If the current is marked entering the positive terminal, V I conjugate is the power absorbed.
+
+00:08:30.841 --> 00:08:34.233
+So with the current entering, we read the signs like this.
+
+00:08:34.813 --> 00:08:38.226
+P positive: the element absorbs real power.
+
+00:08:38.806 --> 00:08:41.579
+P negative: it supplies real power.
+
+00:08:41.819 --> 00:08:43.355
+It is a generator.
+
+00:08:43.935 --> 00:08:48.053
+Q positive: it absorbs reactive power, like an inductor.
+
+00:08:48.633 --> 00:08:52.707
+Q negative: it supplies reactive power, like a capacitor.
+
+00:08:52.947 --> 00:08:55.059
+The arrow may be chosen freely.
+
+00:08:55.299 --> 00:08:57.518
+The sign of the result tells the truth.
+
+00:08:58.858 --> 00:09:03.039
+Two voltage sources are joined by a reactance of four ohms.
+
+00:09:03.279 --> 00:09:06.757
+The first has two hundred forty volts at zero degrees.
+
+00:09:06.997 --> 00:09:11.519
+The second has only two hundred twenty volts, but at twenty-five degrees.
+
+00:09:11.759 --> 00:09:12.954
+Who generates?
+
+00:09:13.534 --> 00:09:15.518
+Mark the current from one to two.
+
+00:09:15.758 --> 00:09:21.881
+It comes out as twenty-five point four amperes at minus one hundred fifty-six degrees.
+
+00:09:22.461 --> 00:09:27.218
+Source one delivers minus five thousand five hundred seventy-nine watts.
+
+00:09:27.458 --> 00:09:30.573
+The minus sign says that it absorbs this power.
+
+00:09:30.813 --> 00:09:32.093
+It is the motor.
+
+00:09:32.333 --> 00:09:35.831
+It supplies two thousand four hundred thirty-seven vars.
+
+00:09:36.411 --> 00:09:41.275
+Source two absorbs minus five thousand five hundred seventy-nine watts.
+
+00:09:41.515 --> 00:09:42.817
+So it generates.
+
+00:09:43.057 --> 00:09:46.342
+It also supplies one hundred thirty-seven vars.
+
+00:09:46.922 --> 00:09:51.325
+The reactance absorbs two thousand five hundred seventy-four vars,
+
+00:09:51.325 --> 00:09:54.261
+exactly the sum of what both sources supply.
+
+00:09:54.501 --> 00:09:56.378
+Real power is not lost.
+
+00:09:56.958 --> 00:10:02.569
+Machine two has the lower voltage and still generates, because its angle is ahead.
+
+00:10:02.809 --> 00:10:04.281
+Remember this sentence.
+
+00:10:04.521 --> 00:10:09.496
+Across a reactance, real power flows from the larger angle to the smaller,
+
+00:10:09.496 --> 00:10:14.270
+and reactive power flows mainly from the larger voltage to the smaller.
+
+00:10:14.510 --> 00:10:17.006
+Most of grid operation follows from it.
+
+00:10:18.346 --> 00:10:23.362
+Three equal voltages, one hundred twenty degrees apart, in the order
+
+00:10:23.362 --> 00:10:27.050
+a, b, c, form a balanced set of positive sequence.
+
+00:10:27.630 --> 00:10:31.214
+The line-to-line voltage is root three times as large as
+
+00:10:31.214 --> 00:10:35.054
+the line-to-neutral voltage, and thirty degrees ahead of it.
+
+00:10:35.634 --> 00:10:39.474
+In a wye load, the line current equals the phase current.
+
+00:10:39.714 --> 00:10:46.391
+In a delta load, the line current is root three times the current in a leg, and thirty degrees behind it.
+
+00:10:46.971 --> 00:10:53.094
+At its terminals, a balanced delta behaves exactly like a wye with one third of the impedance.
+
+00:10:53.674 --> 00:10:56.831
+In a balanced circuit the three currents add to zero.
+
+00:10:57.071 --> 00:11:03.685
+No current flows in the neutral, whatever its impedance, so all neutrals are at the same potential.
+
+00:11:03.925 --> 00:11:08.277
+We may join them with an imaginary wire, and solve phase a alone.
+
+00:11:08.517 --> 00:11:13.167
+Phases b and c are the same, turned by one hundred twenty degrees.
+
+00:11:14.507 --> 00:11:21.505
+A thirteen point eight kilovolt source feeds, through a line, a wye load, and in parallel a delta load.
+
+00:11:22.085 --> 00:11:24.303
+First change the delta to a wye.
+
+00:11:24.543 --> 00:11:27.871
+Divide by three: thirty plus j twenty ohms.
+
+00:11:28.451 --> 00:11:32.142
+Now both loads are wyes, and we can put them in parallel.
+
+00:11:32.382 --> 00:11:35.582
+We get seventeen point four ohms at thirty degrees.
+
+00:11:36.162 --> 00:11:39.800
+The voltage to neutral is thirteen thousand eight hundred
+
+00:11:39.800 --> 00:11:43.821
+over root three, seven thousand nine hundred sixty-seven volts.
+
+00:11:44.061 --> 00:11:46.023
+Divide by line plus load.
+
+00:11:46.263 --> 00:11:49.698
+The line current is four hundred thirty-four amperes.
+
+00:11:50.278 --> 00:11:54.662
+At the load we have seven thousand five hundred forty-nine volts
+
+00:11:54.662 --> 00:11:59.046
+to neutral, or thirteen point zero seven kilovolts line to line.
+
+00:11:59.286 --> 00:12:01.825
+That is a drop of five point three percent.
+
+00:12:02.405 --> 00:12:04.666
+The load takes eight and a half megawatts.
+
+00:12:04.906 --> 00:12:07.487
+The source delivers eight point seven three.
+
+00:12:07.727 --> 00:12:10.504
+The difference is the loss in the line, two
+
+00:12:10.504 --> 00:12:14.959
+hundred twenty-six kilowatts, and six hundred seventy-seven kilovars.
+
+00:12:15.539 --> 00:12:17.417
+Finally we go back inside.
+
+00:12:17.657 --> 00:12:20.835
+The wye load carries two hundred twenty-five amperes.
+
+00:12:21.075 --> 00:12:27.881
+Each leg of the real delta sees the line-to-line voltage and carries one hundred twenty-one amperes.
+
+00:12:29.221 --> 00:12:32.143
+The total power is three times that of one phase.
+
+00:12:32.383 --> 00:12:37.309
+Written with what we can measure from outside, line-to-line voltage and
+
+00:12:37.309 --> 00:12:40.639
+line current, it is root three V I cosine theta.
+
+00:12:41.219 --> 00:12:42.777
+Be careful with theta.
+
+00:12:43.017 --> 00:12:48.009
+It is the angle of the load impedance, between phase voltage and phase current.
+
+00:12:48.249 --> 00:12:52.793
+It is not the angle between the line-to-line voltage and the line current.
+
+00:12:53.033 --> 00:12:55.251
+That one is thirty degrees different.
+
+00:12:55.831 --> 00:12:59.245
+In each phase the power pulsates at double frequency.
+
+00:12:59.485 --> 00:13:03.197
+But the three pulsations cancel, and the total is constant.
+
+00:13:03.437 --> 00:13:09.901
+This is why a large three-phase machine turns with a steady torque, while a single-phase motor hums.
+
+00:13:10.481 --> 00:13:11.782
+And a convention.
+
+00:13:12.022 --> 00:13:16.578
+Unless something else is said, the voltage of a three-phase system is
+
+00:13:16.578 --> 00:13:20.342
+line to line, and its power is the total of three phases.
+
+00:13:21.682 --> 00:13:27.398
+A two hundred thirty kilovolt line, a thirteen point eight kilovolt generator, and a
+
+00:13:27.398 --> 00:13:32.434
+four hundred eighty volt motor in one network make ohms and volts awkward.
+
+00:13:32.674 --> 00:13:36.066
+Every quantity must be referred through every transformer.
+
+00:13:36.306 --> 00:13:41.063
+The remedy is to express each quantity as a fraction of a chosen base.
+
+00:13:41.643 --> 00:13:47.489
+We choose two bases freely: the three-phase apparent power, and the line-to-line voltage.
+
+00:13:48.069 --> 00:13:49.519
+The other two follow.
+
+00:13:49.759 --> 00:13:53.941
+The base current is the power over root three times the voltage.
+
+00:13:54.181 --> 00:13:57.423
+The base impedance is voltage squared over power.
+
+00:13:57.663 --> 00:14:01.311
+With kilovolts and M V A, you get ohms directly.
+
+00:14:02.651 --> 00:14:08.411
+With a power base of one hundred M V A, we compute the bases at three voltages.
+
+00:14:08.991 --> 00:14:15.626
+At two hundred thirty kilovolts: two hundred fifty-one amperes, and five hundred twenty-nine ohms.
+
+00:14:16.206 --> 00:14:22.478
+At one hundred thirty-eight kilovolts: four hundred eighteen amperes, and one hundred ninety ohms.
+
+00:14:23.058 --> 00:14:28.754
+At thirteen point eight kilovolts: more than four thousand amperes, and less than two ohms.
+
+00:14:28.994 --> 00:14:32.151
+These numbers will appear again and again in this course.
+
+00:14:32.731 --> 00:14:35.206
+Now a reactance of forty-eight ohms.
+
+00:14:35.446 --> 00:14:40.075
+At two hundred thirty kilovolts it is nine percent, a normal line.
+
+00:14:40.655 --> 00:14:47.909
+The same forty-eight ohms at thirteen point eight kilovolts would be twenty-five per unit, a huge impedance.
+
+00:14:48.149 --> 00:14:49.834
+Ohms alone say little.
+
+00:14:50.074 --> 00:14:54.149
+Per unit says at once whether an impedance is large or small.
+
+00:14:55.489 --> 00:14:57.771
+Three things disappear in per unit.
+
+00:14:58.011 --> 00:15:00.230
+First, the factors for three phases.
+
+00:15:00.470 --> 00:15:04.843
+S equals V I conjugate gives the total three-phase power.
+
+00:15:05.083 --> 00:15:11.633
+And a line-to-line voltage of one per unit is also a line-to-neutral voltage of one per unit.
+
+00:15:12.213 --> 00:15:14.175
+Second, the transformer ratio.
+
+00:15:14.415 --> 00:15:17.952
+If the voltage bases on the two sides follow the rated
+
+00:15:17.952 --> 00:15:22.799
+ratio of the transformer, the ideal transformer vanishes from the circuit.
+
+00:15:23.379 --> 00:15:24.553
+Third, size.
+
+00:15:24.793 --> 00:15:29.837
+Machines of the same type have similar per-unit impedances on their own
+
+00:15:29.837 --> 00:15:33.390
+rating, whether they have ten or a thousand M V A.
+
+00:15:33.970 --> 00:15:37.213
+A transformer has about five to fifteen percent.
+
+00:15:37.453 --> 00:15:41.997
+The subtransient reactance of a generator is ten to thirty percent.
+
+00:15:42.237 --> 00:15:46.461
+If your data sheet says something very different, look for a typing error.
+
+00:15:47.801 --> 00:15:51.790
+Manufacturers give impedances on the equipment's own rating.
+
+00:15:52.030 --> 00:15:54.227
+A network needs one common base.
+
+00:15:54.467 --> 00:15:57.817
+The ohms do not change, so the per-unit value must.
+
+00:15:58.057 --> 00:16:03.433
+It grows with the new power base, and it falls with the square of the new voltage base.
+
+00:16:04.013 --> 00:16:09.474
+Use this formula only for a change of base on the same side of a transformer.
+
+00:16:09.714 --> 00:16:13.149
+It does not refer an impedance from one side to the other.
+
+00:16:13.389 --> 00:16:16.589
+In per unit, that needs no formula at all.
+
+00:16:17.169 --> 00:16:18.918
+Example one point six.
+
+00:16:19.158 --> 00:16:22.286
+A generator is rated two hundred M V A and
+
+00:16:22.286 --> 00:16:27.350
+eighteen kilovolts, with a subtransient reactance of twenty percent.
+
+00:16:27.590 --> 00:16:32.966
+The system base is one hundred M V A and seventeen and a quarter kilovolts.
+
+00:16:33.546 --> 00:16:36.106
+Half the power base gives half the value.
+
+00:16:36.346 --> 00:16:39.269
+The voltage ratio squared adds nine percent.
+
+00:16:39.509 --> 00:16:42.474
+The result is zero point one zero eight nine.
+
+00:16:43.814 --> 00:16:47.398
+Many sources and few nodes: that is a power network.
+
+00:16:47.638 --> 00:16:51.798
+Kirchhoff's current law at each node is the natural way to write it.
+
+00:16:52.038 --> 00:16:58.715
+First we turn each voltage source behind an impedance into a current source beside an admittance.
+
+00:16:58.955 --> 00:17:01.814
+Seen from their terminals, the two are the same.
+
+00:17:02.394 --> 00:17:05.679
+Then we write for each node: the current injected equals
+
+00:17:05.679 --> 00:17:08.965
+the sum of the currents leaving through the admittances.
+
+00:17:09.545 --> 00:17:12.553
+For two nodes, we get this matrix equation.
+
+00:17:12.793 --> 00:17:14.947
+And the rule is visible at a glance.
+
+00:17:15.527 --> 00:17:20.370
+A diagonal element is the sum of all admittances connected to the node.
+
+00:17:20.610 --> 00:17:25.751
+An off-diagonal element is the negative of the admittance between the two nodes.
+
+00:17:25.991 --> 00:17:30.173
+This is the bus admittance matrix, the subject of chapter nine.
+
+00:17:31.513 --> 00:17:34.009
+A complete small network in per unit.
+
+00:17:34.249 --> 00:17:38.494
+Generator one sits behind j zero point two at bus one.
+
+00:17:38.734 --> 00:17:43.406
+Generator two sits behind j zero point two five at bus two.
+
+00:17:43.646 --> 00:17:49.214
+A line of j zero point one joins the buses, and there is a load at bus two.
+
+00:17:49.794 --> 00:17:51.949
+We write the matrix by inspection.
+
+00:17:52.189 --> 00:17:59.741
+At bus one: minus j five for the generator, minus j ten for the line, together minus j fifteen.
+
+00:17:59.981 --> 00:18:04.226
+At bus two: minus j four, minus j ten, and the load.
+
+00:18:04.466 --> 00:18:08.647
+The right side holds the source currents, voltage over reactance.
+
+00:18:09.227 --> 00:18:15.211
+Solving two equations gives the two voltages: ninety-eight point six percent at bus
+
+00:18:15.211 --> 00:18:20.257
+one, and ninety-six point one percent at bus two, four degrees behind.
+
+00:18:20.837 --> 00:18:23.525
+From the voltages everything else follows.
+
+00:18:23.765 --> 00:18:30.975
+Generator one delivers sixty-five point six percent, and generator two only eight point three percent.
+
+00:18:31.555 --> 00:18:36.611
+The load takes seventy-three point nine percent, and this is exactly the sum.
+
+00:18:36.851 --> 00:18:38.387
+Always do this check.
+
+00:18:38.627 --> 00:18:41.379
+A solution that does not balance is wrong.
+
+00:18:42.719 --> 00:18:48.671
+One phase represents all three, so we draw a balanced system with a single line per circuit.
+
+00:18:48.911 --> 00:18:50.959
+This is the one-line diagram.
+
+00:18:51.199 --> 00:18:53.354
+What it shows depends on its purpose.
+
+00:18:53.594 --> 00:18:56.005
+A load study needs no breakers.
+
+00:18:56.245 --> 00:18:58.869
+A protection study needs all of them.
+
+00:18:59.449 --> 00:19:04.483
+From it comes the impedance diagram, the per-phase equivalent circuit in per unit.
+
+00:19:05.063 --> 00:19:09.117
+For fault studies we often reduce it to a reactance diagram.
+
+00:19:09.357 --> 00:19:13.901
+We leave out resistances, because they are much smaller than the reactances.
+
+00:19:14.141 --> 00:19:20.754
+We leave out magnetizing branches and line charging, because their currents are far below fault currents.
+
+00:19:20.994 --> 00:19:22.978
+And we leave out static loads.
+
+00:19:23.558 --> 00:19:27.803
+But rotating loads stay, because motors feed current into a fault.
+
+00:19:29.143 --> 00:19:31.277
+Now we put everything together.
+
+00:19:31.517 --> 00:19:34.269
+This is the system of the previous drawing.
+
+00:19:34.509 --> 00:19:40.013
+The base is one hundred M V A, and one hundred thirty-eight kilovolts in the line.
+
+00:19:40.593 --> 00:19:46.502
+The generator has eighty M V A, thirteen point eight kilovolts, and eighteen percent.
+
+00:19:47.082 --> 00:19:52.906
+Transformer one is rated thirteen point two to one hundred forty-five kilovolts.
+
+00:19:53.146 --> 00:19:57.413
+Notice that this is not the ratio of the nominal voltages.
+
+00:19:57.993 --> 00:20:00.787
+The line has five plus j thirty ohms.
+
+00:20:01.367 --> 00:20:05.570
+Transformer two steps down to twelve point four seven kilovolts.
+
+00:20:06.150 --> 00:20:09.350
+And at the end there is a motor of sixty M V A.
+
+00:20:09.930 --> 00:20:12.618
+Step one is always the voltage bases.
+
+00:20:12.858 --> 00:20:16.079
+They follow the rated ratios of the transformers.
+
+00:20:16.319 --> 00:20:22.570
+At the generator, one hundred thirty-eight times thirteen point two over one hundred forty-five.
+
+00:20:22.810 --> 00:20:27.205
+That is twelve point five six kilovolts, and not thirteen point eight.
+
+00:20:27.445 --> 00:20:29.813
+At the motor, twelve point four seven.
+
+00:20:31.153 --> 00:20:32.155
+Step two.
+
+00:20:32.395 --> 00:20:34.038
+Convert every impedance.
+
+00:20:34.278 --> 00:20:37.777
+For the generator, both the voltage and the power change.
+
+00:20:38.017 --> 00:20:39.745
+We get twenty-seven percent.
+
+00:20:40.325 --> 00:20:43.738
+For transformer one, the power base is already right.
+
+00:20:43.978 --> 00:20:45.877
+Only the voltage changes.
+
+00:20:46.117 --> 00:20:48.975
+You may use the high side or the low side.
+
+00:20:49.215 --> 00:20:50.858
+Both give eleven percent.
+
+00:20:51.438 --> 00:20:57.390
+For the line, divide the ohms by the base impedance, one hundred ninety point four ohms.
+
+00:20:57.970 --> 00:21:00.914
+Transformer two: only the power changes.
+
+00:21:01.154 --> 00:21:02.263
+Ten percent.
+
+00:21:02.843 --> 00:21:04.913
+And the motor: thirty-four percent.
+
+00:21:05.153 --> 00:21:10.294
+Now all five elements stand in one circuit, without any transformer ratio.
+
+00:21:11.634 --> 00:21:12.701
+Step three.
+
+00:21:12.941 --> 00:21:14.391
+We use the circuit.
+
+00:21:14.631 --> 00:21:21.415
+The motor takes forty-five megawatts at a power factor of zero point nine two and twelve kilovolts.
+
+00:21:21.655 --> 00:21:24.109
+Which voltage must the generator have?
+
+00:21:24.689 --> 00:21:28.571
+The motor voltage is zero point nine six two per unit.
+
+00:21:28.811 --> 00:21:35.467
+The current is zero point four five, over the power factor and the voltage: about fifty-one percent.
+
+00:21:36.047 --> 00:21:38.714
+Add the drop across line and transformers.
+
+00:21:38.954 --> 00:21:44.138
+The generator voltage is one point zero six per unit, nine degrees ahead.
+
+00:21:44.718 --> 00:21:48.515
+Times the base, that is thirteen point three three kilovolts.
+
+00:21:48.755 --> 00:21:52.403
+The generator delivers forty-five point seven megawatts.
+
+00:21:52.643 --> 00:21:54.862
+The line loses zero point seven.
+
+00:21:55.442 --> 00:21:56.679
+And look at this.
+
+00:21:56.919 --> 00:22:00.886
+One single per-unit current is two hundred thirteen amperes in the
+
+00:22:00.886 --> 00:22:04.493
+line, and more than two thousand three hundred at the motor.
+
+00:22:04.733 --> 00:22:09.426
+The transformer has disappeared from the calculation, but not from reality.
+
+00:22:10.766 --> 00:22:12.537
+Three errors are common.
+
+00:22:12.777 --> 00:22:18.622
+The first: the voltage base in each zone follows the rated ratio of the transformer.
+
+00:22:18.862 --> 00:22:22.041
+It need not match the nominal system voltage.
+
+00:22:22.621 --> 00:22:26.746
+The second: a three-winding transformer has one power base for
+
+00:22:26.746 --> 00:22:31.005
+all three windings, even if the windings have different ratings.
+
+00:22:31.585 --> 00:22:36.769
+The third: in a network with a loop of transformers, the ratios may not close.
+
+00:22:37.009 --> 00:22:39.078
+The mismatch does not go away.
+
+00:22:39.318 --> 00:22:44.374
+It must be modeled as an off-nominal tap, as we will see in chapter two.
+
+00:22:45.714 --> 00:22:47.122
+Let us summarize.
+
+00:22:47.362 --> 00:22:51.138
+Complex power is voltage times conjugate current.
+
+00:22:51.378 --> 00:22:57.714
+Across a reactance, real power follows the angle, and reactive power follows the voltage.
+
+00:22:58.294 --> 00:23:03.307
+In a balanced system we solve one phase, with every delta changed to a wye.
+
+00:23:03.887 --> 00:23:05.765
+Per unit needs two bases.
+
+00:23:06.005 --> 00:23:09.631
+The base impedance is kilovolts squared over M V A.
+
+00:23:10.211 --> 00:23:14.478
+When the voltage bases follow the transformers, the ratios vanish.
+
+00:23:15.058 --> 00:23:19.111
+And a network becomes a matrix that we can write by inspection.
+
+00:23:19.351 --> 00:23:24.471
+The page of this chapter has ten practice problems with solutions, and an exam.
+
+00:23:24.711 --> 00:23:27.570
+In the next chapter we open the transformer.

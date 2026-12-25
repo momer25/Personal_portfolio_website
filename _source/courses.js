@@ -8,7 +8,7 @@ export default [
   { id: 'automation', chapters: 14, moved: true, navName: 'Automation chapters', title: 'Power System Automation and Telecommunications',
     desc: 'Fourteen chapters on substation automation, SCADA, IEC 61850, communication channels, precise time and security, with video lectures, notes, worked examples and chapter exams.',
     lead: 'From one contact in the yard to the control center: 14 chapters with a video lecture, worked examples, diagrams and an exam for each.' },
-  { id: 'analysis', chapters: 20, video: false, navName: 'Analysis chapters', title: 'Power System Analysis',
-    desc: 'Twenty university-level chapters on power system analysis: transformers, machines, lines, power flow, faults, economic operation, state estimation, stability and FACTS, with worked examples, solved problems and chapter exams.',
-    lead: 'From phasors to FACTS: 20 chapters with worked examples, practical scenarios and diagrams, and after each chapter solved problems and an exam that cover every topic.' },
+  { id: 'analysis', chapters: 20, navName: 'Analysis chapters', title: 'Power System Analysis',
+    desc: 'Twenty university-level chapters on power system analysis: transformers, machines, lines, power flow, faults, economic operation, state estimation, stability and FACTS, with video lectures, worked examples, solved problems and chapter exams.',
+    lead: 'From phasors to FACTS: 20 chapters with a video lecture, worked examples, practical scenarios and diagrams, and after each chapter solved problems and an exam that cover every topic.' },
 ];

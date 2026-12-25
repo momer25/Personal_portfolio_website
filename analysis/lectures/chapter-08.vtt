@@ -1,0 +1,691 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.717
+Welcome to chapter eight, traveling waves and D C transmission.
+
+00:00:05.297 --> 00:00:10.331
+Lightning and switching send steep waves along a line at nearly the speed of light.
+
+00:00:10.571 --> 00:00:13.750
+We follow them through junctions and terminations.
+
+00:00:13.990 --> 00:00:18.662
+Then we turn to direct current, which avoids the limits of A C altogether.
+
+00:00:19.242 --> 00:00:24.277
+These are sections eight point one to eight point eight, with nine worked examples.
+
+00:00:25.617 --> 00:00:29.670
+Overvoltages on transmission systems have two origins.
+
+00:00:29.910 --> 00:00:31.425
+The first is lightning.
+
+00:00:31.665 --> 00:00:34.865
+A stroke to a conductor injects a few to more than
+
+00:00:34.865 --> 00:00:38.897
+one hundred kiloamperes, with a front of about one microsecond.
+
+00:00:39.477 --> 00:00:42.954
+Ground wires above the phases catch most of the strokes.
+
+00:00:43.534 --> 00:00:48.402
+But if the resistance of the tower's footing is high, the voltage of the tower
+
+00:00:48.402 --> 00:00:52.771
+itself can rise so much that an arc jumps from the tower to the phase.
+
+00:00:53.011 --> 00:00:54.718
+This is a back flashover.
+
+00:00:55.298 --> 00:00:57.175
+The second origin is switching.
+
+00:00:57.415 --> 00:01:02.034
+Energizing or reclosing a line, and clearing faults, produce surges
+
+00:01:02.034 --> 00:01:05.757
+with fronts of about one hundred microseconds or more.
+
+00:01:05.997 --> 00:01:10.306
+Above three hundred kilovolts, these surges decide the insulation.
+
+00:01:10.886 --> 00:01:16.177
+In the first microseconds, the far end of the line does not yet know what has happened.
+
+00:01:16.417 --> 00:01:19.659
+A model with lumped elements cannot describe this.
+
+00:01:19.899 --> 00:01:22.566
+We need the distributed line, in time.
+
+00:01:23.906 --> 00:01:27.703
+We take a line without losses, with L and C per meter.
+
+00:01:27.943 --> 00:01:32.295
+A change of current in time gives a voltage drop along the line.
+
+00:01:32.535 --> 00:01:36.333
+A change of voltage in time gives a charging current.
+
+00:01:36.913 --> 00:01:39.921
+Combine the two, and you get the wave equation.
+
+00:01:40.501 --> 00:01:43.082
+Any shape is a solution, if it moves.
+
+00:01:43.322 --> 00:01:49.594
+The function f moves forward, the function g moves backward, both without changing their shape.
+
+00:01:50.174 --> 00:01:53.246
+The velocity is one over the root of L C.
+
+00:01:53.486 --> 00:01:56.857
+On an overhead line this is almost the speed of light.
+
+00:01:58.197 --> 00:02:03.210
+Voltage and current of each wave are tied together by the surge impedance.
+
+00:02:03.450 --> 00:02:10.170
+The minus sign says that a backward wave with positive voltage carries its current in the backward direction.
+
+00:02:10.750 --> 00:02:13.310
+What we measure is the sum of both waves.
+
+00:02:13.890 --> 00:02:16.215
+Compare an overhead line with a cable.
+
+00:02:16.795 --> 00:02:20.320
+The overhead line has about four hundred ohms, and its
+
+00:02:20.320 --> 00:02:24.433
+waves travel at two hundred ninety-four meters per microsecond.
+
+00:02:25.013 --> 00:02:27.359
+The cable has much more capacitance.
+
+00:02:27.599 --> 00:02:33.637
+Its surge impedance is only about forty ohms, and its waves travel at a third of the speed.
+
+00:02:34.217 --> 00:02:36.137
+Example eight point one.
+
+00:02:36.377 --> 00:02:40.707
+A stroke of thirty kiloamperes hits a conductor in the middle of a span.
+
+00:02:40.947 --> 00:02:44.830
+The current divides, and fifteen kiloamperes travel each way.
+
+00:02:45.410 --> 00:02:50.402
+Through four hundred ohms, the conductor rises to six thousand kilovolts.
+
+00:02:50.642 --> 00:02:54.482
+No two hundred thirty kilovolt insulation withstands this.
+
+00:02:54.722 --> 00:02:57.389
+The line flashes over at the next towers.
+
+00:02:57.629 --> 00:02:59.719
+So shield wires are essential.
+
+00:03:01.059 --> 00:03:03.086
+What happens at the end of the line?
+
+00:03:03.326 --> 00:03:06.867
+The load forces its own ratio of voltage to current.
+
+00:03:07.107 --> 00:03:09.902
+The incident wave alone does not fulfill it.
+
+00:03:10.142 --> 00:03:12.446
+So a reflected wave must arise.
+
+00:03:13.026 --> 00:03:19.319
+Its size is given by the reflection coefficient: the difference of the impedances over their sum.
+
+00:03:19.559 --> 00:03:21.906
+For the current, the sign is the opposite.
+
+00:03:22.486 --> 00:03:24.833
+Three cases are worth remembering.
+
+00:03:25.413 --> 00:03:29.167
+At an open end, the voltage doubles, and the current is zero.
+
+00:03:29.747 --> 00:03:32.179
+With a matched load, nothing comes back.
+
+00:03:32.759 --> 00:03:36.685
+At a short circuit, the voltage is zero, and the current doubles.
+
+00:03:38.025 --> 00:03:42.419
+At a junction, the surge impedance changes from Z one to Z two.
+
+00:03:42.659 --> 00:03:46.137
+A part of the wave is reflected, and a part goes on.
+
+00:03:46.717 --> 00:03:51.346
+The transmitted voltage is one plus rho times the incident voltage.
+
+00:03:51.586 --> 00:03:55.533
+Because the voltage at the junction can have only one value.
+
+00:03:56.113 --> 00:04:02.726
+When several lines leave the junction, Z two is the parallel combination of their surge impedances.
+
+00:04:02.966 --> 00:04:07.339
+So a bus with many lines receives only a small part of the surge.
+
+00:04:07.919 --> 00:04:13.850
+A capacitor at the end acts first like a short circuit, and later like an open circuit.
+
+00:04:14.090 --> 00:04:15.839
+An inductor does the reverse.
+
+00:04:16.419 --> 00:04:22.222
+For example, a surge on four hundred ohms arrives at a bus with two nanofarads.
+
+00:04:22.462 --> 00:04:27.582
+The voltage rises with a time constant of zero point eight microseconds.
+
+00:04:27.822 --> 00:04:30.147
+This rounds off the dangerous front.
+
+00:04:31.487 --> 00:04:33.258
+Example eight point two.
+
+00:04:33.498 --> 00:04:38.511
+A surge of five hundred kilovolts arrives on an overhead line at a cable.
+
+00:04:38.751 --> 00:04:42.506
+The reflection coefficient is minus zero point eight one.
+
+00:04:43.086 --> 00:04:47.566
+Only nineteen percent, ninety-three kilovolts, enters the cable.
+
+00:04:47.806 --> 00:04:49.619
+This looks like good protection.
+
+00:04:50.199 --> 00:04:54.018
+At the far end of the cable, another overhead line begins.
+
+00:04:54.258 --> 00:05:00.615
+There the coefficient is plus zero point eight one, and the voltage becomes one hundred sixty-nine.
+
+00:05:01.195 --> 00:05:06.657
+If the far end is a transformer, it is almost an open circuit for a steep wave.
+
+00:05:06.897 --> 00:05:10.713
+The voltage doubles to one hundred eighty-six kilovolts, and
+
+00:05:10.713 --> 00:05:13.894
+then climbs in steps with each further reflection.
+
+00:05:14.474 --> 00:05:18.762
+So a short cable delays the overvoltage, but does not remove it.
+
+00:05:20.102 --> 00:05:23.430
+With reflections from both ends, we need bookkeeping.
+
+00:05:23.670 --> 00:05:28.022
+In a lattice diagram, distance runs across, and time runs down.
+
+00:05:28.602 --> 00:05:30.629
+Each wave is a slanted line.
+
+00:05:30.869 --> 00:05:34.794
+At each end, it is multiplied by the coefficient of that end.
+
+00:05:35.374 --> 00:05:38.659
+At the source end, use the impedance of the source.
+
+00:05:38.899 --> 00:05:41.203
+At the receiving end, use the load.
+
+00:05:41.783 --> 00:05:46.690
+The voltage at any place and time is the sum of all waves that have passed there.
+
+00:05:46.930 --> 00:05:53.202
+Draw a vertical line at the place you want, and add every wave that crosses it above the time you want.
+
+00:05:54.542 --> 00:05:56.462
+Example eight point three.
+
+00:05:56.702 --> 00:06:03.827
+One hundred kilovolts, with no source impedance, is switched onto a line that ends in twelve hundred ohms.
+
+00:06:04.067 --> 00:06:09.209
+The source coefficient is minus one, and the receiving coefficient plus one half.
+
+00:06:09.789 --> 00:06:13.565
+At time T, one hundred arrives, and fifty is reflected.
+
+00:06:13.805 --> 00:06:17.133
+The voltage at the end jumps to one hundred fifty.
+
+00:06:17.713 --> 00:06:21.915
+The fifty travels back to the source, and returns as minus fifty.
+
+00:06:22.155 --> 00:06:27.958
+With its own reflection, the end falls by seventy-five, to seventy-five kilovolts.
+
+00:06:28.538 --> 00:06:33.338
+At five T, the wave is positive again: one hundred twelve and a half.
+
+00:06:33.918 --> 00:06:36.585
+Then ninety-four, then one hundred three.
+
+00:06:37.165 --> 00:06:42.029
+The voltage oscillates around its final value of one hundred kilovolts.
+
+00:06:42.269 --> 00:06:46.258
+This is the real picture of what we call a switching transient.
+
+00:06:47.598 --> 00:06:49.497
+Example eight point four.
+
+00:06:49.737 --> 00:06:52.873
+The same line, with one hundred ohms in the source.
+
+00:06:53.113 --> 00:06:57.337
+Now the source resistance and the line form a voltage divider.
+
+00:06:57.577 --> 00:07:03.955
+The first wave is only eighty kilovolts, and the source coefficient is minus zero point six.
+
+00:07:04.535 --> 00:07:09.592
+The end takes the values one hundred twenty, eighty-four, ninety-four point
+
+00:07:09.592 --> 00:07:13.367
+eight, and so on, and settles at ninety-two point three.
+
+00:07:13.947 --> 00:07:17.083
+The overshoot has fallen from fifty percent to thirty.
+
+00:07:17.323 --> 00:07:22.529
+Preinsertion resistors in breakers for long lines use exactly this effect.
+
+00:07:23.109 --> 00:07:25.029
+Example eight point five.
+
+00:07:25.269 --> 00:07:31.647
+The end resistance is one hundred ohms, less than the surge impedance, and the source is ideal.
+
+00:07:32.227 --> 00:07:39.011
+The voltage at the end climbs in steps: forty, sixty-four, seventy-eight, eighty-seven, ninety-two.
+
+00:07:39.251 --> 00:07:40.702
+There is no overshoot.
+
+00:07:41.282 --> 00:07:43.991
+The product of the two coefficients decides.
+
+00:07:44.231 --> 00:07:46.557
+If it is negative, the circuit rings.
+
+00:07:46.797 --> 00:07:50.317
+If it is positive, it creeps toward the final value.
+
+00:07:51.657 --> 00:07:53.598
+How do we protect equipment?
+
+00:07:53.838 --> 00:07:59.683
+A surge arrester is a nonlinear resistor of zinc oxide between phase and ground.
+
+00:07:59.923 --> 00:08:03.593
+At normal voltage, it conducts less than a milliampere.
+
+00:08:04.173 --> 00:08:08.909
+When the voltage rises to about twice normal, its resistance collapses.
+
+00:08:09.149 --> 00:08:13.863
+It holds the voltage nearly constant, while it carries thousands of amperes.
+
+00:08:14.103 --> 00:08:16.962
+Afterward, it stops conducting by itself.
+
+00:08:17.542 --> 00:08:20.465
+But an arrester protects only what is close to it.
+
+00:08:20.705 --> 00:08:24.322
+While the wave travels from the arrester to the transformer
+
+00:08:24.322 --> 00:08:28.001
+and back, the voltage at the transformer continues to climb.
+
+00:08:28.241 --> 00:08:30.694
+S is the steepness, d the distance.
+
+00:08:31.274 --> 00:08:33.109
+Example eight point six.
+
+00:08:33.349 --> 00:08:35.930
+The arrester holds five hundred kilovolts.
+
+00:08:36.170 --> 00:08:40.245
+The surge rises by one thousand kilovolts per microsecond.
+
+00:08:40.485 --> 00:08:44.645
+At fifteen meters, the transformer sees six hundred kilovolts.
+
+00:08:45.225 --> 00:08:48.339
+At forty-five meters, it would see eight hundred.
+
+00:08:48.579 --> 00:08:52.398
+So arresters belong directly at the bushings of the transformer.
+
+00:08:52.978 --> 00:08:59.015
+Insulation coordination chooses the strength of the insulation and the arresters together.
+
+00:08:59.255 --> 00:09:03.757
+If a flashover must happen, it should happen where it does the least harm.
+
+00:09:05.097 --> 00:09:06.803
+Now to direct current.
+
+00:09:07.043 --> 00:09:11.161
+For most purposes, A C wins, because transformers are simple.
+
+00:09:11.401 --> 00:09:14.302
+But H V D C wins in special cases.
+
+00:09:14.542 --> 00:09:16.313
+The first is long distance.
+
+00:09:16.553 --> 00:09:19.539
+A D C line needs only two conductors.
+
+00:09:19.779 --> 00:09:23.150
+It has no charging current, and no angular limit.
+
+00:09:23.390 --> 00:09:27.870
+The converter stations are expensive, but every kilometer is cheaper.
+
+00:09:28.110 --> 00:09:32.825
+The break-even distance is about five hundred to eight hundred kilometers.
+
+00:09:33.405 --> 00:09:34.855
+The second is cables.
+
+00:09:35.095 --> 00:09:38.445
+Long A C cables drown in their own charging current.
+
+00:09:38.685 --> 00:09:43.549
+For D C, the break-even distance is only about fifty kilometers.
+
+00:09:44.129 --> 00:09:48.009
+The third is systems that are not synchronous, such as fifty
+
+00:09:48.009 --> 00:09:52.342
+and sixty hertz, or the separate interconnections of North America.
+
+00:09:52.582 --> 00:09:56.251
+A back-to-back station has both converters in one building.
+
+00:09:56.831 --> 00:09:58.559
+And the fourth is control.
+
+00:09:58.799 --> 00:10:04.282
+The power of a D C link is set by its controllers, and does not depend on angles.
+
+00:10:05.622 --> 00:10:07.542
+There are three configurations.
+
+00:10:07.782 --> 00:10:14.225
+A monopole has one conductor, with a return through the earth, the sea, or a metallic conductor.
+
+00:10:14.465 --> 00:10:16.406
+It is used for cable links.
+
+00:10:16.986 --> 00:10:20.527
+A bipole has a positive and a negative conductor.
+
+00:10:20.767 --> 00:10:26.314
+Most lines are bipoles, because half of the power remains when one pole is lost.
+
+00:10:26.894 --> 00:10:29.646
+A back-to-back station has no line at all.
+
+00:10:30.226 --> 00:10:32.189
+Example eight point seven.
+
+00:10:32.429 --> 00:10:35.138
+We want to transmit three thousand megawatts.
+
+00:10:35.378 --> 00:10:42.482
+By D C, at plus and minus five hundred kilovolts, this takes three kiloamperes in two conductors.
+
+00:10:43.062 --> 00:10:46.811
+By A C, a single circuit of seven hundred sixty-five
+
+00:10:46.811 --> 00:10:51.425
+kilovolts carries two point two six kiloamperes in three phases.
+
+00:10:51.665 --> 00:10:56.785
+That is about one point three times its natural load, too much for a long line.
+
+00:10:57.365 --> 00:10:58.858
+There is a deep reason.
+
+00:10:59.098 --> 00:11:05.199
+A C insulation must withstand the peak, but only the RMS value transfers power.
+
+00:11:05.439 --> 00:11:08.746
+In D C, the full voltage works all the time.
+
+00:11:10.086 --> 00:11:13.777
+The classic converter is a bridge of six thyristor valves.
+
+00:11:14.017 --> 00:11:17.067
+A thyristor can be told when to start conducting.
+
+00:11:17.307 --> 00:11:21.915
+It stops only when the voltage of the network drives its current to zero.
+
+00:11:22.155 --> 00:11:25.377
+Hence the name line-commutated, or L C C.
+
+00:11:25.957 --> 00:11:32.591
+Without delay, the bridge gives an average voltage of one point three five times the line voltage.
+
+00:11:33.171 --> 00:11:34.665
+Two things reduce it.
+
+00:11:34.905 --> 00:11:38.638
+The firing angle alpha delays the start of each valve.
+
+00:11:38.878 --> 00:11:44.510
+And the reactance of the transformer slows the handover from valve to valve, the overlap.
+
+00:11:45.090 --> 00:11:48.525
+Below ninety degrees, the converter is a rectifier.
+
+00:11:48.765 --> 00:11:55.058
+Above ninety degrees, the D C voltage becomes negative, while the current keeps its direction.
+
+00:11:55.298 --> 00:11:58.775
+So the power flows the other way: this is the inverter.
+
+00:11:59.355 --> 00:12:03.473
+The inverter must finish the handover before the voltage reverses.
+
+00:12:03.713 --> 00:12:09.174
+The safety margin is called the extinction angle, normally fifteen to twenty degrees.
+
+00:12:09.754 --> 00:12:12.101
+In both modes, the A C current lags.
+
+00:12:12.341 --> 00:12:19.061
+So such a station always absorbs reactive power, about fifty to sixty percent of its real power.
+
+00:12:19.301 --> 00:12:21.519
+Filters and capacitors supply it.
+
+00:12:22.859 --> 00:12:24.651
+Example eight point eight.
+
+00:12:24.891 --> 00:12:29.286
+One pole has two bridges in series, which makes a twelve-pulse group.
+
+00:12:29.526 --> 00:12:32.982
+Each has two hundred ten kilovolts on the valve side.
+
+00:12:33.562 --> 00:12:38.063
+Without delay, each bridge would give two hundred eighty-four kilovolts.
+
+00:12:38.643 --> 00:12:42.739
+The firing angle and the handover take away thirty-four of them.
+
+00:12:42.979 --> 00:12:46.918
+Two bridges give four hundred ninety-eight kilovolts, and
+
+00:12:46.918 --> 00:12:50.787
+with two kiloamperes, nine hundred ninety-six megawatts.
+
+00:12:51.367 --> 00:12:54.077
+The overlap mu follows from this formula.
+
+00:12:54.317 --> 00:12:58.839
+The handover from one valve to the next takes almost twenty-three degrees.
+
+00:12:59.419 --> 00:13:04.582
+The power factor is about the ratio of the two voltages, zero point eight eight.
+
+00:13:04.822 --> 00:13:08.513
+So the station absorbs five hundred forty-two megavars.
+
+00:13:09.853 --> 00:13:11.815
+Example eight point nine.
+
+00:13:12.055 --> 00:13:18.754
+A bipole of plus and minus five hundred kilovolts carries two kiloamperes, through eight ohms per pole.
+
+00:13:18.994 --> 00:13:21.746
+The rectifier supplies two thousand megawatts.
+
+00:13:22.326 --> 00:13:25.782
+The voltage at the inverter is sixteen kilovolts lower.
+
+00:13:26.362 --> 00:13:29.934
+The line loses sixty-four megawatts, or three point
+
+00:13:29.934 --> 00:13:34.277
+two percent, and nineteen hundred thirty-six megawatts arrive.
+
+00:13:34.857 --> 00:13:36.819
+How is the current controlled?
+
+00:13:37.059 --> 00:13:42.115
+It is the small difference of two large voltages, over a small resistance.
+
+00:13:42.355 --> 00:13:46.409
+A small change of either voltage changes the current strongly.
+
+00:13:46.989 --> 00:13:51.146
+So normally the rectifier holds the current with its firing angle,
+
+00:13:51.146 --> 00:13:54.989
+and the inverter holds the voltage with its extinction angle.
+
+00:13:55.229 --> 00:13:59.837
+The transformer taps then bring the angles slowly back to their best values.
+
+00:14:01.177 --> 00:14:05.123
+Newer links use transistors that can be switched on and off at will.
+
+00:14:05.363 --> 00:14:11.465
+Such a voltage-source converter makes its own A C voltage from a constant D C voltage.
+
+00:14:11.705 --> 00:14:12.942
+Compare the two.
+
+00:14:13.522 --> 00:14:17.831
+The thyristor can only be switched on, the transistor on and off.
+
+00:14:18.411 --> 00:14:20.843
+L C C needs a strong network.
+
+00:14:21.083 --> 00:14:24.625
+The V S C works with a weak one, and even a dead one.
+
+00:14:25.205 --> 00:14:29.642
+The first absorbs reactive power, the second controls it freely.
+
+00:14:30.222 --> 00:14:34.595
+To reverse the power, one reverses the voltage, the other the current.
+
+00:14:35.175 --> 00:14:40.743
+V S C can start a dead network, and can form D C grids with many terminals.
+
+00:14:41.323 --> 00:14:44.161
+But faults on the D C line are harder for it.
+
+00:14:44.741 --> 00:14:46.661
+Its losses are slightly higher.
+
+00:14:47.241 --> 00:14:50.270
+And the largest links of all are still L C C.
+
+00:14:50.510 --> 00:14:54.435
+Offshore wind farms are the typical field for V S C.
+
+00:14:55.775 --> 00:14:57.247
+A last scenario.
+
+00:14:57.487 --> 00:15:01.989
+A storm caused a ground fault eighty kilometers from an inverter station.
+
+00:15:02.569 --> 00:15:06.643
+The A C voltage dipped by fifteen percent, for four cycles.
+
+00:15:07.223 --> 00:15:10.210
+The valves could not hand over the current in time.
+
+00:15:10.450 --> 00:15:16.381
+Two valves of one leg conducted together, and the D C side was shorted for a few cycles.
+
+00:15:16.961 --> 00:15:22.251
+Two thousand megawatts dropped to zero, and returned after two hundred milliseconds.
+
+00:15:22.491 --> 00:15:23.835
+Nothing was broken.
+
+00:15:24.415 --> 00:15:28.490
+Commutation failure is a normal weakness of these inverters.
+
+00:15:28.730 --> 00:15:33.125
+But if several inverters feed the same region, they all fail at once.
+
+00:15:33.365 --> 00:15:35.797
+The network must be able to survive that.
+
+00:15:37.137 --> 00:15:38.267
+To summarize.
+
+00:15:38.507 --> 00:15:43.751
+Waves travel at nearly the speed of light, and voltage and current are tied
+
+00:15:43.751 --> 00:15:49.345
+by the surge impedance: about four hundred ohms for lines, and forty for cables.
+
+00:15:49.925 --> 00:15:52.378
+At an open end, the voltage doubles.
+
+00:15:52.958 --> 00:15:55.070
+The lattice diagram keeps the books.
+
+00:15:55.650 --> 00:15:57.591
+Arresters belong at the bushings.
+
+00:15:58.171 --> 00:16:04.358
+And H V D C wins on long lines, long cables, and between asynchronous systems.
+
+00:16:04.598 --> 00:16:07.201
+The practice problems are on the chapter page.
+
+00:16:07.441 --> 00:16:09.403
+With this, the lines are complete.
+
+00:16:09.643 --> 00:16:12.737
+In the next chapter, we connect them to a network.

@@ -1,0 +1,124 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.99,
+  "title": "Four parameters",
+  "sections": [
+   "5.1"
+  ]
+ },
+ {
+  "t": 59.0,
+  "title": "The conductors",
+  "sections": [
+   "5.1"
+  ]
+ },
+ {
+  "t": 125.81,
+  "title": "Resistance",
+  "sections": [
+   "5.2"
+  ]
+ },
+ {
+  "t": 172.96,
+  "title": "Example 5.1: from winter to a hot summer load",
+  "sections": [
+   "5.2"
+  ]
+ },
+ {
+  "t": 205.79,
+  "title": "Inductance inside a conductor",
+  "sections": [
+   "5.3"
+  ]
+ },
+ {
+  "t": 242.55,
+  "title": "Flux outside a conductor",
+  "sections": [
+   "5.4"
+  ]
+ },
+ {
+  "t": 277.36,
+  "title": "The single-phase two-wire line",
+  "sections": [
+   "5.5"
+  ]
+ },
+ {
+  "t": 337.12,
+  "title": "One conductor in a group",
+  "sections": [
+   "5.6"
+  ]
+ },
+ {
+  "t": 377.31,
+  "title": "GMD and GMR",
+  "sections": [
+   "5.7"
+  ]
+ },
+ {
+  "t": 445.15,
+  "title": "Example 5.4: the GMR of a 7-strand cable",
+  "sections": [
+   "5.7"
+  ]
+ },
+ {
+  "t": 494.2,
+  "title": "Using conductor tables",
+  "sections": [
+   "5.8"
+  ]
+ },
+ {
+  "t": 523.65,
+  "title": "Three-phase lines and transposition",
+  "sections": [
+   "5.9"
+  ]
+ },
+ {
+  "t": 562.53,
+  "title": "Example 5.5: the 230 kV line",
+  "sections": [
+   "5.9"
+  ]
+ },
+ {
+  "t": 613.39,
+  "title": "Bundled conductors",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 662.11,
+  "title": "Example 5.7: a double-circuit line",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 717.29,
+  "title": "Return through the earth",
+  "sections": [
+   "5.11"
+  ]
+ },
+ {
+  "t": 761.89,
+  "title": "Summary",
+  "sections": []
+ }
+]

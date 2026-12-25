@@ -1,0 +1,131 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 31.99,
+  "title": "Why two axes",
+  "sections": [
+   "4.1"
+  ]
+ },
+ {
+  "t": 93.73,
+  "title": "The rotor reference frame",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 142.87,
+  "title": "Example 4.1: rotating currents become constants",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 190.17,
+  "title": "Voltage equations",
+  "sections": [
+   "4.3"
+  ]
+ },
+ {
+  "t": 239.45,
+  "title": "The equivalent circuits of the two axes",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 286.6,
+  "title": "Example 4.2: reactances from the circuits",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 328.54,
+  "title": "The salient machine in steady state",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 371.67,
+  "title": "Example 4.3: a hydro generator at rated load",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 416.04,
+  "title": "Reluctance power",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 461.73,
+  "title": "What happens in a sudden change",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 522.13,
+  "title": "Example 4.5: time constants",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 566.07,
+  "title": "Typical values",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 603.68,
+  "title": "Operational inductances",
+  "sections": [
+   "4.7"
+  ]
+ },
+ {
+  "t": 666.07,
+  "title": "The short-circuit current",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 703.27,
+  "title": "Example 4.7: a 100 MVA generator is shorted",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 766.98,
+  "title": "Reading the reactances from an oscillogram",
+  "sections": [
+   "4.9"
+  ]
+ },
+ {
+  "t": 821.3,
+  "title": "Machine models for system studies",
+  "sections": [
+   "4.10"
+  ]
+ },
+ {
+  "t": 872.59,
+  "title": "Summary",
+  "sections": []
+ }
+]

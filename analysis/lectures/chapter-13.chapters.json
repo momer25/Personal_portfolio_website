@@ -1,0 +1,131 @@
+[
+ {
+  "t": 0.0,
+  "title": "Title",
+  "sections": []
+ },
+ {
+  "t": 23.81,
+  "title": "The three balanced sets",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 57.49,
+  "title": "Synthesis and analysis",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 94.46,
+  "title": "Direct consequences",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 130.32,
+  "title": "Example 13.1: analysis of three currents",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 168.98,
+  "title": "Example 13.2: one line is open",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 202.1,
+  "title": "Power",
+  "sections": [
+   "13.2"
+  ]
+ },
+ {
+  "t": 241.26,
+  "title": "Loads in Y and \u0394",
+  "sections": [
+   "13.3"
+  ]
+ },
+ {
+  "t": 288.73,
+  "title": "Series impedances and lines",
+  "sections": [
+   "13.4"
+  ]
+ },
+ {
+  "t": 347.33,
+  "title": "Synchronous machines",
+  "sections": [
+   "13.5"
+  ]
+ },
+ {
+  "t": 386.07,
+  "title": "Machine values, and a neutral reactor",
+  "sections": [
+   "13.5"
+  ]
+ },
+ {
+  "t": 433.19,
+  "title": "Transformers in zero sequence",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 471.89,
+  "title": "The connections one by one",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 519.94,
+  "title": "Two special cases",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 561.03,
+  "title": "Building the sequence networks",
+  "sections": [
+   "13.7"
+  ]
+ },
+ {
+  "t": 589.35,
+  "title": "Example 13.6: data of the three-bus system",
+  "sections": [
+   "13.7"
+  ]
+ },
+ {
+  "t": 629.71,
+  "title": "Example 13.6: the zero-sequence network",
+  "sections": [
+   "13.7"
+  ]
+ },
+ {
+  "t": 663.54,
+  "title": "Currents through a Y\u2013\u0394 transformer",
+  "sections": [
+   "13.8"
+  ]
+ },
+ {
+  "t": 720.02,
+  "title": "Summary",
+  "sections": []
+ }
+]

@@ -1,0 +1,556 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.183
+Welcome to chapter five, line resistance and inductance.
+
+00:00:04.763 --> 00:00:09.905
+The series impedance of an overhead line follows from its geometry alone.
+
+00:00:10.145 --> 00:00:17.163
+We derive the inductance from the magnetic field, and turn it into two distances that anyone can compute.
+
+00:00:17.743 --> 00:00:23.098
+These are sections five point one to five point eleven, with seven worked examples.
+
+00:00:24.438 --> 00:00:29.302
+A transmission line has four parameters, all spread evenly along its length.
+
+00:00:29.542 --> 00:00:32.422
+Resistance comes from the metal of the conductors.
+
+00:00:33.002 --> 00:00:36.543
+Inductance comes from the magnetic field in and around them.
+
+00:00:37.123 --> 00:00:40.345
+Capacitance comes from the electric field between them.
+
+00:00:40.585 --> 00:00:42.057
+That is chapter six.
+
+00:00:42.637 --> 00:00:46.797
+Conductance comes from leakage over insulators and from corona.
+
+00:00:47.037 --> 00:00:50.322
+It is so small that we almost always neglect it.
+
+00:00:50.902 --> 00:00:54.607
+Resistance and inductance form the series impedance, and
+
+00:00:54.607 --> 00:00:58.113
+capacitance the shunt admittance, both per kilometer.
+
+00:00:59.453 --> 00:01:02.887
+Overhead conductors are stranded, for flexibility.
+
+00:01:03.127 --> 00:01:05.282
+Aluminum has replaced copper.
+
+00:01:05.522 --> 00:01:09.813
+For the same resistance it is lighter and cheaper, and its larger
+
+00:01:09.813 --> 00:01:14.631
+diameter even helps, because it lowers the electric field at the surface.
+
+00:01:15.211 --> 00:01:19.243
+The first two names are all aluminum, and all aluminum alloy.
+
+00:01:19.823 --> 00:01:21.978
+The most common is ACSR.
+
+00:01:22.218 --> 00:01:24.309
+A steel core carries the tension.
+
+00:01:24.889 --> 00:01:27.043
+A C A R has an alloy core.
+
+00:01:27.623 --> 00:01:31.655
+And conductors for high temperature carry more current with less sag.
+
+00:01:32.235 --> 00:01:37.782
+Twenty-six over seven means twenty-six aluminum strands around seven steel strands.
+
+00:01:38.022 --> 00:01:41.606
+American sizes are in thousands of circular mils.
+
+00:01:41.846 --> 00:01:44.043
+One is about half a square millimeter.
+
+00:01:44.623 --> 00:01:52.282
+Our running example in chapters five to seven is a common conductor: seven hundred ninety-five kcmil.
+
+00:01:52.522 --> 00:01:58.575
+It has a diameter of twenty-eight millimeters, a resistance of zero point zero eight
+
+00:01:58.575 --> 00:02:04.917
+ohms per kilometer, and a geometric mean radius of eleven point three seven millimeters.
+
+00:02:06.257 --> 00:02:10.865
+The resistance that matters is the effective one: loss over current squared.
+
+00:02:11.105 --> 00:02:14.987
+For direct current it is resistivity times length over area.
+
+00:02:15.227 --> 00:02:16.913
+Three corrections follow.
+
+00:02:17.493 --> 00:02:18.794
+First, stranding.
+
+00:02:19.034 --> 00:02:23.941
+The strands run in spirals, and are one to two percent longer than the conductor.
+
+00:02:24.521 --> 00:02:25.865
+Second, temperature.
+
+00:02:26.105 --> 00:02:28.089
+Resistance rises linearly.
+
+00:02:28.329 --> 00:02:33.131
+Capital T is the temperature where the line would reach zero: two hundred
+
+00:02:33.131 --> 00:02:39.315
+twenty-eight degrees for hard-drawn aluminum, and two hundred forty-one for hard-drawn copper.
+
+00:02:39.895 --> 00:02:41.367
+Third, skin effect.
+
+00:02:41.607 --> 00:02:45.029
+Inner filaments are linked by more flux, so they have
+
+00:02:45.029 --> 00:02:49.031
+a larger reactance, and the current crowds toward the surface.
+
+00:02:49.271 --> 00:02:52.066
+At sixty hertz this adds about two percent.
+
+00:02:53.406 --> 00:02:55.411
+Example five point one.
+
+00:02:55.651 --> 00:03:01.603
+Our conductor has zero point zero seven one five ohms per kilometer at twenty degrees.
+
+00:03:02.183 --> 00:03:07.794
+At fifty degrees, multiply by two hundred seventy-eight over two hundred forty-eight.
+
+00:03:08.374 --> 00:03:13.067
+At seventy-five degrees, three hundred three over two hundred forty-eight.
+
+00:03:13.647 --> 00:03:17.679
+From a cool day to a hot, loaded line, the resistance rises
+
+00:03:17.679 --> 00:03:22.053
+by twenty-two percent, and so does the loss at the same current.
+
+00:03:22.293 --> 00:03:24.895
+Use the right temperature in a loss study.
+
+00:03:26.235 --> 00:03:28.753
+Inductance is flux linkage per ampere.
+
+00:03:28.993 --> 00:03:33.899
+We find it from the field, in two steps: inside the conductor, and outside.
+
+00:03:34.479 --> 00:03:40.837
+Inside, by Ampère's law, the field at radius x depends only on the current within x.
+
+00:03:41.077 --> 00:03:43.957
+So it grows linearly, from zero at the center.
+
+00:03:44.537 --> 00:03:49.977
+The flux in a thin ring links only a part of the conductor: the part inside the ring.
+
+00:03:50.557 --> 00:03:53.181
+We integrate, and the radius cancels.
+
+00:03:53.421 --> 00:03:57.747
+A thick wire and a thin one have the same internal inductance:
+
+00:03:57.747 --> 00:04:01.655
+one half times ten to the minus seven henries per meter.
+
+00:04:02.995 --> 00:04:08.819
+Outside, the entire current is enclosed, and the field falls with one over the distance.
+
+00:04:09.399 --> 00:04:14.696
+Between two points at distances D one and D two, the flux linkage is two
+
+00:04:14.696 --> 00:04:20.727
+times ten to the minus seven, times the current, times the logarithm of the ratio.
+
+00:04:21.307 --> 00:04:23.142
+Only the ratio counts.
+
+00:04:23.382 --> 00:04:27.563
+From one to two meters there is as much flux as from ten to twenty.
+
+00:04:28.143 --> 00:04:33.285
+The path between the points does not matter, and neither do their directions from the wire.
+
+00:04:33.525 --> 00:04:36.469
+This little formula carries the whole chapter.
+
+00:04:37.809 --> 00:04:40.774
+Two round wires carry the current out and back.
+
+00:04:41.014 --> 00:04:46.454
+Flux beyond the far wire encloses a total current of zero, and does not count.
+
+00:04:46.694 --> 00:04:50.475
+So the inductance of wire one is its internal part, plus
+
+00:04:50.475 --> 00:04:54.054
+the external part from its surface to the other wire.
+
+00:04:54.634 --> 00:04:56.895
+A neat step combines the two terms.
+
+00:04:57.135 --> 00:04:59.311
+Write one half as a logarithm.
+
+00:04:59.551 --> 00:05:06.399
+Then the internal flux hides in a smaller radius, r prime, seventy-eight percent of the real one.
+
+00:05:06.639 --> 00:05:10.266
+It is an imaginary thin tube without internal flux.
+
+00:05:10.846 --> 00:05:12.723
+Example five point two.
+
+00:05:12.963 --> 00:05:19.065
+A tap line with solid wires of four and a half millimeters, one point two meters apart.
+
+00:05:19.305 --> 00:05:21.865
+R prime is three and a half millimeters.
+
+00:05:22.445 --> 00:05:26.197
+For both wires together, four times ten to the minus
+
+00:05:26.197 --> 00:05:31.319
+seven, times the logarithm: two point three millihenries per kilometer.
+
+00:05:31.899 --> 00:05:36.230
+At sixty hertz, that is zero point eight eight ohms per kilometer.
+
+00:05:37.570 --> 00:05:41.410
+Now let any number of conductors carry currents that add to zero.
+
+00:05:41.650 --> 00:05:43.506
+This condition is essential.
+
+00:05:44.086 --> 00:05:49.057
+Add the flux that links conductor one from every current, out to a far point.
+
+00:05:49.297 --> 00:05:53.329
+When the point moves to infinity, all distances to it cancel.
+
+00:05:53.569 --> 00:05:56.043
+What remains is this master equation.
+
+00:05:56.283 --> 00:06:01.211
+Its own current counts with r prime, and each other current with its distance.
+
+00:06:01.791 --> 00:06:05.887
+All formulas in the rest of the chapter are special cases of it.
+
+00:06:06.467 --> 00:06:07.619
+And a warning.
+
+00:06:07.859 --> 00:06:12.873
+If current returns through the earth, the three phase currents do not add to zero.
+
+00:06:13.113 --> 00:06:16.419
+Then the earth must be included as another conductor.
+
+00:06:17.759 --> 00:06:21.706
+Let a conductor consist of many filaments that share the current.
+
+00:06:21.946 --> 00:06:26.149
+Apply the master equation to each filament and take the average.
+
+00:06:26.389 --> 00:06:30.037
+The result looks exactly like the formula for a single wire.
+
+00:06:30.617 --> 00:06:33.475
+D m is the geometric mean distance.
+
+00:06:33.715 --> 00:06:39.731
+Multiply all distances from a filament of X to a filament of Y, and take the root.
+
+00:06:40.311 --> 00:06:43.255
+D s is the geometric mean radius.
+
+00:06:43.495 --> 00:06:50.642
+It is the same mean of all distances within X, where the distance of a filament to itself is r prime.
+
+00:06:51.222 --> 00:06:53.185
+Example five point three.
+
+00:06:53.425 --> 00:06:58.246
+On one side three thin wires stand above one another, half a meter apart.
+
+00:06:58.486 --> 00:07:01.921
+On the other side, six meters away, two thicker ones.
+
+00:07:02.501 --> 00:07:05.722
+There are six distances from one side to the other.
+
+00:07:05.962 --> 00:07:09.418
+Their sixth root is six point zero two four meters.
+
+00:07:09.998 --> 00:07:14.073
+Within side X there are nine factors, three of them r prime.
+
+00:07:14.313 --> 00:07:16.809
+The G M R is nine centimeters.
+
+00:07:17.049 --> 00:07:19.225
+Side Y has four point four.
+
+00:07:19.805 --> 00:07:24.263
+The two sides together have one point eight two millihenries per kilometer.
+
+00:07:25.603 --> 00:07:27.566
+Example five point four.
+
+00:07:27.806 --> 00:07:32.329
+Seven strands of radius r: one in the center, and six around it.
+
+00:07:32.909 --> 00:07:36.237
+There are seven times seven, forty-nine distances.
+
+00:07:36.477 --> 00:07:38.226
+Seven are self-distances.
+
+00:07:38.466 --> 00:07:42.157
+The others are two r, two root three r, and four r.
+
+00:07:42.737 --> 00:07:46.449
+The forty-ninth root of the product is two point one eight r.
+
+00:07:46.689 --> 00:07:48.950
+The outside radius is three r.
+
+00:07:49.190 --> 00:07:53.691
+So the G M R is seventy-three percent of the outside radius.
+
+00:07:54.271 --> 00:08:01.290
+With many strands, the ratio approaches zero point seven seven nine, the value of a solid wire.
+
+00:08:01.530 --> 00:08:08.527
+In ACSR it is higher, about zero point eight one, because the steel core carries little current.
+
+00:08:08.767 --> 00:08:13.311
+In practice you read the G M R from the manufacturer's table.
+
+00:08:14.651 --> 00:08:17.211
+Tables list the reactance in two parts.
+
+00:08:17.451 --> 00:08:23.403
+The logarithm of a ratio is a difference, so we can separate the conductor from the spacing.
+
+00:08:23.983 --> 00:08:27.226
+X a is the reactance at a spacing of one unit.
+
+00:08:27.466 --> 00:08:29.663
+It depends only on the conductor.
+
+00:08:30.243 --> 00:08:32.313
+X d is the spacing factor.
+
+00:08:32.553 --> 00:08:34.878
+It depends only on the geometry.
+
+00:08:35.458 --> 00:08:38.445
+In American tables, the unit is one foot.
+
+00:08:38.685 --> 00:08:40.050
+Here it is one meter.
+
+00:08:40.290 --> 00:08:42.765
+Mixing the two is a classic mistake.
+
+00:08:44.105 --> 00:08:51.081
+For three phases at equal distances, the master equation gives the same simple formula, per phase.
+
+00:08:51.661 --> 00:08:55.863
+With any other spacing, the three phases have different flux linkages.
+
+00:08:56.103 --> 00:09:00.327
+Even balanced currents then cause unbalanced voltage drops.
+
+00:09:00.907 --> 00:09:02.635
+The cure is transposition.
+
+00:09:02.875 --> 00:09:08.721
+Over the length of the line, each conductor occupies each of the three positions for one third.
+
+00:09:09.301 --> 00:09:13.994
+Then we use the equivalent spacing, the cube root of the three distances.
+
+00:09:14.234 --> 00:09:16.837
+Modern lines are often not transposed.
+
+00:09:17.077 --> 00:09:21.642
+We still use the formula, because the error in the average phase is small.
+
+00:09:22.982 --> 00:09:27.803
+Example five point five, the line that we will use for three chapters.
+
+00:09:28.043 --> 00:09:31.179
+Three conductors lie flat, eight meters apart.
+
+00:09:31.419 --> 00:09:35.153
+The equivalent spacing is ten point zero eight meters.
+
+00:09:35.733 --> 00:09:39.743
+The inductance is one point three six millihenries per kilometer.
+
+00:09:40.323 --> 00:09:44.163
+The reactance is zero point five one two ohms per kilometer.
+
+00:09:44.403 --> 00:09:50.377
+Remember this number: about half an ohm per kilometer for a line with one conductor per phase.
+
+00:09:50.957 --> 00:09:54.777
+The table method gives the same: zero point three four for
+
+00:09:54.777 --> 00:09:58.466
+the conductor, and zero point one seven for the spacing.
+
+00:09:58.706 --> 00:10:01.799
+The ratio of X to R is six point four.
+
+00:10:02.379 --> 00:10:05.622
+And if we raise the spacing from eight to ten meters?
+
+00:10:05.862 --> 00:10:07.590
+Only three percent more.
+
+00:10:07.830 --> 00:10:12.502
+Distance enters through a logarithm, so geometry has little leverage.
+
+00:10:13.842 --> 00:10:18.827
+Above about three hundred kilovolts, each phase has two, three, four
+
+00:10:18.827 --> 00:10:24.253
+or more subconductors, held about forty-five centimeters apart by spacers.
+
+00:10:24.493 --> 00:10:28.887
+The bundle acts like one conductor with a much larger G M R.
+
+00:10:29.467 --> 00:10:35.590
+These are the formulas for two, three and four subconductors, with d the distance between them.
+
+00:10:36.170 --> 00:10:38.090
+Example five point six.
+
+00:10:38.330 --> 00:10:42.682
+A five hundred kilovolt line, with the phases ten meters apart.
+
+00:10:42.922 --> 00:10:47.018
+One conductor gives zero point five three ohms per kilometer.
+
+00:10:47.258 --> 00:10:54.127
+Two give zero point three nine, three give zero point three four, and four zero point three one.
+
+00:10:54.707 --> 00:10:59.294
+The first extra conductor lowers the reactance by twenty-six percent.
+
+00:10:59.534 --> 00:11:01.219
+Each further one gives less.
+
+00:11:02.559 --> 00:11:04.565
+Example five point seven.
+
+00:11:04.805 --> 00:11:06.789
+Two circuits hang on one tower.
+
+00:11:07.029 --> 00:11:12.298
+On the left a, b, c from top to bottom, and on the right in the reverse order.
+
+00:11:12.878 --> 00:11:14.606
+The formula stays the same.
+
+00:11:14.846 --> 00:11:20.201
+The spacing is formed between the phase groups, and the G M R within the phase groups.
+
+00:11:20.781 --> 00:11:24.109
+Between the groups, we get eight point nine six meters.
+
+00:11:24.689 --> 00:11:28.998
+Within the group, conductor a and its partner are fifteen meters apart.
+
+00:11:29.238 --> 00:11:33.014
+So the G M R of this phase is forty-one centimeters.
+
+00:11:33.254 --> 00:11:35.387
+The mean of all three is thirty-nine.
+
+00:11:35.967 --> 00:11:42.026
+The reactance is zero point two three six five ohms per kilometer, for both circuits together.
+
+00:11:42.606 --> 00:11:49.113
+One circuit alone has zero point four nine, and half of that would be zero point two four five.
+
+00:11:49.353 --> 00:11:52.894
+The reverse order of the phases saves three and a half percent.
+
+00:11:53.134 --> 00:11:56.398
+The same order on both sides would do the opposite.
+
+00:11:57.738 --> 00:12:01.770
+In a ground fault, the three phase currents do not add to zero.
+
+00:12:02.010 --> 00:12:05.381
+The difference returns through the earth and the ground wires.
+
+00:12:05.961 --> 00:12:07.817
+The earth current spreads widely.
+
+00:12:08.057 --> 00:12:13.667
+Its effect can be described by one imaginary return conductor at a great depth.
+
+00:12:14.247 --> 00:12:19.517
+For a normal soil of one hundred ohm meters, that is eight hundred fifty meters.
+
+00:12:20.097 --> 00:12:24.484
+Because the return path is so far away, the zero-sequence reactance
+
+00:12:24.484 --> 00:12:27.627
+is two to three and a half times the normal one.
+
+00:12:28.207 --> 00:12:35.119
+The earth also adds a resistance of zero point zero five nine ohms per kilometer, whatever the soil.
+
+00:12:35.359 --> 00:12:38.111
+Bad soil only pushes the current deeper.
+
+00:12:38.351 --> 00:12:40.997
+Chapter thirteen will use these values.
+
+00:12:42.337 --> 00:12:43.467
+To summarize.
+
+00:12:43.707 --> 00:12:51.302
+One formula gives the reactance of nearly every line: the logarithm of G M D over G M R.
+
+00:12:51.882 --> 00:12:56.895
+The G M R of a solid wire is seventy-eight percent of its radius.
+
+00:12:57.475 --> 00:13:01.059
+Spacing has little influence, because of the logarithm.
+
+00:13:01.299 --> 00:13:02.729
+Bundling has much more.
+
+00:13:03.309 --> 00:13:09.943
+Remember about half an ohm per kilometer for a single conductor, and about a third of an ohm for a bundle.
+
+00:13:10.523 --> 00:13:15.707
+And the current in the earth behaves like a return conductor hundreds of meters deep.
+
+00:13:15.947 --> 00:13:18.550
+The practice problems are on the chapter page.
+
+00:13:18.790 --> 00:13:21.649
+Next: the electric field, and the capacitance.

@@ -1,0 +1,544 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.845
+Welcome to chapter nine, the admittance model and network equations.
+
+00:00:05.425 --> 00:00:10.950
+A grid of ten thousand buses is ten thousand equations of the same simple form.
+
+00:00:11.190 --> 00:00:13.046
+We write them in one matrix.
+
+00:00:13.286 --> 00:00:16.337
+We change the matrix when the network changes.
+
+00:00:16.577 --> 00:00:19.243
+And we solve it, without ever inverting it.
+
+00:00:19.823 --> 00:00:25.029
+These are sections nine point one to nine point ten, with eight worked examples.
+
+00:00:26.369 --> 00:00:29.419
+A bus, or node, is a point where elements meet.
+
+00:00:29.659 --> 00:00:34.267
+A branch joins two nodes, or a node and the reference, which is the neutral.
+
+00:00:34.847 --> 00:00:41.162
+The current of a branch between m and n is its admittance times the difference of the voltages.
+
+00:00:41.402 --> 00:00:44.218
+It leaves node m, and enters node n.
+
+00:00:44.798 --> 00:00:51.859
+So the branch adds this pattern to the node equations: plus on the diagonal, and minus off the diagonal.
+
+00:00:52.099 --> 00:00:54.489
+This is the building block of the network.
+
+00:00:55.069 --> 00:00:59.997
+A branch from m to the reference adds only its admittance on the diagonal.
+
+00:01:00.577 --> 00:01:07.425
+The complete matrix is the sum of the building blocks of all branches, each placed in its rows and columns.
+
+00:01:07.665 --> 00:01:10.651
+This one idea is behind the whole chapter.
+
+00:01:11.991 --> 00:01:19.351
+For the entire network, the currents that are injected from outside are equal to Y bus times the voltages.
+
+00:01:19.931 --> 00:01:22.235
+The matrix can be written by inspection.
+
+00:01:22.475 --> 00:01:27.275
+The diagonal element is the sum of all admittances connected to the node.
+
+00:01:27.515 --> 00:01:29.307
+It is called the self-admittance.
+
+00:01:29.887 --> 00:01:36.053
+The off-diagonal element is the negative of the admittance that connects the two nodes directly.
+
+00:01:36.633 --> 00:01:41.710
+The matrix is square, with one row for each bus, not counting the reference.
+
+00:01:41.950 --> 00:01:45.747
+It is symmetrical, unless there are phase-shifting transformers.
+
+00:01:46.327 --> 00:01:47.714
+And it is sparse.
+
+00:01:47.954 --> 00:01:50.941
+A bus is joined to only two or three others.
+
+00:01:51.181 --> 00:01:53.079
+So most elements are zero.
+
+00:01:53.319 --> 00:01:55.623
+This decides how computers treat it.
+
+00:01:56.203 --> 00:02:02.454
+If there is no path to the reference at all, each row adds to zero, and the matrix is singular.
+
+00:02:02.694 --> 00:02:04.209
+It has no inverse.
+
+00:02:05.549 --> 00:02:07.426
+Example nine point one.
+
+00:02:07.666 --> 00:02:08.839
+Four buses.
+
+00:02:09.079 --> 00:02:12.514
+There are generators at bus one and bus four, each
+
+00:02:12.514 --> 00:02:17.186
+a voltage behind a reactance, with the step-up transformer included.
+
+00:02:17.766 --> 00:02:19.729
+Five lines join the buses.
+
+00:02:20.309 --> 00:02:22.698
+Turn each reactance into an admittance.
+
+00:02:22.938 --> 00:02:27.525
+One over j zero point two is minus j five, and so on.
+
+00:02:28.105 --> 00:02:30.921
+The generators become branches to the reference.
+
+00:02:31.501 --> 00:02:37.751
+At bus one we find lines of five and four, and the generator with one point two five.
+
+00:02:37.991 --> 00:02:40.637
+The sum is minus j ten and a quarter.
+
+00:02:41.977 --> 00:02:43.833
+This is the complete matrix.
+
+00:02:44.073 --> 00:02:48.681
+Look at the zero in the corner: no line joins bus one and bus four.
+
+00:02:49.261 --> 00:02:53.570
+The generators become current sources: voltage over reactance.
+
+00:02:54.150 --> 00:02:56.945
+Nothing is injected at buses two and three.
+
+00:02:57.525 --> 00:02:59.274
+Solve the four equations.
+
+00:02:59.854 --> 00:03:06.787
+All voltages are near one point zero one five, and the angles fall from bus one to bus four.
+
+00:03:07.027 --> 00:03:09.353
+So power flows from left to right.
+
+00:03:10.693 --> 00:03:17.519
+Two lines on the same towers for a long distance are coupled magnetically, strongly in zero sequence.
+
+00:03:18.099 --> 00:03:22.515
+The voltage across each line contains a term from the current of the other.
+
+00:03:23.095 --> 00:03:27.191
+Invert this small matrix, called the primitive impedance matrix.
+
+00:03:27.431 --> 00:03:30.589
+Note that y a is no longer one over z a.
+
+00:03:31.169 --> 00:03:34.987
+The two self-admittances enter as usual building blocks.
+
+00:03:35.567 --> 00:03:37.338
+Mark one end of each line.
+
+00:03:37.578 --> 00:03:42.954
+The mutual admittance is added between ends that are both marked, or both unmarked.
+
+00:03:43.194 --> 00:03:46.778
+It is subtracted between a marked and an unmarked end.
+
+00:03:48.118 --> 00:03:49.889
+Example nine point two.
+
+00:03:50.129 --> 00:03:54.481
+Branch a runs from node one to three, branch b from two to three.
+
+00:03:54.721 --> 00:04:00.566
+Each has j zero point two five, and the mutual is j zero point one five.
+
+00:04:01.146 --> 00:04:08.335
+The inverse has minus j six and a quarter on the diagonal, and j three point seven five beside it.
+
+00:04:08.915 --> 00:04:11.817
+Node three is the unmarked end of both lines.
+
+00:04:12.057 --> 00:04:18.499
+So its diagonal gets both self-admittances, and twice the mutual one: minus j five.
+
+00:04:19.079 --> 00:04:20.509
+This is the matrix.
+
+00:04:20.749 --> 00:04:26.978
+Without coupling, the element between one and three would be j four, not j two and a half.
+
+00:04:27.558 --> 00:04:32.977
+And a new element has appeared between nodes one and two, although no wire joins them.
+
+00:04:33.217 --> 00:04:37.163
+If one line were marked at its other end, the sign would change.
+
+00:04:37.403 --> 00:04:40.859
+So take the signs from the rule, and do not guess them.
+
+00:04:42.199 --> 00:04:46.061
+Every change of the network is an addition of building blocks.
+
+00:04:46.641 --> 00:04:48.795
+To add a branch, add its block.
+
+00:04:49.375 --> 00:04:52.277
+To remove it, add the block with minus y.
+
+00:04:52.857 --> 00:04:56.633
+To change an impedance, add the difference of the admittances.
+
+00:04:57.213 --> 00:05:00.285
+A shunt changes only one diagonal element.
+
+00:05:00.865 --> 00:05:06.646
+With coupled lines, remove both with their coupling, and then add the remaining line alone.
+
+00:05:07.226 --> 00:05:09.061
+Example nine point three.
+
+00:05:09.301 --> 00:05:10.965
+Line two to three trips.
+
+00:05:11.205 --> 00:05:15.557
+We take away its minus j two and a half: four numbers change.
+
+00:05:16.137 --> 00:05:17.481
+All others stay.
+
+00:05:17.721 --> 00:05:24.974
+This simplicity is the reason why large programs describe the network by Y, and not by its inverse.
+
+00:05:26.314 --> 00:05:29.941
+The structure of a network can be separated from its values.
+
+00:05:30.181 --> 00:05:34.853
+In the incidence matrix A, each row is a branch, and each column a node.
+
+00:05:35.093 --> 00:05:39.978
+Plus one means that the branch leaves the node, and minus one that it enters it.
+
+00:05:40.558 --> 00:05:44.078
+A times V gives the voltages across the branches.
+
+00:05:44.318 --> 00:05:50.675
+A transposed times the branch currents gives the injected currents: this is Kirchhoff's current law.
+
+00:05:51.255 --> 00:05:55.671
+Put the two together, and Y bus is a product of three matrices.
+
+00:05:55.911 --> 00:06:00.434
+In the middle stands the primitive matrix, with the values of the branches.
+
+00:06:01.014 --> 00:06:04.833
+Example nine point four, the two coupled lines again.
+
+00:06:05.073 --> 00:06:09.169
+The first row says from one to three, the second from two to three.
+
+00:06:09.749 --> 00:06:14.570
+The product gives the same matrix as before, without any rule for signs.
+
+00:06:14.810 --> 00:06:17.157
+This form is ideal for programs.
+
+00:06:18.497 --> 00:06:20.630
+How do we solve these equations?
+
+00:06:20.870 --> 00:06:23.558
+We eliminate one unknown after another.
+
+00:06:24.138 --> 00:06:28.255
+Divide the first equation by its pivot, the diagonal element.
+
+00:06:28.495 --> 00:06:32.250
+Then use it to remove V one from all the other equations.
+
+00:06:32.830 --> 00:06:36.414
+Every remaining element changes by this simple formula.
+
+00:06:36.994 --> 00:06:39.106
+And the currents change in the same way.
+
+00:06:39.686 --> 00:06:42.033
+Repeat with node two, and so on.
+
+00:06:42.273 --> 00:06:44.854
+The last equation has only one unknown.
+
+00:06:45.094 --> 00:06:47.270
+Then go backward, and find the others.
+
+00:06:48.610 --> 00:06:50.189
+Each step has a picture.
+
+00:06:50.429 --> 00:06:55.378
+If you eliminate a node with zero injection, it disappears from the network.
+
+00:06:55.958 --> 00:07:00.289
+In exchange, new branches appear between all of its former neighbors.
+
+00:07:00.529 --> 00:07:04.006
+For the remaining nodes, the effect is exactly the same.
+
+00:07:04.586 --> 00:07:08.917
+With three neighbors, this is the well-known wye-delta transformation.
+
+00:07:09.157 --> 00:07:12.869
+With more neighbors, it is called the star-mesh transformation.
+
+00:07:13.109 --> 00:07:15.818
+So elimination is not just algebra.
+
+00:07:16.058 --> 00:07:18.639
+It is a simplification of the network.
+
+00:07:19.979 --> 00:07:22.774
+We can remove a whole group of nodes at once.
+
+00:07:23.014 --> 00:07:26.961
+K is the group that we keep, and L the group that we eliminate.
+
+00:07:27.201 --> 00:07:30.145
+The nodes in L must have no injected current.
+
+00:07:30.725 --> 00:07:35.077
+For a single node p, this is the formula that we have just seen.
+
+00:07:35.657 --> 00:07:37.193
+The reduction is exact.
+
+00:07:37.773 --> 00:07:40.866
+Loads can be modeled as constant impedances.
+
+00:07:41.106 --> 00:07:43.303
+Put them into the diagonal first.
+
+00:07:43.543 --> 00:07:46.103
+Then their buses, too, have no injection.
+
+00:07:47.443 --> 00:07:49.342
+Example nine point five.
+
+00:07:49.582 --> 00:07:53.017
+In our network, buses two and three have no injection.
+
+00:07:53.257 --> 00:07:55.155
+First we eliminate bus two.
+
+00:07:55.395 --> 00:07:58.105
+Its pivot is minus j fifteen and a half.
+
+00:07:58.685 --> 00:08:02.439
+The diagonal at bus one falls to eight point six four.
+
+00:08:03.019 --> 00:08:06.497
+And between buses one and four, a new branch appears.
+
+00:08:06.737 --> 00:08:08.166
+There was none before.
+
+00:08:08.746 --> 00:08:10.623
+Now eliminate bus three.
+
+00:08:10.863 --> 00:08:13.253
+Only a two by two matrix is left.
+
+00:08:13.833 --> 00:08:19.955
+The whole network between the two generators acts like one reactance of zero point one nine.
+
+00:08:20.195 --> 00:08:23.822
+The rest of the diagonal is the generators themselves.
+
+00:08:24.062 --> 00:08:29.459
+This reduction is the start of every classical stability study, in chapter eighteen.
+
+00:08:30.799 --> 00:08:34.490
+Often we must solve the same network for many sets of currents.
+
+00:08:34.730 --> 00:08:37.695
+Then the elimination should be done only once.
+
+00:08:37.935 --> 00:08:39.450
+So we save its steps.
+
+00:08:40.030 --> 00:08:43.571
+The pivot columns form a lower triangular matrix L.
+
+00:08:43.811 --> 00:08:49.443
+The divided rows form an upper triangular matrix U, with ones on its diagonal.
+
+00:08:49.683 --> 00:08:51.347
+Their product is Y.
+
+00:08:51.927 --> 00:08:54.743
+Each new set of currents takes two quick steps.
+
+00:08:54.983 --> 00:08:57.373
+Forward through L, and backward through U.
+
+00:08:57.953 --> 00:09:04.651
+If Y is symmetrical, one of the two is enough, together with the pivots in the diagonal matrix D.
+
+00:09:05.991 --> 00:09:07.826
+Example nine point six.
+
+00:09:08.066 --> 00:09:10.541
+This is the lower factor of our matrix.
+
+00:09:10.781 --> 00:09:12.829
+The pivots stand on the diagonal.
+
+00:09:13.409 --> 00:09:15.350
+And this is the upper factor.
+
+00:09:15.930 --> 00:09:20.005
+Which voltages does a current of one into bus three alone cause?
+
+00:09:20.245 --> 00:09:22.719
+Forward: the first two values are zero.
+
+00:09:22.959 --> 00:09:24.901
+The third is one over its pivot.
+
+00:09:25.141 --> 00:09:27.039
+The fourth follows from the third.
+
+00:09:27.619 --> 00:09:30.435
+Backward: V four first, then three, two, and one.
+
+00:09:30.675 --> 00:09:35.497
+Chapter ten will recognize this as column three of the impedance matrix.
+
+00:09:36.837 --> 00:09:42.362
+A system of ten thousand buses has one hundred million positions in its matrix.
+
+00:09:42.602 --> 00:09:45.375
+But only about forty thousand are not zero.
+
+00:09:45.615 --> 00:09:47.898
+Programs store and use only these.
+
+00:09:48.478 --> 00:09:53.422
+But elimination creates new nonzero elements, the fill-ins, wherever two
+
+00:09:53.422 --> 00:09:57.267
+neighbors of the eliminated node were not joined before.
+
+00:09:57.507 --> 00:09:59.555
+Their number depends on the order.
+
+00:10:00.135 --> 00:10:02.055
+Example nine point seven.
+
+00:10:02.295 --> 00:10:04.791
+A center bus feeds four outer buses.
+
+00:10:05.031 --> 00:10:10.343
+If we eliminate the center first, all four outer buses become joined to one another.
+
+00:10:10.583 --> 00:10:12.013
+Six new branches.
+
+00:10:12.593 --> 00:10:17.009
+If we eliminate the outer buses first, each has only one neighbor.
+
+00:10:17.249 --> 00:10:19.062
+There is no fill-in at all.
+
+00:10:19.642 --> 00:10:21.733
+The best order is hard to find.
+
+00:10:21.973 --> 00:10:25.399
+But a simple rule is nearly as good: at every step,
+
+00:10:25.399 --> 00:10:29.631
+eliminate the node that has the fewest branches at that moment.
+
+00:10:29.871 --> 00:10:33.370
+This is why the power flow of a continent runs in seconds.
+
+00:10:34.710 --> 00:10:42.006
+Chapter two left a question open: a transformer whose tap does not match the ratio of the base voltages.
+
+00:10:42.246 --> 00:10:45.766
+Let the ratio be t to one, with the tap at bus i.
+
+00:10:46.346 --> 00:10:48.202
+These are its node equations.
+
+00:10:48.442 --> 00:10:51.493
+They enter Y bus like any other building block.
+
+00:10:52.073 --> 00:10:55.671
+For a real t, that is for voltage control, the block is
+
+00:10:55.671 --> 00:10:59.923
+symmetrical, and there is a pi circuit with these three elements.
+
+00:11:00.503 --> 00:11:06.925
+For a complex t, a phase shifter, the matrix is not symmetrical, and no pi circuit exists.
+
+00:11:08.265 --> 00:11:10.078
+Example nine point eight.
+
+00:11:10.318 --> 00:11:14.990
+A transformer of ten percent with a tap of one point zero five.
+
+00:11:15.230 --> 00:11:20.307
+The three elements are nine point zero seven, nine point five two, and ten.
+
+00:11:20.887 --> 00:11:24.877
+The pi circuit has a series reactance of ten and a half percent.
+
+00:11:25.457 --> 00:11:31.494
+At bus i there is a capacitor, and at bus j a reactor, of nearly the same size.
+
+00:11:32.074 --> 00:11:39.029
+At nearly equal voltages, the pair absorbs reactive power at one side, and delivers it at the other.
+
+00:11:39.269 --> 00:11:42.959
+So a tap moves reactive power, but does not produce any.
+
+00:11:43.199 --> 00:11:47.125
+Remember this when you try to raise the voltage of a weak area.
+
+00:11:48.465 --> 00:11:49.595
+To summarize.
+
+00:11:49.835 --> 00:11:55.937
+Y bus is written by inspection: sums on the diagonal, negative admittances beside it.
+
+00:11:56.517 --> 00:12:02.383
+Every change of the network is a building block, and an outage changes only four numbers.
+
+00:12:02.963 --> 00:12:06.441
+Elimination removes nodes without changing the rest.
+
+00:12:07.021 --> 00:12:09.687
+Factorize once, and solve many times.
+
+00:12:10.267 --> 00:12:16.070
+And with sparse storage and a good order, even the largest systems are solved in seconds.
+
+00:12:16.310 --> 00:12:18.913
+The practice problems are on the chapter page.
+
+00:12:19.153 --> 00:12:23.569
+In the next chapter, we look at the inverse matrix, which is full of answers.

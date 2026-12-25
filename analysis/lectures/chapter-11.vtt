@@ -1,0 +1,685 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.138
+Welcome to chapter eleven, power flow.
+
+00:00:03.718 --> 00:00:05.702
+Every other study starts here.
+
+00:00:05.942 --> 00:00:09.718
+We know what the generators produce, and what the loads take.
+
+00:00:09.958 --> 00:00:13.833
+The power flow finds all voltages, and with them every
+
+00:00:13.833 --> 00:00:17.851
+line flow, every loss, and every limit that is violated.
+
+00:00:18.431 --> 00:00:25.813
+These are sections eleven point one to eleven point ten, with seven worked examples, and a complete program.
+
+00:00:27.153 --> 00:00:29.606
+In chapter nine, the currents were known.
+
+00:00:29.846 --> 00:00:31.723
+In reality, we know powers.
+
+00:00:32.303 --> 00:00:38.149
+The net power injected at bus i is its voltage times the conjugate of its current.
+
+00:00:38.389 --> 00:00:41.055
+And the current comes from the admittance matrix.
+
+00:00:41.635 --> 00:00:45.475
+Written with magnitudes and angles, this is the real power.
+
+00:00:46.055 --> 00:00:48.189
+And this is the reactive power.
+
+00:00:48.429 --> 00:00:50.562
+These are the power flow equations.
+
+00:00:50.802 --> 00:00:54.450
+They contain products of voltages, and sines of angles.
+
+00:00:54.690 --> 00:00:56.738
+So there is no closed solution.
+
+00:00:57.318 --> 00:01:00.006
+We guess, compute the error, correct, and repeat.
+
+00:01:00.246 --> 00:01:05.985
+The errors are called mismatches: the scheduled power minus the calculated power.
+
+00:01:06.565 --> 00:01:09.829
+The scheduled power is generation minus load.
+
+00:01:11.169 --> 00:01:16.374
+Each bus has four quantities: P, Q, the voltage magnitude, and its angle.
+
+00:01:16.614 --> 00:01:18.577
+Two are given, and two are found.
+
+00:01:19.157 --> 00:01:22.890
+The slack bus has a given voltage, with the angle zero.
+
+00:01:23.130 --> 00:01:25.221
+It is one large generator.
+
+00:01:25.801 --> 00:01:29.811
+At a P V bus, the real power and the voltage are given.
+
+00:01:30.051 --> 00:01:32.014
+These are the other generators.
+
+00:01:32.594 --> 00:01:35.325
+At a P Q bus, P and Q are given.
+
+00:01:35.565 --> 00:01:39.085
+These are the loads, and also simple connection points.
+
+00:01:39.665 --> 00:01:41.521
+Why do we need a slack bus?
+
+00:01:41.761 --> 00:01:44.001
+The losses are unknown until the end.
+
+00:01:44.241 --> 00:01:47.953
+So the real power of one generator cannot be scheduled.
+
+00:01:48.193 --> 00:01:53.099
+Also, only differences of angles matter, so one angle must be chosen.
+
+00:01:53.679 --> 00:02:00.634
+With N buses, and N g of them P V buses, there are two N minus N g minus two unknowns.
+
+00:02:01.974 --> 00:02:07.115
+We use this system for the whole chapter, on a base of one hundred M V A.
+
+00:02:07.355 --> 00:02:11.110
+Bus one is the slack bus, at one point zero five.
+
+00:02:11.690 --> 00:02:15.189
+Bus two is a P V bus at one point zero three.
+
+00:02:15.429 --> 00:02:19.802
+Its generator produces one point five, and there is a small load.
+
+00:02:20.382 --> 00:02:25.587
+Bus three has a large load: one hundred eighty megawatts and seventy megavars.
+
+00:02:26.167 --> 00:02:29.133
+Bus four takes one hundred twenty, and fifty.
+
+00:02:29.713 --> 00:02:33.595
+Four lines join the buses, with resistance and charging.
+
+00:02:33.835 --> 00:02:38.209
+Unknown are three angles and two magnitudes: five unknowns.
+
+00:02:39.549 --> 00:02:43.687
+This is the admittance matrix, built with the rules of chapter nine.
+
+00:02:44.267 --> 00:02:50.219
+The diagonal of bus one contains lines one two and one three, and half of their charging.
+
+00:02:50.799 --> 00:02:54.234
+There is no line from two to three, so we have a zero.
+
+00:02:54.814 --> 00:02:57.203
+Bus three is joined to one and four.
+
+00:02:57.783 --> 00:03:01.623
+The matrix is symmetrical, so only the upper half is shown.
+
+00:03:02.203 --> 00:03:07.006
+For example, one over zero point zero one plus j zero point
+
+00:03:07.006 --> 00:03:12.379
+zero five gives three point eight five minus j nineteen point two.
+
+00:03:12.619 --> 00:03:15.777
+With the opposite sign it stands between one and two.
+
+00:03:17.117 --> 00:03:21.746
+The oldest method solves the equation of each bus for its own voltage.
+
+00:03:21.986 --> 00:03:25.116
+On the right side stands the current that follows from
+
+00:03:25.116 --> 00:03:28.535
+the scheduled power, minus the currents from the neighbors.
+
+00:03:29.115 --> 00:03:32.315
+Take the newest values as soon as they are available.
+
+00:03:32.555 --> 00:03:36.673
+And go through the buses again and again, until nothing changes.
+
+00:03:37.253 --> 00:03:39.855
+At a P V bus, Q is not known.
+
+00:03:40.095 --> 00:03:42.613
+First compute it from the present voltages.
+
+00:03:42.853 --> 00:03:44.538
+Use it in the formula.
+
+00:03:44.778 --> 00:03:49.493
+Then reset the magnitude to its given value, and keep only the new angle.
+
+00:03:50.073 --> 00:03:52.654
+We can go a bit further than the formula says.
+
+00:03:52.894 --> 00:03:54.707
+This is called acceleration.
+
+00:03:56.047 --> 00:03:58.053
+Example eleven point one.
+
+00:03:58.293 --> 00:04:05.141
+We begin with a flat start: the known voltages where we have them, one elsewhere, and all angles zero.
+
+00:04:05.721 --> 00:04:10.051
+At bus two, we first compute Q: minus zero point one three.
+
+00:04:10.291 --> 00:04:16.009
+Then the new voltage has an angle of one point eight degrees, and we reset its magnitude.
+
+00:04:16.589 --> 00:04:19.511
+Bus three falls to zero point nine eight five.
+
+00:04:20.091 --> 00:04:25.531
+Bus four uses the new values of two and three, and falls to zero point nine eight.
+
+00:04:26.111 --> 00:04:27.818
+It takes sixteen sweeps.
+
+00:04:28.058 --> 00:04:31.407
+With an acceleration of one point four, eleven.
+
+00:04:31.647 --> 00:04:36.234
+But with one point six, nineteen: too much acceleration overshoots.
+
+00:04:36.814 --> 00:04:38.819
+The method is easy to program.
+
+00:04:39.059 --> 00:04:42.899
+But a change travels only from neighbor to neighbor in each sweep.
+
+00:04:43.139 --> 00:04:45.721
+So the number of sweeps grows with the system.
+
+00:04:45.961 --> 00:04:49.139
+Today it serves at most to improve a poor starting point.
+
+00:04:50.479 --> 00:04:54.085
+For one equation, Newton's method follows the tangent.
+
+00:04:54.325 --> 00:04:57.055
+The error, over the slope, gives the next step.
+
+00:04:57.635 --> 00:05:02.009
+For many equations, the derivatives form a matrix, the Jacobian.
+
+00:05:02.589 --> 00:05:04.551
+On the left stand the mismatches.
+
+00:05:04.791 --> 00:05:10.359
+On the right, the corrections of the angles, and the relative corrections of the magnitudes.
+
+00:05:10.599 --> 00:05:13.586
+The four blocks are the derivatives of P and Q.
+
+00:05:14.166 --> 00:05:16.513
+The error is roughly squared at each step.
+
+00:05:16.753 --> 00:05:18.779
+This is quadratic convergence.
+
+00:05:19.359 --> 00:05:23.711
+Three to six iterations are enough, whatever the size of the network.
+
+00:05:23.951 --> 00:05:25.722
+That is why this method won.
+
+00:05:27.062 --> 00:05:29.003
+Example eleven point two.
+
+00:05:29.243 --> 00:05:31.057
+Let us do it by hand once.
+
+00:05:31.297 --> 00:05:38.614
+A slack bus feeds a load of zero point eight plus j zero point four, through a reactance of ten percent.
+
+00:05:39.194 --> 00:05:41.306
+These are the equations of bus two.
+
+00:05:41.546 --> 00:05:45.045
+The scheduled values are negative, because it is a load.
+
+00:05:45.625 --> 00:05:49.038
+With a flat start, the calculated powers are zero.
+
+00:05:49.278 --> 00:05:54.163
+So the mismatches are minus zero point eight, and minus zero point four.
+
+00:05:54.743 --> 00:05:59.863
+The Jacobian at the flat start is ten on the diagonal, and zero beside it.
+
+00:06:00.443 --> 00:06:01.787
+Divide by ten.
+
+00:06:02.027 --> 00:06:07.574
+The first iteration gives zero point nine six, at minus four point six degrees.
+
+00:06:08.154 --> 00:06:12.143
+The second iteration gives zero point nine five four six.
+
+00:06:12.383 --> 00:06:14.879
+The third changes only the fifth digit.
+
+00:06:15.119 --> 00:06:16.165
+We are done.
+
+00:06:16.745 --> 00:06:21.033
+The slack bus delivers zero point four eight eight of reactive power.
+
+00:06:21.273 --> 00:06:24.025
+The line absorbs zero point zero eight eight.
+
+00:06:25.365 --> 00:06:31.253
+For larger systems, the derivatives need little more than the powers that we have already computed.
+
+00:06:31.493 --> 00:06:34.607
+H and L have the same off-diagonal elements.
+
+00:06:35.187 --> 00:06:38.153
+N and M are equal, with opposite signs.
+
+00:06:38.733 --> 00:06:41.677
+On the diagonal, the powers themselves appear.
+
+00:06:42.257 --> 00:06:45.201
+H contains Q, and N contains P.
+
+00:06:45.781 --> 00:06:47.765
+And the same for L and M.
+
+00:06:48.345 --> 00:06:50.286
+The slack bus has no rows.
+
+00:06:50.526 --> 00:06:54.089
+A P V bus has a row for P, but none for Q.
+
+00:06:54.329 --> 00:06:56.739
+The matrix is as sparse as Y.
+
+00:06:56.979 --> 00:07:02.121
+So it is solved by the ordered factorization of chapter nine, and never inverted.
+
+00:07:03.461 --> 00:07:06.917
+Example eleven point three, our four-bus system.
+
+00:07:07.157 --> 00:07:10.399
+At the flat start, these are the five mismatches.
+
+00:07:10.639 --> 00:07:14.330
+The largest is at bus three: minus one point seven.
+
+00:07:14.910 --> 00:07:16.531
+This is the Jacobian.
+
+00:07:16.771 --> 00:07:22.702
+The order of the unknowns is delta two, three and four, then the magnitudes of three and four.
+
+00:07:22.942 --> 00:07:28.382
+Notice that the blocks at the top left and bottom right are large, and the others are small.
+
+00:07:28.962 --> 00:07:33.335
+One solution of these five equations brings us almost to the goal.
+
+00:07:33.915 --> 00:07:35.793
+Look at the largest mismatch.
+
+00:07:36.373 --> 00:07:42.154
+One point seven, zero point one, zero point zero zero two, and one millionth.
+
+00:07:42.394 --> 00:07:44.741
+After three iterations we are finished.
+
+00:07:44.981 --> 00:07:46.986
+That is quadratic convergence.
+
+00:07:48.326 --> 00:07:49.841
+This is the solution.
+
+00:07:50.421 --> 00:07:55.413
+The slack bus delivers two hundred two megawatts, and one hundred twelve megavars.
+
+00:07:55.993 --> 00:07:59.193
+Bus two delivers one hundred ten megawatts net.
+
+00:07:59.773 --> 00:08:05.853
+Bus three has the lowest voltage, zero point nine four five, and the largest angle.
+
+00:08:06.433 --> 00:08:08.289
+Bus four is a little better.
+
+00:08:08.869 --> 00:08:10.447
+Add all net powers.
+
+00:08:10.687 --> 00:08:14.271
+The rest is the loss: eleven point seven megawatts.
+
+00:08:14.851 --> 00:08:21.614
+Generator two delivers forty-nine megavars, because it also supplies the load at its own bus.
+
+00:08:22.954 --> 00:08:24.831
+A power flow must be read.
+
+00:08:25.071 --> 00:08:26.565
+First, the voltages.
+
+00:08:26.805 --> 00:08:30.794
+Bus three is under the usual limit of ninety-five percent.
+
+00:08:31.034 --> 00:08:32.250
+It needs help.
+
+00:08:32.830 --> 00:08:34.174
+Second, the flows.
+
+00:08:34.414 --> 00:08:37.507
+Line one three carries one hundred eighty M V A.
+
+00:08:37.747 --> 00:08:39.411
+Compare this with its rating.
+
+00:08:39.991 --> 00:08:43.853
+Third, are the generators inside their capability curves?
+
+00:08:44.433 --> 00:08:45.905
+Fourth, the losses.
+
+00:08:46.145 --> 00:08:49.174
+Almost four percent is much for transmission.
+
+00:08:49.414 --> 00:08:52.209
+It comes from long flows of reactive power.
+
+00:08:52.789 --> 00:08:54.133
+Fifth, the direction.
+
+00:08:54.373 --> 00:08:57.893
+In line three four, power flows from four to three.
+
+00:08:58.133 --> 00:09:00.565
+So bus three is fed from both sides.
+
+00:09:01.905 --> 00:09:08.646
+A generator can hold its voltage only as long as its reactive power lies inside the limits.
+
+00:09:09.226 --> 00:09:15.178
+When the solution asks for more, the bus becomes a P Q bus, with Q fixed at the limit.
+
+00:09:15.418 --> 00:09:18.127
+Its voltage is then free, and will fall.
+
+00:09:18.707 --> 00:09:24.254
+If the voltage later rises above the set value again, the bus returns to P V.
+
+00:09:24.834 --> 00:09:26.839
+Example eleven point four.
+
+00:09:27.079 --> 00:09:32.178
+Generator two can deliver only thirty megavars, instead of forty-nine.
+
+00:09:32.758 --> 00:09:36.534
+All voltages fall by about half a percent to one percent.
+
+00:09:37.114 --> 00:09:40.613
+The slack bus now has to deliver twenty more megavars.
+
+00:09:40.853 --> 00:09:43.797
+They come from farther away, with higher losses.
+
+00:09:44.377 --> 00:09:50.307
+When this repeats itself, from one generator to the next, the road leads to voltage collapse.
+
+00:09:50.547 --> 00:09:52.211
+That is chapter nineteen.
+
+00:09:53.551 --> 00:09:57.050
+The tap model of chapter nine goes straight into Y.
+
+00:09:57.290 --> 00:10:02.730
+If a tap controls a voltage, we can adjust it by one step after each solution.
+
+00:10:02.970 --> 00:10:07.706
+Or we make the tap an unknown, instead of the voltage that it controls.
+
+00:10:08.286 --> 00:10:10.249
+Example eleven point five.
+
+00:10:10.489 --> 00:10:14.030
+We put a regulating transformer into line one three.
+
+00:10:14.270 --> 00:10:17.449
+First we change its magnitude, and then its phase.
+
+00:10:18.029 --> 00:10:24.642
+A tap of zero point nine five raises the voltage of bus three to zero point nine eight.
+
+00:10:24.882 --> 00:10:27.698
+The phase shifter does nothing for the voltage.
+
+00:10:28.278 --> 00:10:32.395
+But the phase shifter pushes seventeen megawatts out of line one three.
+
+00:10:32.975 --> 00:10:34.831
+The tap moves reactive power.
+
+00:10:35.411 --> 00:10:39.998
+And the power that left line one three now flows through line two four.
+
+00:10:40.578 --> 00:10:42.263
+The losses hardly change.
+
+00:10:42.843 --> 00:10:47.579
+Magnitude acts on voltage and reactive power, angle on real power.
+
+00:10:47.819 --> 00:10:52.811
+That is why phase shifters are installed where parallel paths are loaded unequally.
+
+00:10:54.151 --> 00:11:00.743
+In transmission networks, the reactance is much larger than the resistance, and the angles are small.
+
+00:11:00.983 --> 00:11:05.783
+So P depends mainly on the angles, and Q mainly on the magnitudes.
+
+00:11:06.023 --> 00:11:08.541
+The problem falls apart into two halves.
+
+00:11:09.121 --> 00:11:12.043
+The fast decoupled method goes a step further.
+
+00:11:12.283 --> 00:11:14.545
+Its two matrices are constant.
+
+00:11:14.785 --> 00:11:18.262
+We factorize them once, and use them again and again.
+
+00:11:18.842 --> 00:11:20.783
+Example eleven point six.
+
+00:11:21.023 --> 00:11:23.818
+In our system the mismatch falls like this.
+
+00:11:24.058 --> 00:11:28.709
+It takes more iterations than the full method, but each one is much cheaper.
+
+00:11:29.289 --> 00:11:33.065
+The approximations are only in the path, not in the goal.
+
+00:11:33.305 --> 00:11:35.865
+The mismatches are computed exactly.
+
+00:11:36.105 --> 00:11:38.387
+So the final result is the same.
+
+00:11:38.967 --> 00:11:46.199
+But if the resistance is large, as in distribution lines and cables, the method becomes slow, or fails.
+
+00:11:47.539 --> 00:11:48.947
+Now go all the way.
+
+00:11:49.187 --> 00:11:54.819
+Neglect resistance, set all magnitudes to one, and replace the sine by the angle.
+
+00:11:55.059 --> 00:11:58.686
+The problem becomes linear, and no iteration is needed.
+
+00:11:59.266 --> 00:12:03.661
+The flow in a line is just the difference of the angles over the reactance.
+
+00:12:04.241 --> 00:12:06.331
+Example eleven point seven.
+
+00:12:06.571 --> 00:12:07.787
+How good is it?
+
+00:12:08.367 --> 00:12:12.357
+Line one two: thirty-seven megawatts instead of forty-two.
+
+00:12:12.937 --> 00:12:17.609
+Line one three: one hundred fifty-three instead of one hundred sixty.
+
+00:12:18.189 --> 00:12:23.202
+Line two four: one hundred forty-seven instead of one hundred fifty-two.
+
+00:12:23.782 --> 00:12:25.894
+And the last one almost exact.
+
+00:12:26.134 --> 00:12:28.971
+The differences are mostly the missing losses.
+
+00:12:29.551 --> 00:12:33.434
+The method says nothing about voltages and reactive power.
+
+00:12:33.674 --> 00:12:40.650
+But it is used wherever thousands of cases have to be computed: contingency screening, markets and planning.
+
+00:12:41.990 --> 00:12:45.766
+A power flow shows problems, and lets us test remedies.
+
+00:12:46.346 --> 00:12:47.946
+Low voltage at a load?
+
+00:12:48.186 --> 00:12:49.573
+Put a capacitor there.
+
+00:12:49.813 --> 00:12:56.063
+Fifty megavars at bus three raise it to ninety-eight percent, and even reduce the losses.
+
+00:12:56.643 --> 00:12:58.414
+Low voltage in an area?
+
+00:12:58.654 --> 00:13:01.086
+Raise the voltage of a generator.
+
+00:13:01.326 --> 00:13:06.617
+But bus two at one point zero five raises bus three by only one percent.
+
+00:13:07.197 --> 00:13:11.677
+An overloaded line needs a shift of generation, or a phase shifter.
+
+00:13:12.257 --> 00:13:15.009
+And high voltage at night needs reactors.
+
+00:13:15.589 --> 00:13:17.914
+The comparison is worth remembering.
+
+00:13:18.154 --> 00:13:25.130
+The capacitor at the load achieves more than the generator with almost the same reactive power at a distance.
+
+00:13:25.710 --> 00:13:27.395
+And there are extensions.
+
+00:13:27.635 --> 00:13:30.238
+The optimal power flow minimizes cost.
+
+00:13:30.478 --> 00:13:34.723
+The security-constrained one also holds after every outage.
+
+00:13:34.963 --> 00:13:39.806
+And the continuation power flow raises the load up to the point of collapse.
+
+00:13:41.146 --> 00:13:46.266
+The chapter page has a complete program for you, about one hundred lines long.
+
+00:13:46.506 --> 00:13:49.557
+It is a Newton power flow with reactive limits.
+
+00:13:50.137 --> 00:13:55.534
+It builds Y, computes the mismatches, builds the Jacobian, solves, and repeats.
+
+00:13:55.774 --> 00:13:57.907
+Exactly the steps of this chapter.
+
+00:13:58.487 --> 00:14:05.250
+The four-bus system is built in, and the program prints the mismatches of example eleven point three.
+
+00:14:05.830 --> 00:14:07.110
+Try three things.
+
+00:14:07.350 --> 00:14:14.134
+Change the limit of generator two to zero point three, and compare with example eleven point four.
+
+00:14:14.714 --> 00:14:20.175
+Multiply all loads, step by step, until the program finds no solution.
+
+00:14:20.415 --> 00:14:22.250
+That happens a little above two.
+
+00:14:22.490 --> 00:14:25.775
+You have come to the nose of the curve in chapter nineteen.
+
+00:14:26.355 --> 00:14:28.233
+And remove line one three.
+
+00:14:28.473 --> 00:14:31.481
+There is no solution, even at normal load.
+
+00:14:31.721 --> 00:14:34.921
+This system does not survive every single outage.
+
+00:14:36.261 --> 00:14:37.391
+To summarize.
+
+00:14:37.631 --> 00:14:39.551
+There are three types of buses.
+
+00:14:39.791 --> 00:14:42.970
+At each, two quantities are given, and two are found.
+
+00:14:43.550 --> 00:14:45.726
+Gauss-Seidel is simple, but slow.
+
+00:14:45.966 --> 00:14:49.977
+Newton-Raphson needs three to six iterations, at any size.
+
+00:14:50.557 --> 00:14:56.658
+The fast decoupled method uses constant matrices, and the D C power flow is linear.
+
+00:14:57.238 --> 00:15:00.737
+Always respect the reactive limits of the generators.
+
+00:15:01.317 --> 00:15:06.927
+And remember that real power follows the angles, and reactive power the voltages.
+
+00:15:07.167 --> 00:15:09.770
+The practice problems are on the chapter page.
+
+00:15:10.010 --> 00:15:13.530
+In the next chapter, something goes wrong: a short circuit.
