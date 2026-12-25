@@ -13,6 +13,10 @@ const automation = svg(400, 210, 'A control center connected to a station networ
   [60, 153, 247, 340].map((x, i) => p(`M${141 + i * 39} 118V${i === 0 || i === 3 ? 134 : 144}H${x}V156`, 'sec') + dev(x, 174, ['21', '50', '87', '25'][i], 18)).join('') +
   [12, 20, 28].map((q) => p(`M${318 + q * 0.5} ${50 - q * 0.8}a${q} ${q} 0 0 1 0 ${q * 1.6}`, 'z2l')).join('') + c(312, 50, 3.5, 'dot') + p('M312 50V103H280', 'z2l') + p('M120 103H60V35H130', 'dash'));
 
+const analysis = svg(400, 210, 'A three-bus network with voltages, and a swing curve',
+  gen(38, 60, 'G', 16) + l(54, 60, 90, 60) + l(90, 34, 90, 100, 'bus') + l(90, 48, 300, 48) + l(300, 34, 300, 100, 'bus') + l(90, 86, 118, 86) + l(118, 86, 165, 150) + l(300, 86, 272, 86) + l(272, 86, 225, 150) + l(165, 150, 165, 160) + l(225, 150, 225, 160) + l(148, 160, 242, 160, 'bus') +
+  arrow(165, 48, 225, 48, 'z1l') + arrow(195, 160, 195, 194) + t(195, 38, 'P + jQ', 'z1x') + l(300, 60, 336, 60) + gen(352, 60, 'G', 16) + p('M290 192C304 192 308 130 322 130S336 180 348 180S360 150 370 152', 'z2l') + t(300, 128, 'δ', 'z2x'));
+
 export default [
   { id: 'protection', url: 'protection/', art: protection, title: 'Power System Protection', meta: '17 chapters, 16 lectures, 13 solved-problem videos',
     text: 'The full theory: faults, relay inputs, and the protection of generators, transformers, buses, motors and lines, with an exam for every subject.' },
@@ -20,4 +24,6 @@ export default [
     text: 'How real stations are protected: single-line, AC, DC and control drawings and settings for lines, buses, banks and generators, with System A and System B relays.' },
   { id: 'automation', url: 'automation/', art: automation, title: 'Power System Automation and Telecommunications', meta: '14 chapters, 14 lectures, 54 worked examples',
     text: 'How a grid is measured, controlled and connected: station networks, DNP3 and IEC 61850, fiber, radio and carrier channels, precise time, control centers and security.' },
+  { id: 'analysis', url: 'analysis/', art: analysis, title: 'Power System Analysis', meta: '20 chapters, 146 worked examples, 207 solved problems',
+    text: 'How a grid is calculated: per unit, transformers, machines and lines, power flow, faults, economic operation, state estimation, stability, voltage collapse and FACTS.' },
 ];

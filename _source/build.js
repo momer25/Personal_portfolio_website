@@ -30,20 +30,21 @@ const figure = (name) => {
 const read = (f) => fs.readFileSync(path.join(src, f), 'utf8');
 const pad = (n) => String(n).padStart(2, '0');
 const esc = (s) => s.replace(/&(?!\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const math = (tex, displayMode) => temml.renderToString(tex, { displayMode, throwOnError: true });
+// A sign at the start belongs to the number: braces keep it from being spaced like an operator.
+const math = (tex, displayMode) => temml.renderToString(tex.replace(/^\s*([-+])/, '{$1}'), { displayMode, throwOnError: true });
 
 function inline(s, html) {
   return s.split(/(\$[^$]+\$)/).map((part) => part.startsWith('$') && part.length > 2
     ? (part.length > 40 ? `<span class="im">${math(part.slice(1, -1), false)}</span>` : math(part.slice(1, -1), false))
-    : (html ? part : esc(part)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1<em>$2</em>')).join('');
+    : (html ? part : esc(part)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1<em>$2</em>').replace(/\[([^\]]+)\]\(([\w./-]+)\)/g, '<a href="$2">$1</a>')).join('');
 }
 
 function blocks(text) {
   const html = [];
-  let list = [], para = [], rows = [], tag = 'ul';
+  let list = [], para = [], rows = [], tag = 'ul', first = 1, answer = false, code = null;
   const flush = () => {
     if (para.length) html.push(`<p>${inline(para.join(' '))}</p>`);
-    if (list.length) html.push(`<${tag}>${list.map((i) => `<li>${inline(i)}</li>`).join('')}</${tag}>`);
+    if (list.length) html.push(`<${tag}${tag === 'ol' && first > 1 ? ` start="${first}"` : ''}>${list.map((i) => `<li>${inline(i)}</li>`).join('')}</${tag}>`);
     if (rows.length) {
       const cells = (row, el) => `<tr>${row.map((c) => `<${el}>${inline(c)}</${el}>`).join('')}</tr>`;
       html.push(`<div class="table"><table><thead>${cells(rows[0], 'th')}</thead><tbody>${rows.slice(1).map((x) => cells(x, 'td')).join('')}</tbody></table></div>`);
@@ -51,8 +52,13 @@ function blocks(text) {
     para = []; list = []; rows = [];
   };
   for (const line of text.split('\n')) {
+    // ``` starts and ends a program listing
+    if (line.startsWith('```')) { if (code) { html.push(`<pre><code>${esc(code.join('\n'))}</code></pre>`); code = null; } else { flush(); code = []; } continue; }
+    if (code) { code.push(line); continue; }
+    // An answer runs over consecutive "= " lines and ends with the next line of another kind.
+    if (answer && line.trim() && !line.startsWith('= ')) { flush(); html[html.length - 1] += '</details>'; answer = false; }
     const item = line.match(/^(- |\d+\. )(.*)$/);
-    if (item) { const kind = item[1] === '- ' ? 'ul' : 'ol'; if (para.length || rows.length || (list.length && kind !== tag)) flush(); tag = kind; list.push(item[2]); continue; }
+    if (item) { const kind = item[1] === '- ' ? 'ul' : 'ol'; if (para.length || rows.length || (list.length && kind !== tag)) flush(); tag = kind; if (!list.length) first = parseInt(item[1]) || 1; list.push(item[2]); continue; }
     if (line.startsWith('|')) { if (para.length || list.length) flush(); rows.push(line.replace(/^\||\|$/g, '').split('|').map((c) => c.trim())); continue; }
     if (list.length || rows.length) flush();
     if (!line.trim()) flush();
@@ -63,10 +69,11 @@ function blocks(text) {
     else if (line.startsWith('<<')) { flush(); html.push('</aside>'); }
     else if (line.startsWith('! ')) { flush(); html.push(`<p class="key">${inline(line.slice(2))}</p>`); }
     else if (line.startsWith('? ')) { flush(); html.push(`<details><summary>${inline(line.slice(2))}</summary>`); }
-    else if (line.startsWith('= ')) { flush(); html.push(`<p>${inline(line.slice(2))}</p></details>`); }
+    else if (line.startsWith('= ')) { flush(); answer = true; html.push(line.startsWith('= $$') ? `<div class="eq">${math(line.slice(2).replaceAll('$$', ''), true)}</div>` : `<p>${inline(line.slice(2))}</p>`); }
     else { if (line.startsWith('**') && para.length) flush(); para.push(line); }
   }
   flush();
+  if (answer) html[html.length - 1] += '</details>';
   return html.join('\n');
 }
 
@@ -171,9 +178,9 @@ ${isProblems ? '' : `<div class="lecture" data-video="../../lectures/chapter-${p
 const exam = JSON.parse(read('exam.json'));
 const parts = [...new Set(chapters.map((c) => c.part))];
 publish('', {
-  title: 'Power System Courses', desc: 'Online courses in power system protection, practical protection applications, and automation and telecommunications.', root: '', cls: 'landing',
+  title: 'Power System Courses', desc: 'Online courses in power system protection, practical protection applications, automation and telecommunications, and power system analysis.', root: '', cls: 'landing',
   body: `<main id="main">
-<div class="hero"><h1>Power System Courses</h1><p class="lead">Protection theory, protection in real stations, and the automation that ties the grid together.</p></div>
+<div class="hero"><h1>Power System Courses</h1><p class="lead">How a grid is calculated, how it is protected in theory and in real stations, and the automation that ties it together.</p></div>
 <ul class="cards">${cards.map((k) => { const inner = `<span class="art" aria-hidden="true">${k.art}</span><span class="cardbody"><span class="cardname">${k.url ? `<a href="${k.url}">${esc(k.title)}</a>` : esc(k.title)}</span><span class="meta">${k.url ? '' : 'In preparation. '}${esc(k.meta)}</span><span class="cardtext">${esc(k.text)}</span></span>`; return `<li class="card${k.url ? '' : ' soon'}" id="${k.id}">${inner}</li>`; }).join('')}</ul>
 </main>`,
 });
@@ -218,7 +225,7 @@ async function buildCourse(course) {
       const at = s.body.search(/^\? /m);
       const text = at < 0 ? s.body : s.body.slice(0, at);
       return `<section id="s${i + 1}"><h2>${esc(s.title)}</h2><p class="ref">${refText(s.refs)}</p>
-${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself</h2>${blocks(s.body.slice(at))}</div>`}`;
+${blocks(text)}</section>${at < 0 ? '' : s.title === 'Practice problems' ? `<div class="problems">${blocks(s.body.slice(at))}</div>` : `<div class="check"><h2>Check yourself</h2>${blocks(s.body.slice(at))}</div>`}`;
     }).join('\n');
     const prev = list[c.n - 2], next = list[c.n];
     if (course.moved) moved(`${course.id}/chapters/${pad(c.n)}.html`, `${course.id}/${c.slug}/`);
@@ -226,15 +233,15 @@ ${blocks(text)}</section>${at < 0 ? '' : `<div class="check"><h2>Check yourself<
       title: `${Unit} ${c.n}: ${c.title} | ${course.title}`, desc: c.lead, root: '../../', cls: 'chapter', nav,
       body: `<main id="main" data-course="${course.id}" data-unit="${unit}" data-chapter="${c.n}">
 <div class="intro"><p class="kicker">${Unit} ${c.n}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.lead)}</p></div>
-<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>This video could not be loaded. The notes below cover the same topics.</p></div>
-${course.pdf ? `<p class="files"><a class="btn quiet" href="../${course.pdf[0].replace('NN', pad(c.n))}">${course.pdf[1]}</a></p>
+${course.video === false ? '' : `<div class="lecture" data-video="../lectures/chapter-${pad(c.n)}"><p>This video could not be loaded. The notes below cover the same topics.</p></div>
+`}${course.pdf ? `<p class="files"><a class="btn quiet" href="../${course.pdf[0].replace('NN', pad(c.n))}">${course.pdf[1]}</a></p>
 ` : ''}<div class="cols"><nav class="toc" aria-label="On this page"><p>On this page</p><ol>${c.sections.map((s, i) => `<li><a href="#s${i + 1}">${esc(s.title.replace(/:.*/, ''))}</a></li>`).join('')}<li><a href="#exam">${Unit} exam</a></li></ol></nav>
 <article>${body}<section id="exam" class="quiz"><h2>${Unit} exam</h2>
 <p>${count(questions[pad(c.n)].length)} multiple-choice questions, two points each. Select your answers, then check them to see the reasons.</p>
 ${quizForm(questions[pad(c.n)])}</section>
 <p class="done"><button type="button" aria-pressed="false">Mark ${unit} as finished</button></p>
 </article></div>
-<nav class="pager" aria-label="${Unit}s">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : '<a rel="next" href="../"><span>End of the course</span>All ${unit}s</a>'}</nav>
+<nav class="pager" aria-label="${Unit}s">${prev ? `<a rel="prev" href="../${prev.slug}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a rel="next" href="../${next.slug}/"><span>Next</span>${esc(next.title)}</a>` : `<a rel="next" href="../"><span>End of the course</span>All ${unit}s</a>`}</nav>
 </main>`,
     });
   }

@@ -1,0 +1,3030 @@
+{
+ "01": [
+  {
+   "q": "A generator appears in a stability study mainly as",
+   "options": [
+    "a rotating mass behind a voltage and reactance",
+    "a fixed real power with fixed voltage magnitude",
+    "an ideal transformer",
+    "a constant impedance to ground"
+   ],
+   "answer": 0,
+   "why": "The model follows the question. In stability the motion of the rotor is what matters.",
+   "section": "1.1"
+  },
+  {
+   "q": "If $V_{ab}$ = 100∠40° V, then $V_{ba}$ is",
+   "options": [
+    "100∠40° V",
+    "100∠130° V",
+    "100∠−140° V",
+    "100∠−40° V"
+   ],
+   "answer": 2,
+   "why": "Exchanging the subscripts reverses the sign, which is a turn of 180°.",
+   "section": "1.2"
+  },
+  {
+   "q": "With a = 1∠120°, what is 1 + a + a²?",
+   "options": [
+    "√3∠30°",
+    "3",
+    "0",
+    "1"
+   ],
+   "answer": 2,
+   "why": "Three equal phasors 120° apart close into a triangle.",
+   "section": "1.2"
+  },
+  {
+   "q": "How does the instantaneous power of a single-phase load behave?",
+   "options": [
+    "It is constant and equal to P",
+    "It pulsates at three times the supply frequency",
+    "It pulsates at twice the supply frequency around P",
+    "It pulsates at the supply frequency around zero"
+   ],
+   "answer": 2,
+   "why": "The product of two sine waves of frequency f has a constant part and a part at 2f.",
+   "section": "1.3"
+  },
+  {
+   "q": "Why is the conjugate of the current used in S = VI*?",
+   "options": [
+    "Because RMS values are used",
+    "To convert from line to phase quantities",
+    "To make the reactive power of a load negative",
+    "So that S depends only on the angle between V and I"
+   ],
+   "answer": 3,
+   "why": "V times I would add the angles, and the sum depends on the arbitrary reference.",
+   "section": "1.4"
+  },
+  {
+   "q": "Load A takes 3 MVA at unity power factor and load B 4 MVA at zero power factor lagging. The total is",
+   "options": [
+    "5 MVA",
+    "1 MVA",
+    "7 MVA",
+    "3.5 MVA"
+   ],
+   "answer": 0,
+   "why": "P = 3 MW and Q = 4 Mvar combine at right angles: √(3² + 4²) = 5.",
+   "section": "1.4"
+  },
+  {
+   "q": "Two sources of equal voltage are joined by a reactance. The one with the leading angle",
+   "options": [
+    "delivers real power",
+    "delivers only reactive power",
+    "absorbs real power",
+    "delivers no power at all"
+   ],
+   "answer": 0,
+   "why": "Real power flows across a reactance from the larger angle to the smaller.",
+   "section": "1.5"
+  },
+  {
+   "q": "A balanced delta load of 45 Ω per leg is equivalent to a wye load of",
+   "options": [
+    "45 Ω per phase",
+    "26 Ω per phase",
+    "15 Ω per phase",
+    "135 Ω per phase"
+   ],
+   "answer": 2,
+   "why": "The equivalent wye impedance is one third of the delta impedance.",
+   "section": "1.6"
+  },
+  {
+   "q": "A three-phase load draws 100 A at 13.8 kV, with a power factor of 0.8. Its real power is",
+   "options": [
+    "2.39 MW",
+    "1.10 MW",
+    "1.91 MW",
+    "3.31 MW"
+   ],
+   "answer": 2,
+   "why": "√3 × 13.8 × 100 × 0.8 = 1912 kW.",
+   "section": "1.7"
+  },
+  {
+   "q": "On 100 MVA and 69 kV the base impedance is",
+   "options": [
+    "144.9 Ω",
+    "69 Ω",
+    "47.6 Ω",
+    "0.69 Ω"
+   ],
+   "answer": 2,
+   "why": "69²/100 = 47.6 Ω.",
+   "section": "1.8"
+  },
+  {
+   "q": "A reactance is 0.10 on 50 MVA. On 100 MVA at the same voltage base it is",
+   "options": [
+    "0.20",
+    "0.40",
+    "0.05",
+    "0.10"
+   ],
+   "answer": 0,
+   "why": "Per-unit impedance is proportional to the power base.",
+   "section": "1.9"
+  },
+  {
+   "q": "In a bus admittance matrix the element Y₂₃ is",
+   "options": [
+    "the impedance between nodes 2 and 3",
+    "the negative of the admittance connected between nodes 2 and 3",
+    "the sum of all admittances at node 2",
+    "the admittance from node 3 to ground"
+   ],
+   "answer": 1,
+   "why": "Diagonal elements are sums. Off-diagonal elements are the negative of the joining admittance.",
+   "section": "1.10"
+  },
+  {
+   "q": "Which element is kept in a reactance diagram for fault studies?",
+   "options": [
+    "The charging capacitance of a short line",
+    "The magnetizing branch of a transformer",
+    "A heating load",
+    "A large synchronous motor"
+   ],
+   "answer": 3,
+   "why": "Motors have an internal voltage and feed the fault. The others change the fault current little.",
+   "section": "1.11"
+  }
+ ],
+ "02": [
+  {
+   "q": "A load of 2 Ω sits on the low side of a 10:1 transformer. The high side sees",
+   "options": [
+    "0.02 Ω",
+    "20 Ω",
+    "2 Ω",
+    "200 Ω"
+   ],
+   "answer": 3,
+   "why": "Impedance is referred with the square of the turns ratio.",
+   "section": "2.1"
+  },
+  {
+   "q": "What do the dots on transformer windings mean?",
+   "options": [
+    "Ends with the higher voltage to ground",
+    "Ends that must be grounded",
+    "Ends that have the same instantaneous polarity",
+    "Ends connected to the source"
+   ],
+   "answer": 2,
+   "why": "Current into either dotted end magnetizes the core in the same direction.",
+   "section": "2.1"
+  },
+  {
+   "q": "Leakage inductance represents flux that",
+   "options": [
+    "exists only at no load",
+    "produces the core loss",
+    "links both windings",
+    "links only one of the windings"
+   ],
+   "answer": 3,
+   "why": "The mutual flux links both and is represented by the magnetizing inductance.",
+   "section": "2.2"
+  },
+  {
+   "q": "Which quantity does the open-circuit test provide?",
+   "options": [
+    "The leakage reactance",
+    "The copper loss",
+    "The impedance voltage",
+    "The core loss and the shunt branch"
+   ],
+   "answer": 3,
+   "why": "At no load the current is small, so nearly all the measured power is core loss.",
+   "section": "2.3"
+  },
+  {
+   "q": "In a short-circuit test, 4.5% of rated voltage drives rated current. The per-unit impedance is",
+   "options": [
+    "It cannot be found without the kVA rating",
+    "22.2",
+    "0.45",
+    "0.045"
+   ],
+   "answer": 3,
+   "why": "At 1.0 per unit current, the voltage in per unit equals the impedance in per unit.",
+   "section": "2.3"
+  },
+  {
+   "q": "The efficiency of a transformer is highest when",
+   "options": [
+    "copper loss is zero",
+    "it is fully loaded",
+    "the load is purely reactive",
+    "copper loss equals core loss"
+   ],
+   "answer": 3,
+   "why": "This follows from setting the derivative of the efficiency to zero.",
+   "section": "2.4"
+  },
+  {
+   "q": "With which load can the secondary voltage rise above its no-load value?",
+   "options": [
+    "A lagging load",
+    "A resistive load",
+    "A leading load",
+    "Any load above rating"
+   ],
+   "answer": 2,
+   "why": "The drop is about R cos θ + X sin θ, and sin θ is negative for a leading load.",
+   "section": "2.4"
+  },
+  {
+   "q": "The per-unit impedance of a transformer, on its own ratings, is",
+   "options": [
+    "larger from the high side",
+    "the same from both sides",
+    "dependent on the wye or delta connection",
+    "larger from the low side"
+   ],
+   "answer": 1,
+   "why": "The ohms and the base ohms change by the same factor.",
+   "section": "2.5"
+  },
+  {
+   "q": "Why does a large Y–Y transformer usually have a delta winding?",
+   "options": [
+    "To remove the phase shift",
+    "To increase the voltage ratio",
+    "To carry third-harmonic and zero-sequence currents",
+    "To reduce the core loss"
+   ],
+   "answer": 2,
+   "why": "In-phase currents of the three phases can circulate in a closed delta.",
+   "section": "2.6"
+  },
+  {
+   "q": "By the usual standard, the high side of a Y–Δ transformer in positive sequence",
+   "options": [
+    "leads the low side by 30°",
+    "is in phase with the low side",
+    "lags the low side by 30°",
+    "leads by 30° only when the high side is wye"
+   ],
+   "answer": 0,
+   "why": "The rule is the same for Y–Δ and Δ–Y. For negative sequence the shift reverses.",
+   "section": "2.7"
+  },
+  {
+   "q": "An autotransformer is most advantageous when",
+   "options": [
+    "the two sides must be isolated",
+    "fault current must be limited",
+    "the ratio is 20 to 1",
+    "the two voltages are close to each other"
+   ],
+   "answer": 3,
+   "why": "Its rating is $V_{H}$/($V_{H}$ − $V_{L}$) times that of the two-winding unit.",
+   "section": "2.8"
+  },
+  {
+   "q": "Before computing the star circuit of a three-winding transformer, you must",
+   "options": [
+    "multiply the tertiary impedance by 3",
+    "set the smallest impedance to zero",
+    "subtract the exciting current",
+    "convert the three measured impedances to one power base"
+   ],
+   "answer": 3,
+   "why": "The tests are often given on different ratings. The formulas hold only on a common base.",
+   "section": "2.9"
+  },
+  {
+   "q": "To shift real power from one parallel path to another, use a transformer that changes",
+   "options": [
+    "the grounding",
+    "the frequency",
+    "the voltage magnitude",
+    "the phase angle"
+   ],
+   "answer": 3,
+   "why": "Real power follows the angle and reactive power follows the magnitude.",
+   "section": "2.10"
+  },
+  {
+   "q": "What is lost when an ideal Y–Δ transformer is removed from the per-unit circuit?",
+   "options": [
+    "The 30° phase shift",
+    "The rated power",
+    "The reactance",
+    "The power balance"
+   ],
+   "answer": 0,
+   "why": "It has to be added again if the true angles are needed.",
+   "section": "2.11"
+  }
+ ],
+ "03": [
+  {
+   "q": "Why do hydro generators have many poles?",
+   "options": [
+    "More poles give a higher voltage",
+    "Their stator has more phases",
+    "They need a larger field current",
+    "Water turbines turn slowly"
+   ],
+   "answer": 3,
+   "why": "n = 120 f/P. A slow turbine needs many poles to give 60 Hz.",
+   "section": "3.1"
+  },
+  {
+   "q": "What do damper bars do at constant synchronous speed?",
+   "options": [
+    "Nothing, since no voltage is induced in them",
+    "They cool the rotor",
+    "They carry the field current",
+    "They produce half the torque"
+   ],
+   "answer": 0,
+   "why": "They act only when the rotor moves relative to the rotating stator field.",
+   "section": "3.1"
+  },
+  {
+   "q": "A 6-pole generator at 60 Hz turns at",
+   "options": [
+    "600 rpm",
+    "1800 rpm",
+    "1200 rpm",
+    "3600 rpm"
+   ],
+   "answer": 2,
+   "why": "120 × 60/6 = 1200.",
+   "section": "3.2"
+  },
+  {
+   "q": "The synchronous reactance consists of",
+   "options": [
+    "the reactance of the step-up transformer",
+    "armature reaction and leakage reactance",
+    "field reactance and resistance",
+    "transient and subtransient reactance"
+   ],
+   "answer": 1,
+   "why": "Both are effects of the stator current and both cause a voltage 90° behind.",
+   "section": "3.3"
+  },
+  {
+   "q": "A generator that supplies reactive power to the system is called",
+   "options": [
+    "a synchronous motor",
+    "unsaturated",
+    "overexcited",
+    "underexcited"
+   ],
+   "answer": 2,
+   "why": "E cos δ is larger than V.",
+   "section": "3.3"
+  },
+  {
+   "q": "The short-circuit ratio of a generator is 0.5. Its saturated synchronous reactance is about",
+   "options": [
+    "0.5 per unit",
+    "0.25 per unit",
+    "1.5 per unit",
+    "2.0 per unit"
+   ],
+   "answer": 3,
+   "why": "The two are reciprocals.",
+   "section": "3.4"
+  },
+  {
+   "q": "At which power angle does a round-rotor generator reach its steady-state limit?",
+   "options": [
+    "180°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "answer": 3,
+   "why": "P is proportional to sin δ.",
+   "section": "3.5"
+  },
+  {
+   "q": "The steam valve of a generator on an infinite bus is opened further, with constant field. What changes?",
+   "options": [
+    "The speed rises and P stays the same",
+    "P and δ rise and the speed stays the same",
+    "The terminal voltage rises",
+    "Q rises and P stays the same"
+   ],
+   "answer": 1,
+   "why": "The infinite bus fixes speed and voltage.",
+   "section": "3.6"
+  },
+  {
+   "q": "More field current at constant turbine power leads to",
+   "options": [
+    "more P and a larger δ",
+    "less Q and a larger δ",
+    "a higher speed",
+    "more Q and a smaller δ"
+   ],
+   "answer": 3,
+   "why": "E sin δ must stay constant, so a larger E means a smaller angle.",
+   "section": "3.6"
+  },
+  {
+   "q": "At a low power factor lagging, what usually limits a generator?",
+   "options": [
+    "The turbine",
+    "Heating of the armature winding",
+    "Heating of the field winding",
+    "Stability"
+   ],
+   "answer": 2,
+   "why": "To the overexcited side of the rated point the field circle lies inside the armature circle.",
+   "section": "3.7"
+  },
+  {
+   "q": "A generator is synchronized slightly faster than the system so that it",
+   "options": [
+    "absorbs reactive power",
+    "does not need a voltage regulator",
+    "delivers power right after closing",
+    "avoids any circulating current"
+   ],
+   "answer": 2,
+   "why": "If it were slower, it would act as a motor and reverse power protection might trip.",
+   "section": "3.8"
+  },
+  {
+   "q": "An overexcited synchronous motor",
+   "options": [
+    "takes lagging current",
+    "runs faster than synchronous speed",
+    "takes leading current and supplies reactive power",
+    "has no pull-out torque"
+   ],
+   "answer": 2,
+   "why": "This is the principle of power factor correction with motors and of the synchronous condenser.",
+   "section": "3.9"
+  }
+ ],
+ "04": [
+  {
+   "q": "In a salient-pole machine, $X_{q}$ is smaller than $X_{d}$ because",
+   "options": [
+    "the field winding lies on the q-axis",
+    "the q-axis has no current",
+    "the rotor turns more slowly on that axis",
+    "the air gap between the poles is large"
+   ],
+   "answer": 3,
+   "why": "A large air gap means high reluctance and little flux per ampere.",
+   "section": "4.1"
+  },
+  {
+   "q": "Seen from the rotor, balanced steady-state phase currents are",
+   "options": [
+    "zero",
+    "sinusoidal at 120 Hz",
+    "constant",
+    "sinusoidal at 60 Hz"
+   ],
+   "answer": 2,
+   "why": "The rotor turns in step with the space vector of the currents.",
+   "section": "4.2"
+  },
+  {
+   "q": "In the equation $v_d = Ri_d + d\\psi_d/dt - \\omega\\psi_q$, the last term is",
+   "options": [
+    "a transformer voltage that vanishes in steady state",
+    "a speed voltage, caused by q-axis flux sweeping past the winding",
+    "the field voltage",
+    "the leakage drop"
+   ],
+   "answer": 1,
+   "why": "Speed voltages remain in steady state and produce the terminal voltage.",
+   "section": "4.3"
+  },
+  {
+   "q": "In the d-axis equivalent circuit, closing the damper branch as well as the field branch makes the reactance seen from the stator",
+   "options": [
+    "infinite",
+    "unchanged",
+    "larger",
+    "smaller"
+   ],
+   "answer": 3,
+   "why": "One more branch lies in parallel with the magnetizing reactance.",
+   "section": "4.4"
+  },
+  {
+   "q": "Which phasor gives the direction of the q-axis?",
+   "options": [
+    "V + $jX_{l}$ I",
+    "V + $jX_{d}$ I",
+    "V − $jX_{d}$ I",
+    "V + $jX_{q}$ I"
+   ],
+   "answer": 3,
+   "why": "Its length has no direct meaning, but its angle is δ.",
+   "section": "4.5"
+  },
+  {
+   "q": "The reluctance power of a salient generator",
+   "options": [
+    "is largest at δ = 90°",
+    "needs a strong field",
+    "grows with the turbine speed only",
+    "exists even without field current"
+   ],
+   "answer": 3,
+   "why": "It depends on V, $X_{d}$ and $X_{q}$, and is largest at 45°.",
+   "section": "4.5"
+  },
+  {
+   "q": "Why is the subtransient reactance the smallest?",
+   "options": [
+    "Field and damper currents both keep the stator flux out of the rotor",
+    "The core is saturated",
+    "The speed has dropped",
+    "The armature resistance is low"
+   ],
+   "answer": 0,
+   "why": "The flux is pushed into leakage paths of high reluctance.",
+   "section": "4.6"
+  },
+  {
+   "q": "The open-circuit time constant T'd0 is 6 s, X'd = 0.3 and $X_{d}$ = 1.8. The short-circuit time constant is",
+   "options": [
+    "1.0 s",
+    "36 s",
+    "6 s",
+    "0.3 s"
+   ],
+   "answer": 0,
+   "why": "6 × 0.3/1.8 = 1.0.",
+   "section": "4.6"
+  },
+  {
+   "q": "The operational inductance $L_{q}$(s) for very fast changes equals",
+   "options": [
+    "zero",
+    "the subtransient inductance",
+    "the damper leakage inductance",
+    "the synchronous inductance"
+   ],
+   "answer": 1,
+   "why": "At high s the damper keeps its flux linkage constant.",
+   "section": "4.7"
+  },
+  {
+   "q": "What determines the size of the DC offset in a phase?",
+   "options": [
+    "The type of exciter",
+    "The instant at which the fault occurs",
+    "The number of poles",
+    "The synchronous reactance"
+   ],
+   "answer": 1,
+   "why": "The offset cancels the jump that the AC current would otherwise make at that instant.",
+   "section": "4.8"
+  },
+  {
+   "q": "In a short-circuit test, the transient line is extended back to time zero to find",
+   "options": [
+    "$T_{a}$",
+    "the leakage reactance",
+    "X'd",
+    "$X_{d}$"
+   ],
+   "answer": 2,
+   "why": "The value at time zero without the subtransient part is E/X'd.",
+   "section": "4.9"
+  },
+  {
+   "q": "Which model suits the first swing in a transient stability study?",
+   "options": [
+    "E″ behind X″d",
+    "$E_{f}$ behind $X_{d}$",
+    "E′ behind X′d",
+    "A constant impedance"
+   ],
+   "answer": 2,
+   "why": "The damper effect is over in a few cycles, and the field flux stays nearly constant for a second.",
+   "section": "4.10"
+  }
+ ],
+ "05": [
+  {
+   "q": "Which line parameter is normally neglected?",
+   "options": [
+    "Resistance in loss studies",
+    "Capacitance of long lines",
+    "Conductance",
+    "Inductance"
+   ],
+   "answer": 2,
+   "why": "Leakage over insulators and corona is small and changes with the weather.",
+   "section": "5.1"
+  },
+  {
+   "q": "The resistance of an aluminum conductor rises from 20 °C to 75 °C by about",
+   "options": [
+    "22%",
+    "55%",
+    "100%",
+    "2%"
+   ],
+   "answer": 0,
+   "why": "(228 + 75)/(228 + 20) = 1.22.",
+   "section": "5.2"
+  },
+  {
+   "q": "Skin effect occurs because",
+   "options": [
+    "electrons repel each other",
+    "inner filaments are linked by more flux and have a higher reactance",
+    "the strands are spiraled",
+    "the surface of the conductor is cooler"
+   ],
+   "answer": 1,
+   "why": "The current avoids the paths with more flux linkage.",
+   "section": "5.2"
+  },
+  {
+   "q": "The internal inductance of a solid nonmagnetic round wire",
+   "options": [
+    "is larger than its external inductance",
+    "falls with the square of its radius",
+    "is proportional to its radius",
+    "does not depend on its radius"
+   ],
+   "answer": 3,
+   "why": "It is always 0.5 × 10⁻⁷ H/m.",
+   "section": "5.3"
+  },
+  {
+   "q": "The flux linkage between two points at 2 m and 4 m from a wire, compared to that between 10 m and 20 m, is",
+   "options": [
+    "five times smaller",
+    "the same",
+    "five times larger",
+    "twenty-five times larger"
+   ],
+   "answer": 1,
+   "why": "Only the ratio of the distances counts, and both are 2.",
+   "section": "5.4"
+  },
+  {
+   "q": "What does the factor 0.7788 in r′ = 0.7788 r account for?",
+   "options": [
+    "The skin effect",
+    "The flux inside the conductor",
+    "The stranding",
+    "The temperature"
+   ],
+   "answer": 1,
+   "why": "The tube of radius r′ has no internal flux but the same total inductance.",
+   "section": "5.5"
+  },
+  {
+   "q": "The formula for flux linkages in a group of conductors requires that",
+   "options": [
+    "the currents are balanced",
+    "the conductors are transposed",
+    "all conductors have equal radius",
+    "all currents add to zero"
+   ],
+   "answer": 3,
+   "why": "Only then do the distances to a remote point drop out.",
+   "section": "5.6"
+  },
+  {
+   "q": "The GMR of a stranded conductor is formed from",
+   "options": [
+    "its height above ground",
+    "its outside diameter only",
+    "distances between its own strands, including r′",
+    "distances to the other phases"
+   ],
+   "answer": 2,
+   "why": "Distances to other phases enter the GMD.",
+   "section": "5.7"
+  },
+  {
+   "q": "In reactance tables, the part $X_{d}$ depends on",
+   "options": [
+    "the spacing between phases",
+    "the conductor material",
+    "the conductor's GMR",
+    "the line voltage"
+   ],
+   "answer": 0,
+   "why": "$X_{a}$ belongs to the conductor, and $X_{d}$ to the geometry.",
+   "section": "5.8"
+  },
+  {
+   "q": "Three conductors lie flat at 6 m spacing. $D_{eq}$ is",
+   "options": [
+    "7.56 m",
+    "8.00 m",
+    "12.00 m",
+    "6.00 m"
+   ],
+   "answer": 0,
+   "why": "The cube root of 6 × 6 × 12 = 432 is 7.56.",
+   "section": "5.9"
+  },
+  {
+   "q": "Why are lines transposed?",
+   "options": [
+    "To reduce the resistance",
+    "To reduce the sag",
+    "To raise the capacitance",
+    "To make the average inductance of the three phases equal"
+   ],
+   "answer": 3,
+   "why": "Each conductor takes each position for one third of the length.",
+   "section": "5.9"
+  },
+  {
+   "q": "Two subconductors per phase instead of one large one",
+   "options": [
+    "lower the reactance and the surface field",
+    "have no effect on the reactance",
+    "raise the reactance and lower the corona",
+    "raise the surface field"
+   ],
+   "answer": 0,
+   "why": "The bundle acts like one conductor with a much larger radius.",
+   "section": "5.10"
+  },
+  {
+   "q": "Why is the zero-sequence reactance of a line much larger than its positive-sequence reactance?",
+   "options": [
+    "The earth has a high resistance",
+    "The ground wires are made of steel",
+    "The current returns through the earth at a great equivalent depth",
+    "The conductors are hotter during a fault"
+   ],
+   "answer": 2,
+   "why": "A larger distance between outgoing and returning current means more flux.",
+   "section": "5.11"
+  }
+ ],
+ "06": [
+  {
+   "q": "When does the charging current of a line flow?",
+   "options": [
+    "Only when the far end is open",
+    "Only under full load",
+    "Only during switching",
+    "Whenever the line is energized"
+   ],
+   "answer": 3,
+   "why": "It charges the conductors in every cycle, with or without load.",
+   "section": "6.1"
+  },
+  {
+   "q": "The potential difference between two points near a charged wire depends on",
+   "options": [
+    "the angle between them",
+    "the square of their distances",
+    "the difference of their distances",
+    "the ratio of their distances from the wire"
+   ],
+   "answer": 3,
+   "why": "The field falls with 1/x, so its integral is a logarithm.",
+   "section": "6.2"
+  },
+  {
+   "q": "Compared with the capacitance between the two wires, the capacitance to neutral of a two-wire line is",
+   "options": [
+    "the same",
+    "half as large",
+    "twice as large",
+    "three times as large"
+   ],
+   "answer": 2,
+   "why": "The voltage to neutral is half, and the charge is the same.",
+   "section": "6.3"
+  },
+  {
+   "q": "Which radius enters the capacitance formula of a stranded conductor?",
+   "options": [
+    "The outside radius",
+    "The radius of one strand",
+    "The geometric mean radius",
+    "0.7788 times the outside radius"
+   ],
+   "answer": 0,
+   "why": "The charge sits on the surface.",
+   "section": "6.4"
+  },
+  {
+   "q": "A line's charging power is 0.17 Mvar/km at 230 kV. At 115 kV with the same capacitance it would be",
+   "options": [
+    "0.085 Mvar/km",
+    "0.17 Mvar/km",
+    "0.043 Mvar/km",
+    "0.34 Mvar/km"
+   ],
+   "answer": 2,
+   "why": "It is proportional to the square of the voltage.",
+   "section": "6.4"
+  },
+  {
+   "q": "The capacitive reactance of 100 km of line is 3000 Ω. For 200 km it is",
+   "options": [
+    "3000 Ω",
+    "6000 Ω",
+    "1500 Ω",
+    "12 000 Ω"
+   ],
+   "answer": 2,
+   "why": "Capacitances along the line are in parallel.",
+   "section": "6.4"
+  },
+  {
+   "q": "The effect of the earth on the positive-sequence capacitance is",
+   "options": [
+    "a small increase",
+    "a large decrease",
+    "none in any case",
+    "a small decrease"
+   ],
+   "answer": 0,
+   "why": "It is usually below 1%. For zero sequence it is large.",
+   "section": "6.5"
+  },
+  {
+   "q": "Bundling the conductors of a phase",
+   "options": [
+    "raises C and lowers L",
+    "raises both C and L",
+    "lowers both C and L",
+    "lowers C and raises L"
+   ],
+   "answer": 0,
+   "why": "Both effects follow from the larger equivalent radius.",
+   "section": "6.6"
+  },
+  {
+   "q": "What is the main reason for bundled conductors at 500 kV?",
+   "options": [
+    "To reduce the charging current",
+    "To avoid transposition",
+    "To keep the surface field below the onset of corona",
+    "To make the line lighter"
+   ],
+   "answer": 2,
+   "why": "A single conductor of normal size would exceed the strength of air.",
+   "section": "6.7"
+  },
+  {
+   "q": "Why are long underground AC cables impractical?",
+   "options": [
+    "Their charging current uses up the current rating",
+    "Their inductance is too large",
+    "Their resistance is too high",
+    "They have no capacitance"
+   ],
+   "answer": 0,
+   "why": "Per kilometer they charge about 30 times as much as an overhead line.",
+   "section": "6.8"
+  },
+  {
+   "q": "What helps against high voltage on a lightly loaded network?",
+   "options": [
+    "Shunt reactors",
+    "More transmission lines in service",
+    "Shunt capacitors",
+    "Overexcited generators"
+   ],
+   "answer": 0,
+   "why": "Reactors absorb the reactive power that the lines produce.",
+   "section": "6.8"
+  }
+ ],
+ "07": [
+  {
+   "q": "What does the constant A of a line tell?",
+   "options": [
+    "The impedance with the far end shorted",
+    "The ratio of sending to receiving current with the far end shorted",
+    "The ratio of sending to receiving voltage with the far end open",
+    "The efficiency of the line"
+   ],
+   "answer": 2,
+   "why": "With $I_{R}$ = 0 the first equation is $V_{S}$ = A $V_{R}$.",
+   "section": "7.1"
+  },
+  {
+   "q": "In a short line, which load gives the highest voltage regulation?",
+   "options": [
+    "Lagging power factor",
+    "Leading power factor",
+    "The power factor has no influence",
+    "Unity power factor"
+   ],
+   "answer": 0,
+   "why": "The drop across the reactance then lies nearly in line with the voltage.",
+   "section": "7.2"
+  },
+  {
+   "q": "In the nominal π circuit, the shunt admittance is placed",
+   "options": [
+    "in series with the impedance",
+    "entirely at the receiving end",
+    "half at each end",
+    "entirely in the middle"
+   ],
+   "answer": 2,
+   "why": "The alternative with all of Y in the middle is called the nominal T.",
+   "section": "7.3"
+  },
+  {
+   "q": "In Example 7.2 the sending current is smaller than the load current because",
+   "options": [
+    "the load is leading",
+    "the line's capacitance supplies part of the load's reactive power",
+    "current is lost in the resistance",
+    "the voltage is higher at the receiving end"
+   ],
+   "answer": 1,
+   "why": "The charging current partly cancels the lagging part of the load current.",
+   "section": "7.3"
+  },
+  {
+   "q": "What happens when a line is terminated in its characteristic impedance?",
+   "options": [
+    "The voltage doubles",
+    "The losses vanish",
+    "There is no reflected wave",
+    "The current is zero"
+   ],
+   "answer": 2,
+   "why": "The reflected term contains $V_{R}$ − $Z_{c}$ $I_{R}$, which is then zero.",
+   "section": "7.4"
+  },
+  {
+   "q": "The wavelength of an overhead line at 60 Hz is about",
+   "options": [
+    "60 km",
+    "500 km",
+    "50 000 km",
+    "5000 km"
+   ],
+   "answer": 3,
+   "why": "The speed of light divided by 60 Hz gives 5000 km.",
+   "section": "7.4"
+  },
+  {
+   "q": "The equivalent π circuit differs from the nominal π by",
+   "options": [
+    "the omission of the capacitance",
+    "a transformer at each end",
+    "correction factors with hyperbolic functions",
+    "an added resistance"
+   ],
+   "answer": 2,
+   "why": "Z and Y/2 are multiplied by sinh γl / γl and tanh(γl/2)/(γl/2).",
+   "section": "7.5"
+  },
+  {
+   "q": "A 500 kV line has a surge impedance of 250 Ω. Its SIL is",
+   "options": [
+    "2000 MW",
+    "500 MW",
+    "125 MW",
+    "1000 MW"
+   ],
+   "answer": 3,
+   "why": "500²/250 = 1000.",
+   "section": "7.6"
+  },
+  {
+   "q": "A line loaded well below its SIL",
+   "options": [
+    "supplies reactive power to the network",
+    "is neutral",
+    "has a sagging voltage",
+    "consumes reactive power from the network"
+   ],
+   "answer": 0,
+   "why": "The capacitance produces more than the inductance consumes.",
+   "section": "7.6"
+  },
+  {
+   "q": "What is the loading limit of a very short transmission line?",
+   "options": [
+    "The temperature of the conductor",
+    "Angular stability",
+    "The Ferranti effect",
+    "The surge impedance"
+   ],
+   "answer": 0,
+   "why": "Angle and voltage drop are small on short lines.",
+   "section": "7.7"
+  },
+  {
+   "q": "The power over a lossless line with fixed end voltages depends mainly on",
+   "options": [
+    "the angle between the end voltages",
+    "the frequency",
+    "the height above ground",
+    "the conductor's resistance"
+   ],
+   "answer": 0,
+   "why": "P = $V_{S}$ $V_{R}$ sin δ / X′.",
+   "section": "7.7"
+  },
+  {
+   "q": "What are shunt reactors on long lines for?",
+   "options": [
+    "To raise the power limit",
+    "To reduce the line's losses at full load",
+    "To limit thermal overload",
+    "To limit the voltage at light load"
+   ],
+   "answer": 3,
+   "why": "They absorb part of the charging power.",
+   "section": "7.8"
+  },
+  {
+   "q": "Series capacitors that compensate 50% of the line reactance",
+   "options": [
+    "halve the maximum power",
+    "about double the maximum power",
+    "prevent the Ferranti effect",
+    "remove the need for relays"
+   ],
+   "answer": 1,
+   "why": "P max is inversely proportional to the transfer reactance.",
+   "section": "7.8"
+  }
+ ],
+ "08": [
+  {
+   "q": "A back flashover starts",
+   "options": [
+    "between two phases at the switchyard",
+    "inside the transformer",
+    "from the tower to the phase conductor",
+    "from the phase conductor to the ground wire at midspan"
+   ],
+   "answer": 2,
+   "why": "The stroke raises the tower's potential above that of the conductor.",
+   "section": "8.1"
+  },
+  {
+   "q": "A wave on a cable, compared with one on an overhead line, travels",
+   "options": [
+    "at the same speed",
+    "more slowly, with a lower surge impedance",
+    "more slowly, with a higher surge impedance",
+    "faster, with a lower surge impedance"
+   ],
+   "answer": 1,
+   "why": "The capacitance is much larger because of the insulation and the small distance.",
+   "section": "8.2"
+  },
+  {
+   "q": "The current of a forward voltage wave of 800 kV on a line of 400 Ω is",
+   "options": [
+    "2 kA",
+    "320 kA",
+    "zero",
+    "0.5 kA"
+   ],
+   "answer": 0,
+   "why": "i = v/$Z_{c}$.",
+   "section": "8.2"
+  },
+  {
+   "q": "At the open end of a line, a voltage wave",
+   "options": [
+    "stays the same",
+    "doubles",
+    "halves",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "why": "The reflection coefficient is +1.",
+   "section": "8.3"
+  },
+  {
+   "q": "A wave arrives on a 400 Ω line at a 40 Ω cable. The voltage entering the cable is about",
+   "options": [
+    "18% of the wave",
+    "10% of the wave",
+    "90% of the wave",
+    "182% of the wave"
+   ],
+   "answer": 0,
+   "why": "2 × 40/440 = 0.18.",
+   "section": "8.3"
+  },
+  {
+   "q": "On a lattice diagram, the voltage at a point is found by",
+   "options": [
+    "averaging the first two waves",
+    "taking the largest wave",
+    "adding all waves that have passed the point so far",
+    "multiplying all reflection coefficients"
+   ],
+   "answer": 2,
+   "why": "The equations are linear, so the waves superimpose.",
+   "section": "8.4"
+  },
+  {
+   "q": "When does the voltage at the receiving end approach its final value without overshoot?",
+   "options": [
+    "Never",
+    "When the line is longer than 100 km",
+    "When both reflection coefficients have the same sign",
+    "When the source is ideal and the end is open"
+   ],
+   "answer": 2,
+   "why": "Then every new contribution has the same sign.",
+   "section": "8.4"
+  },
+  {
+   "q": "Why should an arrester stand close to the transformer?",
+   "options": [
+    "The arrester needs cooling oil",
+    "The connection must carry load current",
+    "The arrester's resistance rises with distance",
+    "The voltage at the transformer exceeds the arrester voltage more with distance"
+   ],
+   "answer": 3,
+   "why": "During the travel time there and back the surge continues to rise.",
+   "section": "8.5"
+  },
+  {
+   "q": "Which is a typical case for a DC link?",
+   "options": [
+    "A 5 km line in a city",
+    "A distribution feeder",
+    "A 200 km submarine cable",
+    "A tie between two stations in the same yard at the same frequency"
+   ],
+   "answer": 2,
+   "why": "An AC cable of that length would be filled by its charging current.",
+   "section": "8.6"
+  },
+  {
+   "q": "The firing angle of a thyristor bridge is increased from 15° to 40°. The DC voltage",
+   "options": [
+    "reverses",
+    "falls",
+    "stays the same",
+    "rises"
+   ],
+   "answer": 1,
+   "why": "It is proportional to cos α, apart from the overlap.",
+   "section": "8.7"
+  },
+  {
+   "q": "A line-commutated converter station",
+   "options": [
+    "supplies reactive power as inverter",
+    "absorbs reactive power both as rectifier and as inverter",
+    "needs no reactive power",
+    "supplies reactive power as rectifier"
+   ],
+   "answer": 1,
+   "why": "The current always lags because the valves start late.",
+   "section": "8.7"
+  },
+  {
+   "q": "What can a voltage-source converter do that a line-commutated one cannot?",
+   "options": [
+    "Work at ±500 kV",
+    "Feed a network that has no other source",
+    "Convert AC to DC",
+    "Reverse the power"
+   ],
+   "answer": 1,
+   "why": "It creates its own AC voltage and so can start a dead network.",
+   "section": "8.8"
+  }
+ ],
+ "09": [
+  {
+   "q": "The building block of a branch between two nodes has the pattern",
+   "options": [
+    "[1 1; 1 1] times its admittance",
+    "[1 −1; −1 1] times its admittance",
+    "[0 1; 1 0] times its impedance",
+    "[1 0; 0 1] times its impedance"
+   ],
+   "answer": 1,
+   "why": "The current leaves one node and enters the other.",
+   "section": "9.1"
+  },
+  {
+   "q": "The diagonal element $Y_{ii}$ equals",
+   "options": [
+    "the largest admittance at node i",
+    "the negative admittance to the reference",
+    "the sum of all admittances connected to node i",
+    "the Thévenin admittance at node i"
+   ],
+   "answer": 2,
+   "why": "Do not confuse it with 1/$Z_{ii}$, which belongs to the impedance matrix.",
+   "section": "9.2"
+  },
+  {
+   "q": "Two buses are not joined by any line. The element of Y between them is",
+   "options": [
+    "one",
+    "the average of their diagonals",
+    "zero",
+    "infinite"
+   ],
+   "answer": 2,
+   "why": "This is why Y is sparse.",
+   "section": "9.2"
+  },
+  {
+   "q": "For two mutually coupled lines, the admittance $y_{a}$ in the primitive matrix is",
+   "options": [
+    "always 1/$z_{a}$",
+    "found by inverting the 2 × 2 impedance matrix",
+    "zero",
+    "equal to 1/$z_{M}$"
+   ],
+   "answer": 1,
+   "why": "The coupling changes the self elements as well.",
+   "section": "9.3"
+  },
+  {
+   "q": "A line with admittance −j4 between buses 2 and 5 trips. What happens to Y₂₂?",
+   "options": [
+    "It is multiplied by 4",
+    "It becomes zero",
+    "Nothing",
+    "−j4 is subtracted from it, so it changes by +j4"
+   ],
+   "answer": 3,
+   "why": "Removing is the same as adding a branch of the opposite admittance.",
+   "section": "9.4"
+  },
+  {
+   "q": "What does the incidence matrix contain?",
+   "options": [
+    "The line impedances",
+    "The fault currents",
+    "Only the structure of the network, as 1, −1 and 0",
+    "The bus voltages"
+   ],
+   "answer": 2,
+   "why": "The values are in the primitive matrix.",
+   "section": "9.5"
+  },
+  {
+   "q": "What is a pivot?",
+   "options": [
+    "The largest element of the matrix",
+    "A bus with a generator",
+    "The last voltage that is found",
+    "The diagonal element by which the current row is divided"
+   ],
+   "answer": 3,
+   "why": "It must not be zero.",
+   "section": "9.6"
+  },
+  {
+   "q": "Kron reduction of a bus is exact if",
+   "options": [
+    "the bus is the reference",
+    "its voltage is 1.0",
+    "no current is injected at that bus",
+    "the bus has only two branches"
+   ],
+   "answer": 2,
+   "why": "With injection, the injected current has to be transferred to the neighbors as well.",
+   "section": "9.7"
+  },
+  {
+   "q": "What is the main advantage of LU factors?",
+   "options": [
+    "They show the short-circuit currents directly",
+    "They give the eigenvalues",
+    "New current vectors can be solved without repeating the elimination",
+    "They need no pivots"
+   ],
+   "answer": 2,
+   "why": "Only forward and back substitution are needed.",
+   "section": "9.8"
+  },
+  {
+   "q": "Which node should be eliminated next for little fill-in?",
+   "options": [
+    "The one with the highest voltage",
+    "The one with the most branches",
+    "The one with the largest load",
+    "The one with the fewest branches at that moment"
+   ],
+   "answer": 3,
+   "why": "This is the minimum degree rule.",
+   "section": "9.9"
+  },
+  {
+   "q": "Why is Y unsymmetrical with a phase-shifting transformer?",
+   "options": [
+    "The impedance depends on the direction of the current",
+    "The tap has a rounding error",
+    "The transformer has losses",
+    "The ratio enters one element as t and the other as its conjugate"
+   ],
+   "answer": 3,
+   "why": "For a real ratio the two are equal.",
+   "section": "9.10"
+  }
+ ],
+ "10": [
+  {
+   "q": "The diagonal element $Z_{kk}$ of the impedance matrix is",
+   "options": [
+    "the impedance of the shortest line at bus k",
+    "the reciprocal of $Y_{kk}$",
+    "the Thévenin impedance at bus k",
+    "the sum of the impedances connected to bus k"
+   ],
+   "answer": 2,
+   "why": "Every path of the network contributes to it.",
+   "section": "10.1"
+  },
+  {
+   "q": "Which property does $Z_{bus}$ have, unlike $Y_{bus}$, in a connected network?",
+   "options": [
+    "It is symmetrical",
+    "It has no zero elements",
+    "It changes in only four elements when a line is added",
+    "It is square"
+   ],
+   "answer": 1,
+   "why": "A current at any bus moves the voltage at every bus.",
+   "section": "10.1"
+  },
+  {
+   "q": "A current I is drawn from bus 4. The voltage at bus 7 changes by",
+   "options": [
+    "−Z₄₄ I",
+    "−Y₇₄ I",
+    "−Z₇₇ I",
+    "−Z₇₄ I"
+   ],
+   "answer": 3,
+   "why": "The transfer impedance connects cause at bus 4 and effect at bus 7.",
+   "section": "10.2"
+  },
+  {
+   "q": "The Thévenin impedance between buses j and k is",
+   "options": [
+    "$Z_{jj}$ − $Z_{kk}$",
+    "$Z_{jj}$ + $Z_{kk}$ − 2$Z_{jk}$",
+    "$Z_{jj}$ + $Z_{kk}$",
+    "$Z_{jk}$"
+   ],
+   "answer": 1,
+   "why": "The current enters at j and leaves at k, so the mutual effect is subtracted twice.",
+   "section": "10.2"
+  },
+  {
+   "q": "A new bus is joined to the existing bus 3 through $Z_{b}$. The new diagonal element is",
+   "options": [
+    "$Z_{b}$",
+    "Z₃₃ $Z_{b}$ / (Z₃₃ + $Z_{b}$)",
+    "Z₃₃",
+    "Z₃₃ + $Z_{b}$"
+   ],
+   "answer": 3,
+   "why": "The current passes through $Z_{b}$ and then sees bus 3.",
+   "section": "10.3"
+  },
+  {
+   "q": "To remove a line of impedance $Z_{b}$, one adds between the same buses",
+   "options": [
+    "a line of 1/$Z_{b}$",
+    "a current source",
+    "a line of −$Z_{b}$",
+    "a line of 2 $Z_{b}$"
+   ],
+   "answer": 2,
+   "why": "The two in parallel have a total admittance of zero.",
+   "section": "10.3"
+  },
+  {
+   "q": "What must the first step of the building algorithm be?",
+   "options": [
+    "A mutual coupling",
+    "The longest line",
+    "A closed loop",
+    "A branch to the reference"
+   ],
+   "answer": 3,
+   "why": "Without a path to the reference, no impedance matrix exists.",
+   "section": "10.4"
+  },
+  {
+   "q": "Closing a loop between existing buses makes the driving-point impedances",
+   "options": [
+    "negative",
+    "always equal to zero",
+    "smaller or equal",
+    "larger"
+   ],
+   "answer": 2,
+   "why": "An additional path can only strengthen a network of like impedances.",
+   "section": "10.4"
+  },
+  {
+   "q": "How do large programs obtain column k of $Z_{bus}$?",
+   "options": [
+    "By measurement",
+    "By forward and back substitution with the factors of Y",
+    "By inverting Y completely",
+    "By eliminating bus k"
+   ],
+   "answer": 1,
+   "why": "The complete inverse would be too large to store.",
+   "section": "10.5"
+  },
+  {
+   "q": "Coupled new branches require",
+   "options": [
+    "complex conjugates in Y",
+    "a doubling of the matrix order",
+    "the inverse of the 2 × 2 primitive impedance matrix",
+    "a phase-shifting transformer"
+   ],
+   "answer": 2,
+   "why": "From it come $y_{b}$ and $y_{M}$.",
+   "section": "10.6"
+  },
+  {
+   "q": "Which matrix gives the losses for given injected currents?",
+   "options": [
+    "The incidence matrix",
+    "The diagonal of $Y_{bus}$",
+    "The real part of $Z_{bus}$",
+    "The imaginary part of $Z_{bus}$"
+   ],
+   "answer": 2,
+   "why": "The loss is a quadratic form in the currents with R.",
+   "section": "10.7"
+  }
+ ],
+ "11": [
+  {
+   "q": "Why is a power flow solved by iteration?",
+   "options": [
+    "The loads are unknown",
+    "The admittance matrix is singular",
+    "The powers are nonlinear functions of the voltages",
+    "The frequency varies"
+   ],
+   "answer": 2,
+   "why": "Products of voltages and sines of angles have no closed solution.",
+   "section": "11.1"
+  },
+  {
+   "q": "What is specified at a PV bus?",
+   "options": [
+    "Voltage magnitude and angle",
+    "Real power and voltage magnitude",
+    "Real and reactive power",
+    "Reactive power and angle"
+   ],
+   "answer": 1,
+   "why": "The generator's governor sets P and its regulator sets the voltage.",
+   "section": "11.1"
+  },
+  {
+   "q": "Why is a slack bus necessary?",
+   "options": [
+    "The losses are not known in advance, and one angle must be the reference",
+    "One generator must run without reactive power",
+    "The loads must be zero at one bus",
+    "The admittance matrix needs a ground"
+   ],
+   "answer": 0,
+   "why": "Its real power closes the balance at the end.",
+   "section": "11.1"
+  },
+  {
+   "q": "What happens at a PV bus in the Gauss-Seidel method after the new voltage is computed?",
+   "options": [
+    "The magnitude is reset to its specified value and the angle is kept",
+    "The voltage is averaged with the slack bus",
+    "The load is increased",
+    "The angle is set to zero"
+   ],
+   "answer": 0,
+   "why": "Only the angle is unknown there.",
+   "section": "11.2"
+  },
+  {
+   "q": "What does quadratic convergence mean?",
+   "options": [
+    "The error is halved at each iteration",
+    "Two iterations are always enough",
+    "The effort grows with the square of the number of buses",
+    "The error is roughly squared at each iteration"
+   ],
+   "answer": 3,
+   "why": "0.01 becomes about 0.0001.",
+   "section": "11.3"
+  },
+  {
+   "q": "How does the number of Newton iterations depend on the network size?",
+   "options": [
+    "It is equal to the number of buses",
+    "It falls with the size",
+    "Hardly at all, usually 3 to 6",
+    "It grows with the square of the size"
+   ],
+   "answer": 2,
+   "why": "Only the effort per iteration grows.",
+   "section": "11.3"
+  },
+  {
+   "q": "Which rows does a PV bus have in the Jacobian?",
+   "options": [
+    "Only a P row",
+    "Only a Q row",
+    "Both P and Q rows",
+    "None"
+   ],
+   "answer": 0,
+   "why": "Its reactive power is not scheduled, so it has no Q mismatch.",
+   "section": "11.4"
+  },
+  {
+   "q": "A generator reaches its upper reactive limit. The program",
+   "options": [
+    "changes the bus from PV to PQ",
+    "changes the bus to the slack bus",
+    "raises the voltage set point",
+    "removes the generator"
+   ],
+   "answer": 0,
+   "why": "Q is fixed, and the voltage becomes an unknown.",
+   "section": "11.5"
+  },
+  {
+   "q": "Which regulation moves mainly real power between parallel paths?",
+   "options": [
+    "A phase angle change",
+    "A shunt capacitor",
+    "A shunt reactor",
+    "A magnitude change of the tap"
+   ],
+   "answer": 0,
+   "why": "Real power follows the angle difference.",
+   "section": "11.6"
+  },
+  {
+   "q": "The fast decoupled method rests on the assumption that",
+   "options": [
+    "X is much larger than R, and angle differences are small",
+    "the losses are large",
+    "R is much larger than X",
+    "all loads are equal"
+   ],
+   "answer": 0,
+   "why": "Then P depends mostly on angles and Q on magnitudes.",
+   "section": "11.7"
+  },
+  {
+   "q": "Compared with the full Newton method, a converged fast decoupled solution is",
+   "options": [
+    "valid for real power only",
+    "less accurate, because the matrices are approximate",
+    "valid for light load only",
+    "the same, because the mismatches are computed exactly"
+   ],
+   "answer": 3,
+   "why": "The approximations influence only the path to the solution.",
+   "section": "11.7"
+  },
+  {
+   "q": "What does the DC power flow neglect?",
+   "options": [
+    "The line reactances",
+    "The loads",
+    "Resistance, voltage differences and reactive power",
+    "The angles"
+   ],
+   "answer": 2,
+   "why": "What remains is a linear relation between P and the angles.",
+   "section": "11.8"
+  },
+  {
+   "q": "Where does a capacitor help most against low voltage at a remote load?",
+   "options": [
+    "At the load itself",
+    "At the slack bus",
+    "At the largest generator",
+    "At the middle of the shortest line"
+   ],
+   "answer": 0,
+   "why": "The reactive power then does not have to travel through the network.",
+   "section": "11.9"
+  },
+  {
+   "q": "In the program, doubling the loads leads to an error that no solution was found. What does it probably mean?",
+   "options": [
+    "The slack bus has the wrong angle",
+    "The load is beyond the maximum that the network can supply",
+    "The admittance matrix must be inverted",
+    "The program needs a smaller tolerance"
+   ],
+   "answer": 1,
+   "why": "Beyond the nose of the P-V curve no solution exists.",
+   "section": "11.10"
+  }
+ ],
+ "12": [
+  {
+   "q": "Which type of fault is the most frequent on overhead lines?",
+   "options": [
+    "Three-phase",
+    "Single line to ground",
+    "Line to line",
+    "Double line to ground"
+   ],
+   "answer": 1,
+   "why": "Lightning and trees usually involve one phase.",
+   "section": "12.1"
+  },
+  {
+   "q": "When is the DC offset largest in an inductive circuit?",
+   "options": [
+    "When the fault occurs near the zero crossing of the voltage",
+    "When the load current is zero",
+    "When the fault occurs at the peak of the voltage",
+    "When the resistance is large"
+   ],
+   "answer": 0,
+   "why": "The final current would then have to start at its peak, and the offset compensates for it.",
+   "section": "12.2"
+  },
+  {
+   "q": "What determines how fast the offset decays?",
+   "options": [
+    "The size of the AC current",
+    "The breaker speed",
+    "The X/R ratio of the fault path",
+    "The load power factor"
+   ],
+   "answer": 2,
+   "why": "The time constant is X/(ωR).",
+   "section": "12.2"
+  },
+  {
+   "q": "For a high X/R ratio the first peak of the fault current is about",
+   "options": [
+    "1.41 times the symmetrical RMS current",
+    "5 times the symmetrical RMS current",
+    "2.6 times the symmetrical RMS current",
+    "1.0 times the symmetrical RMS current"
+   ],
+   "answer": 2,
+   "why": "The theoretical limit is 2.83.",
+   "section": "12.2"
+  },
+  {
+   "q": "What happens to a synchronous motor when a fault occurs near it?",
+   "options": [
+    "It has no influence",
+    "It feeds current into the fault",
+    "It continues to draw its load current",
+    "It stops at once"
+   ],
+   "answer": 1,
+   "why": "Its rotor turns and its field is excited, so it acts as a generator.",
+   "section": "12.3"
+  },
+  {
+   "q": "Why does the Thévenin method give the right total fault current without the load current?",
+   "options": [
+    "The internal voltages are equal to 1.0",
+    "The load is disconnected by the fault",
+    "Load currents are always zero",
+    "The voltage before the fault already contains the effect of the load"
+   ],
+   "answer": 3,
+   "why": "Only the individual contributions need the load current added.",
+   "section": "12.3"
+  },
+  {
+   "q": "The voltage at bus j during a fault at bus k is",
+   "options": [
+    "$Z_{kk}$ $I_{f}$",
+    "$V_{j}^0$ − $Z_{jj}$ $I_{f}$",
+    "$V_{j}^0$ − $Z_{jk}$ $I_{f}$",
+    "$V_{j}^0$ + $Y_{jk}$ $I_{f}$"
+   ],
+   "answer": 2,
+   "why": "The transfer impedance links the two buses.",
+   "section": "12.4"
+  },
+  {
+   "q": "A fault is on a line, close to the breaker. The breaker carries",
+   "options": [
+    "only the current from the far end",
+    "the load current",
+    "the bus fault current less the contribution from the far end of that line",
+    "the entire bus fault current"
+   ],
+   "answer": 2,
+   "why": "The far-end part reaches the fault without passing through this breaker.",
+   "section": "12.4"
+  },
+  {
+   "q": "A bus has a fault level of 5000 MVA. Its Thévenin reactance on 100 MVA is",
+   "options": [
+    "0.5",
+    "50",
+    "0.05",
+    "0.02"
+   ],
+   "answer": 3,
+   "why": "100/5000.",
+   "section": "12.5"
+  },
+  {
+   "q": "With the simple E/X method for three-phase faults, a breaker is accepted if the current is at most",
+   "options": [
+    "50% of its continuous rating",
+    "100% of its closing rating",
+    "125% of its interrupting rating",
+    "80% of its symmetrical interrupting rating"
+   ],
+   "answer": 3,
+   "why": "The 20% margin covers the DC offset for any usual X/R.",
+   "section": "12.6"
+  },
+  {
+   "q": "Which measure lowers the fault level without new equipment?",
+   "options": [
+    "Closing the ring",
+    "Splitting the bus",
+    "Adding a parallel transformer",
+    "Connecting another generator"
+   ],
+   "answer": 1,
+   "why": "The price is less flexibility and reliability.",
+   "section": "12.6"
+  }
+ ],
+ "13": [
+  {
+   "q": "How does the negative sequence set differ from the positive one?",
+   "options": [
+    "The magnitudes are negative",
+    "The phase order is reversed",
+    "The frequency is doubled",
+    "All phasors are in phase"
+   ],
+   "answer": 1,
+   "why": "a, c, b instead of a, b, c.",
+   "section": "13.1"
+  },
+  {
+   "q": "The neutral current of a four-wire circuit equals",
+   "options": [
+    "I₀",
+    "3I₀",
+    "3I₂",
+    "I₁ + I₂"
+   ],
+   "answer": 1,
+   "why": "Positive and negative sequence add to zero over the phases.",
+   "section": "13.1"
+  },
+  {
+   "q": "Which quantity can never contain a zero sequence?",
+   "options": [
+    "Phase currents inside a Δ",
+    "Line-to-line voltages",
+    "Line currents with a neutral",
+    "Phase-to-ground voltages"
+   ],
+   "answer": 1,
+   "why": "The three line-to-line voltages always add to zero.",
+   "section": "13.1"
+  },
+  {
+   "q": "Which statement about power is right?",
+   "options": [
+    "The total is the product of V₁ and I₂",
+    "Positive sequence voltage and negative sequence current make average power",
+    "Zero sequence never carries power",
+    "Each sequence voltage makes power only with the current of the same sequence"
+   ],
+   "answer": 3,
+   "why": "The mixed products cancel over the three phases.",
+   "section": "13.2"
+  },
+  {
+   "q": "A neutral impedance Zn appears in the zero-sequence circuit as",
+   "options": [
+    "3Zn",
+    "Zn/3",
+    "zero",
+    "Zn"
+   ],
+   "answer": 0,
+   "why": "Three times I₀ flows through it.",
+   "section": "13.3"
+  },
+  {
+   "q": "Why is Z₀ of a line larger than Z₁?",
+   "options": [
+    "The voltage is higher",
+    "The three currents flow in the same direction and strengthen each other's flux",
+    "The conductor resistance is three times as large",
+    "The frequency of the zero sequence is higher"
+   ],
+   "answer": 1,
+   "why": "Self plus twice mutual, instead of self less mutual.",
+   "section": "13.4"
+  },
+  {
+   "q": "Which sequence network of a generator contains a source?",
+   "options": [
+    "All three",
+    "Only the positive one",
+    "The negative and the zero one",
+    "Only the zero one"
+   ],
+   "answer": 1,
+   "why": "A machine generates a balanced set in normal order.",
+   "section": "13.5"
+  },
+  {
+   "q": "Why can a ground fault at a generator's terminals cause more current than a three-phase fault?",
+   "options": [
+    "Its X₂ is infinite",
+    "Its X₀ is much smaller than X″",
+    "The neutral is always open",
+    "The voltage doubles"
+   ],
+   "answer": 1,
+   "why": "Therefore neutrals of generators are grounded through an impedance.",
+   "section": "13.5"
+  },
+  {
+   "q": "What does a Yg–Δ transformer look like in zero sequence?",
+   "options": [
+    "A short circuit on the Δ side line terminals",
+    "A series impedance between both sides",
+    "Open on both sides",
+    "A path to reference on the Y side and open on the Δ side"
+   ],
+   "answer": 3,
+   "why": "Current circulating in the Δ balances the current on the grounded side.",
+   "section": "13.6"
+  },
+  {
+   "q": "Which bank passes zero-sequence current from line to line?",
+   "options": [
+    "Yg–Yg",
+    "Δ–Δ",
+    "Yg–Y",
+    "Y–Δ"
+   ],
+   "answer": 0,
+   "why": "Both windings must have a path to ground.",
+   "section": "13.6"
+  },
+  {
+   "q": "A generator is connected through a Δ–Yg transformer, Δ on its side. In the zero-sequence network of the high-voltage system, the generator",
+   "options": [
+    "appears with X₀",
+    "appears with 3X₀",
+    "appears with X″",
+    "does not appear"
+   ],
+   "answer": 3,
+   "why": "The Δ separates the two sides.",
+   "section": "13.7"
+  },
+  {
+   "q": "A line-to-ground fault on the Y side appears on the Δ side as",
+   "options": [
+    "no current",
+    "a line-to-line current in two phases",
+    "three equal currents",
+    "a line-to-ground current"
+   ],
+   "answer": 1,
+   "why": "I₀ is missing, and I₁ and I₂ are shifted in opposite directions.",
+   "section": "13.8"
+  }
+ ],
+ "14": [
+  {
+   "q": "Which impedance represents the network of each sequence at the fault?",
+   "options": [
+    "The impedance of the nearest line",
+    "The transfer impedance to the slack bus",
+    "The diagonal element of its impedance matrix at the faulted bus",
+    "The diagonal element of its admittance matrix"
+   ],
+   "answer": 2,
+   "why": "This is the Thévenin impedance of that sequence.",
+   "section": "14.1"
+  },
+  {
+   "q": "How are the sequence networks connected for a single line-to-ground fault?",
+   "options": [
+    "Positive and negative in parallel, zero open",
+    "Only the positive one is used",
+    "In series",
+    "In parallel"
+   ],
+   "answer": 2,
+   "why": "All three sequence currents are equal, and the voltages add to zero.",
+   "section": "14.2"
+  },
+  {
+   "q": "A fault impedance $Z_{f}$ to ground enters the series circuit as",
+   "options": [
+    "$Z_{f}$/3",
+    "$Z_{f}$",
+    "it has no influence",
+    "3$Z_{f}$"
+   ],
+   "answer": 3,
+   "why": "The current 3I₀ flows through it.",
+   "section": "14.2"
+  },
+  {
+   "q": "Which sequence is absent at a line-to-line fault?",
+   "options": [
+    "Negative",
+    "Zero",
+    "None",
+    "Positive"
+   ],
+   "answer": 1,
+   "why": "There is no connection to ground.",
+   "section": "14.3"
+  },
+  {
+   "q": "With Z₁ = Z₂ the line-to-line fault current compared with the three-phase current is",
+   "options": [
+    "0.5 times as large",
+    "1.73 times as large",
+    "equal",
+    "0.866 times as large"
+   ],
+   "answer": 3,
+   "why": "√3 / 2.",
+   "section": "14.3"
+  },
+  {
+   "q": "At a direct double line-to-ground fault",
+   "options": [
+    "V₁ = 0",
+    "I₀ = I₁ = I₂",
+    "V₀ = V₁ = V₂ at the fault",
+    "I₀ = 0"
+   ],
+   "answer": 2,
+   "why": "The three networks are in parallel.",
+   "section": "14.4"
+  },
+  {
+   "q": "When is a line-to-ground fault more severe than a three-phase fault?",
+   "options": [
+    "When Z₀ is smaller than Z₁",
+    "Never",
+    "Always",
+    "When Z₀ is larger than Z₁"
+   ],
+   "answer": 0,
+   "why": "Then 3/(2Z₁ + Z₀) is larger than 1/Z₁.",
+   "section": "14.5"
+  },
+  {
+   "q": "How does the voltage of the healthy phases behave when X₀/X₁ grows?",
+   "options": [
+    "It stays at 1.0",
+    "It falls to zero",
+    "It rises, up to 1.73 times normal",
+    "It falls to one half"
+   ],
+   "answer": 2,
+   "why": "Without neutral grounding it reaches the line-to-line value.",
+   "section": "14.5"
+  },
+  {
+   "q": "A line-to-line fault occurs on the Yg side of a Δ–Yg transformer. On the Δ side",
+   "options": [
+    "no current flows",
+    "two phases carry the full value",
+    "one phase carries the full three-phase value and two carry half",
+    "all phases carry the same current"
+   ],
+   "answer": 2,
+   "why": "Positive and negative sequence add in one phase after the opposite shifts.",
+   "section": "14.6"
+  },
+  {
+   "q": "What limits the ground fault current in an ungrounded system?",
+   "options": [
+    "The generator reactance",
+    "The capacitance of the healthy phases to ground",
+    "The load",
+    "The negative sequence impedance"
+   ],
+   "answer": 1,
+   "why": "It is only a few amperes and leads the voltage.",
+   "section": "14.7"
+  },
+  {
+   "q": "Why can single-pole tripping keep two systems in synchronism?",
+   "options": [
+    "With one phase open much of the power still flows",
+    "The zero sequence stops the generators",
+    "The loads are disconnected",
+    "The frequency is lowered"
+   ],
+   "answer": 0,
+   "why": "In the example it was 60%.",
+   "section": "14.8"
+  },
+  {
+   "q": "Two open conductors are calculated with the sequence networks",
+   "options": [
+    "without the zero-sequence network",
+    "in series, seen from the gap",
+    "in series, seen from ground",
+    "in parallel, seen from the gap"
+   ],
+   "answer": 1,
+   "why": "The remaining conductor has equal sequence currents.",
+   "section": "14.8"
+  },
+  {
+   "q": "Where is the negative-sequence voltage highest during an unbalanced fault?",
+   "options": [
+    "At the slack bus",
+    "At the generators",
+    "At the fault",
+    "The same everywhere"
+   ],
+   "answer": 2,
+   "why": "The fault acts as the source of the negative sequence.",
+   "section": "14.9"
+  }
+ ],
+ "15": [
+  {
+   "q": "What is the incremental cost of a unit?",
+   "options": [
+    "The total cost divided by the output",
+    "The cost of producing one additional megawatt for an hour",
+    "The fuel price per ton",
+    "The cost of starting the unit"
+   ],
+   "answer": 1,
+   "why": "It is the slope of the cost curve.",
+   "section": "15.1"
+  },
+  {
+   "q": "What is the condition for the cheapest distribution without losses?",
+   "options": [
+    "The cheapest unit runs at its maximum",
+    "All units run at equal output",
+    "All units within their limits run at equal incremental cost",
+    "All units run at equal average cost"
+   ],
+   "answer": 2,
+   "why": "Otherwise shifting a megawatt would save money.",
+   "section": "15.2"
+  },
+  {
+   "q": "A unit is at its maximum in the optimum. Its incremental cost compared with λ is",
+   "options": [
+    "always equal",
+    "higher",
+    "zero",
+    "lower or equal"
+   ],
+   "answer": 3,
+   "why": "One would like to use it more, but cannot.",
+   "section": "15.2"
+  },
+  {
+   "q": "Which unit takes the largest share of a small load change?",
+   "options": [
+    "The most expensive one",
+    "The one with the steepest incremental cost curve",
+    "The one with the flattest incremental cost curve",
+    "The largest one"
+   ],
+   "answer": 2,
+   "why": "The share is proportional to 1/(2a).",
+   "section": "15.3"
+  },
+  {
+   "q": "What does a penalty factor above 1 mean?",
+   "options": [
+    "The plant pollutes",
+    "The plant has a low power factor",
+    "The plant is at its limit",
+    "More output at that plant raises the network losses"
+   ],
+   "answer": 3,
+   "why": "Its energy arrives at the load more expensive than it leaves the plant.",
+   "section": "15.4"
+  },
+  {
+   "q": "From what do the off-diagonal B coefficients arise?",
+   "options": [
+    "Unequal fuel prices",
+    "Lines that carry the currents of several plants",
+    "Transformer core losses",
+    "Generator losses"
+   ],
+   "answer": 1,
+   "why": "The loss depends on the square of the sum of the currents.",
+   "section": "15.5"
+  },
+  {
+   "q": "In the optimum with losses, what is equal for all plants?",
+   "options": [
+    "Incremental cost times penalty factor",
+    "Incremental cost",
+    "Average cost",
+    "Loss"
+   ],
+   "answer": 0,
+   "why": "This is the cost of the megawatt delivered to the load.",
+   "section": "15.6"
+  },
+  {
+   "q": "Two units with the same droop in percent share a load change",
+   "options": [
+    "only the larger one responds",
+    "in proportion to their ratings",
+    "by fuel cost",
+    "equally in MW"
+   ],
+   "answer": 1,
+   "why": "Both see the same change of frequency.",
+   "section": "15.7"
+  },
+  {
+   "q": "What do governors alone leave after a load increase?",
+   "options": [
+    "A voltage error",
+    "Exactly 60 Hz",
+    "A higher frequency",
+    "A frequency slightly lower than before"
+   ],
+   "answer": 3,
+   "why": "Without lower speed the governors would not open the valves further.",
+   "section": "15.7"
+  },
+  {
+   "q": "An area has ACE = 0 while the frequency is low. What does it mean?",
+   "options": [
+    "The AGC has failed",
+    "The tie line has tripped",
+    "The area has too little generation",
+    "The disturbance is in another area"
+   ],
+   "answer": 3,
+   "why": "Its governors respond as the bias predicts, and no correction is needed.",
+   "section": "15.8"
+  },
+  {
+   "q": "What is spinning reserve?",
+   "options": [
+    "The energy of the rotating masses",
+    "Capacity of neighboring areas",
+    "Units that can be started within a day",
+    "Unused capacity of units that are already running"
+   ],
+   "answer": 3,
+   "why": "It is available within minutes after a unit trips.",
+   "section": "15.9"
+  },
+  {
+   "q": "What does the principle of optimality permit?",
+   "options": [
+    "Treating each hour independently",
+    "Ignoring the start-up costs",
+    "Keeping only the cheapest path to each state",
+    "Skipping the economic dispatch"
+   ],
+   "answer": 2,
+   "why": "How a state was reached has no influence on the future costs.",
+   "section": "15.10"
+  }
+ ],
+ "16": [
+  {
+   "q": "What does the N−1 criterion demand?",
+   "options": [
+    "No element may be loaded above 1%",
+    "One element is always out of service",
+    "All loads are supplied from two generators",
+    "After the loss of any single element all limits are still kept"
+   ],
+   "answer": 3,
+   "why": "It is a statement about the state after an event, not only about the present.",
+   "section": "16.1"
+  },
+  {
+   "q": "A system has no violation now, but one outage would cause an overload. The state is",
+   "options": [
+    "secure",
+    "restoration",
+    "normal but insecure",
+    "emergency"
+   ],
+   "answer": 2,
+   "why": "Preventive action is required.",
+   "section": "16.1"
+  },
+  {
+   "q": "What are compensating currents?",
+   "options": [
+    "Currents of the shunt capacitors",
+    "The charging currents of a line",
+    "Zero-sequence currents",
+    "Injections at two buses that have the same effect as adding or removing a line"
+   ],
+   "answer": 3,
+   "why": "So the matrix of the original network can still be used.",
+   "section": "16.2"
+  },
+  {
+   "q": "What is the size of the matrix that must be solved to join two systems with three ties?",
+   "options": [
+    "2 × 2",
+    "3 × 3",
+    "6 × 6",
+    "The number of all buses"
+   ],
+   "answer": 1,
+   "why": "It has a row for each tie line.",
+   "section": "16.3"
+  },
+  {
+   "q": "Which model is used for fast screening of line overloads?",
+   "options": [
+    "The DC power flow",
+    "The full transient stability model",
+    "The zero-sequence network",
+    "The subtransient network"
+   ],
+   "answer": 0,
+   "why": "It is linear, so results can be superposed.",
+   "section": "16.4"
+  },
+  {
+   "q": "A generation shift factor of −0.4 for line ℓ and bus p means",
+   "options": [
+    "the line is loaded to 40%",
+    "40% of the generators are at bus p",
+    "the line trips at 40 MW",
+    "100 MW more at bus p lowers the flow of the line by 40 MW"
+   ],
+   "answer": 3,
+   "why": "The counterpart is taken out at the slack bus.",
+   "section": "16.5"
+  },
+  {
+   "q": "Line k carries 200 MW and trips. Line ℓ carries 100 MW, and the outage factor is 0.3. Its new flow is",
+   "options": [
+    "60 MW",
+    "300 MW",
+    "130 MW",
+    "160 MW"
+   ],
+   "answer": 3,
+   "why": "100 + 0.3 × 200.",
+   "section": "16.6"
+  },
+  {
+   "q": "On what do line outage distribution factors depend?",
+   "options": [
+    "On the present loads",
+    "Only on the network and its reactances",
+    "On the generator costs",
+    "On the voltage regulators"
+   ],
+   "answer": 1,
+   "why": "They must be recalculated only when the topology changes.",
+   "section": "16.6"
+  },
+  {
+   "q": "In the example, why can shifting generation between buses 1 and 2 not relieve line 3–5 when 2–4 is out?",
+   "options": [
+    "The line has too high a resistance",
+    "The generators are too small",
+    "Buses 4 and 5 are fed only through line 3–5, wherever the power comes from",
+    "Bus 2 has no load"
+   ],
+   "answer": 2,
+   "why": "The combined factor is zero.",
+   "section": "16.7"
+  },
+  {
+   "q": "What happens to the load of an eliminated external bus in the reduction?",
+   "options": [
+    "It goes to the slack bus",
+    "It is divided among its neighbors as equivalent injections",
+    "It disappears",
+    "It becomes a shunt capacitor"
+   ],
+   "answer": 1,
+   "why": "In proportion to the connecting susceptances.",
+   "section": "16.8"
+  },
+  {
+   "q": "What comes after screening for the most dangerous cases?",
+   "options": [
+    "Nothing further",
+    "A full power flow that also checks voltages",
+    "A market settlement",
+    "A short-circuit test"
+   ],
+   "answer": 1,
+   "why": "The linear model knows nothing about reactive power.",
+   "section": "16.9"
+  }
+ ],
+ "17": [
+  {
+   "q": "What is the main benefit of redundant measurements?",
+   "options": [
+    "The frequency can be controlled",
+    "Errors can be averaged and bad data detected",
+    "The power flow needs no iteration",
+    "The meters become cheaper"
+   ],
+   "answer": 1,
+   "why": "With as many measurements as unknowns every error stays invisible.",
+   "section": "17.1"
+  },
+  {
+   "q": "How many state variables has a network with N buses?",
+   "options": [
+    "2N + 1",
+    "2N − 1",
+    "N²",
+    "N"
+   ],
+   "answer": 1,
+   "why": "N magnitudes and N − 1 angles.",
+   "section": "17.1"
+  },
+  {
+   "q": "Which weight does a measurement with standard deviation σ get?",
+   "options": [
+    "σ",
+    "1/σ",
+    "σ²",
+    "1/σ²"
+   ],
+   "answer": 3,
+   "why": "Accurate meters count more.",
+   "section": "17.2"
+  },
+  {
+   "q": "A residual is the difference between",
+   "options": [
+    "the estimated and the rated value",
+    "two measurements of the same quantity",
+    "the measured and the estimated value",
+    "the measured and the true value"
+   ],
+   "answer": 2,
+   "why": "The true value is never known.",
+   "section": "17.3"
+  },
+  {
+   "q": "The estimated flows of the example differ from the measured ones because",
+   "options": [
+    "the DC model has losses",
+    "they are rounded",
+    "they obey the network equations exactly",
+    "the reference bus changes"
+   ],
+   "answer": 2,
+   "why": "The state is consistent, and the raw measurements are not.",
+   "section": "17.4"
+  },
+  {
+   "q": "What does it mean if the sum of squares exceeds the chi-square limit?",
+   "options": [
+    "All measurements are wrong",
+    "The network has collapsed",
+    "There is very probably at least one bad measurement or a model error",
+    "The weights are equal"
+   ],
+   "answer": 2,
+   "why": "Normal random errors would give such a value only with the small probability α.",
+   "section": "17.5"
+  },
+  {
+   "q": "How is the bad measurement identified?",
+   "options": [
+    "By the largest plain residual",
+    "By its position in the matrix",
+    "By the smallest weight",
+    "By the largest normalized residual"
+   ],
+   "answer": 3,
+   "why": "Plain residuals can be large at good meters too.",
+   "section": "17.5"
+  },
+  {
+   "q": "What is special about a critical measurement?",
+   "options": [
+    "It has the largest weight",
+    "Its residual is always zero, so its error cannot be found",
+    "It is measured twice",
+    "It is always wrong"
+   ],
+   "answer": 1,
+   "why": "The state follows it exactly, because no other meter contradicts.",
+   "section": "17.5"
+  },
+  {
+   "q": "When is a network observable?",
+   "options": [
+    "When each bus has a voltmeter",
+    "When there are at least 100 meters",
+    "When H has full rank, so that the state can be determined",
+    "When all lines are in service"
+   ],
+   "answer": 2,
+   "why": "The location matters, not only the number.",
+   "section": "17.6"
+  },
+  {
+   "q": "How is the nonlinear estimation solved?",
+   "options": [
+    "By trial and error",
+    "By linearizing and iterating, as in the Newton method",
+    "By dynamic programming",
+    "By a single matrix product"
+   ],
+   "answer": 1,
+   "why": "The Jacobian H is updated with the state.",
+   "section": "17.7"
+  },
+  {
+   "q": "How many nonzero elements has the row of a line flow measurement at most?",
+   "options": [
+    "Two for each neighbor of the bus",
+    "One",
+    "Four",
+    "As many as there are buses"
+   ],
+   "answer": 2,
+   "why": "Angle and magnitude at both ends of the line.",
+   "section": "17.8"
+  },
+  {
+   "q": "What can a PMU measure that a conventional meter cannot?",
+   "options": [
+    "The frequency of the generator field",
+    "The current magnitude",
+    "The phase angle against a common time reference",
+    "The real power"
+   ],
+   "answer": 2,
+   "why": "GPS time makes angles at distant places comparable.",
+   "section": "17.9"
+  }
+ ],
+ "18": [
+  {
+   "q": "Transient stability asks whether",
+   "options": [
+    "the voltage is within 5%",
+    "small oscillations are damped",
+    "the load is supplied at the lowest cost",
+    "the machines stay in step after a large disturbance"
+   ],
+   "answer": 3,
+   "why": "Typical disturbances are faults and the loss of lines.",
+   "section": "18.1"
+  },
+  {
+   "q": "What does the swing equation say?",
+   "options": [
+    "The voltage is proportional to the field current",
+    "The frequency is always constant",
+    "The rotor accelerates in proportion to the difference of mechanical and electrical power",
+    "The current is proportional to the angle"
+   ],
+   "answer": 2,
+   "why": "It is Newton's law for the rotor.",
+   "section": "18.2"
+  },
+  {
+   "q": "The inertia constant H is",
+   "options": [
+    "the mass of the rotor in tons",
+    "the time constant of the field",
+    "the stored kinetic energy at rated speed divided by the rated MVA",
+    "the droop of the governor"
+   ],
+   "answer": 2,
+   "why": "Its unit is seconds.",
+   "section": "18.2"
+  },
+  {
+   "q": "Two units of one plant with 20 s and 30 s on the common base swing together. The equivalent is",
+   "options": [
+    "12 s",
+    "25 s",
+    "50 s",
+    "600 s"
+   ],
+   "answer": 2,
+   "why": "The stored energies are added.",
+   "section": "18.3"
+  },
+  {
+   "q": "The power that a generator can transfer to an infinite bus during a three-phase fault at its high-voltage bus is",
+   "options": [
+    "unlimited",
+    "equal to the turbine power",
+    "zero",
+    "half of the normal power"
+   ],
+   "answer": 2,
+   "why": "At zero voltage no power passes.",
+   "section": "18.4"
+  },
+  {
+   "q": "What happens for a negative synchronizing power coefficient?",
+   "options": [
+    "The rotor oscillates faster",
+    "The damping rises",
+    "The voltage increases",
+    "The rotor runs away from the operating point"
+   ],
+   "answer": 3,
+   "why": "Beyond 90° a larger angle gives less power.",
+   "section": "18.5"
+  },
+  {
+   "q": "According to the equal-area criterion a swing is stable if",
+   "options": [
+    "the available decelerating area is at least as large as the accelerating area",
+    "the fault is cleared within one second",
+    "both areas are zero",
+    "the angle never exceeds 90°"
+   ],
+   "answer": 0,
+   "why": "The kinetic energy gained must be taken out again.",
+   "section": "18.6"
+  },
+  {
+   "q": "What is the critical clearing time?",
+   "options": [
+    "The time until the relays operate",
+    "The longest fault duration after which synchronism is still kept",
+    "The time of the first swing",
+    "The opening time of the breaker"
+   ],
+   "answer": 1,
+   "why": "The real clearing time, with margin, must be shorter.",
+   "section": "18.6"
+  },
+  {
+   "q": "Which fault is the most severe for stability?",
+   "options": [
+    "Line to line",
+    "Double line to ground",
+    "Single line to ground",
+    "Three-phase"
+   ],
+   "answer": 3,
+   "why": "It blocks the transfer of power completely.",
+   "section": "18.7"
+  },
+  {
+   "q": "Which quantity shows the loss of synchronism in a multimachine study?",
+   "options": [
+    "An angle difference between machines that grows without limit",
+    "A common increase of all angles",
+    "A small voltage drop",
+    "A constant frequency"
+   ],
+   "answer": 0,
+   "why": "If all angles rise together, only the frequency is higher.",
+   "section": "18.8"
+  },
+  {
+   "q": "In the step-by-step method, which accelerating power is used at the instant of clearing?",
+   "options": [
+    "The value after",
+    "Zero",
+    "The average of the values just before and just after",
+    "The value before"
+   ],
+   "answer": 2,
+   "why": "The acceleration jumps in the middle of the interval.",
+   "section": "18.9"
+  },
+  {
+   "q": "What is typical of converter-connected plants?",
+   "options": [
+    "High fault current for seconds",
+    "A constant field voltage",
+    "Limited fault current and no natural inertia",
+    "A large rotor angle"
+   ],
+   "answer": 2,
+   "why": "Their behavior is determined by control.",
+   "section": "18.10"
+  },
+  {
+   "q": "Which measure usually improves transient stability most cheaply?",
+   "options": [
+    "A higher system voltage",
+    "Heavier rotors",
+    "Faster fault clearing",
+    "A new parallel line"
+   ],
+   "answer": 2,
+   "why": "The accelerating area grows roughly with the square of the time.",
+   "section": "18.11"
+  }
+ ],
+ "19": [
+  {
+   "q": "What is the main cause of voltage instability?",
+   "options": [
+    "A frequency that is too high",
+    "Lack of reactive power where it is needed",
+    "Too many voltage meters",
+    "Too much inertia"
+   ],
+   "answer": 1,
+   "why": "Reactive power cannot be sent over long, heavily loaded lines.",
+   "section": "19.1"
+  },
+  {
+   "q": "What happens at a voltage-stable bus if more reactive power is injected?",
+   "options": [
+    "The frequency rises",
+    "Its voltage falls",
+    "Its voltage does not change",
+    "Its voltage rises"
+   ],
+   "answer": 3,
+   "why": "The opposite is the sign of instability.",
+   "section": "19.1"
+  },
+  {
+   "q": "What is the nose of the P–V curve?",
+   "options": [
+    "The point of highest voltage",
+    "The rated power of the line",
+    "The point with zero losses",
+    "The largest power that can be delivered to the load"
+   ],
+   "answer": 3,
+   "why": "Beyond it the power flow has no solution.",
+   "section": "19.2"
+  },
+  {
+   "q": "How does a better power factor of the load change the nose?",
+   "options": [
+    "No change",
+    "More power, at a lower critical voltage",
+    "More power, at a higher critical voltage",
+    "Less power"
+   ],
+   "answer": 2,
+   "why": "So a normal voltage no longer proves a safe distance.",
+   "section": "19.2"
+  },
+  {
+   "q": "What is the reactive margin in the V–Q curve?",
+   "options": [
+    "The voltage at the lowest point",
+    "The distance from the zero axis to the lowest point of the curve",
+    "The width of the curve",
+    "The slope at rated voltage"
+   ],
+   "answer": 1,
+   "why": "This much additional reactive load is still possible.",
+   "section": "19.3"
+  },
+  {
+   "q": "Which kind of instability develops within a few seconds after a fault near many motors?",
+   "options": [
+    "Long-term",
+    "Thermal",
+    "Classical",
+    "Transient"
+   ],
+   "answer": 3,
+   "why": "Stalled motors draw large reactive currents.",
+   "section": "19.4"
+  },
+  {
+   "q": "Why can tap changers cause a collapse?",
+   "options": [
+    "They produce reactive power",
+    "They lower the frequency",
+    "They open the lines",
+    "They restore the load, and so raise the current in a weakened network"
+   ],
+   "answer": 3,
+   "why": "The natural relief by low voltage is cancelled.",
+   "section": "19.5"
+  },
+  {
+   "q": "Which load gives the greatest relief when the voltage falls?",
+   "options": [
+    "Constant impedance",
+    "An induction motor with constant torque",
+    "Constant current",
+    "Constant power"
+   ],
+   "answer": 0,
+   "why": "Its power falls with the square of the voltage.",
+   "section": "19.5"
+  },
+  {
+   "q": "What happens when a generator reaches its field current limit?",
+   "options": [
+    "It no longer controls its voltage, and the network behind it becomes weaker",
+    "It trips at once",
+    "Its real power becomes zero",
+    "It delivers more reactive power"
+   ],
+   "answer": 0,
+   "why": "The bus changes from PV to PQ in the calculation.",
+   "section": "19.6"
+  },
+  {
+   "q": "Why does an ordinary power flow fail near the nose?",
+   "options": [
+    "The admittance matrix is unsymmetrical",
+    "Its Jacobian becomes singular",
+    "The slack bus has no voltage",
+    "The loads are negative"
+   ],
+   "answer": 1,
+   "why": "The continuation method avoids this by changing the parameter.",
+   "section": "19.7"
+  },
+  {
+   "q": "In which phase of a classical collapse can operators still act?",
+   "options": [
+    "Never",
+    "After the motors have stalled",
+    "After the lines have tripped",
+    "While the tap changers restore the load, before generators reach their limits"
+   ],
+   "answer": 3,
+   "why": "This phase lasts one to a few minutes.",
+   "section": "19.8"
+  },
+  {
+   "q": "What is typical of delayed voltage recovery after a fault?",
+   "options": [
+    "The frequency rises to 62 Hz",
+    "Stalled air conditioner motors hold the voltage low for several seconds",
+    "The tap changers run to the end position",
+    "The generators lose their field"
+   ],
+   "answer": 1,
+   "why": "Only when their thermal protection disconnects them does the voltage recover.",
+   "section": "19.9"
+  },
+  {
+   "q": "Which measure is the last defense?",
+   "options": [
+    "Undervoltage load shedding",
+    "A new power plant",
+    "Higher tap position",
+    "A better forecast"
+   ],
+   "answer": 0,
+   "why": "A small part of the load is given up to save the rest.",
+   "section": "19.10"
+  }
+ ],
+ "20": [
+  {
+   "q": "Which quantity does a TCSC change?",
+   "options": [
+    "The series reactance of the line",
+    "The frequency",
+    "The zero-sequence impedance only",
+    "The bus voltage directly"
+   ],
+   "answer": 0,
+   "why": "A smaller net reactance raises the transfer power.",
+   "section": "20.1"
+  },
+  {
+   "q": "What is the basic difference between thyristor-based and converter-based controllers?",
+   "options": [
+    "The second need no control",
+    "The first are faster",
+    "The first act as variable impedances, the second as controlled voltage sources",
+    "The first work with DC, the second with AC"
+   ],
+   "answer": 2,
+   "why": "Hence their different behavior at low voltage.",
+   "section": "20.2"
+  },
+  {
+   "q": "What happens to the TCR current if the firing angle increases from 90° to 150°?",
+   "options": [
+    "It doubles",
+    "It stays sinusoidal at the same size",
+    "It becomes much smaller and contains harmonics",
+    "It becomes capacitive"
+   ],
+   "answer": 2,
+   "why": "At 150° the fundamental is only about 6%.",
+   "section": "20.3"
+  },
+  {
+   "q": "When is a TSC switched on?",
+   "options": [
+    "When the voltage across its valve is zero",
+    "At any instant",
+    "At the peak of the current",
+    "Only at zero load"
+   ],
+   "answer": 0,
+   "why": "Then no transient current arises.",
+   "section": "20.3"
+  },
+  {
+   "q": "How does the maximum reactive output of an SVC depend on the voltage?",
+   "options": [
+    "It rises when the voltage falls",
+    "It falls with the square of the voltage",
+    "It is constant",
+    "It falls linearly"
+   ],
+   "answer": 1,
+   "why": "At its limit it is just a capacitor.",
+   "section": "20.4"
+  },
+  {
+   "q": "Why does the SVC characteristic have a slope?",
+   "options": [
+    "To avoid harmonics",
+    "To share the load with other devices and stay within its range",
+    "To reduce the short-circuit level",
+    "To produce real power"
+   ],
+   "answer": 1,
+   "why": "Typical values are 1 to 5%.",
+   "section": "20.4"
+  },
+  {
+   "q": "Why does each switch of a voltage-source converter have an antiparallel diode?",
+   "options": [
+    "So that the current can flow in both directions",
+    "To cool the switch",
+    "To block the DC voltage",
+    "To measure the voltage"
+   ],
+   "answer": 0,
+   "why": "Otherwise only one direction of power at each polarity would be possible.",
+   "section": "20.5"
+  },
+  {
+   "q": "A STATCOM delivers reactive power when its internal voltage is",
+   "options": [
+    "equal to the bus voltage",
+    "lower than the bus voltage",
+    "higher than the bus voltage",
+    "90° ahead of the bus voltage"
+   ],
+   "answer": 2,
+   "why": "The current through the reactance is then capacitive for the network.",
+   "section": "20.6"
+  },
+  {
+   "q": "What does $i_{d}$ control when the frame is aligned with the bus voltage?",
+   "options": [
+    "Reactive power",
+    "Frequency",
+    "Zero sequence",
+    "Real power, and with it the DC voltage"
+   ],
+   "answer": 3,
+   "why": "$i_{q}$ is responsible for the reactive power.",
+   "section": "20.6"
+  },
+  {
+   "q": "What is the purpose of switched banks beside a STATCOM?",
+   "options": [
+    "They limit the fault current",
+    "They filter the 60 Hz component",
+    "They supply the DC link",
+    "They cover slow changes and free the STATCOM for fast events"
+   ],
+   "answer": 3,
+   "why": "Fast vars should be held in reserve.",
+   "section": "20.7"
+  },
+  {
+   "q": "Positive and negative-sequence currents of 0.7 and 0.4 flow. The largest possible phase amplitude is",
+   "options": [
+    "0.3",
+    "1.1",
+    "0.81",
+    "0.55"
+   ],
+   "answer": 1,
+   "why": "In the worst case both are in phase in one phase.",
+   "section": "20.8"
+  },
+  {
+   "q": "Which mode of a TCSC protects the capacitor during a fault?",
+   "options": [
+    "Resonance",
+    "Capacitive boost",
+    "Bypass by fully conducting thyristors",
+    "Blocked thyristors"
+   ],
+   "answer": 2,
+   "why": "The module becomes a small inductive reactance.",
+   "section": "20.9"
+  },
+  {
+   "q": "What can an SSSC do that a series capacitor cannot?",
+   "options": [
+    "Work without a transformer",
+    "Control the power also at small angles and reverse it",
+    "Raise the transfer power",
+    "Lower the net reactance"
+   ],
+   "answer": 1,
+   "why": "Its injected voltage does not depend on the line current.",
+   "section": "20.10"
+  },
+  {
+   "q": "Which DVR strategy gives the load the same voltage as before in magnitude and phase?",
+   "options": [
+    "Pre-fault compensation",
+    "None",
+    "In-phase compensation",
+    "Minimum energy compensation"
+   ],
+   "answer": 0,
+   "why": "It needs the largest injected voltage.",
+   "section": "20.10"
+  },
+  {
+   "q": "Where does the UPFC get the real power for the series converter?",
+   "options": [
+    "From a battery that must be charged daily",
+    "From the bus, through the shunt converter and the DC link",
+    "From the third harmonic",
+    "From the line capacitance"
+   ],
+   "answer": 1,
+   "why": "This allows any angle of the injected voltage.",
+   "section": "20.11"
+  },
+  {
+   "q": "Which device suits an area with many motors and a weak network best?",
+   "options": [
+    "Shunt reactor",
+    "Series reactor",
+    "STATCOM",
+    "Fixed capacitor"
+   ],
+   "answer": 2,
+   "why": "It keeps its current at low voltage.",
+   "section": "20.12"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+import { svg, t, l, p, c, r, arrow, sub, node, vs, sb, pb, px, zh, zv, windings, bar, poly, gnd, coil } from './kit.js';
+const ph = (cx, cy, R, ang, k, s) => { const q = ang * Math.PI / 180, x = cx + R * Math.cos(q), y = cy - R * Math.sin(q); return arrow(cx, cy, x, y, k) + (s ? t(cx + (R + 14) * Math.cos(q), cy - (R + 14) * Math.sin(q) + 5, s) : ''); };
+const ref = (x1, x2, y) => l(x1, y, x2, y);
+// small winding symbols for the transformer table: grounded Y, open Y, delta
+const Yg = (x, y) => l(x, y, x, y - 14) + l(x, y, x - 12, y + 8) + l(x, y, x + 12, y + 8);
+const wy = (x, y, g) => Yg(x, y) + (g ? l(x, y, x + 26, y) + gnd(x + 26, y) : '');
+const wd = (x, y) => p(`M${x - 13} ${y + 9}L${x + 13} ${y + 9}L${x} ${y - 13}Z`);
+export default {
+  seqsets: ['Positive, negative and zero sequence sets, drawn for phase a at the same angle.', () => svg(720, 230, 'Sequence sets', ph(120, 110, 70, 0, 'z1l', 'a') + ph(120, 110, 70, -120, 'z1l', 'b') + ph(120, 110, 70, 120, 'z1l', 'c') + t(120, 215, 'positive', 'z1x big') + ph(360, 110, 55, 0, 'z2l', 'a') + ph(360, 110, 55, 120, 'z2l', 'b') + ph(360, 110, 55, -120, 'z2l', 'c') + t(360, 215, 'negative', 'z2x big') + arrow(560, 85, 625, 85, 'z3l') + arrow(560, 110, 625, 110, 'z3l') + arrow(560, 135, 625, 135, 'z3l') + t(640, 90, 'a') + t(640, 115, 'b') + t(640, 140, 'c') + t(590, 215, 'zero', 'z3x big'))],
+  genseq: ['The three sequence circuits of a synchronous generator with a neutral impedance. Only the positive one has a source.', () => svg(720, 230, 'Sequence circuits of a generator', vs(60, 60, 180, 'E') + l(60, 60, 70, 60) + sb(70, 190, 60, sub('Z', '1')) + node(195, 60) + l(190, 60, 195, 60) + ref(50, 195, 180) + node(195, 180) + arrow(150, 60, 184, 60, 'z1l') + t(172, 47, sub('I', '1'), 'z1x') + t(198, 125, sub('V', '1')) + t(125, 215, 'positive', 'z1x big') +
+    l(300, 60, 300, 180) + l(300, 60, 310, 60) + sb(310, 430, 60, sub('Z', '2')) + node(435, 60) + l(430, 60, 435, 60) + ref(290, 435, 180) + node(435, 180) + arrow(390, 60, 424, 60, 'z2l') + t(412, 47, sub('I', '2'), 'z2x') + t(438, 125, sub('V', '2')) + t(365, 215, 'negative', 'z2x big') +
+    pb(540, 60, 180, '3' + sub('Z', 'n'), 1) + l(540, 60, 550, 60) + sb(550, 670, 60, sub('Z', 'g0')) + node(675, 60) + l(670, 60, 675, 60) + ref(530, 675, 180) + node(675, 180) + arrow(630, 60, 664, 60, 'z3l') + t(652, 47, sub('I', '0'), 'z3x') + t(678, 125, sub('V', '0')) + t(605, 215, 'zero', 'z3x big'))],
+  xfzero: ['Zero-sequence circuits of two-winding transformers. P and S are the line terminals, the line below each circuit is the reference.', () => { const Y = [60, 140, 220, 300, 380]; const row = (i, n, w1, w2, body) => t(20, Y[i] + 5, n, 'big', 'start') + w1(190, Y[i]) + w2(270, Y[i]) + body(Y[i] - 16); const P0 = (y) => node(420, y) + t(406, y + 5, 'P', '', 'end') + node(660, y) + t(674, y + 5, 'S', '', 'start') + l(420, y + 42, 660, y + 42);
+    const mid = (y) => r(518, y - 9, 44, 18, 'box') + t(540, y + 30, sub('Z', '0'));
+    return svg(720, 440, 'Zero sequence circuits of transformers', t(230, 22, 'connection') + t(540, 22, 'zero-sequence circuit') +
+      row(0, 'Yg–Yg', (x, y) => wy(x, y, 1), (x, y) => wy(x, y, 1), (y) => P0(y) + l(420, y, 518, y) + l(562, y, 660, y) + mid(y)) +
+      row(1, 'Yg–Y', (x, y) => wy(x, y, 1), (x, y) => wy(x, y, 0), (y) => P0(y) + l(420, y, 518, y) + l(562, y, 590, y) + node(590, y) + mid(y)) +
+      row(2, 'Yg–Δ', (x, y) => wy(x, y, 1), wd, (y) => P0(y) + l(420, y, 518, y) + l(562, y, 590, y) + l(590, y, 590, y + 42) + mid(y)) +
+      row(3, 'Y–Δ', (x, y) => wy(x, y, 0), wd, (y) => P0(y) + node(490, y) + l(490, y, 518, y) + l(562, y, 590, y) + l(590, y, 590, y + 42) + mid(y)) +
+      row(4, 'Δ–Δ', wd, wd, (y) => P0(y) + l(490, y, 518, y) + l(490, y, 490, y + 42) + l(562, y, 590, y) + l(590, y, 590, y + 42) + mid(y))); }],
+  zeronet: ['Zero-sequence network of the three-bus system. The generators stand behind Δ windings and are not connected.', () => svg(720, 290, 'Zero sequence network', l(150, 60, 225, 60) + zh(225, 495, 60, 'j0.45', 5) + l(495, 60, 570, 60) + node(150, 60) + node(570, 60) + t(150, 42, '1', 'big') + t(570, 42, '3', 'big') + l(200, 60, 200, 130) + node(200, 60) + zh(200, 360, 130, 'j0.30', 5) + zh(360, 520, 130, 'j0.36', 5) + l(520, 130, 520, 60) + node(520, 60) + node(360, 130) + t(360, 158, '2', 'big') + zv(150, 60, 230, 'j0.04', 3) + zv(570, 60, 230, '', 3) + t(556, 150, 'j0.05', '', 'end') + l(40, 230, 680, 230) + t(360, 254, 'reference') +
+    zv(60, 100, 230, '', 3) + t(76, 170, 'j0.02', '', 'start') + node(60, 100) + t(60, 86, sub('G', '1')) + zv(660, 100, 230, '', 3) + t(646, 170, 'j0.025', '', 'end') + node(660, 100) + t(660, 86, sub('G', '2')))],
+};

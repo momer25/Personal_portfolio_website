@@ -1,0 +1,8 @@
+import { svg, t, l, p, c, r, arrow, sub, node, zh, sb, pb, vs, boxt, gnd } from './kit.js';
+const net = (x, y, w, h, s) => r(x, y, w, h, 'box', 14) + t(x + w / 2, y + h / 2 + 5, s, 'big');
+export default {
+  thevenin: ['Thévenin circuit at bus k, and between two buses j and k. All elements come from the impedance matrix.', () => svg(720, 230, 'Thevenin equivalents from Zbus', vs(90, 60, 180, sub('V', 'k', '⁰')) + l(90, 60, 130, 60) + sb(130, 260, 60, sub('Z', 'kk')) + l(260, 60, 290, 60) + node(294, 60) + t(294, 45, 'bus k') + l(90, 180, 290, 180) + node(294, 180) + t(294, 205, 'reference') +
+    vs(440, 60, 180, sub('V', 'j', '⁰ − ') + sub('V', 'k', '⁰'), 1) + l(440, 60, 455, 60) + sb(455, 640, 60, sub('Z', 'jj', ' + ') + sub('Z', 'kk', ' − 2') + sub('Z', 'jk')) + l(640, 60, 660, 60) + node(664, 60) + t(664, 45, 'bus j') + l(440, 180, 660, 180) + node(664, 180) + t(664, 205, 'bus k'))],
+  zcases: ['The four ways in which a new branch can join a network.', () => { const one = (x, n, body) => net(x, 60, 90, 120, 'Z') + body(x) + l(x, 240, x + 140, 240) + t(x + 65, 265, 'reference') + t(x + 65, 30, 'case ' + n, 'big') + l(x + 45, 180, x + 45, 240);
+    return svg(720, 290, 'Adding a branch', one(20, 1, (x) => node(x + 125, 90) + t(x + 125, 76, 'p') + pb(x + 125, 90, 240, '', 1)) + one(200, 2, (x) => node(x + 90, 90) + t(x + 80, 80, 'k') + sb(x + 90, x + 150, 90, '', 30) + node(x + 150, 90) + t(x + 150, 76, 'p')) + one(380, 3, (x) => node(x + 90, 90) + t(x + 80, 80, 'k') + l(x + 90, 90, x + 125, 90) + pb(x + 125, 90, 240, '', 1)) + one(560, 4, (x) => node(x + 90, 80) + node(x + 90, 160) + t(x + 80, 94, 'j') + t(x + 80, 154, 'k') + l(x + 90, 80, x + 125, 80) + l(x + 90, 160, x + 125, 160) + pb(x + 125, 80, 160, '', 1, 34))); }],
+};

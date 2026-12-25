@@ -62,7 +62,7 @@ svg .lbl{font:500 15px var(--sans);fill:var(--ink)}svg .lbl.big{font-size:18px;f
 .dev:hover circle,.dev:focus-visible circle{fill:var(--relt)}.dev:hover text,.dev:focus-visible text{fill:var(--panel)}
 
 .landing .hero{max-width:none}.landing h1{font-size:clamp(2.6rem,7vw,4.6rem)}
-.cards{list-style:none;margin:1rem 0 3rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18.5rem),1fr));gap:1.5rem}
+.cards{list-style:none;margin:1rem 0 3rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1.5rem}
 .card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
 .card .art{display:block;padding:1rem;background:#12303a;--ink:#e6eef0;--panel:#12303a;--soft:#a3b5bc;--hot:#ff7d5c;--z1:#54bdd6;--z2:#e0aa45;--z3:#ab9bf0}
 .card .art svg{display:block;width:100%;height:auto}
@@ -134,3 +134,5 @@ fieldset .right{background:color-mix(in srgb,var(--z1) 16%,var(--bg))}fieldset .
 .zoom[open]{display:flex;flex-direction:column}.zoom form{padding:.7rem 1rem}.zoom .btn{padding:.45rem 1rem}
 .zoom .sheet{flex:1;overflow:auto;padding:0 1rem 1rem}.zoom svg{display:block;width:max(100%,80rem);height:auto;margin:auto}
 @media(max-width:45rem){.wide svg{min-width:56rem}}
+pre{margin:1.5rem 0;padding:1rem 1.1rem;overflow-x:auto;background:var(--panel);border:1px solid var(--rule);border-radius:.4rem;font:400 .85rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+pre code{font:inherit}
