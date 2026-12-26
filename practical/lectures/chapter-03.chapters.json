@@ -6,128 +6,142 @@
  },
  {
   "t": 21.55,
-  "title": "Single-line diagram",
+  "title": "The idea: distance relays that talk to each other",
   "sections": [
    "3.1"
   ]
  },
  {
-  "t": 63.09,
-  "title": "Metering and relaying diagram",
+  "t": 65.49,
+  "title": "Single-line diagram",
   "sections": [
    "3.2"
   ]
  },
  {
-  "t": 103.76,
-  "title": "AC schematic, System A",
+  "t": 107.04,
+  "title": "Metering and relaying diagram",
   "sections": [
    "3.3"
   ]
  },
  {
-  "t": 135.49,
-  "title": "AC schematic, System B",
+  "t": 147.71,
+  "title": "AC schematic, System A",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 153.93,
-  "title": "Distance zones",
+  "t": 179.43,
+  "title": "AC schematic, System B",
   "sections": [
    "3.5"
   ]
  },
  {
-  "t": 193.75,
-  "title": "Zone 2 checks",
+  "t": 197.87,
+  "title": "Distance zones: the calculation",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 227.16,
-  "title": "The permissive scheme, POTT",
+  "t": 249.05,
+  "title": "Distance zones on the R\u2013X diagram",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 266.75,
-  "title": "Echo and weak infeed",
+  "t": 279.01,
+  "title": "Zone 2 checks",
   "sections": [
    "3.8"
   ]
  },
  {
-  "t": 306.72,
-  "title": "Ground settings",
+  "t": 327.88,
+  "title": "The permissive scheme, POTT",
   "sections": [
    "3.9"
   ]
  },
  {
-  "t": 350.56,
-  "title": "Settings sheet, SEL-311C",
+  "t": 367.48,
+  "title": "Echo and weak infeed",
   "sections": [
    "3.10"
   ]
  },
  {
-  "t": 381.77,
-  "title": "Trip logic, SEL-311C",
+  "t": 407.45,
+  "title": "Ground settings",
   "sections": [
    "3.11"
   ]
  },
  {
-  "t": 425.26,
-  "title": "Settings sheet, GE D60",
+  "t": 472.1,
+  "title": "Settings sheet, SEL-311C",
   "sections": [
    "3.12"
   ]
  },
  {
-  "t": 455.65,
-  "title": "DC schematic, System A",
+  "t": 503.3,
+  "title": "Trip logic, SEL-311C",
   "sections": [
    "3.13"
   ]
  },
  {
-  "t": 486.5,
-  "title": "DC schematic, System B",
+  "t": 546.8,
+  "title": "Settings sheet, GE D60",
   "sections": [
    "3.14"
   ]
  },
  {
-  "t": 506.91,
-  "title": "Control and scheme logic",
+  "t": 577.19,
+  "title": "DC schematic, System A",
   "sections": [
    "3.15"
   ]
  },
  {
-  "t": 544.95,
-  "title": "Contact assignment, SEL-311C",
+  "t": 608.04,
+  "title": "DC schematic, System B",
   "sections": [
    "3.16"
   ]
  },
  {
-  "t": 582.42,
-  "title": "Contact assignment, GE D60",
+  "t": 628.45,
+  "title": "Control and scheme logic",
   "sections": [
    "3.17"
   ]
  },
  {
-  "t": 615.33,
-  "title": "Checks before release",
+  "t": 666.49,
+  "title": "Contact assignment, SEL-311C",
   "sections": [
    "3.18"
+  ]
+ },
+ {
+  "t": 703.96,
+  "title": "Contact assignment, GE D60",
+  "sections": [
+   "3.19"
+  ]
+ },
+ {
+  "t": 736.87,
+  "title": "Checks before release",
+  "sections": [
+   "3.20"
   ]
  }
 ]

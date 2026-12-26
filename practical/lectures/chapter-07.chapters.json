@@ -6,149 +6,198 @@
  },
  {
   "t": 22.68,
-  "title": "Single-line diagram",
+  "title": "The idea: one function for each kind of trouble",
   "sections": [
    "7.1"
   ]
  },
  {
-  "t": 86.67,
-  "title": "Metering and relaying diagram",
+  "t": 77.96,
+  "title": "Single-line diagram",
   "sections": [
    "7.2"
   ]
  },
  {
-  "t": 135.24,
-  "title": "AC schematic: currents, System A",
+  "t": 141.96,
+  "title": "Metering and relaying diagram",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 164.86,
-  "title": "AC schematic: voltages, System A",
+  "t": 190.53,
+  "title": "AC schematic: currents, System A",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 193.91,
-  "title": "AC schematics, System B",
+  "t": 220.14,
+  "title": "AC schematic: voltages, System A",
   "sections": [
    "7.5"
   ]
  },
  {
-  "t": 212.61,
-  "title": "Voltage circuits, System B",
+  "t": 249.2,
+  "title": "AC schematics, System B",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 226.46,
-  "title": "Stator differential 87",
+  "t": 267.89,
+  "title": "Voltage circuits, System B",
   "sections": [
    "7.7"
   ]
  },
  {
-  "t": 271.31,
-  "title": "Stator ground fault 64G",
+  "t": 281.74,
+  "title": "Base values of the machine",
   "sections": [
    "7.8"
   ]
  },
  {
-  "t": 314.47,
-  "title": "Loss of field 40",
+  "t": 318.58,
+  "title": "Stator differential 87",
   "sections": [
    "7.9"
   ]
  },
  {
-  "t": 362.39,
-  "title": "Loss of field: two ways to write one circle",
+  "t": 389.6,
+  "title": "Stator ground fault 64G: the calculation",
   "sections": [
    "7.10"
   ]
  },
  {
-  "t": 399.52,
-  "title": "Unbalance 46",
+  "t": 444.34,
+  "title": "Stator ground fault: 100% of the winding",
   "sections": [
    "7.11"
   ]
  },
  {
-  "t": 431.43,
-  "title": "Overexcitation 24 and reverse power 32",
+  "t": 482.73,
+  "title": "Loss of field 40: the calculation",
   "sections": [
    "7.12"
   ]
  },
  {
-  "t": 486.51,
-  "title": "Inadvertent energizing and backup",
+  "t": 552.32,
+  "title": "Loss of field on the R\u2013X diagram",
   "sections": [
    "7.13"
   ]
  },
  {
-  "t": 527.52,
-  "title": "Settings sheet, SEL-700G",
+  "t": 575.61,
+  "title": "Loss of field: two ways to write one circle",
   "sections": [
    "7.14"
   ]
  },
  {
-  "t": 552.47,
-  "title": "Settings sheet, GE G60",
+  "t": 624.45,
+  "title": "Unbalance 46: the calculation",
   "sections": [
    "7.15"
   ]
  },
  {
-  "t": 581.12,
-  "title": "DC schematic, System A",
+  "t": 667.9,
+  "title": "Unbalance 46: the settings",
   "sections": [
    "7.16"
   ]
  },
  {
-  "t": 610.53,
-  "title": "DC schematic, System B",
+  "t": 691.04,
+  "title": "Overexcitation 24",
   "sections": [
    "7.17"
   ]
  },
  {
-  "t": 629.44,
-  "title": "Two ways to stop a unit",
+  "t": 742.89,
+  "title": "Reverse power 32",
   "sections": [
    "7.18"
   ]
  },
  {
-  "t": 671.29,
-  "title": "Contact assignment, SEL-700G",
+  "t": 804.43,
+  "title": "Inadvertent energizing 50/27",
   "sections": [
    "7.19"
   ]
  },
  {
-  "t": 711.2,
-  "title": "Contact assignment, GE G60",
+  "t": 859.17,
+  "title": "Backup for outside faults 51V",
   "sections": [
    "7.20"
   ]
  },
  {
-  "t": 739.73,
-  "title": "Checks before release",
+  "t": 901.59,
+  "title": "Settings sheet, SEL-700G",
   "sections": [
    "7.21"
+  ]
+ },
+ {
+  "t": 926.55,
+  "title": "Settings sheet, GE G60",
+  "sections": [
+   "7.22"
+  ]
+ },
+ {
+  "t": 955.19,
+  "title": "DC schematic, System A",
+  "sections": [
+   "7.23"
+  ]
+ },
+ {
+  "t": 984.6,
+  "title": "DC schematic, System B",
+  "sections": [
+   "7.24"
+  ]
+ },
+ {
+  "t": 1003.51,
+  "title": "Two ways to stop a unit",
+  "sections": [
+   "7.25"
+  ]
+ },
+ {
+  "t": 1045.36,
+  "title": "Contact assignment, SEL-700G",
+  "sections": [
+   "7.26"
+  ]
+ },
+ {
+  "t": 1085.27,
+  "title": "Contact assignment, GE G60",
+  "sections": [
+   "7.27"
+  ]
+ },
+ {
+  "t": 1113.8,
+  "title": "Checks before release",
+  "sections": [
+   "7.28"
   ]
  }
 ]

@@ -6,121 +6,149 @@
  },
  {
   "t": 25.41,
-  "title": "Single-line diagram",
+  "title": "The idea: compare both sides, but in the same scale",
   "sections": [
    "6.1"
   ]
  },
  {
-  "t": 71.78,
-  "title": "Metering and relaying diagram",
+  "t": 84.6,
+  "title": "Single-line diagram",
   "sections": [
    "6.2"
   ]
  },
  {
-  "t": 121.81,
-  "title": "AC schematic, System A",
+  "t": 130.97,
+  "title": "Rated currents and CT ratios",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 158.79,
-  "title": "AC schematic, System B",
+  "t": 179.05,
+  "title": "Metering and relaying diagram",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 177.96,
-  "title": "Differential: matching the two sides",
+  "t": 229.08,
+  "title": "AC schematic, System A",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 217.99,
-  "title": "Differential characteristic, SEL-487E",
+  "t": 266.07,
+  "title": "AC schematic, System B",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 264.48,
-  "title": "Inrush and overexcitation",
+  "t": 285.23,
+  "title": "Differential: matching the two sides",
   "sections": [
    "6.7"
   ]
  },
  {
-  "t": 303.54,
-  "title": "Restricted earth fault",
+  "t": 343.44,
+  "title": "A fault outside: the calculation",
   "sections": [
    "6.8"
   ]
  },
  {
-  "t": 351.77,
-  "title": "Time overcurrent and the damage curve",
+  "t": 401.27,
+  "title": "Differential characteristic, SEL-487E",
   "sections": [
    "6.9"
   ]
  },
  {
-  "t": 396.13,
-  "title": "Settings sheet, SEL-487E",
+  "t": 444.85,
+  "title": "Inrush and overexcitation",
   "sections": [
    "6.10"
   ]
  },
  {
-  "t": 423.84,
-  "title": "Settings sheet, GE T60",
+  "t": 503.46,
+  "title": "Restricted earth fault",
   "sections": [
    "6.11"
   ]
  },
  {
-  "t": 467.35,
-  "title": "DC schematic, System A",
+  "t": 551.69,
+  "title": "Time overcurrent: the calculation",
   "sections": [
    "6.12"
   ]
  },
  {
-  "t": 491.86,
-  "title": "DC schematic, System B",
+  "t": 623.2,
+  "title": "Time overcurrent and the damage curve",
   "sections": [
    "6.13"
   ]
  },
  {
-  "t": 511.13,
-  "title": "Control and logic",
+  "t": 652.11,
+  "title": "Settings sheet, SEL-487E",
   "sections": [
    "6.14"
   ]
  },
  {
-  "t": 557.31,
-  "title": "Contact assignment, SEL-487E",
+  "t": 679.82,
+  "title": "Settings sheet, GE T60",
   "sections": [
    "6.15"
   ]
  },
  {
-  "t": 598.83,
-  "title": "Contact assignment, GE T60",
+  "t": 723.33,
+  "title": "DC schematic, System A",
   "sections": [
    "6.16"
   ]
  },
  {
-  "t": 622.62,
-  "title": "Checks before release",
+  "t": 747.84,
+  "title": "DC schematic, System B",
   "sections": [
    "6.17"
+  ]
+ },
+ {
+  "t": 767.11,
+  "title": "Control and logic",
+  "sections": [
+   "6.18"
+  ]
+ },
+ {
+  "t": 813.29,
+  "title": "Contact assignment, SEL-487E",
+  "sections": [
+   "6.19"
+  ]
+ },
+ {
+  "t": 854.81,
+  "title": "Contact assignment, GE T60",
+  "sections": [
+   "6.20"
+  ]
+ },
+ {
+  "t": 878.6,
+  "title": "Checks before release",
+  "sections": [
+   "6.21"
   ]
  }
 ]
