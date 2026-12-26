@@ -102,770 +102,935 @@ few ohms, and the zero-sequence capacitance is thousands of ohms.
 00:02:21.975 --> 00:02:24.023
 So only the capacitance matters.
 
-00:02:24.603 --> 00:02:27.441
-Fault current is three times omega C V.
+00:02:24.603 --> 00:02:26.225
+So there are three steps.
 
-00:02:28.021 --> 00:02:35.487
+00:02:26.465 --> 00:02:30.262
+Find the capacitive reactance, one over omega C.
+
+00:02:30.502 --> 00:02:34.001
+Divide the phase voltage by it, which gives I zero.
+
+00:02:34.241 --> 00:02:36.971
+And the fault current is three times I zero.
+
+00:02:37.551 --> 00:02:45.018
 For example, a plant at thirteen point eight kV with zero point four five microfarads per phase.
 
-00:02:35.727 --> 00:02:42.234
-The capacitive reactance is about fifty-nine hundred ohms, and the fault current is only four amps.
+00:02:45.258 --> 00:02:52.383
+The capacitive reactance is one over three hundred seventy-seven times C: about fifty-nine hundred ohms.
 
-00:02:42.814 --> 00:02:46.739
+00:02:52.623 --> 00:02:56.741
+Phase voltage is seventy-nine hundred sixty-seven volts.
+
+00:02:56.981 --> 00:03:02.463
+Three times that, divided by the reactance, is a fault current of only four amps.
+
+00:03:03.043 --> 00:03:06.969
 The current is practically the same for a fault anywhere in the system.
 
-00:02:46.979 --> 00:02:50.393
+00:03:07.209 --> 00:03:10.622
 So overcurrent relays cannot tell which feeder has it.
 
-00:02:50.973 --> 00:02:53.533
+00:03:11.202 --> 00:03:13.762
 The advantage: you do not have to trip.
 
-00:02:53.773 --> 00:02:56.013
+00:03:14.002 --> 00:03:16.242
 A factory can finish its process.
 
-00:02:56.253 --> 00:03:02.068
+00:03:16.482 --> 00:03:22.297
 The disadvantage: the healthy phases have higher voltage, and if a second fault appears on
 
-00:03:02.068 --> 00:03:07.495
+00:03:22.297 --> 00:03:27.725
 another phase, you have a phase to phase fault through earth, and lose two circuits.
 
-00:03:08.835 --> 00:03:10.393
+00:03:29.065 --> 00:03:30.622
 There is a hidden danger.
 
-00:03:10.633 --> 00:03:15.347
+00:03:30.862 --> 00:03:35.577
 The fault current is capacitive, so it is ninety degrees ahead of the voltage.
 
-00:03:15.587 --> 00:03:19.811
+00:03:35.817 --> 00:03:40.041
 When the arc extinguishes at current zero, voltage is at its peak.
 
-00:03:20.391 --> 00:03:25.426
+00:03:40.621 --> 00:03:45.655
 The capacitance is left charged at one per unit, and nothing discharges it.
 
-00:03:26.006 --> 00:03:28.865
+00:03:46.235 --> 00:03:49.094
 Half a cycle later, the source has reversed.
 
-00:03:29.105 --> 00:03:31.494
+00:03:49.334 --> 00:03:51.723
 The gap now has two per unit across it.
 
-00:03:31.734 --> 00:03:37.473
+00:03:51.963 --> 00:03:57.702
 If it arcs again, the voltage swings to the other side and overshoots, to minus three.
 
-00:03:38.053 --> 00:03:41.957
+00:03:58.282 --> 00:04:02.186
 If it goes out and restrikes again, it may go to plus five.
 
-00:03:42.197 --> 00:03:49.535
+00:04:02.426 --> 00:04:09.765
 Real circuits have losses, but damaging multiples of normal voltage do occur, and old motors fail.
 
-00:03:50.115 --> 00:03:56.579
+00:04:10.345 --> 00:04:16.809
 The remedy is simple: a resistance to ground that drains the trapped charge before the next half cycle.
 
-00:03:56.819 --> 00:04:00.126
+00:04:17.049 --> 00:04:20.355
 That is the main idea of high-resistance grounding.
 
-00:04:01.466 --> 00:04:04.623
+00:04:21.695 --> 00:04:24.853
 Since current tells us so little, we use voltage.
 
-00:04:04.863 --> 00:04:09.862
+00:04:25.093 --> 00:04:30.091
 Three voltage transformers, with grounded wye primaries, and secondaries
 
-00:04:09.862 --> 00:04:12.778
+00:04:30.091 --> 00:04:33.007
 connected in a delta with one corner open.
 
-00:04:13.358 --> 00:04:16.046
+00:04:33.587 --> 00:04:36.275
 In normal operation, the sum is zero.
 
-00:04:16.286 --> 00:04:19.806
+00:04:36.515 --> 00:04:40.035
 In a ground fault, the relay sees three times V zero.
 
-00:04:20.386 --> 00:04:27.085
-For VTs with sixty-nine point three volt secondaries, a solid fault gives two hundred eight volts.
+00:04:40.615 --> 00:04:41.981
+How much is that?
 
-00:04:27.325 --> 00:04:34.045
-The relay has to withstand that continuously, because it only alarms and the fault may stay for hours.
+00:04:42.221 --> 00:04:47.076
+For VTs with sixty-nine point three volt secondaries, a solid fault
 
-00:04:34.625 --> 00:04:39.873
+00:04:47.076 --> 00:04:50.989
+makes V zero equal to the full sixty-nine point three.
+
+00:04:51.229 --> 00:04:53.959
+Three times that is two hundred eight volts.
+
+00:04:54.199 --> 00:05:00.706
+The relay has to withstand it continuously, because it only alarms and the fault may stay for hours.
+
+00:05:01.286 --> 00:05:06.534
 A resistor across the delta stabilizes the neutral and damps ferroresonance.
 
-00:04:40.453 --> 00:04:44.851
+00:05:07.114 --> 00:05:11.513
 With wye secondaries, three voltmeters or lamps show which phase is
 
-00:04:44.851 --> 00:04:48.922
+00:05:11.513 --> 00:05:15.583
 faulted: that one goes dim, and the other two become brighter.
 
-00:04:50.262 --> 00:04:57.537
+00:05:16.923 --> 00:05:24.198
 A cheaper scheme uses a single VT from one phase to ground, with an under and an overvoltage relay.
 
-00:04:58.117 --> 00:05:01.743
+00:05:24.778 --> 00:05:28.405
 If the fault is on that phase, voltage drops to zero.
 
-00:05:01.983 --> 00:05:06.037
+00:05:28.645 --> 00:05:32.698
 If it is on one of the others, it rises to one hundred twenty.
 
-00:05:06.277 --> 00:05:07.813
+00:05:32.938 --> 00:05:34.474
 Either gives an alarm.
 
-00:05:08.393 --> 00:05:09.950
+00:05:35.054 --> 00:05:36.611
 But there is a danger.
 
-00:05:10.190 --> 00:05:15.587
+00:05:36.851 --> 00:05:42.249
 An inductance connected to only one phase upsets the balance of the capacitances.
 
-00:05:16.167 --> 00:05:18.301
+00:05:42.829 --> 00:05:44.962
 This formula gives the voltage.
 
-00:05:18.541 --> 00:05:23.362
-If X c over X e approaches three, the voltage goes to infinity.
+00:05:45.202 --> 00:05:46.802
+Look at the denominator.
 
-00:05:23.602 --> 00:05:28.935
+00:05:47.042 --> 00:05:54.103
+If X c over X e approaches three, the denominator goes to zero, and the voltage to infinity.
+
+00:05:54.343 --> 00:05:59.677
 Saturation limits it, but the point of ground can move far outside of the triangle.
 
-00:05:29.515 --> 00:05:33.761
-With a ratio of one and a half, voltage doubles without any fault.
+00:06:00.257 --> 00:06:06.934
+With a ratio of one and a half, the denominator is one and a half, and voltage doubles without any fault.
 
-00:05:34.001 --> 00:05:36.134
+00:06:07.174 --> 00:06:09.307
 This is called neutral inversion.
 
-00:05:36.374 --> 00:05:41.665
+00:06:09.547 --> 00:06:14.838
 A loading resistor on the secondary prevents it, so never use this scheme without one.
 
-00:05:43.005 --> 00:05:46.141
+00:06:16.178 --> 00:06:19.314
 Now to high-impedance grounding, with two forms.
 
-00:05:46.381 --> 00:05:52.759
+00:06:19.554 --> 00:06:25.933
 The first is resonant grounding, with a tuned reactor in the neutral, also called a Petersen coil.
 
-00:05:52.999 --> 00:05:56.861
+00:06:26.173 --> 00:06:30.034
 Its inductive current is opposite to the capacitive current.
 
-00:05:57.441 --> 00:06:03.734
-Since the neutral carries three I zero, the reactor should be one third of the capacitive reactance.
+00:06:30.614 --> 00:06:32.427
+How large must it be?
 
-00:06:04.314 --> 00:06:10.415
+00:06:32.667 --> 00:06:37.723
+The neutral carries three I zero, and the capacitance of each phase only one.
+
+00:06:37.963 --> 00:06:43.745
+For the two currents to be equal, the reactor should be one third of the capacitive reactance.
+
+00:06:44.325 --> 00:06:50.426
 For our plant, one third of fifty-nine hundred is about nineteen hundred sixty-five ohms.
 
-00:06:10.655 --> 00:06:15.562
-The two currents cancel in the fault, and the arc usually goes out by itself.
+00:06:50.666 --> 00:06:57.429
+Phase voltage over that gives four point one amps, the same as the capacitive current but opposite.
 
-00:06:16.142 --> 00:06:20.410
+00:06:57.669 --> 00:07:02.042
+The two cancel in the fault, and the arc usually goes out by itself.
+
+00:07:02.622 --> 00:07:06.890
 However, the voltage on the healthy phases still rises to line to
 
-00:06:20.410 --> 00:06:24.547
+00:07:06.890 --> 00:07:11.027
 line, and the coil has to be adjusted when the network changes.
 
-00:06:25.127 --> 00:06:28.690
+00:07:11.607 --> 00:07:15.170
 It is popular on overhead networks in parts of Europe.
 
-00:06:28.930 --> 00:06:32.813
+00:07:15.410 --> 00:07:19.293
 In North America it is rare, except for some generators.
 
-00:06:34.153 --> 00:06:36.947
+00:07:20.633 --> 00:07:23.427
 The second form is high-resistance grounding.
 
-00:06:37.187 --> 00:06:42.819
+00:07:23.667 --> 00:07:29.299
 The rule: resistive current equal to, or a bit larger than, the charging current.
 
-00:06:43.059 --> 00:06:45.705
+00:07:29.539 --> 00:07:32.185
 Then the resistor can drain the trapped charge.
 
-00:06:46.285 --> 00:06:50.928
+00:07:32.765 --> 00:07:37.408
 Fault current is typically one to ten amps, and transient overvoltages
 
-00:06:50.928 --> 00:06:54.178
+00:07:37.408 --> 00:07:40.658
 are limited to about two and a half times normal.
 
-00:06:54.758 --> 00:06:58.794
+00:07:41.238 --> 00:07:45.274
 The resistive and capacitive parts are at ninety degrees, so the
 
-00:06:58.794 --> 00:07:01.947
+00:07:45.274 --> 00:07:48.427
 total is the square root of two times one of them.
 
-00:07:02.527 --> 00:07:04.063
+00:07:49.007 --> 00:07:50.543
 There are two arrangements.
 
-00:07:04.303 --> 00:07:10.415
+00:07:50.783 --> 00:07:56.895
 If there is one neutral that is always in service, put the resistor there, usually through
 
-00:07:10.415 --> 00:07:16.527
+00:07:56.895 --> 00:08:03.007
 a distribution transformer, as a small resistor at low voltage is cheaper and more robust.
 
-00:07:16.767 --> 00:07:22.655
+00:08:03.247 --> 00:08:09.135
 If there is no such neutral, use three transformers with the resistor across the broken delta.
 
-00:07:23.235 --> 00:07:26.329
+00:08:09.715 --> 00:08:12.809
 The healthy phases still see line to line voltage.
 
-00:07:26.569 --> 00:07:27.998
+00:08:13.049 --> 00:08:14.478
 That does not change.
 
-00:07:29.338 --> 00:07:34.479
+00:08:15.818 --> 00:08:20.959
 Example one: a two hundred megavolt-amp generator at twenty kV.
 
-00:07:34.719 --> 00:07:39.482
+00:08:21.199 --> 00:08:26.279
+Our plan: find the capacitance, choose the resistor to match it, find the
+
+00:08:26.279 --> 00:08:31.567
+fault current, and then size the real resistor on the transformer secondary.
+
+00:08:31.807 --> 00:08:36.570
 Adding the capacitances of the windings, surge capacitor, leads
 
-00:07:39.482 --> 00:07:44.170
+00:08:36.570 --> 00:08:41.258
 and transformers gives zero point three microfarads per phase.
 
-00:07:44.410 --> 00:07:47.653
+00:08:41.498 --> 00:08:44.741
 The surge capacitor is often the largest part.
 
-00:07:48.233 --> 00:07:51.731
-The capacitive reactance is eighty-eight hundred ohms.
+00:08:45.321 --> 00:08:46.281
+Step one.
 
-00:07:51.971 --> 00:07:58.478
-The resistor in the neutral, seen from the primary, should be one third: twenty-nine hundred forty-seven.
+00:08:46.521 --> 00:08:50.062
+One over omega C is eighty-eight hundred ohms.
 
-00:07:59.058 --> 00:08:02.905
+00:08:50.302 --> 00:08:53.477
+The resistor in the neutral, seen from the primary,
+
+00:08:53.477 --> 00:08:57.150
+should be one third of it: twenty-nine hundred forty-seven.
+
+00:08:57.730 --> 00:08:58.733
+Step two.
+
+00:08:58.973 --> 00:09:02.820
 For a solid fault at the terminals, the full phase voltage
 
-00:08:02.905 --> 00:08:06.951
+00:09:02.820 --> 00:09:06.866
 appears on the resistor, and gives three point nine two amps.
 
-00:08:07.191 --> 00:08:09.175
-The capacitances give the same.
+00:09:07.106 --> 00:09:10.690
+The capacitances give the same, ninety degrees apart.
 
-00:08:09.415 --> 00:08:11.250
-Together, five and a half amps.
+00:09:10.930 --> 00:09:14.471
+Times root two, that is five and a half amps in the fault.
 
-00:08:11.490 --> 00:08:15.159
+00:09:14.711 --> 00:09:18.381
 Compare that with thousands of amps for a grounded generator.
 
-00:08:15.739 --> 00:08:20.631
-With a distribution transformer of twenty kV to two hundred forty
+00:09:18.961 --> 00:09:20.027
+Step three.
 
-00:08:20.631 --> 00:08:25.147
-volts, the actual resistor is only zero point four two ohms.
+00:09:20.267 --> 00:09:24.196
+The distribution transformer goes from twenty kV to two
 
-00:08:25.727 --> 00:08:29.868
-On the secondary, there are one hundred thirty-nine volts for the
+00:09:24.196 --> 00:09:28.267
+hundred forty volts, a ratio of eighty-three point three.
 
-00:08:29.868 --> 00:08:34.965
-ground relay, three hundred twenty-seven amps, and forty-five kilowatts of heat.
+00:09:28.507 --> 00:09:36.123
+Resistance changes with the square of the ratio, so the actual resistor is only zero point four two ohms.
 
-00:08:35.205 --> 00:08:39.151
+00:09:36.703 --> 00:09:38.730
+Step four, the secondary side.
+
+00:09:38.970 --> 00:09:44.623
+The voltage divided by the ratio is one hundred thirty-nine volts for the ground relay.
+
+00:09:44.863 --> 00:09:48.895
+The current times the ratio is three hundred twenty-seven amps.
+
+00:09:49.135 --> 00:09:51.994
+Their product is forty-five kilowatts of heat.
+
+00:09:52.234 --> 00:09:56.181
 Since the generator will be tripped, a short-time rating is enough.
 
-00:08:40.491 --> 00:08:42.603
+00:09:57.521 --> 00:09:59.633
 Why is this so hard to picture?
 
-00:08:42.843 --> 00:08:46.998
-Because normal charging current, one point three amps in each
+00:09:59.873 --> 00:10:02.262
+Because of the normal charging current.
 
-00:08:46.998 --> 00:08:50.267
-phase, is of the same size as the fault current.
+00:10:02.502 --> 00:10:07.183
+Phase voltage over the capacitive reactance is one point three amps
 
-00:08:50.507 --> 00:08:52.534
+00:10:07.183 --> 00:10:10.886
+in each phase, of the same size as the fault current.
+
+00:10:11.126 --> 00:10:13.153
 So the two must be superimposed.
 
-00:08:53.114 --> 00:08:57.893
+00:10:13.733 --> 00:10:18.511
 Think of the fault as an added voltage source, which brings phase a to zero.
 
-00:08:58.133 --> 00:09:00.863
+00:10:18.751 --> 00:10:21.482
 The capacitive current of phase a disappears.
 
-00:09:01.443 --> 00:09:09.507
-The capacitances of b and c now have line to line voltage, so each current rises to two point two six amps.
+00:10:22.062 --> 00:10:26.740
+The capacitances of b and c now have line to line voltage, so
 
-00:09:09.747 --> 00:09:14.462
-They are sixty degrees apart, so they add up to three point nine two amps.
+00:10:26.740 --> 00:10:31.342
+each current rises by root three, to two point two six amps.
 
-00:09:15.042 --> 00:09:21.143
+00:10:31.582 --> 00:10:38.686
+They are sixty degrees apart, so together they are again root three times larger: three point nine two amps.
+
+00:10:39.266 --> 00:10:45.367
 This current returns through the earth and enters phase a at the fault, together with the resistor current.
 
-00:09:21.383 --> 00:09:27.570
+00:10:45.607 --> 00:10:51.794
 That is why the fault carries five and a half amps, though the generator's phase current hardly changes.
 
-00:09:28.150 --> 00:09:31.243
+00:10:52.374 --> 00:10:55.467
 A phase overcurrent relay notices nothing.
 
-00:09:31.483 --> 00:09:34.385
+00:10:55.707 --> 00:10:58.609
 We need a voltage relay across the resistor.
 
-00:09:34.625 --> 00:09:39.275
+00:10:58.849 --> 00:11:03.499
 In chapter eight, we see how to protect one hundred percent of the winding.
 
-00:09:40.615 --> 00:09:47.079
+00:11:04.839 --> 00:11:11.303
 Example two: an industrial system that has both a utility supply and its own generator.
 
-00:09:47.319 --> 00:09:49.261
+00:11:11.543 --> 00:11:13.485
 Either one may be out of service.
 
-00:09:49.501 --> 00:09:54.685
+00:11:13.725 --> 00:11:18.909
 If the only ground is on the source that is out, the system becomes ungrounded.
 
-00:09:54.925 --> 00:09:59.127
+00:11:19.149 --> 00:11:23.351
 So ground the bus itself, with three distribution transformers.
 
-00:09:59.707 --> 00:10:04.729
-Total capacitance is zero point four five microfarads, so charging
+00:11:23.931 --> 00:11:25.979
+Step one: the charging current.
 
-00:10:04.729 --> 00:10:08.305
-current is one point three five amps per phase.
+00:11:26.219 --> 00:11:32.171
+Total capacitance is zero point four five microfarads, the same plant as before.
 
-00:10:08.885 --> 00:10:13.783
-For a resistor across the broken delta, the required secondary value
+00:11:32.411 --> 00:11:37.425
+Phase voltage over the reactance is one point three five amps per phase.
 
-00:10:13.783 --> 00:10:18.826
-is three times the capacitive reactance, over the turns ratio squared.
+00:11:38.005 --> 00:11:39.626
+Step two: the resistor.
 
-00:10:19.406 --> 00:10:23.578
-With transformers of thirteen eight hundred to one hundred twenty
+00:11:39.866 --> 00:11:42.405
+It should again match the charging current.
 
-00:10:23.578 --> 00:10:26.723
-volts, the resistor is one point three four ohms.
+00:11:42.645 --> 00:11:47.681
+Seen through three transformers in broken delta, the required value is
 
-00:10:27.303 --> 00:10:34.109
-In a fault, it has two hundred eight volts across it, one hundred fifty-five amps, and thirty-two kilowatts.
+00:11:47.681 --> 00:11:52.501
+three times the capacitive reactance, over the turns ratio squared.
 
-00:10:34.349 --> 00:10:41.239
-Each transformer must be rated about nineteen kV A, continuously if the fault only alarms.
+00:11:53.081 --> 00:11:58.570
+With transformers of thirteen eight hundred to one hundred twenty volts, the ratio
 
-00:10:41.819 --> 00:10:44.827
-Total fault current is five point seven amps.
+00:11:58.570 --> 00:12:03.257
+is one hundred fifteen, and the resistor is one point three four ohms.
 
-00:10:45.067 --> 00:10:52.193
+00:12:03.837 --> 00:12:05.351
+Step three: the ratings.
+
+00:12:05.591 --> 00:12:12.205
+In a fault, the broken delta shows three times phase voltage over the ratio, two hundred eight volts.
+
+00:12:12.445 --> 00:12:19.122
+Over one point three four ohms, that is one hundred fifty-five amps, and thirty-two kilowatts.
+
+00:12:19.362 --> 00:12:24.594
+Each transformer sees line to line voltage and the charging current:
+
+00:12:24.594 --> 00:12:29.133
+about nineteen kV A, continuously if the fault only alarms.
+
+00:12:29.713 --> 00:12:31.633
+Step four: the fault current.
+
+00:12:31.873 --> 00:12:36.411
+Three times one point three five for the capacitances, the same
+
+00:12:36.411 --> 00:12:40.662
+for the resistor, at ninety degrees: five point seven amps.
+
+00:12:40.902 --> 00:12:48.027
 The plant can continue while the fault is located, for example with a pulsing resistor and a clip-on ammeter.
 
-00:10:53.533 --> 00:10:55.517
+00:12:49.367 --> 00:12:51.351
 Some places need special care.
 
-00:10:55.757 --> 00:11:02.541
+00:12:51.591 --> 00:12:58.375
 In mines, big machines hang on trailing cables, on wet ground, with people touching their frames.
 
-00:11:03.121 --> 00:11:08.146
+00:12:58.955 --> 00:13:03.980
 There, fault current is limited to between twenty-five and fifty amps, and
 
-00:11:08.146 --> 00:11:13.510
+00:13:03.980 --> 00:13:09.345
 each cable includes a safety ground conductor, with resistance below four ohms.
 
-00:11:14.090 --> 00:11:18.008
+00:13:09.925 --> 00:13:13.487
+The frame voltage is simply current times resistance.
+
+00:13:13.727 --> 00:13:17.682
 With thirty-seven and a half amps and two ohms, the frame
 
-00:11:18.008 --> 00:11:22.133
-rises to seventy-five volts, below the limit of one hundred.
+00:13:17.682 --> 00:13:22.261
+rises to seventy-five volts, below the usual limit of one hundred.
 
-00:11:22.713 --> 00:11:24.974
+00:13:22.841 --> 00:13:25.102
 But what if that ground conductor breaks?
 
-00:11:25.214 --> 00:11:28.051
+00:13:25.342 --> 00:13:28.179
 A small pilot current runs through it constantly.
 
-00:11:28.291 --> 00:11:33.134
+00:13:28.419 --> 00:13:33.262
 If it is interrupted, the supply is tripped immediately, before there is any fault.
 
-00:11:33.714 --> 00:11:37.938
+00:13:33.842 --> 00:13:38.066
 The safety ground bed is separate from the station ground, so that
 
-00:11:37.938 --> 00:11:41.714
+00:13:38.066 --> 00:13:41.842
 high voltage faults at the station do not raise the frames.
 
-00:11:41.954 --> 00:11:44.557
+00:13:42.082 --> 00:13:44.685
 And every ground fault trips without delay.
 
-00:11:45.897 --> 00:11:51.230
+00:13:46.025 --> 00:13:51.358
 Next on the scale is low-impedance grounding: between fifty and six hundred amps.
 
-00:11:51.470 --> 00:11:56.696
+00:13:51.598 --> 00:13:56.824
 This is enough for ordinary overcurrent relays to work selectively, but little
 
-00:11:56.696 --> 00:12:00.985
+00:13:56.824 --> 00:14:01.113
 enough to limit damage, for example in motor and generator iron.
 
-00:12:01.565 --> 00:12:07.943
+00:14:01.693 --> 00:14:08.071
 With enough current, feeder relays can distinguish which feeder is faulty, and trip only that one.
 
-00:12:08.523 --> 00:12:12.641
+00:14:08.651 --> 00:14:12.769
 The impedance is placed in the neutral of the supply transformer.
 
-00:12:12.881 --> 00:12:16.913
+00:14:13.009 --> 00:14:17.041
 It is typical for medium voltage plants with large motors.
 
-00:12:17.493 --> 00:12:22.698
+00:14:17.621 --> 00:14:22.826
 And if the source is a delta winding, without any neutral, you have to create one.
 
-00:12:22.938 --> 00:12:28.634
+00:14:23.066 --> 00:14:28.762
 Use a small wye-delta transformer, only for grounding, or a zigzag transformer.
 
-00:12:29.974 --> 00:12:31.958
+00:14:30.102 --> 00:14:32.086
 The zigzag is a clever unit.
 
-00:12:32.198 --> 00:12:37.339
+00:14:32.326 --> 00:14:37.467
 Each phase passes through windings on two different cores, in opposite directions.
 
-00:12:37.919 --> 00:12:41.247
+00:14:38.047 --> 00:14:41.375
 Zero-sequence currents are equal in all phases.
 
-00:12:41.487 --> 00:12:46.223
+00:14:41.615 --> 00:14:46.351
 On each core, the current of one phase cancels the ampere-turns of the next.
 
-00:12:46.463 --> 00:12:52.543
+00:14:46.591 --> 00:14:52.671
 The core has no flux, and the current flows easily, limited only by leakage reactance.
 
-00:12:53.123 --> 00:12:56.814
+00:14:53.251 --> 00:14:56.942
 Positive or negative sequence currents do not cancel.
 
-00:12:57.054 --> 00:12:59.742
+00:14:57.182 --> 00:14:59.870
 To them, the unit looks like an open circuit.
 
-00:13:00.322 --> 00:13:04.551
+00:15:00.450 --> 00:15:04.679
 Each winding sees zero point eight six six of phase voltage, so
 
-00:13:04.551 --> 00:13:08.578
+00:15:04.679 --> 00:15:08.706
 the unit is smaller than a wye-delta bank for the same duty.
 
-00:13:09.158 --> 00:13:12.273
+00:15:09.286 --> 00:15:12.401
 A resistor in its neutral is commonly added.
 
-00:13:12.513 --> 00:13:16.243
+00:15:12.641 --> 00:15:16.371
 And be careful: if the grounding transformer trips while
 
-00:13:16.243 --> 00:13:20.107
+00:15:16.371 --> 00:15:20.235
 the system remains energized, you are suddenly ungrounded.
 
-00:13:21.447 --> 00:13:22.791
+00:15:21.575 --> 00:15:22.919
 Example three.
 
-00:13:23.031 --> 00:13:29.346
+00:15:23.159 --> 00:15:29.474
 A twenty-five megavolt-amp transformer, nine percent, from a nine hundred MVA source.
 
-00:13:29.586 --> 00:13:33.042
+00:15:29.714 --> 00:15:33.170
 We want to limit ground fault current to five hundred amps.
 
-00:13:33.622 --> 00:13:39.441
-Positive and negative reactances are zero point one one eight, and zero-sequence
+00:15:33.410 --> 00:15:38.734
+The plan: find the total impedance that lets five hundred amps flow, subtract
 
-00:13:39.441 --> 00:13:44.459
-is zero point zero nine, because the delta winding blocks the source.
+00:15:38.734 --> 00:15:43.159
+what the system already has, and the rest goes into the neutral.
 
-00:13:44.699 --> 00:13:47.089
+00:15:43.739 --> 00:15:45.489
+Step one: base values.
+
+00:15:45.729 --> 00:15:51.107
+On twenty-five MVA and thirteen point eight kV, base current is one
+
+00:15:51.107 --> 00:15:56.886
+thousand forty-six amps, and base impedance is seven point six two ohms.
+
+00:15:57.466 --> 00:15:58.959
+Step two: the system.
+
+00:15:59.199 --> 00:16:04.839
+The source is twenty-five over nine hundred, plus the transformer's zero point
+
+00:16:04.839 --> 00:16:09.973
+zero nine: zero point one one eight for positive and negative sequence.
+
+00:16:10.213 --> 00:16:16.506
+Zero-sequence is only zero point zero nine, because the delta winding blocks the source.
+
+00:16:16.746 --> 00:16:19.135
 The sum is zero point three two six.
 
-00:13:47.669 --> 00:13:53.813
+00:16:19.715 --> 00:16:21.273
+Step three: what we need.
+
+00:16:21.513 --> 00:16:27.657
 Five hundred amps is three I zero, so I zero is zero point one five nine per unit.
 
-00:13:54.053 --> 00:13:56.975
-The total impedance must be six point two eight.
+00:16:27.897 --> 00:16:32.483
+One over that gives the total impedance: six point two eight per unit.
 
-00:13:57.555 --> 00:14:04.851
-With a reactor, we subtract directly: five point nine five for three X, giving fifteen point one ohms.
+00:16:33.823 --> 00:16:35.573
+Step four, with a reactor.
 
-00:14:05.431 --> 00:14:09.570
-With a resistor, combine by squares: fifteen point nine ohms.
+00:16:35.813 --> 00:16:40.463
+It is the same kind of impedance as the system, so we subtract directly.
 
-00:14:10.150 --> 00:14:16.614
+00:16:40.703 --> 00:16:45.418
+What remains is three times X, because the neutral carries three I zero.
+
+00:16:45.658 --> 00:16:48.922
+Divide by three: one point nine eight per unit.
+
+00:16:49.162 --> 00:16:52.789
+Times base impedance, that is fifteen point one ohms.
+
+00:16:53.369 --> 00:16:59.449
+With a resistor, resistance and reactance are at ninety degrees, so we subtract the squares.
+
+00:16:59.689 --> 00:17:05.811
+Again divide by three: two point zero nine per unit, or fifteen point nine ohms.
+
+00:17:06.391 --> 00:17:12.855
 And notice the shortcut: phase voltage over desired current gives the same fifteen point nine.
 
-00:14:16.854 --> 00:14:19.051
+00:17:13.095 --> 00:17:15.293
 The system itself hardly matters.
 
-00:14:19.291 --> 00:14:22.598
+00:17:15.533 --> 00:17:18.839
 The neutral impedance alone determines the current.
 
-00:14:23.938 --> 00:14:28.077
+00:17:20.179 --> 00:17:24.318
 At the end of the scale is solid grounding: a direct connection.
 
-00:14:28.317 --> 00:14:33.474
+00:17:24.558 --> 00:17:29.715
 A system is called effectively grounded when X zero over X one is
 
-00:14:33.474 --> 00:14:37.362
+00:17:29.715 --> 00:17:33.603
 at most three, and R zero over X one at most one.
 
-00:14:37.942 --> 00:14:43.019
+00:17:34.183 --> 00:17:39.261
 Then the healthy phases stay below about eighty percent of line to line voltage.
 
-00:14:43.259 --> 00:14:47.675
+00:17:39.501 --> 00:17:43.917
 That allows cheaper insulation, which matters most at high voltage.
 
-00:14:48.255 --> 00:14:53.461
+00:17:44.497 --> 00:17:49.702
 Fault currents are high and vary with location, so that relays can be selective.
 
-00:14:53.701 --> 00:14:55.770
+00:17:49.942 --> 00:17:52.011
 But the faults must be cleared promptly.
 
-00:14:56.350 --> 00:15:00.544
+00:17:52.591 --> 00:17:56.786
 This is the standard for transmission, and for public distribution,
 
-00:15:00.544 --> 00:15:03.987
+00:17:56.786 --> 00:18:00.229
 where fast tripping of every ground fault is essential.
 
-00:15:05.327 --> 00:15:08.506
+00:18:01.569 --> 00:18:04.747
 Take our example without any neutral impedance.
 
-00:15:08.746 --> 00:15:12.714
-The ground fault at the bus is ninety-six hundred forty amps.
+00:18:04.987 --> 00:18:10.086
+The formulas stay the same, only the term with the neutral resistor disappears.
 
-00:15:12.954 --> 00:15:17.026
+00:18:10.326 --> 00:18:14.401
+Now only the three reactances of the system limit the current.
+
+00:18:14.981 --> 00:18:18.774
+The ground fault at the bus is three times base current
+
+00:18:18.774 --> 00:18:22.981
+over zero point three two six: about ninety-six hundred amps.
+
+00:18:23.221 --> 00:18:27.292
 That is nineteen times larger than before, and more than the
 
-00:15:17.026 --> 00:15:20.826
+00:18:27.292 --> 00:18:31.093
 three-phase fault, because X zero is smaller than X one.
 
-00:15:21.406 --> 00:15:24.905
+00:18:31.673 --> 00:18:35.171
 Near the transformer, ground faults can be the largest.
 
-00:15:25.145 --> 00:15:31.587
+00:18:35.411 --> 00:18:41.854
 Along the feeder this reverses, as line zero-sequence reactance is about three times larger.
 
-00:15:32.167 --> 00:15:39.271
-Five miles out, the three-phase fault is about two thousand amps, while the ground fault is thirteen hundred.
+00:18:42.094 --> 00:18:44.014
+Let us see it five miles out.
 
-00:15:39.851 --> 00:15:46.699
-Now with twenty ohms of contact resistance, only three hundred eighty amps: about the same as load.
+00:18:44.594 --> 00:18:49.330
+The line adds three ohms of positive, and ten ohms of zero sequence.
 
-00:15:46.939 --> 00:15:52.955
+00:18:49.570 --> 00:18:53.346
+Divide by the base impedance, and add them to the system.
+
+00:18:53.586 --> 00:18:57.139
+Then the same two formulas give about two thousand amps for
+
+00:18:57.139 --> 00:19:01.053
+the three-phase fault, and thirteen hundred for the ground fault.
+
+00:19:01.633 --> 00:19:04.555
+Now add twenty ohms of contact resistance.
+
+00:19:04.795 --> 00:19:09.190
+It enters as three R F, at a right angle to the reactances.
+
+00:19:09.430 --> 00:19:13.803
+The result is only three hundred eighty amps: about the same as load.
+
+00:19:14.043 --> 00:19:20.059
 This is why distribution is usually solidly grounded: you need all the current you can get.
 
-00:15:53.195 --> 00:15:56.161
+00:19:20.299 --> 00:19:23.265
 A neutral impedance would reduce it even more.
 
-00:15:57.501 --> 00:16:00.615
+00:19:24.605 --> 00:19:27.719
 Ground directional relays use three V zero.
 
-00:16:00.855 --> 00:16:02.306
+00:19:27.959 --> 00:19:29.410
 How large is it?
 
-00:16:02.546 --> 00:16:06.620
+00:19:29.650 --> 00:19:33.724
 In a solidly grounded system, for a fault at the relay, phase
 
-00:16:06.620 --> 00:16:10.226
+00:19:33.724 --> 00:19:37.330
 a goes to zero, and the other two stay about the same.
 
-00:16:10.466 --> 00:16:12.941
+00:19:37.570 --> 00:19:40.045
 So the sum is one times phase voltage.
 
-00:16:13.521 --> 00:16:17.382
+00:19:40.625 --> 00:19:44.486
 In an ungrounded system it is three times that, as we saw.
 
-00:16:17.962 --> 00:16:24.405
+00:19:45.066 --> 00:19:51.509
 So the same broken delta gives sixty-nine volts in one system and two hundred eight in the other.
 
-00:16:24.645 --> 00:16:28.357
+00:19:51.749 --> 00:19:55.461
 Always check which system your relay is intended for.
 
-00:16:28.937 --> 00:16:34.142
+00:19:56.041 --> 00:20:01.246
 V zero is highest at the fault, and small near strong grounded transformers.
 
-00:16:34.382 --> 00:16:39.651
+00:20:01.486 --> 00:20:06.755
 There, polarization by neutral current or by negative sequence may be better.
 
-00:16:40.991 --> 00:16:43.317
+00:20:08.095 --> 00:20:10.421
 Ferroresonance is a strange effect.
 
-00:16:43.557 --> 00:16:48.325
+00:20:10.661 --> 00:20:15.429
 It occurs if a capacitance is in series with the magnetizing inductance of
 
-00:16:48.325 --> 00:16:52.965
+00:20:15.429 --> 00:20:20.069
 a lightly loaded transformer, and there is little resistance to damp it.
 
-00:16:53.545 --> 00:16:59.390
+00:20:20.649 --> 00:20:26.494
 The core jumps in and out of saturation, sometimes regularly and sometimes randomly.
 
-00:16:59.630 --> 00:17:04.835
+00:20:26.734 --> 00:20:31.939
 Voltage can reach several times normal, with loud noise and failed arresters.
 
-00:17:05.415 --> 00:17:10.450
+00:20:32.519 --> 00:20:37.554
 The classic case: a cable feeds a transformer with an ungrounded primary.
 
-00:17:10.690 --> 00:17:13.357
+00:20:37.794 --> 00:20:40.461
 A lineman closes the first fused cutout.
 
-00:17:13.597 --> 00:17:20.167
+00:20:40.701 --> 00:20:47.271
 Current flows through the transformer windings, into the capacitance of the two phases that are still open.
 
-00:17:20.407 --> 00:17:23.735
+00:20:47.511 --> 00:20:50.839
 There it is: inductance in series with capacitance.
 
-00:17:24.315 --> 00:17:26.769
+00:20:51.419 --> 00:20:53.873
 Closing the second phase may make it worse.
 
-00:17:27.009 --> 00:17:28.737
+00:20:54.113 --> 00:20:55.841
 Closing the third ends it.
 
-00:17:29.317 --> 00:17:32.026
+00:20:56.421 --> 00:20:59.130
 Grounded transformers are not immune either.
 
-00:17:32.266 --> 00:17:38.190
+00:20:59.370 --> 00:21:05.294
 Capacitance between phases, ungrounded capacitor banks, or four and five-legged
 
-00:17:38.190 --> 00:17:42.314
+00:21:05.294 --> 00:21:09.418
 cores can couple an open phase with the energized ones.
 
-00:17:43.654 --> 00:17:45.083
+00:21:10.758 --> 00:21:12.187
 When should you worry?
 
-00:17:45.323 --> 00:17:50.938
+00:21:12.427 --> 00:21:18.042
 With small transformers, voltages above about fifteen kV, long cables,
 
-00:17:50.938 --> 00:17:55.350
+00:21:18.042 --> 00:21:22.454
 no load, and single-phase switching, or one blown fuse.
 
-00:17:55.930 --> 00:17:59.251
+00:21:23.034 --> 00:21:26.355
 There is a rule of thumb: the ratio of capacitive
 
-00:17:59.251 --> 00:18:03.589
+00:21:26.355 --> 00:21:30.693
 reactance to exciting reactance must be greater than a constant.
 
-00:18:03.829 --> 00:18:10.463
+00:21:30.933 --> 00:21:37.567
 Published values of the constant range from five to forty, so you see this is not an exact science.
 
-00:18:11.043 --> 00:18:12.707
+00:21:38.147 --> 00:21:39.811
 The remedies are practical.
 
-00:18:12.947 --> 00:18:15.273
+00:21:40.051 --> 00:21:42.377
 Use three-phase switching devices.
 
-00:18:15.513 --> 00:18:20.078
+00:21:42.617 --> 00:21:47.182
 Or switch directly at the transformer, so that no cable is included.
 
-00:18:20.658 --> 00:18:24.775
+00:21:47.762 --> 00:21:51.879
 Leave a few percent of resistive load connected during switching.
 
-00:18:25.015 --> 00:18:29.303
+00:21:52.119 --> 00:21:56.407
 Use grounded wye primaries, preferably with single-phase units.
 
-00:18:29.543 --> 00:18:31.058
+00:21:56.647 --> 00:21:58.162
 And limit cable length.
 
-00:18:32.398 --> 00:18:36.217
+00:21:59.502 --> 00:22:03.321
 Ferroresonance also occurs in very high voltage systems.
 
-00:18:36.457 --> 00:18:40.169
+00:22:03.561 --> 00:22:07.273
 One case: two parallel five hundred kV lines.
 
-00:18:40.409 --> 00:18:45.998
+00:22:07.513 --> 00:22:13.102
 One is switched off, but the other, still live, feeds it through the capacitance between them.
 
-00:18:46.238 --> 00:18:50.419
+00:22:13.342 --> 00:22:17.523
 This resonates with the transformers or reactors left connected.
 
-00:18:50.999 --> 00:18:56.439
+00:22:18.103 --> 00:22:23.543
 Another case: breakers with several contacts have grading capacitors in parallel.
 
-00:18:56.679 --> 00:19:02.611
+00:22:23.783 --> 00:22:29.715
 When a bus section is disconnected by these breakers, it is still coupled through the capacitors
 
-00:19:02.611 --> 00:19:07.431
+00:22:29.715 --> 00:22:34.535
 to the live side, and they resonate with the magnetic VTs on the dead section.
 
-00:19:08.011 --> 00:19:11.510
+00:22:35.115 --> 00:22:38.614
 It may occur at sixty hertz, or at one third of it.
 
-00:19:11.750 --> 00:19:14.566
+00:22:38.854 --> 00:22:41.670
 A VT may overheat and fail violently.
 
-00:19:15.146 --> 00:19:20.017
+00:22:42.250 --> 00:22:47.121
 Remedies: damping resistors in the VT secondary, capacitive VTs in
 
-00:19:20.017 --> 00:19:24.298
+00:22:47.121 --> 00:22:51.402
 place of magnetic ones, or a different switching sequence.
 
-00:19:25.638 --> 00:19:28.326
+00:22:52.742 --> 00:22:55.430
 Now to the other kind of grounding: safety.
 
-00:19:28.566 --> 00:19:33.579
+00:22:55.670 --> 00:23:00.683
 A station is built on a mesh of buried conductors, bonded to every frame.
 
-00:19:33.819 --> 00:19:40.006
+00:23:00.923 --> 00:23:07.110
 The aim is not zero voltage, but equal voltage between any two points a person can touch.
 
-00:19:40.586 --> 00:19:45.396
+00:23:07.690 --> 00:23:12.500
 We speak of step voltage between the feet, of touch voltage between hand and
 
-00:19:45.396 --> 00:19:50.143
+00:23:12.500 --> 00:23:17.247
 feet, and of ground potential rise between the whole mat and distant earth.
 
-00:19:50.723 --> 00:19:54.094
+00:23:17.827 --> 00:23:21.198
 A body has about five hundred to two thousand ohms.
 
-00:19:54.334 --> 00:19:56.873
+00:23:21.438 --> 00:23:23.977
 A tenth of an amp through the chest can kill.
 
-00:19:57.113 --> 00:20:01.891
+00:23:24.217 --> 00:23:28.995
 The danger increases with time, so fast relays also save lives.
 
-00:20:02.471 --> 00:20:10.023
-Example: five thousand amps into a mat of half an ohm raises the whole station to twenty-five hundred volts.
+00:23:29.575 --> 00:23:35.037
+Example: ground potential rise is the current into the mat times its resistance.
 
-00:20:10.263 --> 00:20:14.061
+00:23:35.277 --> 00:23:41.485
+Five thousand amps into half an ohm raises the whole station to twenty-five hundred volts.
+
+00:23:41.725 --> 00:23:45.522
 Inside you feel nothing, because everything rises together.
 
-00:20:14.301 --> 00:20:17.693
+00:23:45.762 --> 00:23:49.154
 But a phone wire coming from outside is still at zero.
 
-00:20:17.933 --> 00:20:21.069
+00:23:49.394 --> 00:23:52.530
 That is why communication circuits need isolation.
 
-00:20:21.649 --> 00:20:25.382
+00:23:53.110 --> 00:23:56.843
 For equipment, always run a ground conductor with the supply.
 
-00:20:25.622 --> 00:20:30.209
+00:23:57.083 --> 00:24:01.670
 It keeps the frame voltage low, and gives the relay sufficient current.
 
-00:20:30.449 --> 00:20:32.475
+00:24:01.910 --> 00:24:03.937
 A ground rod alone does not.
 
-00:20:33.815 --> 00:20:36.141
+00:24:05.277 --> 00:24:07.602
 Let us put it all into one table.
 
-00:20:36.721 --> 00:20:43.334
+00:24:08.182 --> 00:24:14.795
 Ungrounded: very low current, full line voltage on healthy phases, dangerous transients.
 
-00:20:43.574 --> 00:20:45.665
+00:24:15.035 --> 00:24:17.126
 Not recommended for new systems.
 
-00:20:46.245 --> 00:20:48.186
+00:24:17.706 --> 00:24:19.647
 Resonant: almost no current.
 
-00:20:48.766 --> 00:20:52.158
+00:24:20.227 --> 00:24:23.619
 High resistance: low damage, limited transients.
 
-00:20:52.398 --> 00:20:56.921
+00:24:23.859 --> 00:24:28.382
 The choice for unit generators and for processes that must not stop.
 
-00:20:57.501 --> 00:21:01.383
+00:24:28.962 --> 00:24:32.845
 Low impedance: selective relaying with limited damage.
 
-00:21:01.623 --> 00:21:03.885
+00:24:33.085 --> 00:24:35.346
 The choice for medium voltage plants.
 
-00:21:04.465 --> 00:21:08.625
+00:24:35.926 --> 00:24:40.086
 And solid: high current, low overvoltage, fast tripping.
 
-00:21:08.865 --> 00:21:13.921
+00:24:40.326 --> 00:24:45.382
 The choice below one kV, in public distribution and in transmission.
 
-00:21:15.261 --> 00:21:19.442
+00:24:46.722 --> 00:24:50.903
 To close: neutral impedance trades current against overvoltage.
 
-00:21:20.022 --> 00:21:26.315
+00:24:51.483 --> 00:24:57.777
 In an ungrounded system the neutral moves, and healthy phases rise to one point seven three.
 
-00:21:26.895 --> 00:21:31.717
+00:24:58.357 --> 00:25:03.178
 For high resistance, make three R equal to the capacitive reactance.
 
-00:21:31.957 --> 00:21:36.287
+00:25:03.418 --> 00:25:07.749
 For low impedance, divide phase voltage by the current you want.
 
-00:21:36.867 --> 00:21:42.329
+00:25:08.329 --> 00:25:13.790
 And make sure that no single switching operation removes the only ground source.
 
-00:21:42.909 --> 00:21:47.666
+00:25:14.370 --> 00:25:19.127
 Practice: limit a four point one six kV system to two hundred amps.
 
-00:21:47.906 --> 00:21:50.871
+00:25:19.367 --> 00:25:22.333
 Phase voltage is twenty-four hundred volts.
 
-00:21:51.111 --> 00:21:53.757
+00:25:22.573 --> 00:25:25.218
 Divide by two hundred: twelve ohms.
 
-00:21:53.997 --> 00:21:58.840
+00:25:25.458 --> 00:25:30.301
 During the fault it dissipates four hundred eighty kilowatts, so it needs a
 
-00:21:58.840 --> 00:22:03.554
+00:25:30.301 --> 00:25:35.015
 short-time rating of, say, ten seconds, and relays that trip well before.
 
-00:22:03.794 --> 00:22:07.975
+00:25:35.255 --> 00:25:39.437
 With grounding understood, we are ready to protect real equipment.
 
-00:22:08.215 --> 00:22:09.645
+00:25:39.677 --> 00:25:41.106
 Next: generators.

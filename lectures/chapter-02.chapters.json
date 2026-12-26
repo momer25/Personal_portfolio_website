@@ -19,91 +19,91 @@
   ]
  },
  {
-  "t": 131.08,
+  "t": 144.15,
   "title": "Why engineers like it",
   "sections": [
    "2.3"
   ]
  },
  {
-  "t": 190.46,
+  "t": 203.53,
   "title": "Reminder: relations in a balanced three-phase circuit",
   "sections": [
    "2.4"
   ]
  },
  {
-  "t": 250.91,
+  "t": 274.25,
   "title": "Choosing the base quantities",
   "sections": [
    "2.5"
   ]
  },
  {
-  "t": 333.45,
+  "t": 366.1,
   "title": "Converting impedance in both directions",
   "sections": [
    "2.6"
   ]
  },
  {
-  "t": 377.69,
+  "t": 417.79,
   "title": "Why a transformer disappears in per unit",
   "sections": [
    "2.7"
   ]
  },
  {
-  "t": 424.45,
+  "t": 477.66,
   "title": "Worked example: a transformer bank",
   "sections": [
    "2.7.1"
   ]
  },
  {
-  "t": 494.06,
+  "t": 553.27,
   "title": "Generators",
   "sections": [
    "2.8"
   ]
  },
  {
-  "t": 549.82,
+  "t": 609.03,
   "title": "Overhead lines",
   "sections": [
    "2.9"
   ]
  },
  {
-  "t": 594.86,
+  "t": 654.07,
   "title": "Changing base",
   "sections": [
    "2.10"
   ]
  },
  {
-  "t": 645.75,
+  "t": 711.41,
   "title": "Example: only the MVA base changes",
   "sections": [
    "2.10.1"
   ]
  },
  {
-  "t": 691.38,
+  "t": 757.04,
   "title": "Example: the kV base changes as well",
   "sections": [
    "2.10.2"
   ]
  },
  {
-  "t": 750.3,
+  "t": 826.81,
   "title": "Finish the job: a three-phase fault at the end of the line",
   "sections": [
    "2.10.2"
   ]
  },
  {
-  "t": 800.75,
+  "t": 886.02,
   "title": "A second system: three equipment types, one feeder fault",
   "sections": [
    "2.6",
@@ -112,7 +112,16 @@
   ]
  },
  {
-  "t": 877.35,
+  "t": 935.69,
+  "title": "The second system: how large are the two fault currents?",
+  "sections": [
+   "2.6",
+   "2.7",
+   "2.10"
+  ]
+ },
+ {
+  "t": 990.91,
   "title": "Five mistakes to avoid",
   "sections": [
    "2.7",
@@ -120,7 +129,7 @@
   ]
  },
  {
-  "t": 919.15,
+  "t": 1032.71,
   "title": "What to remember from chapter 2",
   "sections": []
  }

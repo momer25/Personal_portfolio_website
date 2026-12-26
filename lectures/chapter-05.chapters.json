@@ -19,28 +19,28 @@
   ]
  },
  {
-  "t": 140.3,
+  "t": 146.64,
   "title": "Never open the secondary of an energized CT",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 194.52,
+  "t": 200.86,
   "title": "Voltage transformer circuit, and burden in ohms",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 247.74,
+  "t": 263.86,
   "title": "Choosing CTs for protection",
   "sections": [
    "5.3"
   ]
  },
  {
-  "t": 306.56,
+  "t": 322.68,
   "title": "Steady-state performance: the classic formula",
   "sections": [
    "5.4",
@@ -48,42 +48,42 @@
   ]
  },
  {
-  "t": 362.81,
+  "t": 391.83,
   "title": "Performance from the excitation curve",
   "sections": [
    "5.4.2"
   ]
  },
  {
-  "t": 431.03,
+  "t": 460.05,
   "title": "ANSI/IEEE accuracy classes: C, K and T",
   "sections": [
    "5.4.3"
   ]
  },
  {
-  "t": 510.79,
+  "t": 539.81,
   "title": "Two CTs in series or in parallel",
   "sections": [
    "5.4.3"
   ]
  },
  {
-  "t": 563.78,
+  "t": 592.79,
   "title": "IEC accuracy classes: reading 30 VA 5P20",
   "sections": [
    "5.4.4"
   ]
  },
  {
-  "t": 621.16,
+  "t": 650.18,
   "title": "How much burden does the CT see?",
   "sections": [
    "5.5"
   ]
  },
  {
-  "t": 690.1,
+  "t": 719.11,
   "title": "Example, step 1: choose the ratio",
   "sections": [
    "5.6",
@@ -91,7 +91,7 @@
   ]
  },
  {
-  "t": 733.89,
+  "t": 776.2,
   "title": "Steps 2 and 3: relay tap and total burden",
   "sections": [
    "5.6.2",
@@ -99,7 +99,7 @@
   ]
  },
  {
-  "t": 781.93,
+  "t": 824.24,
   "title": "Step 4: compare with the class C capability",
   "sections": [
    "5.6.4",
@@ -108,42 +108,42 @@
   ]
  },
  {
-  "t": 848.67,
+  "t": 890.98,
   "title": "The same check with the excitation curve",
   "sections": [
    "5.6.4.3"
   ]
  },
  {
-  "t": 891.97,
+  "t": 934.28,
   "title": "Ground relays: check at pickup, not at maximum",
   "sections": [
    "5.7"
   ]
  },
  {
-  "t": 941.34,
+  "t": 983.66,
   "title": "Example: the unfaulted CTs steal current",
   "sections": [
    "5.8"
   ]
  },
  {
-  "t": 1010.37,
+  "t": 1052.68,
   "title": "Flux summation: the ring CT",
   "sections": [
    "5.9"
   ]
  },
  {
-  "t": 1072.17,
+  "t": 1114.49,
   "title": "The DC component: a CT's hardest moment",
   "sections": [
    "5.10"
   ]
  },
  {
-  "t": 1139.96,
+  "t": 1182.28,
   "title": "How the secondary current looks, and how soon",
   "sections": [
    "5.10",
@@ -151,7 +151,7 @@
   ]
  },
  {
-  "t": 1205.94,
+  "t": 1248.26,
   "title": "Summary: AC saturation",
   "sections": [
    "5.11",
@@ -159,42 +159,42 @@
   ]
  },
  {
-  "t": 1270.54,
+  "t": 1312.86,
   "title": "Residual flux and subsidence current",
   "sections": [
    "5.12"
   ]
  },
  {
-  "t": 1333.17,
+  "t": 1375.49,
   "title": "Auxiliary CTs",
   "sections": [
    "5.13"
   ]
  },
  {
-  "t": 1380.1,
+  "t": 1422.41,
   "title": "Voltage transformers: magnetic and capacitive",
   "sections": [
    "5.14"
   ]
  },
  {
-  "t": 1443.16,
+  "t": 1485.48,
   "title": "VT connections, and what each can tell you",
   "sections": [
    "5.14"
   ]
  },
  {
-  "t": 1508.09,
+  "t": 1550.4,
   "title": "Optical sensors",
   "sections": [
    "5.15"
   ]
  },
  {
-  "t": 1576.92,
+  "t": 1619.24,
   "title": "Which input for which job?",
   "sections": [
    "5.15",
@@ -202,7 +202,7 @@
   ]
  },
  {
-  "t": 1615.27,
+  "t": 1657.59,
   "title": "What to remember from chapter 5",
   "sections": []
  }

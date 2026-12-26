@@ -34,14 +34,14 @@
   ]
  },
  {
-  "t": 190.34,
+  "t": 215.88,
   "title": "A phasor diagram needs a circuit diagram",
   "sections": [
    "3.2.4"
   ]
  },
  {
-  "t": 231.25,
+  "t": 256.79,
   "title": "Naming currents and voltages",
   "sections": [
    "3.2.5",
@@ -50,28 +50,28 @@
   ]
  },
  {
-  "t": 288.82,
+  "t": 314.36,
   "title": "Phasor diagram for R, L and C",
   "sections": [
    "3.2.6"
   ]
  },
  {
-  "t": 330.32,
+  "t": 355.86,
   "title": "A balanced three-phase system",
   "sections": [
    "3.3"
   ]
  },
  {
-  "t": 397.21,
+  "t": 422.75,
   "title": "Phasor rotation is not phase rotation",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 444.99,
+  "t": 470.53,
   "title": "Transformer polarity",
   "sections": [
    "3.5",
@@ -79,42 +79,42 @@
   ]
  },
  {
-  "t": 494.46,
+  "t": 520.0,
   "title": "Polarity on current transformers",
   "sections": [
    "3.5.1"
   ]
  },
  {
-  "t": 530.09,
+  "t": 555.63,
   "title": "Example: checking a wye-delta bank with the voltage rule",
   "sections": [
    "3.5.1"
   ]
  },
  {
-  "t": 582.9,
+  "t": 608.44,
   "title": "Relay polarity and directional units",
   "sections": [
    "3.5.2"
   ]
  },
  {
-  "t": 651.85,
+  "t": 677.39,
   "title": "Which voltage should a phase directional relay use?",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 708.43,
+  "t": 733.97,
   "title": "The 90\u00b0\u201360\u00b0 connection",
   "sections": [
    "3.6.1"
   ]
  },
  {
-  "t": 791.78,
+  "t": 823.0,
   "title": "Worked example: four currents, one relay",
   "sections": [
    "3.6",
@@ -122,42 +122,42 @@
   ]
  },
  {
-  "t": 849.45,
+  "t": 880.67,
   "title": "The classic phase connections compared",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 891.37,
+  "t": 922.59,
   "title": "Ground faults: voltage polarization with 3V0",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 962.45,
+  "t": 1005.38,
   "title": "Ground faults: current polarization",
   "sections": [
    "3.8"
   ]
  },
  {
-  "t": 1019.28,
+  "t": 1073.65,
   "title": "Other directional connections: watts, vars and power flow",
   "sections": [
    "3.9"
   ]
  },
  {
-  "t": 1063.75,
+  "t": 1118.12,
   "title": "Applying directional relays",
   "sections": [
    "3.10"
   ]
  },
  {
-  "t": 1124.08,
+  "t": 1178.45,
   "title": "What to remember from chapter 3",
   "sections": [
    "3.11"

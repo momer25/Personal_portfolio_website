@@ -168,914 +168,983 @@ And one very handy rule: one horsepower is about one kilovolt-ampere of input.
 00:04:07.921 --> 00:04:10.246
 Now we use this for an example motor.
 
-00:04:11.586 --> 00:04:17.325
-Our motor for this chapter has two thousand horsepower at four point one six kV.
+00:04:11.586 --> 00:04:19.522
+Our motor for this chapter has two thousand horsepower at four point one six kV, about two thousand kVA.
 
-00:04:17.565 --> 00:04:22.962
-About two thousand kVA, so two hundred seventy-eight amperes at full load.
+00:04:19.762 --> 00:04:24.154
+We will need four numbers all through the chapter: full load, starting
 
-00:04:23.542 --> 00:04:28.833
-Locked-rotor current six times this, one thousand six hundred sixty-five amperes.
+00:04:24.154 --> 00:04:28.295
+current, what the supply does to the start, and the largest fault.
 
-00:04:29.073 --> 00:04:33.702
-The corresponding reactance is one sixth, zero point one six seven.
+00:04:28.535 --> 00:04:30.669
+Let us calculate them one by one.
 
-00:04:34.282 --> 00:04:37.077
+00:04:31.249 --> 00:04:33.169
+Step one: full load current.
+
+00:04:33.409 --> 00:04:39.361
+Two thousand over root three times four point one six is two hundred seventy-eight amperes.
+
+00:04:39.941 --> 00:04:46.362
+Step two: the locked-rotor current is six times this, one thousand six hundred sixty-five amperes.
+
+00:04:46.602 --> 00:04:53.215
+The corresponding reactance is voltage over current: one sixth, zero point one six seven.
+
+00:04:53.795 --> 00:04:56.590
 At full voltage it starts in eight seconds.
 
-00:04:37.317 --> 00:04:40.453
+00:04:56.830 --> 00:04:59.966
 The hot motor survives a stall for fifteen seconds.
 
-00:04:41.033 --> 00:04:46.281
-It is fed by a five megavolt-ampere transformer with six percent impedance.
+00:05:00.546 --> 00:05:02.103
+Step three: the supply.
 
-00:04:46.521 --> 00:04:50.169
-On the motor's base that is zero point zero two four.
+00:05:02.343 --> 00:05:07.101
+It is a five megavolt-ampere transformer with six percent impedance.
 
-00:04:50.749 --> 00:04:54.077
-At the start, the voltage drops to eighty-seven percent.
+00:05:07.341 --> 00:05:12.802
+On the motor's base of two megavolt-amperes that is zero point zero two four.
 
-00:04:54.317 --> 00:04:57.767
-The current is five point two instead of six, and the
+00:05:13.382 --> 00:05:14.961
+Step four: the start.
 
-00:04:57.767 --> 00:05:01.933
-torque falls with the square of voltage, to seventy-six percent.
+00:05:15.201 --> 00:05:21.686
+Source and motor form a voltage divider, so the voltage at the motor drops to eighty-seven percent.
 
-00:05:02.173 --> 00:05:04.093
+00:05:21.926 --> 00:05:26.001
+The current is one over the sum, five point two instead of six.
+
+00:05:26.241 --> 00:05:30.401
+The torque falls with the square of voltage, to seventy-six percent.
+
+00:05:30.641 --> 00:05:32.561
 So the start becomes longer.
 
-00:05:04.673 --> 00:05:09.899
-And a three-phase fault at the motor terminals is eleven point six kilo-amperes.
+00:05:33.141 --> 00:05:36.362
+Step five: a three-phase fault at the motor terminals.
 
-00:05:10.139 --> 00:05:11.974
+00:05:36.602 --> 00:05:41.957
+Now only the source reactance limits the current: eleven point six kilo-amperes.
+
+00:05:42.197 --> 00:05:44.031
 We will use all these numbers.
 
-00:05:13.314 --> 00:05:18.093
+00:05:45.371 --> 00:05:50.150
 The general plan is: allow operation up to the limit but not beyond.
 
-00:05:18.333 --> 00:05:20.957
+00:05:50.390 --> 00:05:53.014
 An alarm first, if somebody can act.
 
-00:05:21.197 --> 00:05:22.519
+00:05:53.254 --> 00:05:54.577
 Trip if necessary.
 
-00:05:23.099 --> 00:05:28.582
+00:05:55.157 --> 00:06:00.639
 Heat is watched by elements forty-nine and fifty-one, and unbalance by forty-six.
 
-00:05:29.162 --> 00:05:35.007
+00:06:01.219 --> 00:06:07.065
 Faults are cleared fast, by fifty or eighty-seven for phases, and fifty G for ground.
 
-00:05:35.587 --> 00:05:39.982
+00:06:07.645 --> 00:06:12.039
 The quality of the supply is watched by voltage and frequency elements.
 
-00:05:40.562 --> 00:05:42.802
+00:06:12.619 --> 00:06:14.859
 And remember which device opens.
 
-00:05:43.042 --> 00:05:46.839
+00:06:15.099 --> 00:06:18.897
 A contactor can interrupt load, but not a short circuit.
 
-00:05:47.079 --> 00:05:53.138
+00:06:19.137 --> 00:06:25.195
 There the fuses do it, and the relay must block its own trip above the contactor's capability.
 
-00:05:54.478 --> 00:05:56.505
+00:06:26.535 --> 00:06:28.562
 The motor is the end of the line.
 
-00:05:56.745 --> 00:06:02.249
+00:06:28.802 --> 00:06:34.306
 No coordination downstream is needed, so an instantaneous relay is allowed.
 
-00:06:02.489 --> 00:06:04.537
+00:06:34.546 --> 00:06:36.594
 It only must ignore the start.
 
-00:06:05.117 --> 00:06:09.234
+00:06:37.174 --> 00:06:41.291
 The pickup should be one point six to two times the locked-rotor current.
 
-00:06:09.474 --> 00:06:11.330
+00:06:41.531 --> 00:06:43.387
 This covers the DC offset.
 
-00:06:11.910 --> 00:06:18.246
+00:06:43.967 --> 00:06:50.303
 And the smallest fault, phase-to-phase at the terminals, should be at least two to three times the pickup.
 
-00:06:18.486 --> 00:06:20.833
+00:06:50.543 --> 00:06:52.890
 Both together require a strong source.
 
-00:06:21.413 --> 00:06:25.320
-In our example: one point seven five times one thousand
+00:06:53.470 --> 00:06:58.956
+In our example, step one, the pickup: one point seven five times one thousand
 
-00:06:25.320 --> 00:06:29.583
-six hundred sixty-five is two thousand nine hundred amperes.
+00:06:58.956 --> 00:07:05.011
+six hundred sixty-five is two thousand nine hundred amperes, thirty-six in the relay.
 
-00:06:30.163 --> 00:06:33.022
-The phase-to-phase fault is ten kilo-amperes.
+00:07:05.591 --> 00:07:07.511
+Step two, the smallest fault.
 
-00:06:33.262 --> 00:06:35.630
+00:07:07.751 --> 00:07:13.149
+Phase to phase is eighty-seven percent of eleven point six: ten kilo-amperes.
+
+00:07:13.389 --> 00:07:15.757
 That is three point four times the pickup.
 
-00:06:35.870 --> 00:06:36.574
+00:07:15.997 --> 00:07:16.701
 Good.
 
-00:06:37.154 --> 00:06:40.632
+00:07:17.281 --> 00:07:20.759
 If the source were weak and the fault only three times the
 
-00:06:40.632 --> 00:06:44.770
+00:07:20.759 --> 00:07:24.897
 locked-rotor current, there would be no room between start and fault.
 
-00:06:45.010 --> 00:06:50.855
+00:07:25.137 --> 00:07:30.982
 Then use a short delay of a few cycles until the offset has decayed, or differential.
 
-00:06:52.195 --> 00:06:55.651
+00:07:32.322 --> 00:07:35.778
 We can express the condition for the source in one line.
 
-00:06:55.891 --> 00:07:01.715
-The phase-to-phase fault current must be larger than both margins times the starting current.
+00:07:36.018 --> 00:07:41.861
+The smallest fault current, zero point eight six six over the source reactance, must
 
-00:07:02.295 --> 00:07:06.435
-So the source reactance must be less than zero point eight six
+00:07:41.861 --> 00:07:47.773
+be larger than both margins times the starting current, one over the motor reactance.
 
-00:07:06.435 --> 00:07:11.042
-six times the motor reactance, divided by the product of both ratios.
+00:07:48.353 --> 00:07:53.313
+Solve it for the source: its reactance must be less than zero point eight
 
-00:07:11.622 --> 00:07:15.839
+00:07:53.313 --> 00:07:58.273
+six six times the motor reactance, divided by the product of both ratios.
+
+00:07:58.853 --> 00:08:03.069
 With the smallest margins, one point six and two, our motor needs
 
-00:07:15.839 --> 00:07:19.537
+00:08:03.069 --> 00:08:06.767
 a source below four and a half percent on the motor base.
 
-00:07:20.117 --> 00:07:24.149
+00:08:07.347 --> 00:08:11.379
 With comfortable margins, two and three, two point four percent.
 
-00:07:24.389 --> 00:07:26.266
+00:08:11.619 --> 00:08:13.497
 Our supply is just that.
 
-00:07:26.846 --> 00:07:33.779
+00:08:14.077 --> 00:08:21.010
 In general: if the transformer has about six percent, its rating should be a few times larger than the motor.
 
-00:07:34.019 --> 00:07:38.371
+00:08:21.250 --> 00:08:25.602
 If the motor is nearly as large as its transformer, use differential.
 
-00:07:38.951 --> 00:07:43.709
+00:08:26.182 --> 00:08:30.939
 And one warning: turn-to-turn faults change the terminal current very little.
 
-00:07:43.949 --> 00:07:48.066
+00:08:31.179 --> 00:08:35.297
 No overcurrent relay sees them until they burn through to ground.
 
-00:07:49.406 --> 00:07:53.374
+00:08:36.637 --> 00:08:40.605
 If both ends of the windings are accessible, use differential.
 
-00:07:53.614 --> 00:07:55.555
+00:08:40.845 --> 00:08:42.786
 The best form is very elegant.
 
-00:07:55.795 --> 00:07:59.699
+00:08:43.026 --> 00:08:46.930
 Pass both ends of the phase conductor through one window CT.
 
-00:07:59.939 --> 00:08:04.313
+00:08:47.170 --> 00:08:51.543
 In normal operation the two currents cancel inside the CT.
 
-00:08:04.893 --> 00:08:08.989
+00:08:52.123 --> 00:08:56.219
 There is no pair of CTs to match, and no problem at the start.
 
-00:08:09.229 --> 00:08:14.839
+00:08:56.459 --> 00:09:02.070
 The CT ratio has nothing to do with the motor's rating: typically fifty to five.
 
-00:08:15.419 --> 00:08:20.411
-So the sensitivity is a few amperes in the primary, with instantaneous trip.
+00:09:02.650 --> 00:09:04.250
+How sensitive is it?
 
-00:08:20.651 --> 00:08:23.979
+00:09:04.490 --> 00:09:09.391
+Relay pickup times CT ratio: zero point one five times ten is
+
+00:09:09.391 --> 00:09:14.453
+one and a half amperes in the primary, with instantaneous trip.
+
+00:09:14.693 --> 00:09:18.021
 Compare with two thousand nine hundred from the last slide.
 
-00:08:24.559 --> 00:08:30.533
+00:09:18.601 --> 00:09:24.574
 The limits: the window is about twenty centimeters, so very thick conductors do not fit.
 
-00:08:30.773 --> 00:08:35.807
+00:09:24.814 --> 00:09:29.849
 And if the CT is at the motor, the cable to the switchgear is not in the zone.
 
-00:08:36.047 --> 00:08:38.031
+00:09:30.089 --> 00:09:32.073
 Overcurrent has to cover it.
 
-00:08:38.611 --> 00:08:44.435
+00:09:32.653 --> 00:09:38.477
 The alternative is conventional differential with CTs at both ends, like a generator.
 
-00:08:44.675 --> 00:08:51.374
+00:09:38.717 --> 00:09:45.415
 It covers the cable as well, but it is less sensitive, and CT differences at start need restraint.
 
-00:08:52.714 --> 00:08:55.786
+00:09:46.755 --> 00:09:49.827
 Most winding failures begin as a ground fault.
 
-00:08:56.026 --> 00:08:58.138
+00:09:50.067 --> 00:09:52.179
 Again the window CT is best.
 
-00:08:58.378 --> 00:09:01.151
+00:09:52.419 --> 00:09:55.193
 All three conductors go through one opening.
 
-00:09:01.391 --> 00:09:06.213
+00:09:55.433 --> 00:10:00.254
 The sum of three phase currents is zero, so only ground current appears.
 
-00:09:06.793 --> 00:09:13.769
+00:10:00.834 --> 00:10:07.810
 A fifty to five CT with half an ampere gives five amperes sensitivity, for any size of motor.
 
-00:09:14.349 --> 00:09:18.778
+00:10:08.390 --> 00:10:12.820
 A practical detail that is often wrong: if the cable shield passes
 
-00:09:18.778 --> 00:09:23.543
+00:10:12.820 --> 00:10:17.585
 through the window, its ground wire must return through the window too.
 
-00:09:23.783 --> 00:09:28.093
+00:10:17.825 --> 00:10:22.134
 Otherwise the fault current in the shield cancels what you want to measure.
 
-00:09:28.673 --> 00:09:32.641
+00:10:22.714 --> 00:10:26.682
 For large conductors use the residual of three CTs.
 
-00:09:32.881 --> 00:09:38.790
+00:10:26.922 --> 00:10:32.831
 But at the start, the three CTs do not behave equally, and a false residual appears.
 
-00:09:39.030 --> 00:09:41.249
+00:10:33.071 --> 00:10:35.290
 Set it higher or delay it a little.
 
-00:09:41.829 --> 00:09:46.875
-With a system grounded over four hundred amperes, and pickup of ten, the relay
+00:10:35.870 --> 00:10:38.067
+How much of the winding is covered?
 
-00:09:46.875 --> 00:09:51.663
-covers everything except the last two and a half percent near the neutral.
+00:10:38.307 --> 00:10:43.097
+At the terminals, a system grounded over a resistor gives four hundred
 
-00:09:52.243 --> 00:09:56.595
+00:10:43.097 --> 00:10:47.545
+amperes, and near the neutral less, in proportion to the voltage.
+
+00:10:47.785 --> 00:10:49.235
+The relay needs ten.
+
+00:10:49.475 --> 00:10:55.705
+Ten over four hundred: everything is covered except the last two and a half percent near the neutral.
+
+00:10:56.285 --> 00:11:00.637
 With high-resistance grounding, fault currents are one to ten amperes.
 
-00:09:56.835 --> 00:10:03.491
+00:11:00.877 --> 00:11:07.533
 Then you need a very sensitive relay, and often only alarm, since the process may continue to run.
 
-00:10:04.831 --> 00:10:05.919
+00:11:08.873 --> 00:11:09.961
 Now the heat.
 
-00:10:06.159 --> 00:10:10.954
+00:11:10.201 --> 00:11:14.995
 The best method is a thermal replica, element forty-nine: a model in the
 
-00:10:10.954 --> 00:10:15.482
+00:11:14.995 --> 00:11:19.523
 relay that heats and cools with the same time constant as the motor.
 
-00:10:16.062 --> 00:10:19.923
+00:11:20.103 --> 00:11:23.965
 Large motors have temperature sensors in the stator slots.
 
-00:10:20.163 --> 00:10:24.643
+00:11:24.205 --> 00:11:28.685
 They are accurate, and see blocked ventilation, which current cannot show.
 
-00:10:24.883 --> 00:10:26.291
+00:11:28.925 --> 00:11:30.333
 But they are slow.
 
-00:10:26.531 --> 00:10:29.774
+00:11:30.573 --> 00:11:33.815
 The rotor would be destroyed before they notice a stall.
 
-00:10:30.354 --> 00:10:35.709
+00:11:34.395 --> 00:11:39.750
 So combine the two: the current for quick heating, and the sensors for the true temperature.
 
-00:10:36.289 --> 00:10:39.657
+00:11:40.330 --> 00:11:43.698
 With a simple overcurrent relay, set the pickup at one
 
-00:10:39.657 --> 00:10:43.649
+00:11:43.698 --> 00:11:47.690
 hundred fifteen to one hundred twenty-five percent of full load.
 
-00:10:44.229 --> 00:10:49.818
+00:11:48.270 --> 00:11:53.859
 For our motor that is three hundred twenty amperes, with an alarm at two hundred ninety.
 
-00:10:50.398 --> 00:10:53.726
+00:11:54.439 --> 00:11:57.767
 A service factor above one allows a higher setting.
 
-00:10:53.966 --> 00:10:57.571
+00:11:58.007 --> 00:12:01.613
 High altitude or a hot room require a lower one.
 
-00:10:58.911 --> 00:11:06.207
+00:12:02.953 --> 00:12:10.249
 A stalled motor takes six times rated current, so thirty-six times the heat, and the fan does not turn.
 
-00:11:06.447 --> 00:11:11.141
+00:12:10.489 --> 00:12:15.182
 The rotor bars are in danger first, and nobody can measure their temperature.
 
-00:11:11.721 --> 00:11:18.163
+00:12:15.762 --> 00:12:22.205
 The fifty-one curve must pass between two lines: above the starting curve, and below the stall limit.
 
-00:11:18.743 --> 00:11:22.775
-For our motor: eight seconds of start, fifteen seconds of limit.
+00:12:22.785 --> 00:12:27.137
+For our motor: the stall limit is fifteen seconds at six per unit.
 
-00:11:23.015 --> 00:11:26.855
+00:12:27.377 --> 00:12:32.433
+Six squared times fifteen is five hundred forty, a number we will use again.
+
+00:12:32.673 --> 00:12:34.550
+The start takes eight seconds.
+
+00:12:34.790 --> 00:12:38.630
 A relay time of eleven or twelve seconds fits between.
 
-00:11:27.435 --> 00:11:32.022
+00:12:39.210 --> 00:12:43.797
 At reduced voltage the start becomes longer, but the current is lower.
 
-00:11:32.262 --> 00:11:38.342
-The limit in I squared t stays the same: thirty-six times fifteen, five hundred forty.
+00:12:44.037 --> 00:12:48.197
+The limit in I squared t stays the same: five hundred forty.
 
-00:11:38.922 --> 00:11:44.789
-At eighty percent voltage, the current is four point eight, and the limit twenty-three seconds.
+00:12:48.777 --> 00:12:52.446
+At eighty percent voltage, the current is four point eight.
 
-00:11:45.029 --> 00:11:47.013
+00:12:52.686 --> 00:12:58.510
+Five hundred forty over four point eight squared gives a limit of twenty-three seconds.
+
+00:12:58.750 --> 00:13:00.734
 The start needs about fifteen.
 
-00:11:47.253 --> 00:11:51.242
+00:13:00.974 --> 00:13:04.963
 An inverse curve follows this well; a fixed timer does not.
 
-00:11:51.822 --> 00:11:58.670
+00:13:05.543 --> 00:13:12.391
 One warning about plotting: the relay curve assumes a constant current, but the starting current changes.
 
-00:11:58.910 --> 00:12:05.523
+00:13:12.631 --> 00:13:19.245
 So where the gap is narrow, calculate the relay's travel during the start, do not only look at the picture.
 
-00:12:06.863 --> 00:12:08.485
+00:13:20.585 --> 00:13:22.206
 Now the difficult case.
 
-00:12:08.725 --> 00:12:13.887
+00:13:22.446 --> 00:13:27.609
 A large fan has so much inertia that it needs twenty-five seconds to start.
 
-00:12:14.127 --> 00:12:15.983
+00:13:27.849 --> 00:13:29.705
 But the stall limit is fifteen.
 
-00:12:16.223 --> 00:12:23.562
+00:13:29.945 --> 00:13:37.283
 The curves cross: any overcurrent relay that protects the stalled rotor will also stop every normal start.
 
-00:12:24.142 --> 00:12:26.894
+00:13:37.863 --> 00:13:40.615
 Why does the motor itself survive the start?
 
-00:12:27.134 --> 00:12:28.670
+00:13:40.855 --> 00:13:42.391
 Because its rotor turns.
 
-00:12:28.910 --> 00:12:32.857
+00:13:42.631 --> 00:13:46.578
 The slip falls, the rotor resistance goes down, and air moves.
 
-00:12:33.437 --> 00:12:37.042
+00:13:47.158 --> 00:13:50.763
 So the relay needs to know one thing: is the rotor turning?
 
-00:12:37.282 --> 00:12:39.202
+00:13:51.003 --> 00:13:52.923
 There are two ways to find out.
 
-00:12:40.542 --> 00:12:43.187
+00:13:54.263 --> 00:13:56.909
 The first way is a speed switch on the shaft.
 
-00:12:43.427 --> 00:12:47.715
+00:13:57.149 --> 00:14:01.437
 If there is no rotation a few seconds after energizing, trip.
 
-00:12:47.955 --> 00:12:51.902
+00:14:01.677 --> 00:14:05.623
 It is simple, but it is a mechanical device in a rough place.
 
-00:12:52.142 --> 00:12:56.942
+00:14:05.863 --> 00:14:10.663
 And if the motor turns slowly but does not accelerate, the switch can be fooled.
 
-00:12:57.522 --> 00:13:01.874
+00:14:11.243 --> 00:14:15.595
 The second way is elegant: a distance relay that looks into the motor.
 
-00:13:02.114 --> 00:13:04.781
+00:14:15.835 --> 00:14:18.502
 Its impedance tells whether the rotor turns.
 
-00:13:05.361 --> 00:13:10.353
-For our motor, stalled: one point four four ohms, almost pure reactance.
+00:14:19.082 --> 00:14:22.986
+For our motor: phase voltage is twenty-four hundred volts.
 
-00:13:10.593 --> 00:13:13.878
-Running: eight point six ohms at twenty-five degrees.
+00:14:23.226 --> 00:14:29.647
+Stalled, divided by locked-rotor current: one point four four ohms, almost pure reactance.
 
-00:13:14.458 --> 00:13:19.386
+00:14:29.887 --> 00:14:35.477
+Running, divided by full load current: eight point six ohms at twenty-five degrees.
+
+00:14:35.717 --> 00:14:37.103
+Six times more.
+
+00:14:37.683 --> 00:14:42.611
 At energization the impedance lies inside the circle, and a timer starts.
 
-00:13:19.626 --> 00:13:23.978
+00:14:42.851 --> 00:14:47.203
 While the motor accelerates, the impedance grows and moves to the right.
 
-00:13:24.218 --> 00:13:26.863
+00:14:47.443 --> 00:14:50.089
 It leaves the circle, and the timer stops.
 
-00:13:27.443 --> 00:13:33.033
+00:14:50.669 --> 00:14:56.258
 If the motor is jammed, the impedance stays, and the timer trips before the stall limit.
 
-00:13:33.273 --> 00:13:36.771
+00:14:56.498 --> 00:14:59.997
 So the timer can be shorter than the total starting time.
 
-00:13:37.011 --> 00:13:38.633
+00:15:00.237 --> 00:15:01.858
 The problem is solved.
 
-00:13:39.213 --> 00:13:42.114
+00:15:02.438 --> 00:15:05.339
 Check the timing for normal and low voltage.
 
-00:13:42.354 --> 00:13:46.107
+00:15:05.579 --> 00:15:09.332
 Modern relays calculate the slip directly from the measured
 
-00:13:46.107 --> 00:13:49.287
+00:15:09.332 --> 00:15:12.513
 resistance, and use it in the rotor thermal model.
 
-00:13:50.627 --> 00:13:52.014
+00:15:13.853 --> 00:15:15.239
 Now unbalance.
 
-00:13:52.254 --> 00:13:56.670
+00:15:15.479 --> 00:15:19.895
 We saw that the motor's negative-sequence impedance is always small.
 
-00:13:56.910 --> 00:14:01.945
+00:15:20.135 --> 00:15:25.170
 So a small unbalance of the voltage makes a large unbalance of the current.
 
-00:14:02.525 --> 00:14:08.946
+00:15:25.750 --> 00:15:32.171
 Three and a half percent negative-sequence voltage gives twenty-one percent negative-sequence current.
 
-00:14:09.526 --> 00:14:12.598
+00:15:32.751 --> 00:15:35.823
 This current makes a field that rotates backwards.
 
-00:14:12.838 --> 00:14:16.742
+00:15:36.063 --> 00:15:39.967
 In the rotor it induces currents of almost twice the frequency.
 
-00:14:16.982 --> 00:14:23.019
+00:15:40.207 --> 00:15:46.245
 Skin effect pushes them to the surface of the bars, where the resistance is several times higher.
 
-00:14:23.599 --> 00:14:26.309
+00:15:46.825 --> 00:15:49.534
 The heating is described with a factor K.
 
-00:14:26.549 --> 00:14:33.034
+00:15:49.774 --> 00:15:56.259
 A conservative estimate is one hundred seventy-five divided by the locked-rotor current squared.
 
-00:14:33.614 --> 00:14:36.217
-For our motor K is four point nine.
+00:15:56.839 --> 00:16:02.215
+For our motor, one hundred seventy-five over thirty-six: K is four point nine.
 
-00:14:36.457 --> 00:14:41.897
+00:16:02.455 --> 00:16:07.895
 Full load plus twenty-one percent negative sequence gives twenty-two percent more heat.
 
-00:14:42.137 --> 00:14:46.787
+00:16:08.135 --> 00:16:12.786
 An overload relay that looks only at magnitude hardly notices.
 
-00:14:48.127 --> 00:14:52.565
+00:16:14.126 --> 00:16:18.563
 The worst case is an open phase, by a blown fuse for example.
 
-00:14:52.805 --> 00:14:55.919
+00:16:18.803 --> 00:16:21.918
 A running motor continues to run on two wires.
 
-00:14:56.159 --> 00:15:00.042
+00:16:22.158 --> 00:16:26.041
 A stopped motor will not start, it only hums and heats up.
 
-00:15:00.622 --> 00:15:05.322
+00:16:26.621 --> 00:16:31.320
 With symmetrical components: for an open phase, the negative-sequence
 
-00:15:05.322 --> 00:15:08.046
+00:16:31.320 --> 00:16:34.045
 current is as large as the positive one.
 
-00:15:08.286 --> 00:15:12.531
+00:16:34.285 --> 00:16:38.530
 In the two good phases, the current is square root of three times that.
 
-00:15:13.111 --> 00:15:17.485
+00:16:39.110 --> 00:16:43.483
 At full load the positive-sequence current stays near one per unit.
 
-00:15:17.725 --> 00:15:21.223
+00:16:43.723 --> 00:16:47.222
 So the good phases carry only about one point seven.
 
-00:15:21.803 --> 00:15:26.667
+00:16:47.802 --> 00:16:52.666
 But look at the heat: one plus four point nine, almost six times normal!
 
-00:15:26.907 --> 00:15:32.091
+00:16:52.906 --> 00:16:58.090
 The current looks like a moderate overload, and the rotor burns in a minute or so.
 
-00:15:32.331 --> 00:15:35.233
+00:16:58.330 --> 00:17:01.231
 This is why overcurrent relays are not enough.
 
-00:15:35.813 --> 00:15:40.191
+00:17:01.811 --> 00:17:06.189
 And if other loads are connected in parallel, the motor holds up
 
-00:15:40.191 --> 00:15:44.090
+00:17:06.189 --> 00:17:10.089
 the voltage of the lost phase and even feeds these loads.
 
-00:15:44.330 --> 00:15:46.442
+00:17:10.329 --> 00:17:12.441
 The voltages look nearly normal.
 
-00:15:46.682 --> 00:15:51.119
+00:17:12.681 --> 00:17:17.118
 Still, the negative-sequence current prefers the low impedance of the motor.
 
-00:15:52.459 --> 00:15:58.881
+00:17:18.458 --> 00:17:24.879
 If the phase opens on the primary side of a delta-wye transformer, something interesting happens.
 
-00:15:59.121 --> 00:16:02.791
+00:17:25.119 --> 00:17:28.789
 The positive sequence is shifted thirty degrees one way,
 
-00:16:02.791 --> 00:16:06.395
+00:17:28.789 --> 00:17:32.394
 and the negative sequence thirty degrees the other way.
 
-00:16:06.975 --> 00:16:10.111
+00:17:32.974 --> 00:17:36.110
 On the motor side, no phase is zero any more.
 
-00:16:10.351 --> 00:16:12.442
+00:17:36.350 --> 00:17:38.441
 The currents are one, one and two.
 
-00:16:12.682 --> 00:16:16.415
+00:17:38.681 --> 00:17:42.414
 All three phases carry current, one of them twice as much.
 
-00:16:16.995 --> 00:16:21.283
-For our motor: primary zero, one point seven, one point seven.
+00:17:42.994 --> 00:17:46.450
+For our motor, both sequence currents are one per unit.
 
-00:16:21.523 --> 00:16:23.934
-Secondary one, one, and two per unit.
+00:17:46.690 --> 00:17:50.274
+In one phase they point the same way: one plus one is two.
 
-00:16:24.514 --> 00:16:28.546
+00:17:50.514 --> 00:17:55.698
+In the other two they are one hundred twenty degrees either side, and the sum is one.
+
+00:17:55.938 --> 00:18:02.061
+So the primary has zero, one point seven, one point seven, and the secondary one, one, and two.
+
+00:18:02.641 --> 00:18:06.673
 In the past, motors had overload elements in only two phases.
 
-00:16:28.786 --> 00:16:32.818
+00:18:06.913 --> 00:18:10.945
 If the phase with double current was the third, the motor burned.
 
-00:16:33.058 --> 00:16:35.810
+00:18:11.185 --> 00:18:13.937
 That is why three elements are required today.
 
-00:16:36.390 --> 00:16:41.190
+00:18:14.517 --> 00:18:19.317
 The same happens for an open conductor far away in the utility network.
 
-00:16:42.530 --> 00:16:44.023
+00:18:20.657 --> 00:18:22.150
 How do we detect it?
 
-00:16:44.263 --> 00:16:48.573
+00:18:22.390 --> 00:18:26.699
 First, current balance: compare the magnitudes of the three phases.
 
-00:16:48.813 --> 00:16:53.314
+00:18:26.939 --> 00:18:31.441
 If they differ by fifteen to twenty-five percent for some seconds, trip.
 
-00:16:53.894 --> 00:16:57.158
+00:18:32.021 --> 00:18:35.285
 Second, measure the negative-sequence current directly.
 
-00:16:57.398 --> 00:17:02.070
+00:18:35.525 --> 00:18:40.197
 That is the best method, and digital relays include it in the thermal model.
 
-00:17:02.650 --> 00:17:06.405
+00:18:40.777 --> 00:18:44.531
 Third, negative-sequence voltage, element forty-seven.
 
-00:17:06.645 --> 00:17:11.722
+00:18:44.771 --> 00:18:49.849
 One relay for the whole bus sees supply problems and also wrong phase order.
 
-00:17:11.962 --> 00:17:14.629
+00:18:50.089 --> 00:18:52.755
 A pickup of about five percent is typical.
 
-00:17:15.209 --> 00:17:17.107
+00:18:53.335 --> 00:18:55.234
 But where is the open phase?
 
-00:17:17.347 --> 00:17:21.059
-If it is between the supply and the voltage transformers,
+00:18:55.474 --> 00:19:00.557
+If it is between the supply and the voltage transformers, the relay sees the
 
-00:17:21.059 --> 00:17:24.771
-the relay sees the voltage at the motor: fifteen percent.
+00:19:00.557 --> 00:19:07.378
+voltage at the motor: negative-sequence current times the motor's impedance, almost seventeen percent.
 
-00:17:25.011 --> 00:17:26.121
+00:19:07.618 --> 00:19:08.727
 Clear pickup.
 
-00:17:26.701 --> 00:17:32.080
+00:19:09.307 --> 00:19:14.687
 If it is between the voltage transformers and the motor, for example a fuse of
 
-00:17:32.080 --> 00:17:37.666
+00:19:14.687 --> 00:19:20.273
 this motor, the relay sees only the drop over the source: two point four percent.
 
-00:17:37.906 --> 00:17:38.909
+00:19:20.513 --> 00:19:21.515
 Not seen.
 
-00:17:39.149 --> 00:17:44.311
+00:19:21.755 --> 00:19:26.918
 So voltage protects the bus, and each motor still needs its own current element.
 
-00:17:44.891 --> 00:17:51.974
+00:19:27.498 --> 00:19:34.581
 And the forty-seven element prevents a motor from starting backwards after somebody has exchanged two phases.
 
-00:17:53.314 --> 00:17:54.530
+00:19:35.921 --> 00:19:37.137
 Undervoltage.
 
-00:17:54.770 --> 00:17:56.925
+00:19:37.377 --> 00:19:39.531
 Torque goes with the square of voltage.
 
-00:17:57.165 --> 00:18:01.026
+00:19:39.771 --> 00:19:43.633
 At eighty percent only sixty-four percent torque remains.
 
-00:18:01.266 --> 00:18:06.493
+00:19:43.873 --> 00:19:49.099
 If the load needs more, the motor slows down, the current rises, and it stalls.
 
-00:18:07.073 --> 00:18:12.619
+00:19:49.679 --> 00:19:55.226
 An inverse-time undervoltage relay trips after some seconds at around eighty percent.
 
-00:18:12.859 --> 00:18:16.806
+00:19:55.466 --> 00:19:59.413
 It must wait for faults to be cleared, and for neighbors to start.
 
-00:18:17.386 --> 00:18:20.799
+00:19:59.993 --> 00:20:03.406
 After a blackout, all motors have to be disconnected.
 
-00:18:21.039 --> 00:18:27.077
+00:20:03.646 --> 00:20:09.683
 Otherwise they all try to start at the same moment when the voltage returns, and pull it down again.
 
-00:18:27.317 --> 00:18:29.109
+00:20:09.923 --> 00:20:11.715
 Then restart them in steps.
 
-00:18:29.689 --> 00:18:33.059
+00:20:12.295 --> 00:20:15.666
 A contactor with an AC coil opens by itself.
 
-00:18:33.299 --> 00:18:36.307
+00:20:15.906 --> 00:20:18.914
 A latched breaker does not, it needs the relay.
 
-00:18:36.887 --> 00:18:43.330
+00:20:19.494 --> 00:20:25.937
 For essential motors such as boiler feed pumps, delay as long as possible, or alarm only.
 
-00:18:43.910 --> 00:18:48.838
+00:20:26.517 --> 00:20:31.445
 And as always, a blown fuse in the voltage circuit should not stop the plant.
 
-00:18:50.178 --> 00:18:53.122
+00:20:32.785 --> 00:20:35.729
 When the supply is lost, the motors still turn.
 
-00:18:53.362 --> 00:18:56.498
+00:20:35.969 --> 00:20:39.105
 Their trapped flux generates a voltage on the bus.
 
-00:18:56.738 --> 00:19:03.181
+00:20:39.345 --> 00:20:45.787
 It decays within about a second, and because the motors slow down, its phase falls back more and more.
 
-00:19:03.761 --> 00:19:09.563
+00:20:46.367 --> 00:20:52.170
 If the new supply is connected when both are in opposite phase, enormous torque appears.
 
-00:19:09.803 --> 00:19:12.278
+00:20:52.410 --> 00:20:54.885
 Shafts, couplings and windings can break.
 
-00:19:12.858 --> 00:19:19.727
-For instance, ninety percent residual voltage, in opposite phase: the difference is one point nine.
+00:20:55.465 --> 00:21:00.522
+For instance, ninety percent residual voltage, in opposite phase: the
 
-00:19:19.967 --> 00:19:24.162
-The current is eleven times rated instead of six, and torque goes
+00:21:00.522 --> 00:21:04.553
+difference is one plus zero point nine, one point nine.
 
-00:19:24.162 --> 00:19:27.711
-with the square: three point six times that of a start.
+00:21:04.793 --> 00:21:09.707
+The current is one point nine times six, eleven times rated, and torque
 
-00:19:28.291 --> 00:19:29.913
+00:21:09.707 --> 00:21:13.859
+goes with the square: three point six times that of a start.
+
+00:21:14.439 --> 00:21:16.061
 There are three safe ways.
 
-00:19:30.153 --> 00:19:37.150
+00:21:16.301 --> 00:21:23.298
 A fast transfer, within a few cycles, while the angle is still small, supervised by a fast sync check.
 
-00:19:37.730 --> 00:19:41.869
+00:21:23.878 --> 00:21:28.017
 Or wait until the phases coincide again, in-phase transfer.
 
-00:19:42.109 --> 00:19:47.591
+00:21:28.257 --> 00:21:33.739
 Or wait until the residual voltage has gone down to twenty-five or thirty percent.
 
-00:19:48.171 --> 00:19:53.782
+00:21:34.319 --> 00:21:39.930
 The accepted limit is a vector difference of one point three three per unit volts per hertz.
 
-00:19:55.122 --> 00:19:57.767
+00:21:41.270 --> 00:21:43.915
 The same danger comes from the utility.
 
-00:19:58.007 --> 00:20:02.734
+00:21:44.155 --> 00:21:48.882
 A plant on a line with high-speed reclosing gets its voltage back after a
 
-00:20:02.734 --> 00:20:07.266
+00:21:48.882 --> 00:21:53.414
 third of a second, when the motors are still turning and out of phase.
 
-00:20:07.846 --> 00:20:10.406
+00:21:53.994 --> 00:21:56.554
 So the motors should be disconnected before that.
 
-00:20:10.646 --> 00:20:14.983
+00:21:56.794 --> 00:22:01.131
 An underfrequency relay works well, because the frequency of the
 
-00:20:14.983 --> 00:20:18.710
+00:22:01.131 --> 00:22:04.858
 residual voltage falls as fast as the motors slow down.
 
-00:20:19.290 --> 00:20:25.118
-For example, when the motors slow down at eight hertz per second, an underfrequency
+00:22:05.438 --> 00:22:09.150
+For example, the motors slow down at eight hertz per second.
 
-00:20:25.118 --> 00:20:31.087
-relay set for fifty-eight point five hertz reacts after about zero point two seconds.
+00:22:09.390 --> 00:22:14.385
+An underfrequency relay set for fifty-eight point five hertz has to wait
 
-00:20:31.667 --> 00:20:35.005
+00:22:14.385 --> 00:22:18.201
+for one and a half hertz: about zero point two seconds.
+
+00:22:18.781 --> 00:22:22.118
 But if there is a generator in the plant that covers
 
-00:20:35.005 --> 00:20:39.049
+00:22:22.118 --> 00:22:26.162
 the load, the frequency does not fall, and eighty-one is blind.
 
-00:20:39.289 --> 00:20:42.617
+00:22:26.402 --> 00:22:29.730
 Then use reverse power or a transfer trip signal.
 
-00:20:43.197 --> 00:20:47.570
+00:22:30.310 --> 00:22:34.683
 Synchronous motors have their own field, so they hold the voltage longer.
 
-00:20:47.810 --> 00:20:49.687
+00:22:34.923 --> 00:22:36.801
 They are even more critical.
 
-00:20:51.027 --> 00:20:57.470
+00:22:38.141 --> 00:22:44.583
 Each start puts a big portion of heat into the rotor, and at standstill cooling takes half an hour or more.
 
-00:20:58.050 --> 00:21:03.298
+00:22:45.163 --> 00:22:50.411
 With our numbers: five point two squared times eight seconds is two hundred sixteen.
 
-00:21:03.538 --> 00:21:05.671
+00:22:50.651 --> 00:22:52.785
 The limit was five hundred forty.
 
-00:21:05.911 --> 00:21:08.194
+00:22:53.025 --> 00:22:55.307
 So one start uses forty percent.
 
-00:21:08.774 --> 00:21:13.041
+00:22:55.887 --> 00:23:00.154
 From cold: after the first start forty, after the second eighty.
 
-00:21:13.281 --> 00:21:15.862
+00:23:00.394 --> 00:23:02.975
 The third would reach one hundred twenty percent.
 
-00:21:16.102 --> 00:21:18.278
+00:23:03.215 --> 00:23:05.391
 Two starts are allowed, not three.
 
-00:21:18.518 --> 00:21:23.873
+00:23:05.631 --> 00:23:10.986
 That is exactly the typical statement on nameplates: two cold starts, one hot.
 
-00:21:24.453 --> 00:21:27.631
+00:23:11.566 --> 00:23:14.745
 Element sixty-six counts the starts in a period.
 
-00:21:27.871 --> 00:21:32.173
+00:23:14.985 --> 00:23:19.286
 A thermal model is smarter: it blocks a new start as long as the
 
-00:21:32.173 --> 00:21:37.685
+00:23:19.286 --> 00:23:24.798
 remaining capacity is smaller than what a start needs, and shows the waiting time.
 
-00:21:38.265 --> 00:21:42.595
+00:23:25.378 --> 00:23:29.709
 Jogging means very frequent short starts or strong load changes.
 
-00:21:42.835 --> 00:21:46.441
+00:23:29.949 --> 00:23:33.554
 An overcurrent relay resets in the pauses and forgets.
 
-00:21:46.681 --> 00:21:48.281
+00:23:33.794 --> 00:23:35.394
 The motor does not forget.
 
-00:21:49.621 --> 00:21:52.373
+00:23:36.734 --> 00:23:39.486
 Digital motor relays combine all of this.
 
-00:21:52.613 --> 00:21:57.064
+00:23:39.726 --> 00:23:44.177
 The heart is the thermal model, including negative-sequence heat with the
 
-00:21:57.064 --> 00:22:00.783
+00:23:44.177 --> 00:23:47.897
 factor K, and with different cooling for running and stopped.
 
-00:22:01.363 --> 00:22:03.774
+00:23:48.477 --> 00:23:50.887
 They learn: each start is recorded.
 
-00:22:04.014 --> 00:22:08.143
+00:23:51.127 --> 00:23:55.257
 If the start time increases from eight to ten seconds within some
 
-00:22:08.143 --> 00:22:12.590
+00:23:55.257 --> 00:23:59.703
 months, something is wrong: in the load, the bearings, or the voltage.
 
-00:22:13.170 --> 00:22:19.719
+00:24:00.283 --> 00:24:06.833
 After the start is completed, a jam element trips at about twice the full load in a second or so.
 
-00:22:19.959 --> 00:22:24.951
+00:24:07.073 --> 00:24:12.065
 Underload, element thirty-seven, detects a broken belt or a dry pump.
 
-00:22:25.531 --> 00:22:29.350
+00:24:12.645 --> 00:24:16.463
 But an intelligent relay with wrong data is a wrong relay.
 
-00:22:29.590 --> 00:22:35.457
+00:24:16.703 --> 00:24:22.570
 Enter full load, service factor, stall time hot and cold, and CT ratio with care.
 
-00:22:36.037 --> 00:22:39.450
+00:24:23.150 --> 00:24:26.563
 And they include reports, control and communication.
 
-00:22:40.790 --> 00:22:44.545
+00:24:27.903 --> 00:24:31.658
 Synchronous motors need everything we have discussed and more.
 
-00:22:44.785 --> 00:22:48.539
+00:24:31.898 --> 00:24:35.653
 They start like an induction motor on a damper winding, and
 
-00:22:48.539 --> 00:22:52.294
+00:24:35.653 --> 00:24:39.407
 the field is applied at about ninety-five percent of speed.
 
-00:22:52.874 --> 00:22:59.338
+00:24:39.987 --> 00:24:46.451
 The damper winding is small and heats up very quickly, so locked-rotor protection is even more critical.
 
-00:22:59.578 --> 00:23:03.425
+00:24:46.691 --> 00:24:50.538
 During the start the field is closed over a resistor, because
 
-00:23:03.425 --> 00:23:06.767
+00:24:50.538 --> 00:24:53.881
 thousands of volts would be induced in an open field.
 
-00:23:07.347 --> 00:23:13.150
+00:24:54.461 --> 00:25:00.263
 Loss of field, element forty: the motor starts to take vars instead of delivering them.
 
-00:23:13.390 --> 00:23:20.558
+00:25:00.503 --> 00:25:07.671
 A distance type relay as for generators, a power factor relay, or an undercurrent relay in the field.
 
-00:23:21.138 --> 00:23:25.661
+00:25:08.251 --> 00:25:12.774
 Pull-out: when the load torque is too large, the motor falls out of step.
 
-00:23:25.901 --> 00:23:28.013
+00:25:13.014 --> 00:25:15.126
 Power factor and current swing.
 
-00:23:28.253 --> 00:23:31.922
+00:25:15.366 --> 00:25:19.035
 Trip, or remove the field and try to synchronize again.
 
-00:23:32.502 --> 00:23:37.131
+00:25:19.615 --> 00:25:24.245
 In brushless motors the field is not accessible, so measure from the stator.
 
-00:23:37.711 --> 00:23:42.853
+00:25:24.825 --> 00:25:29.966
 And at loss of supply, the motor may feed other loads for a while as a generator.
 
-00:23:43.093 --> 00:23:46.293
+00:25:30.206 --> 00:25:33.406
 Underfrequency or reverse power disconnects it.
 
-00:23:47.633 --> 00:23:49.809
+00:25:34.746 --> 00:25:36.922
 Here is the typical protection.
 
-00:23:50.049 --> 00:23:56.214
+00:25:37.162 --> 00:25:43.327
 For smaller motors without accessible neutral: thermal model, instantaneous, window
 
-00:23:56.214 --> 00:24:00.374
+00:25:43.327 --> 00:25:47.487
 ground CT, unbalance, and one voltage relay for the bus.
 
-00:24:00.954 --> 00:24:05.206
+00:25:48.067 --> 00:25:52.319
 For larger motors with neutral leads and temperature sensors:
 
-00:24:05.206 --> 00:24:09.039
+00:25:52.319 --> 00:25:56.153
 add differential with window CTs and temperature input.
 
-00:24:09.619 --> 00:24:13.289
+00:25:56.733 --> 00:26:00.402
 With high inertia, add the distance relay or speed switch.
 
-00:24:13.869 --> 00:24:18.306
+00:26:00.982 --> 00:26:05.419
 For synchronous motors, add loss of field, pull-out, and frequency.
 
-00:24:18.886 --> 00:24:21.574
+00:26:05.999 --> 00:26:08.687
 All trip the motor breaker or contactor.
 
-00:24:22.914 --> 00:24:24.301
+00:26:10.027 --> 00:26:11.414
 Finally, practice.
 
-00:24:24.541 --> 00:24:28.707
+00:26:11.654 --> 00:26:15.821
 The electrical engineer often does not know the mechanical load,
 
-00:24:28.707 --> 00:24:32.093
+00:26:15.821 --> 00:26:19.206
 and the mechanical engineer does not know the relay.
 
-00:24:32.333 --> 00:24:34.701
+00:26:19.446 --> 00:26:21.814
 So talk, before the motor is purchased.
 
-00:24:34.941 --> 00:24:38.397
+00:26:22.054 --> 00:26:25.510
 Ask for inertia, torque curve and process conditions.
 
-00:24:38.977 --> 00:24:41.174
+00:26:26.090 --> 00:26:28.287
 There is a bad habit in many plants.
 
-00:24:41.414 --> 00:24:43.163
+00:26:28.527 --> 00:26:30.277
 The motor trips at the start.
 
-00:24:43.403 --> 00:24:48.310
+00:26:30.517 --> 00:26:35.423
 Someone raises the setting a little, again and again, until it does not trip.
 
-00:24:48.550 --> 00:24:51.302
+00:26:35.663 --> 00:26:38.415
 The motor now runs, and has no protection.
 
-00:24:51.882 --> 00:24:53.866
+00:26:38.995 --> 00:26:40.979
 It is better to record a start.
 
-00:24:54.106 --> 00:25:00.143
+00:26:41.219 --> 00:26:47.257
 Voltage, current and time tell whether the setting is wrong, or the motor has a real problem.
 
-00:25:00.723 --> 00:25:02.366
+00:26:47.837 --> 00:26:49.479
 And do not overdo it.
 
-00:25:02.606 --> 00:25:05.913
+00:26:49.719 --> 00:26:53.026
 Each element may trip falsely and stop the process.
 
-00:25:06.153 --> 00:25:08.798
+00:26:53.266 --> 00:26:55.911
 Match the number of elements to the importance.
 
-00:25:09.378 --> 00:25:13.772
+00:26:56.491 --> 00:27:00.885
 Review the settings whenever something changes: a rewound motor,
 
-00:25:13.772 --> 00:25:16.930
+00:27:00.885 --> 00:27:04.043
 a bigger pump wheel, a new supply transformer.
 
-00:25:18.270 --> 00:25:19.422
+00:27:05.383 --> 00:27:06.535
 What to remember.
 
-00:25:19.662 --> 00:25:21.198
+00:27:06.775 --> 00:27:08.311
 Heat is the enemy.
 
-00:25:21.438 --> 00:25:25.406
+00:27:08.551 --> 00:27:12.519
 The relay curve goes above the start, and below the stall limit.
 
-00:25:25.986 --> 00:25:31.405
+00:27:13.099 --> 00:27:18.518
 If the start is longer than the stall limit, use a speed switch or a distance relay.
 
-00:25:31.985 --> 00:25:35.078
+00:27:19.098 --> 00:27:22.191
 The negative-sequence impedance is always small.
 
-00:25:35.318 --> 00:25:41.910
+00:27:22.431 --> 00:27:29.023
 An open phase gives one point seven times the current but about six times the heat in the rotor.
 
-00:25:42.490 --> 00:25:46.522
+00:27:29.603 --> 00:27:33.635
 Window CTs give you a sensitivity of a few amperes.
 
-00:25:47.102 --> 00:25:49.833
+00:27:34.215 --> 00:27:36.946
 Never reconnect a spinning motor out of phase.
 
-00:25:50.413 --> 00:25:51.309
+00:27:37.526 --> 00:27:38.422
 Practice.
 
-00:25:51.549 --> 00:25:58.546
+00:27:38.662 --> 00:27:45.659
 A motor with fifteen hundred horsepower at four point one six kV, locked rotor five and a half per unit.
 
-00:25:58.786 --> 00:26:02.114
+00:27:45.899 --> 00:27:49.227
 The supply has three percent negative-sequence voltage.
 
-00:26:02.354 --> 00:26:07.133
+00:27:49.467 --> 00:27:54.246
 Find the full-load current, the negative-sequence current and the additional heat.
 
-00:26:07.373 --> 00:26:09.719
+00:27:54.486 --> 00:27:56.833
 Full load is two hundred eight amperes.
 
-00:26:09.959 --> 00:26:15.506
+00:27:57.073 --> 00:28:02.619
 Negative sequence: three percent times five and a half, sixteen and a half percent.
 
-00:26:15.746 --> 00:26:19.821
+00:28:02.859 --> 00:28:06.934
 K is one hundred seventy-five over thirty, five point eight.
 
-00:26:20.061 --> 00:26:24.818
+00:28:07.174 --> 00:28:11.931
 Times zero point one six five squared: sixteen percent more heat.
 
-00:26:25.058 --> 00:26:28.258
+00:28:12.171 --> 00:28:15.371
 Next is the largest chapter, line protection.

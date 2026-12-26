@@ -12,14 +12,21 @@
   ]
  },
  {
-  "t": 101.2,
+  "t": 87.61,
+  "title": "A channel that is not symmetrical: what slope is needed?",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 133.69,
   "title": "What slope still detects a fault under heavy load?",
   "sections": [
    "13.2"
   ]
  },
  {
-  "t": 167.93,
+  "t": 222.11,
   "title": "What to remember from these problems",
   "sections": []
  }

@@ -39,1472 +39,1541 @@ Equipment that is comfortable for years at rated load can be destroyed in a seco
 00:00:56.469 --> 00:00:59.818
 A protective relay is the device that notices.
 
-00:01:00.058 --> 00:01:05.626
+00:01:00.058 --> 00:01:04.543
+Its function is to detect defective lines or equipment, or other
+
+00:01:04.543 --> 00:01:09.167
+abnormal or dangerous conditions, and to start the control action.
+
+00:01:09.407 --> 00:01:14.976
 It watches current, voltage, or both, decides whether the condition is intolerable,
 
-00:01:05.626 --> 00:01:10.255
+00:01:14.976 --> 00:01:19.605
 and closes a contact to trip the circuit breakers around the trouble.
 
-00:01:10.835 --> 00:01:13.054
+00:01:20.185 --> 00:01:22.403
 Notice what the relay did not do.
 
-00:01:13.294 --> 00:01:15.683
+00:01:22.643 --> 00:01:25.033
 It did not stop the fault from happening.
 
-00:01:15.923 --> 00:01:17.929
+00:01:25.273 --> 00:01:27.278
 Protection acts after the event.
 
-00:01:18.169 --> 00:01:24.718
+00:01:27.518 --> 00:01:34.067
 Its job is to remove the smallest possible piece of the system, quickly enough that the rest keeps running.
 
-00:01:24.958 --> 00:01:27.518
+00:01:34.307 --> 00:01:36.867
 That is the whole business in one sentence.
 
-00:01:28.858 --> 00:01:31.162
+00:01:38.207 --> 00:01:40.511
 Not all faults are equally likely.
 
-00:01:31.402 --> 00:01:36.949
+00:01:40.751 --> 00:01:46.298
 On overhead lines, roughly seventy to eighty percent involve one phase and ground.
 
-00:01:37.189 --> 00:01:43.482
+00:01:46.538 --> 00:01:52.831
 The exact share depends on voltage level and construction, so treat these as typical figures.
 
-00:01:44.062 --> 00:01:48.798
+00:01:53.411 --> 00:01:58.147
 Phase to phase and two phase to ground faults make up most of the remainder.
 
-00:01:49.038 --> 00:01:55.763
+00:01:58.387 --> 00:02:05.113
 The balanced three-phase fault is rare, often less than five percent, yet we study it constantly,
 
-00:01:55.763 --> 00:02:01.795
+00:02:05.113 --> 00:02:11.145
 because it usually produces the highest phase current and so sets the duty on breakers.
 
-00:02:02.375 --> 00:02:04.295
+00:02:11.725 --> 00:02:13.645
 There is one more useful fact.
 
-00:02:04.535 --> 00:02:07.074
+00:02:13.885 --> 00:02:16.423
 Most overhead line faults are temporary.
 
-00:02:07.314 --> 00:02:14.503
+00:02:16.663 --> 00:02:23.853
 If we open the line, the arc goes out, the air recovers its strength, and the line can be energized again.
 
-00:02:14.743 --> 00:02:21.570
+00:02:24.093 --> 00:02:30.919
 That is why automatic reclosing is so common, and why it gets its own discussion in chapter fourteen.
 
-00:02:21.810 --> 00:02:25.543
+00:02:31.159 --> 00:02:34.893
 Faults in cables, transformers and machines are different.
 
-00:02:25.783 --> 00:02:29.431
+00:02:35.133 --> 00:02:38.781
 They are normally permanent, and we do not reclose on them.
 
-00:02:30.771 --> 00:02:33.566
+00:02:40.121 --> 00:02:42.915
 The faults on the last slide are called shunt faults.
 
-00:02:33.806 --> 00:02:37.369
+00:02:43.155 --> 00:02:46.718
 Something connects a phase to another phase or to ground.
 
-00:02:37.609 --> 00:02:39.123
+00:02:46.958 --> 00:02:48.473
 There are four kinds.
 
-00:02:39.363 --> 00:02:40.963
+00:02:48.713 --> 00:02:50.313
 One phase to ground.
 
-00:02:41.203 --> 00:02:42.505
+00:02:50.553 --> 00:02:51.854
 Phase to phase.
 
-00:02:42.745 --> 00:02:44.323
+00:02:52.094 --> 00:02:53.673
 Two phases to ground.
 
-00:02:44.563 --> 00:02:46.398
+00:02:53.913 --> 00:02:55.747
 And all three phases together.
 
-00:02:46.638 --> 00:02:50.414
+00:02:55.987 --> 00:02:59.763
 In every one of them, current goes up and voltage goes down.
 
-00:02:50.994 --> 00:02:54.087
+00:03:00.343 --> 00:03:03.437
 There is a second family, the series unbalance.
 
-00:02:54.327 --> 00:03:01.367
+00:03:03.677 --> 00:03:10.717
 A conductor breaks, one fuse blows in a three phase circuit, or one pole of a breaker does not close.
 
-00:03:01.607 --> 00:03:07.303
+00:03:10.957 --> 00:03:16.653
 Current may not rise at all, yet motors and generators can overheat from the imbalance.
 
-00:03:07.543 --> 00:03:11.085
+00:03:16.893 --> 00:03:20.434
 Fuses make this more common on lower voltage systems.
 
-00:03:11.665 --> 00:03:15.440
+00:03:21.014 --> 00:03:24.789
 Causes range from lightning, wind and ice to trees,
 
-00:03:15.440 --> 00:03:20.326
+00:03:24.789 --> 00:03:29.675
 animals, dirty insulators, aging insulation, vehicles, and people.
 
-00:03:20.566 --> 00:03:27.009
+00:03:29.915 --> 00:03:36.358
 Lightning, together with the way it flashes over insulators, is a leading cause on exposed lines.
 
-00:03:27.249 --> 00:03:31.847
+00:03:36.598 --> 00:03:41.196
 Good design, such as shield wires, low tower footing resistance
 
-00:03:31.847 --> 00:03:36.081
+00:03:41.196 --> 00:03:45.430
 and surge arresters, reduces the count, but never to zero.
 
-00:03:37.421 --> 00:03:42.455
+00:03:46.770 --> 00:03:51.805
 Relays come in three broad generations, and you will meet all three in service.
 
-00:03:42.695 --> 00:03:44.935
+00:03:52.045 --> 00:03:54.285
 The first is electromechanical.
 
-00:03:45.175 --> 00:03:50.210
+00:03:54.525 --> 00:03:59.559
 Current in a coil produces torque on a disk or lifts a plunger, against a spring.
 
-00:03:50.450 --> 00:03:53.053
+00:03:59.799 --> 00:04:02.402
 The physics of the disk is the time curve.
 
-00:03:53.293 --> 00:03:59.991
+00:04:02.642 --> 00:04:09.341
 These relays are rugged, they need no separate power supply, and some have worked for more than fifty years.
 
-00:04:00.571 --> 00:04:03.793
+00:04:09.921 --> 00:04:13.142
 The second generation is solid state, or static.
 
-00:04:04.033 --> 00:04:07.147
+00:04:13.382 --> 00:04:16.497
 Analog electronics replaced the moving parts.
 
-00:04:07.387 --> 00:04:11.051
+00:04:16.737 --> 00:04:20.400
 Settings were more precise and the burden on the instrument
 
-00:04:11.051 --> 00:04:15.025
+00:04:20.400 --> 00:04:24.374
 transformers dropped, but the logic was still fixed in hardware.
 
-00:04:15.605 --> 00:04:19.317
+00:04:24.954 --> 00:04:28.666
 The third is the microprocessor, or numerical, relay.
 
-00:04:19.557 --> 00:04:25.167
+00:04:28.906 --> 00:04:34.517
 It samples the waveforms, turns them into numbers, and runs the protection as software.
 
-00:04:25.407 --> 00:04:31.338
+00:04:34.757 --> 00:04:40.687
 One box now holds dozens of functions, records what it saw, and checks its own health.
 
-00:04:31.578 --> 00:04:36.186
+00:04:40.927 --> 00:04:45.535
 The operating principles, though, were mostly invented in the first generation.
 
-00:04:36.426 --> 00:04:40.458
+00:04:45.775 --> 00:04:49.807
 That is why this course still teaches disks, balance beams
 
-00:04:40.458 --> 00:04:44.490
+00:04:49.807 --> 00:04:53.839
 and mho circles: the modern relay computes the same ideas.
 
-00:04:45.830 --> 00:04:50.374
-Whatever the generation, you can describe a relay with the same logic.
+00:04:55.179 --> 00:04:56.417
+What is a relay?
 
-00:04:50.614 --> 00:04:56.545
+00:04:56.657 --> 00:05:00.405
+In general, it is a device that responds to its input in
+
+00:05:00.405 --> 00:05:05.426
+a prescribed manner, and when the specified conditions are met, it operates
+
+00:05:05.426 --> 00:05:09.777
+a contact, or makes a similar sudden change in a control circuit.
+
+00:05:10.017 --> 00:05:15.009
+The input is usually electrical, but it may also be mechanical or thermal.
+
+00:05:15.589 --> 00:05:19.386
+Whatever the generation, that definition gives four blocks.
+
+00:05:19.626 --> 00:05:25.557
 First, a sensing block takes the current or voltage and reduces it to a usable quantity.
 
-00:04:57.125 --> 00:05:03.247
+00:05:26.137 --> 00:05:32.259
 Second, a comparison block sets that quantity against a threshold or against another quantity.
 
-00:05:03.487 --> 00:05:05.343
+00:05:32.499 --> 00:05:34.355
 This is where the setting lives.
 
-00:05:05.923 --> 00:05:07.694
+00:05:34.935 --> 00:05:36.706
 Third, a decision block.
 
-00:05:07.934 --> 00:05:13.267
+00:05:36.946 --> 00:05:42.279
 It may act at once, add a time delay, or wait for permission from another element.
 
-00:05:13.847 --> 00:05:20.631
+00:05:42.859 --> 00:05:49.643
 And last, an output block, which closes the contact, lights a target to show what happened, and seals in.
 
-00:05:20.871 --> 00:05:25.266
+00:05:49.883 --> 00:05:54.278
 In a disk relay, one moving part does several of these jobs at once.
 
-00:05:25.506 --> 00:05:29.197
+00:05:54.518 --> 00:05:58.209
 In a digital relay, each block is a few lines of code.
 
-00:05:30.537 --> 00:05:32.627
+00:05:59.549 --> 00:06:01.639
 A relay never works alone.
 
-00:05:32.867 --> 00:05:34.766
+00:06:01.879 --> 00:06:03.778
 Think of protection as a chain.
 
-00:05:35.006 --> 00:05:37.801
+00:06:04.018 --> 00:06:06.813
 First come the current and voltage transformers.
 
-00:05:38.041 --> 00:05:44.398
+00:06:07.053 --> 00:06:13.410
 They scale thousands of amps and hundreds of kilovolts down to a few amps and about a hundred volts.
 
-00:05:44.978 --> 00:05:47.474
+00:06:13.990 --> 00:06:16.486
 Next the relay, which makes the decision.
 
-00:05:48.054 --> 00:05:54.625
+00:06:17.066 --> 00:06:23.637
 Then the station battery and the trip circuit, which provide energy that does not depend on the power system.
 
-00:05:54.865 --> 00:06:00.902
+00:06:23.877 --> 00:06:29.914
 That matters, because during a close-in fault the AC voltage may have collapsed to nearly zero.
 
-00:06:01.482 --> 00:06:05.621
+00:06:30.494 --> 00:06:34.633
 Then the breaker, which does the physical work of interrupting current.
 
-00:06:05.861 --> 00:06:10.853
+00:06:34.873 --> 00:06:39.865
 On many lines there is a fifth link, a communication channel to the far end.
 
-00:06:11.093 --> 00:06:13.461
+00:06:40.105 --> 00:06:42.473
 If any link fails, the fault stays on.
 
-00:06:13.701 --> 00:06:18.224
+00:06:42.713 --> 00:06:47.236
 So when we talk about reliable protection, we mean the reliability
 
-00:06:18.224 --> 00:06:21.445
+00:06:47.236 --> 00:06:50.457
 of the whole chain, not of the relay by itself.
 
-00:06:22.785 --> 00:06:26.625
+00:06:51.797 --> 00:06:55.637
 Think of the relay as the brain, and the breaker as the muscle.
 
-00:06:26.865 --> 00:06:28.870
+00:06:55.877 --> 00:06:57.882
 The relay handles a few watts.
 
-00:06:29.110 --> 00:06:31.094
+00:06:58.122 --> 00:07:00.106
 It cannot interrupt anything.
 
-00:06:31.334 --> 00:06:36.262
+00:07:00.346 --> 00:07:05.274
 The breaker can interrupt tens of thousands of amps, but has no idea when it should.
 
-00:06:36.842 --> 00:06:40.874
+00:07:05.854 --> 00:07:09.886
 A relay with no breaker to trip can only raise an alarm.
 
-00:06:41.114 --> 00:06:46.021
+00:07:10.126 --> 00:07:15.033
 A breaker without a relay is just a large switch for manual operation.
 
-00:06:46.601 --> 00:06:48.222
+00:07:15.613 --> 00:07:17.234
 Breakers are not alone.
 
-00:06:48.462 --> 00:06:54.393
+00:07:17.474 --> 00:07:23.405
 Reclosers, contactors and circuit switchers also interrupt current, each within limits.
 
-00:06:54.633 --> 00:07:00.435
+00:07:23.645 --> 00:07:29.447
 A contactor, for example, handles motor load current, but not a heavy short circuit.
 
-00:07:00.675 --> 00:07:06.819
-A fuse is sensor and interrupter in a single part, which must be replaced after it operates.
+00:07:29.687 --> 00:07:33.318
+A fuse is an overcurrent device with a part that opens the
 
-00:07:07.399 --> 00:07:11.495
+00:07:33.318 --> 00:07:37.261
+circuit when it is heated and melted by the current through it.
+
+00:07:37.501 --> 00:07:42.514
+So it is sensor and interrupter in one, and must be replaced after it operates.
+
+00:07:43.094 --> 00:07:47.190
 A breaker must be able to open even when station power is gone.
 
-00:07:11.735 --> 00:07:16.175
+00:07:47.430 --> 00:07:51.870
 So the energy is stored in advance in springs, compressed gas or
 
-00:07:16.175 --> 00:07:20.546
+00:07:51.870 --> 00:07:56.241
 hydraulics, and only a small trip coil is needed to release it.
 
-00:07:20.786 --> 00:07:25.565
+00:07:56.481 --> 00:08:01.259
 That is why a battery with a few amps can control a machine of several tons.
 
-00:07:26.905 --> 00:07:28.142
+00:08:02.599 --> 00:08:03.837
 Now the breaker.
 
-00:07:28.382 --> 00:07:31.390
+00:08:04.077 --> 00:08:07.085
 When its contacts part, current does not stop.
 
-00:07:31.630 --> 00:07:33.443
+00:08:07.325 --> 00:08:09.138
 It continues as an arc.
 
-00:07:33.683 --> 00:07:39.287
+00:08:09.378 --> 00:08:14.981
 An AC breaker waits for the current to pass naturally through zero, and in that instant
 
-00:07:39.287 --> 00:07:43.859
+00:08:14.981 --> 00:08:19.554
 it must cool and replace the arc path so that it does not strike again.
 
-00:07:44.439 --> 00:07:48.983
+00:08:20.134 --> 00:08:24.678
 Older breakers did this in oil or with a blast of compressed air.
 
-00:07:49.223 --> 00:07:54.134
+00:08:24.918 --> 00:08:29.828
 Today, sulfur hexafluoride gas dominates at transmission voltages,
 
-00:07:54.134 --> 00:07:58.077
+00:08:29.828 --> 00:08:33.771
 and vacuum bottles dominate at distribution voltages.
 
-00:07:58.657 --> 00:08:05.249
+00:08:34.351 --> 00:08:40.943
 You will see three ratings again and again: continuous current, interrupting current, and interrupting time.
 
-00:08:05.489 --> 00:08:08.859
+00:08:41.183 --> 00:08:44.554
 At high voltage, two or three cycles is typical.
 
-00:08:09.099 --> 00:08:13.131
+00:08:44.794 --> 00:08:48.826
 Five cycles is common on older or lower voltage equipment.
 
-00:08:13.711 --> 00:08:16.335
+00:08:49.406 --> 00:08:52.030
 So the fault is not gone when the relay trips.
 
-00:08:16.575 --> 00:08:20.805
+00:08:52.270 --> 00:08:56.499
 With a one cycle relay and a three cycle breaker, the fault
 
-00:08:20.805 --> 00:08:26.325
+00:08:56.499 --> 00:09:02.019
 lasts about four cycles, or sixty-seven milliseconds on a sixty hertz system.
 
-00:08:27.665 --> 00:08:30.758
+00:09:03.359 --> 00:09:06.453
 Where the breaker's interrupter sits affects protection.
 
-00:08:30.998 --> 00:08:34.277
+00:09:06.693 --> 00:09:09.971
 In a dead tank breaker, the interrupter is inside
 
-00:08:34.277 --> 00:08:38.358
+00:09:09.971 --> 00:09:14.053
 a grounded metal tank, and conductors enter through bushings.
 
-00:08:38.598 --> 00:08:45.233
+00:09:14.293 --> 00:09:20.927
 Current transformers slip easily around those bushings, so we get CTs on both sides of the breaker.
 
-00:08:45.813 --> 00:08:52.618
+00:09:21.507 --> 00:09:28.313
 In a live tank breaker, the interrupter is itself at line voltage, up on an insulating column.
 
-00:08:52.858 --> 00:08:58.211
+00:09:28.553 --> 00:09:33.905
 Its current transformers must be separate, free-standing units, and because they
 
-00:08:58.211 --> 00:09:01.690
+00:09:33.905 --> 00:09:37.385
 are expensive there is often a set on one side only.
 
-00:09:02.270 --> 00:09:03.657
+00:09:37.965 --> 00:09:39.351
 Keep this in mind.
 
-00:09:03.897 --> 00:09:09.614
+00:09:39.591 --> 00:09:45.309
 The position of the CTs, not of the breaker, defines the edge of a protection zone.
 
-00:09:09.854 --> 00:09:14.249
+00:09:45.549 --> 00:09:49.943
 With CTs on both sides, zones can overlap around the breaker.
 
-00:09:14.489 --> 00:09:19.097
+00:09:50.183 --> 00:09:54.791
 With CTs on one side, there is a small stretch that needs special thought.
 
-00:09:20.437 --> 00:09:22.165
+00:09:56.131 --> 00:09:57.859
 One more breaker detail.
 
-00:09:22.405 --> 00:09:27.994
+00:09:58.099 --> 00:10:03.689
 An ordinary breaker has a single mechanism that opens all three poles together.
 
-00:09:28.234 --> 00:09:32.095
+00:10:03.929 --> 00:10:07.790
 If that mechanism jams, all three phases stay connected.
 
-00:09:32.675 --> 00:09:38.883
+00:10:08.370 --> 00:10:14.578
 At extra high voltage, each pole often has its own mechanism and its own trip coils.
 
-00:09:39.123 --> 00:09:42.750
+00:10:14.818 --> 00:10:18.445
 Then it is very unlikely that all three poles fail together.
 
-00:09:42.990 --> 00:09:47.023
+00:10:18.685 --> 00:10:22.718
 If two open and one sticks, a severe three-phase fault has at
 
-00:09:47.023 --> 00:09:51.651
+00:10:22.718 --> 00:10:27.346
 least become a less severe single-phase one, and that helps stability.
 
-00:09:52.231 --> 00:09:54.983
+00:10:27.926 --> 00:10:30.678
 It also makes single-pole tripping possible.
 
-00:09:55.223 --> 00:09:58.895
+00:10:30.918 --> 00:10:34.590
 For a single phase to ground fault, we open only that
 
-00:09:58.895 --> 00:10:03.053
+00:10:34.590 --> 00:10:38.747
 phase and leave two phases carrying power until it recloses.
 
-00:10:03.293 --> 00:10:05.853
+00:10:38.987 --> 00:10:41.547
 You will see this again in chapter thirteen.
 
-00:10:07.193 --> 00:10:13.081
+00:10:42.887 --> 00:10:48.775
 Protection drawings use a shorthand from the standard IEEE C37.2.
 
-00:10:13.321 --> 00:10:14.942
+00:10:49.015 --> 00:10:50.637
 Each function has a number.
 
-00:10:15.182 --> 00:10:18.216
+00:10:50.877 --> 00:10:53.911
 You do not need the whole list today, but you should
 
-00:10:18.216 --> 00:10:22.009
+00:10:53.911 --> 00:10:57.703
 learn the common ones the way you learned a multiplication table.
 
-00:10:22.589 --> 00:10:26.429
+00:10:58.283 --> 00:11:02.123
 Twenty-one is distance, the workhorse of transmission lines.
 
-00:10:26.669 --> 00:10:32.983
+00:11:02.363 --> 00:11:08.678
 Fifty-one is time overcurrent, which waits longer for small currents and less for large ones.
 
-00:10:33.563 --> 00:10:38.107
+00:11:09.258 --> 00:11:13.802
 Twenty-five checks that two systems are in step before a breaker closes.
 
-00:10:38.347 --> 00:10:40.630
+00:11:14.042 --> 00:11:16.325
 Fifty-two is the breaker itself.
 
-00:10:41.210 --> 00:10:45.541
+00:11:16.905 --> 00:11:21.235
 Twenty-seven is undervoltage, and fifty-nine is overvoltage.
 
-00:10:46.121 --> 00:10:51.646
+00:11:21.815 --> 00:11:27.341
 Thirty-two is directional power, used for example when a generator starts to motor.
 
-00:10:51.886 --> 00:10:54.766
+00:11:27.581 --> 00:11:30.461
 Sixty-seven is directional overcurrent.
 
-00:10:55.346 --> 00:10:57.522
+00:11:31.041 --> 00:11:33.217
 Forty-nine is thermal overload.
 
-00:10:57.762 --> 00:11:00.301
+00:11:33.457 --> 00:11:35.995
 Seventy-nine is the reclosing relay.
 
-00:11:00.881 --> 00:11:05.574
+00:11:36.575 --> 00:11:41.269
 Forty-six responds to unbalanced current, and eighty-one to frequency.
 
-00:11:06.154 --> 00:11:10.890
+00:11:41.849 --> 00:11:46.585
 Fifty is instantaneous overcurrent, meaning no intentional delay.
 
-00:11:11.130 --> 00:11:15.567
+00:11:46.825 --> 00:11:51.262
 And eighty-seven is differential, the most selective principle we have.
 
-00:11:15.807 --> 00:11:20.179
+00:11:51.502 --> 00:11:55.874
 There is one more you will see everywhere: eighty-six, the lockout
 
-00:11:20.179 --> 00:11:24.021
+00:11:55.874 --> 00:11:59.715
 relay, which holds breakers open until a person resets it.
 
-00:11:25.361 --> 00:11:26.918
+00:12:01.055 --> 00:12:02.613
 Here is a second set.
 
-00:11:27.158 --> 00:11:32.193
+00:12:02.853 --> 00:12:07.887
 These appear in later chapters, so use this slide as a reference and come back to it.
 
-00:11:32.773 --> 00:11:34.074
+00:12:08.467 --> 00:12:09.769
 Two is a timer.
 
-00:11:34.314 --> 00:11:39.007
+00:12:10.009 --> 00:12:14.702
 Sixty-four is a ground detector, often used for a generator field.
 
-00:11:39.587 --> 00:11:43.342
+00:12:15.282 --> 00:12:19.037
 Twenty-four is volts per hertz, for overexcited iron.
 
-00:11:43.582 --> 00:11:47.273
+00:12:19.277 --> 00:12:22.967
 Sixty-eight is blocking, for instance during a power swing.
 
-00:11:47.853 --> 00:11:51.010
-Forty is loss of field on a synchronous machine.
+00:12:23.547 --> 00:12:25.425
+Forty is the field relay.
 
-00:11:51.250 --> 00:11:54.685
+00:12:25.665 --> 00:12:29.291
+It operates on loss of field of a synchronous machine.
+
+00:12:29.531 --> 00:12:32.966
 Seventy-eight trips when machines have lost synchronism.
 
-00:11:55.265 --> 00:12:01.195
+00:12:33.546 --> 00:12:39.477
 Sixty compares two voltages or currents, and is used to notice a blown VT fuse.
 
-00:12:01.435 --> 00:12:05.809
+00:12:39.717 --> 00:12:44.090
 Eighty-five is the relay associated with a communication channel.
 
-00:12:06.389 --> 00:12:10.399
+00:12:44.670 --> 00:12:48.681
 Sixty-one is used in this course for breaker pole flashover.
 
-00:12:10.639 --> 00:12:12.325
+00:12:48.921 --> 00:12:50.606
 Eighty-six is lockout.
 
-00:12:12.905 --> 00:12:18.259
+00:12:51.186 --> 00:12:56.541
 Sixty-three is a pressure switch, such as the sudden pressure relay on a transformer.
 
-00:12:18.499 --> 00:12:21.657
+00:12:56.781 --> 00:12:59.938
 And ninety-four is an auxiliary tripping relay.
 
-00:12:21.897 --> 00:12:27.761
+00:13:00.178 --> 00:13:06.043
 Newer editions of the standard also define letter codes for functions that never
 
-00:12:27.761 --> 00:12:32.160
+00:13:06.043 --> 00:13:10.441
 had a number, such as AFD for an arc flash detector, DFR for
 
-00:12:32.160 --> 00:12:36.851
+00:13:10.441 --> 00:13:15.133
 a digital fault recorder, and PMU for a phasor measurement unit.
 
-00:12:38.191 --> 00:12:40.730
+00:13:16.473 --> 00:13:19.011
 Letters after the number narrow the meaning.
 
-00:12:40.970 --> 00:12:44.170
+00:13:19.251 --> 00:13:22.451
 Eighty-seven T is a transformer differential.
 
-00:12:44.410 --> 00:12:46.394
+00:13:22.691 --> 00:13:24.675
 Eighty-seven B is for a bus.
 
-00:12:46.634 --> 00:12:51.544
+00:13:24.915 --> 00:13:29.826
 Fifty-one N operates on the residual of the three phase CTs,
 
-00:12:51.544 --> 00:12:56.127
+00:13:29.826 --> 00:13:34.409
 while fifty-one G usually has its own ground sensing CT.
 
-00:12:56.707 --> 00:13:01.358
+00:13:34.989 --> 00:13:39.639
 Contacts are drawn as if the device were sitting on a shelf, de-energized.
 
-00:13:01.598 --> 00:13:06.099
+00:13:39.879 --> 00:13:44.381
 A contact that is open in that state is a normally open contact.
 
-00:13:06.339 --> 00:13:10.418
+00:13:44.621 --> 00:13:48.699
 For a breaker, the auxiliary contact called fifty-two a follows
 
-00:13:10.418 --> 00:13:13.849
+00:13:48.699 --> 00:13:52.130
 the breaker: it is closed when the breaker is closed.
 
-00:13:14.089 --> 00:13:16.243
+00:13:52.370 --> 00:13:54.525
 Fifty-two b is the opposite.
 
-00:13:16.823 --> 00:13:18.061
+00:13:55.105 --> 00:13:56.342
 Two more words.
 
-00:13:18.301 --> 00:13:22.887
+00:13:56.582 --> 00:14:01.169
 Pickup is the smallest value of the input that makes the relay operate.
 
-00:13:23.127 --> 00:13:26.285
+00:14:01.409 --> 00:14:04.566
 Dropout is the value at which it lets go again.
 
-00:13:26.525 --> 00:13:31.069
+00:14:04.806 --> 00:14:09.350
 They are not the same, and the gap between them keeps the relay from chattering.
 
-00:13:32.409 --> 00:13:37.315
+00:14:10.690 --> 00:14:15.597
 Here is the AC side of a typical phase and ground overcurrent scheme.
 
-00:13:37.555 --> 00:13:40.606
+00:14:15.837 --> 00:14:18.887
 Three current transformers sit in the three phases.
 
-00:13:41.186 --> 00:13:46.861
+00:14:19.467 --> 00:14:25.142
 Their secondaries go through three phase relay elements, one in each phase, and then join.
 
-00:13:47.441 --> 00:13:51.089
+00:14:25.722 --> 00:14:29.370
 The common return carries the sum of the three phase currents.
 
-00:13:51.329 --> 00:13:53.718
+00:14:29.610 --> 00:14:31.999
 In a balanced system that sum is zero.
 
-00:13:54.298 --> 00:14:01.615
+00:14:32.579 --> 00:14:39.897
 Put a relay in the return and it sees only residual current, which is three times the zero-sequence current.
 
-00:14:01.855 --> 00:14:05.634
+00:14:40.137 --> 00:14:43.916
 It can therefore be set far below load current, which is why
 
-00:14:05.634 --> 00:14:09.791
+00:14:43.916 --> 00:14:48.073
 this ground relay is much more sensitive than its phase neighbors.
 
-00:14:10.371 --> 00:14:11.993
+00:14:48.653 --> 00:14:50.274
 Finally, look at the ground.
 
-00:14:12.233 --> 00:14:16.755
+00:14:50.514 --> 00:14:55.037
 The CT secondary circuit is grounded at one point, and only one.
 
-00:14:16.995 --> 00:14:19.619
+00:14:55.277 --> 00:14:57.901
 Grounding protects people from high voltage.
 
-00:14:19.859 --> 00:14:25.534
+00:14:58.141 --> 00:15:03.815
 A second ground would let stray current enter the relay circuit, and has caused many false trips.
 
-00:14:26.874 --> 00:14:29.327
+00:15:05.155 --> 00:15:07.609
 The other half is the DC trip circuit.
 
-00:14:29.567 --> 00:14:33.322
+00:15:07.849 --> 00:15:11.603
 The station battery feeds a positive and a negative bus.
 
-00:14:33.902 --> 00:14:38.519
+00:15:12.183 --> 00:15:16.800
 When the relay decides to trip, its contact closes and current flows
 
-00:14:38.519 --> 00:14:43.203
+00:15:16.800 --> 00:15:21.485
 from positive, through the relay contact, to the breaker's trip coil.
 
-00:14:43.783 --> 00:14:47.666
+00:15:22.065 --> 00:15:25.947
 There is a third element in series, the fifty-two a contact.
 
-00:14:47.906 --> 00:14:50.402
+00:15:26.187 --> 00:15:28.683
 It is closed while the breaker is closed.
 
-00:14:50.642 --> 00:14:55.634
+00:15:28.923 --> 00:15:33.915
 Once the breaker opens, fifty-two a opens and interrupts the trip coil current.
 
-00:14:55.874 --> 00:14:59.861
+00:15:34.155 --> 00:15:38.142
 Relay contacts are good at closing this inductive circuit but
 
-00:14:59.861 --> 00:15:03.063
+00:15:38.142 --> 00:15:41.345
 poor at opening it, so the breaker does that job.
 
-00:15:03.643 --> 00:15:08.416
+00:15:41.925 --> 00:15:46.697
 A seal-in contact in parallel with the relay contact holds the circuit
 
-00:15:08.416 --> 00:15:13.051
+00:15:46.697 --> 00:15:51.333
 until the breaker has really opened, even if the relay resets early.
 
-00:15:13.291 --> 00:15:16.833
+00:15:51.573 --> 00:15:55.114
 Often a red lamp is wired across the relay contact.
 
-00:15:17.073 --> 00:15:21.361
+00:15:55.354 --> 00:15:59.642
 If it glows, the battery, the wiring and the trip coil are all intact.
 
-00:15:21.601 --> 00:15:23.862
+00:15:59.882 --> 00:16:02.143
 It is a cheap and continuous test.
 
-00:15:24.102 --> 00:15:27.025
+00:16:02.383 --> 00:16:05.306
 We come back to trip circuits in chapter fourteen.
 
-00:15:28.365 --> 00:15:35.213
+00:16:06.646 --> 00:16:13.494
 Let us put relay, battery and breaker together, and follow one fault through time, on a sixty hertz system.
 
-00:15:35.453 --> 00:15:39.954
+00:16:13.734 --> 00:16:18.235
 At time zero, lightning flashes over an insulator on phase a.
 
-00:15:40.194 --> 00:15:43.437
+00:16:18.475 --> 00:16:21.718
 Current jumps from four hundred amps to eight thousand.
 
-00:15:44.017 --> 00:15:50.331
+00:16:22.298 --> 00:16:28.613
 After about sixteen milliseconds, one cycle, the relay has enough samples to be confident.
 
-00:15:50.571 --> 00:15:52.406
+00:16:28.853 --> 00:16:30.687
 It closes its trip contact.
 
-00:15:52.646 --> 00:15:54.843
+00:16:30.927 --> 00:16:33.125
 Direct current flows in the trip coil.
 
-00:15:55.423 --> 00:16:00.479
+00:16:33.705 --> 00:16:38.761
 The breaker's latch releases, the contacts begin to part, and an arc is drawn.
 
-00:16:00.719 --> 00:16:06.117
+00:16:39.001 --> 00:16:44.398
 At a current zero, about three cycles after the trip signal, the arc goes out.
 
-00:16:06.357 --> 00:16:09.365
+00:16:44.638 --> 00:16:47.646
 The fault has lasted sixty-seven milliseconds.
 
-00:16:09.945 --> 00:16:13.785
+00:16:48.226 --> 00:16:52.066
 The relay resets, because current is gone, and the fifty-two
 
-00:16:13.785 --> 00:16:17.049
+00:16:52.066 --> 00:16:55.330
 a contact has already opened the trip coil circuit.
 
-00:16:17.289 --> 00:16:19.102
+00:16:55.570 --> 00:16:57.383
 The line is dead at this end.
 
-00:16:19.342 --> 00:16:22.435
+00:16:57.623 --> 00:17:00.717
 But remember that the far end must open as well.
 
-00:16:22.675 --> 00:16:25.598
+00:17:00.957 --> 00:17:03.879
 Until it does, the arc is still fed from there.
 
-00:16:26.178 --> 00:16:29.165
+00:17:04.459 --> 00:17:07.446
 Then comes a dead time, perhaps half a second.
 
-00:16:29.405 --> 00:16:32.327
+00:17:07.686 --> 00:17:10.609
 The air at the insulator recovers its strength.
 
-00:16:32.567 --> 00:16:37.218
+00:17:10.849 --> 00:17:15.499
 The breaker recloses, the line holds, and the customers saw only a dip.
 
-00:16:37.458 --> 00:16:38.759
+00:17:15.739 --> 00:17:17.041
 Everything worked.
 
-00:16:38.999 --> 00:16:43.970
+00:17:17.281 --> 00:17:22.251
 Now ask yourself what would have happened if the battery charger had failed last week.
 
-00:16:44.210 --> 00:16:47.218
+00:17:22.491 --> 00:17:25.499
 That question is the subject of the next slides.
 
-00:16:48.558 --> 00:16:50.777
+00:17:26.839 --> 00:17:29.058
 How do we judge a protection scheme?
 
-00:16:51.017 --> 00:16:53.321
+00:17:29.298 --> 00:17:31.602
 There are five classic objectives.
 
-00:16:53.561 --> 00:16:56.206
+00:17:31.842 --> 00:17:34.487
 Reliability: it performs correctly.
 
-00:16:56.786 --> 00:17:00.903
-Selectivity: it disconnects as little of the system as possible.
+00:17:35.067 --> 00:17:40.254
+Selectivity, also called relay coordination: relays operate fast in their
 
-00:17:01.483 --> 00:17:05.003
+00:17:40.254 --> 00:17:44.091
+own primary zone, and with delay in their backup zone.
+
+00:17:44.331 --> 00:17:49.729
+So the relay nearest to the fault goes first, and as little as possible is disconnected.
+
+00:17:50.309 --> 00:17:53.829
 Speed: it acts before damage or instability spreads.
 
-00:17:05.583 --> 00:17:10.981
+00:17:54.409 --> 00:17:59.806
 Simplicity: every added part is also something that can fail or be set wrongly.
 
-00:17:11.561 --> 00:17:15.422
+00:18:00.386 --> 00:18:04.247
 And economics: sensible protection at a sensible price.
 
-00:17:15.662 --> 00:17:18.307
+00:18:04.487 --> 00:18:07.133
 You cannot maximize all five at once.
 
-00:17:18.547 --> 00:17:23.027
+00:18:07.373 --> 00:18:11.853
 The engineering is in the compromise, so let us take them one at a time.
 
-00:17:24.367 --> 00:17:26.181
+00:18:13.193 --> 00:18:15.006
 Reliability splits in two.
 
-00:17:26.421 --> 00:17:31.029
-Dependability is the confidence that the scheme will operate when it should.
+00:18:15.246 --> 00:18:21.646
+Dependability is the degree of certainty that the scheme will operate correctly when it is required.
 
-00:17:31.609 --> 00:17:36.025
-Security is the confidence that it will not operate when it should not.
+00:18:22.226 --> 00:18:26.307
+Security is the degree of certainty that it will not operate
 
-00:17:36.265 --> 00:17:38.355
+00:18:26.307 --> 00:18:30.525
+incorrectly, in normal service or for faults outside its zone.
+
+00:18:30.765 --> 00:18:32.855
 The two pull in opposite directions.
 
-00:17:38.935 --> 00:17:40.813
+00:18:33.435 --> 00:18:35.313
 Here is the classic picture.
 
-00:17:41.053 --> 00:17:43.890
+00:18:35.553 --> 00:18:38.390
 Take two relays, each of which might fail.
 
-00:17:44.130 --> 00:17:47.991
+00:18:38.630 --> 00:18:42.491
 Put their trip contacts in parallel, and either one can trip.
 
-00:17:48.231 --> 00:17:52.327
+00:18:42.731 --> 00:18:46.827
 Dependability goes up, but so does the chance of a false trip.
 
-00:17:52.907 --> 00:17:55.425
+00:18:47.407 --> 00:18:49.925
 Put them in series, and both must agree.
 
-00:17:55.665 --> 00:17:59.633
+00:18:50.165 --> 00:18:54.133
 Security goes up, but a failure in either one blocks the trip.
 
-00:18:00.213 --> 00:18:06.229
+00:18:54.713 --> 00:19:00.729
 A common compromise is two out of three voting, which tolerates one failure of either kind.
 
-00:18:06.469 --> 00:18:12.438
+00:19:00.969 --> 00:19:06.938
 Most power systems lean toward dependability, because the network usually has spare paths,
 
-00:18:12.438 --> 00:18:16.815
+00:19:06.938 --> 00:19:11.315
 and losing one line by mistake costs less than leaving a fault on.
 
-00:18:18.155 --> 00:18:19.947
+00:19:12.655 --> 00:19:15.485
+We have just seen the idea in a picture:
+
+00:19:15.485 --> 00:19:20.719
+parallel contacts favor dependability, and series contacts favor security.
+
+00:19:20.959 --> 00:19:24.522
+Now let us see how large the effect is, step by step.
+
+00:19:25.102 --> 00:19:26.894
 Let us put numbers on it.
 
-00:18:20.187 --> 00:18:24.383
+00:19:27.134 --> 00:19:31.330
 Suppose each relay has a two percent chance of failing to trip when
 
-00:18:24.383 --> 00:18:28.955
+00:19:31.330 --> 00:19:35.902
 called on, and a one percent chance of tripping falsely in some exposure.
 
-00:18:29.195 --> 00:18:31.542
+00:19:36.142 --> 00:19:38.489
 Assume failures are independent.
 
-00:18:32.122 --> 00:18:39.183
+00:19:39.069 --> 00:19:46.130
 In parallel, both must fail for the scheme to fail: point zero two squared, or four in ten thousand.
 
-00:18:39.423 --> 00:18:45.674
+00:19:46.370 --> 00:19:52.621
 But a false trip from either is enough, so the false trip chance nearly doubles, to about two percent.
 
-00:18:46.254 --> 00:18:47.875
+00:19:53.201 --> 00:19:54.822
 In series it reverses.
 
-00:18:48.115 --> 00:18:54.067
+00:19:55.062 --> 00:20:01.014
 Failure to trip nearly doubles, to four percent, while false trips fall to one in ten thousand.
 
-00:18:54.647 --> 00:18:58.387
-With two out of three, failure to trip is about one point
+00:20:01.594 --> 00:20:06.330
+With two out of three, two relays must fail together before the scheme fails.
 
-00:18:58.387 --> 00:19:02.519
-two in a thousand, and false trips about three in ten thousand.
+00:20:06.570 --> 00:20:12.970
+Failure to trip is about one point two in a thousand, and false trips about three in ten thousand.
 
-00:19:02.759 --> 00:19:05.255
+00:20:13.210 --> 00:20:15.706
 Both are much better than a single relay.
 
-00:19:05.495 --> 00:19:08.311
+00:20:15.946 --> 00:20:18.762
 You pay with a third relay and more wiring.
 
-00:19:08.891 --> 00:19:11.089
+00:20:19.342 --> 00:20:21.539
 Be careful with the word independent.
 
-00:19:11.329 --> 00:19:18.454
+00:20:21.779 --> 00:20:28.905
 Three relays that share one battery, one CT, or one wrong setting calculation will fail together.
 
-00:19:18.694 --> 00:19:22.043
+00:20:29.145 --> 00:20:32.494
 Real redundancy means separating the whole chain.
 
-00:19:23.383 --> 00:19:25.858
+00:20:33.834 --> 00:20:36.309
 Selectivity is organized by zones.
 
-00:19:26.098 --> 00:19:31.239
+00:20:36.549 --> 00:20:41.690
 Divide the system into generators, transformers, buses, lines and motors.
 
-00:19:31.479 --> 00:19:35.280
+00:20:41.930 --> 00:20:45.730
 Each gets a primary zone of protection, and a fault inside
 
-00:19:35.280 --> 00:19:38.818
+00:20:45.730 --> 00:20:49.269
 that zone trips every breaker around it and no others.
 
-00:19:39.398 --> 00:19:45.947
+00:20:49.849 --> 00:20:56.398
 Adjacent zones overlap, normally around a breaker, so that no point is left unprotected.
 
-00:19:46.187 --> 00:19:49.195
+00:20:56.638 --> 00:20:59.646
 A fault in the small overlap trips both zones.
 
-00:19:49.435 --> 00:19:54.363
+00:20:59.886 --> 00:21:04.814
 That is more than strictly necessary, but it is far better than a blind spot.
 
-00:19:54.943 --> 00:19:59.551
+00:21:05.394 --> 00:21:10.002
 Now suppose this line has a fault and one of its breakers does not open.
 
-00:19:59.791 --> 00:20:01.413
+00:21:10.242 --> 00:21:11.863
 Something else must act.
 
-00:20:01.653 --> 00:20:03.295
+00:21:12.103 --> 00:21:13.746
 That is backup protection.
 
-00:20:03.535 --> 00:20:08.314
+00:21:13.986 --> 00:21:18.765
 Remote backup comes from relays one zone away, after a deliberate delay.
 
-00:20:08.554 --> 00:20:11.455
+00:21:19.005 --> 00:21:21.906
 Local backup comes from within the same station.
 
-00:20:12.035 --> 00:20:13.571
+00:21:22.486 --> 00:21:24.022
 The delay is essential.
 
-00:20:13.811 --> 00:20:17.886
+00:21:24.262 --> 00:21:28.337
 Backup must give the primary protection a fair chance to finish first.
 
-00:20:18.126 --> 00:20:22.841
+00:21:28.577 --> 00:21:33.291
 Otherwise we lose selectivity, and a single fault takes out two zones.
 
-00:20:24.181 --> 00:20:25.055
+00:21:34.631 --> 00:21:35.506
 Speed.
 
-00:20:25.295 --> 00:20:29.265
+00:21:35.746 --> 00:21:39.716
 Damage at the fault grows roughly with the square of the current
 
-00:20:29.265 --> 00:20:33.359
+00:21:39.716 --> 00:21:43.810
 multiplied by time, so halving the time halves the thermal damage.
 
-00:20:33.939 --> 00:20:39.401
+00:21:44.390 --> 00:21:49.851
 While a fault is on, generators nearby cannot export their power, so they speed up.
 
-00:20:39.641 --> 00:20:44.270
+00:21:50.091 --> 00:21:54.721
 Hold the fault long enough and they fall out of step with the rest of the system.
 
-00:20:44.850 --> 00:20:46.279
+00:21:55.301 --> 00:21:56.730
 Some vocabulary.
 
-00:20:46.519 --> 00:20:50.018
+00:21:56.970 --> 00:22:00.469
 Instantaneous means there is no intentional delay.
 
-00:20:50.258 --> 00:20:54.183
+00:22:00.709 --> 00:22:04.634
 High speed usually means less than about fifty milliseconds.
 
-00:20:54.763 --> 00:20:58.224
+00:22:05.214 --> 00:22:08.674
 But a relay that decides in a quarter of a cycle has
 
-00:20:58.224 --> 00:21:02.017
+00:22:08.674 --> 00:22:12.467
 seen very little of the waveform, much of it a transient.
 
-00:21:02.257 --> 00:21:04.689
+00:22:12.707 --> 00:22:15.139
 So extreme speed costs security.
 
-00:21:04.929 --> 00:21:11.585
+00:22:15.379 --> 00:22:22.035
 On a distribution feeder, we often accept slower tripping in exchange for coordination and lower cost.
 
-00:21:12.925 --> 00:21:16.146
+00:22:23.375 --> 00:22:26.597
 Consider how strange the working life of a relay is.
 
-00:21:16.386 --> 00:21:22.914
+00:22:26.837 --> 00:22:33.365
 In thirty years, it may be called on for a few faults in its own zone, each one lasting milliseconds.
 
-00:21:23.154 --> 00:21:26.205
+00:22:33.605 --> 00:22:36.655
 Its total working time can be less than a minute.
 
-00:21:26.785 --> 00:21:30.134
+00:22:37.235 --> 00:22:40.585
 All the rest of the time, it must stay ready and stay
 
-00:21:30.134 --> 00:21:35.254
+00:22:40.585 --> 00:22:45.705
 silent, through load changes, switching surges, and hundreds of faults elsewhere.
 
-00:21:35.494 --> 00:21:37.798
+00:22:45.945 --> 00:22:48.249
 Security is tested every day.
 
-00:21:38.038 --> 00:21:40.193
+00:22:48.489 --> 00:22:50.643
 Dependability is tested rarely.
 
-00:21:40.773 --> 00:21:42.927
+00:22:51.223 --> 00:22:53.378
 That is why failures can stay hidden.
 
-00:21:43.167 --> 00:21:48.693
+00:22:53.618 --> 00:22:59.143
 A blown fuse or an open trip coil does nothing at all, until the day it is needed.
 
-00:21:48.933 --> 00:21:53.556
+00:22:59.383 --> 00:23:04.006
 Self-testing relays, trip coil monitors and periodic tests exist
 
-00:21:53.556 --> 00:21:57.167
+00:23:04.006 --> 00:23:07.618
 to find these hidden failures before a fault does.
 
-00:21:57.747 --> 00:22:05.150
+00:23:08.198 --> 00:23:15.601
 As for speed: on transmission, relay plus breaker takes about thirty-five to one hundred thirty milliseconds.
 
-00:22:05.390 --> 00:22:10.228
+00:23:15.841 --> 00:23:20.678
 In distribution, where relays wait for each other, primary clearing between
 
-00:22:10.228 --> 00:22:13.582
+00:23:20.678 --> 00:23:24.033
 zero point two and one and a half seconds is normal.
 
-00:22:13.822 --> 00:22:18.217
+00:23:24.273 --> 00:23:28.667
 More than two seconds for a primary zone fault deserves a second look.
 
-00:22:19.557 --> 00:22:24.485
+00:23:30.007 --> 00:23:34.935
 Simplicity deserves more respect in the age of microprocessor relays.
 
-00:22:24.725 --> 00:22:29.439
+00:23:35.175 --> 00:23:39.890
 Two hundred available functions are not two hundred reasons to turn them on.
 
-00:22:29.679 --> 00:22:34.214
+00:23:40.130 --> 00:23:44.665
 Each enabled function is one more setting to calculate, document,
 
-00:22:34.214 --> 00:22:37.423
+00:23:44.665 --> 00:23:47.874
 and test, and one more way to trip by mistake.
 
-00:22:38.003 --> 00:22:39.155
+00:23:48.454 --> 00:23:49.606
 Economics.
 
-00:22:39.395 --> 00:22:43.683
+00:23:49.846 --> 00:23:54.134
 Protection is typically a small fraction of the cost of what it protects.
 
-00:22:43.923 --> 00:22:50.814
+00:23:54.374 --> 00:24:01.265
 The cheapest relay is rarely the lowest cost once you count one transformer failure or one long outage.
 
-00:22:51.054 --> 00:22:56.814
+00:24:01.505 --> 00:24:07.265
 But a small rural feeder does not justify what an extra high voltage line does.
 
-00:22:57.394 --> 00:23:03.039
+00:24:07.845 --> 00:24:13.490
 To pull the general summary together: decide which conditions you must protect against,
 
-00:23:03.039 --> 00:23:06.738
+00:24:13.490 --> 00:24:17.189
 how certain you need to be, and how fast you need to act.
 
-00:23:06.978 --> 00:23:11.885
+00:24:17.429 --> 00:24:22.335
 Then choose the simplest scheme that meets those needs at a cost you can defend.
 
-00:23:12.125 --> 00:23:18.162
+00:24:22.575 --> 00:24:28.613
 Nobody can protect against every combination of failures, so judgment is part of the job.
 
-00:23:19.502 --> 00:23:24.195
+00:24:29.953 --> 00:24:34.646
 Why do two good engineers design different protection for the same substation?
 
-00:23:24.435 --> 00:23:26.846
+00:24:34.886 --> 00:24:37.297
 Four influences explain most of it.
 
-00:23:27.086 --> 00:23:30.434
+00:24:37.537 --> 00:24:40.885
 The first is economics: not just the purchase price,
 
-00:23:30.434 --> 00:23:34.233
+00:24:40.885 --> 00:24:44.683
 but installation, maintenance, and the cost of being wrong.
 
-00:23:34.813 --> 00:23:36.541
+00:24:45.263 --> 00:24:46.991
 The second is personality.
 
-00:23:36.781 --> 00:23:42.583
+00:24:47.231 --> 00:24:53.034
 Protection has been called an art as well as a science, because we choose which risks to accept.
 
-00:23:42.823 --> 00:23:46.919
+00:24:53.274 --> 00:24:57.370
 An engineer who lived through a false trip will favor security.
 
-00:23:47.159 --> 00:23:51.213
+00:24:57.610 --> 00:25:01.663
 One who watched a transformer burn will favor dependability.
 
-00:23:51.453 --> 00:23:52.903
+00:25:01.903 --> 00:25:03.354
 Neither one is wrong.
 
-00:23:53.483 --> 00:23:55.041
+00:25:03.934 --> 00:25:05.491
 The third is location.
 
-00:23:55.281 --> 00:24:00.913
+00:25:05.731 --> 00:25:11.363
 We can only isolate at a breaker, and only measure where there is a CT or VT.
 
-00:24:01.153 --> 00:24:05.442
+00:25:11.603 --> 00:25:15.892
 If a transformer shares a breaker with a line, then that line will
 
-00:24:05.442 --> 00:24:09.601
+00:25:15.892 --> 00:25:20.051
 trip for a transformer fault, no matter how clever the relay is.
 
-00:24:10.181 --> 00:24:12.975
+00:25:20.631 --> 00:25:23.426
 The fourth is the available fault indicators.
 
-00:24:13.215 --> 00:24:17.957
+00:25:23.666 --> 00:25:28.408
 A relay needs something that changes: higher current, lower voltage, a
 
-00:24:17.957 --> 00:24:23.647
+00:25:28.408 --> 00:25:34.098
 reversed direction, a lower impedance, a frequency shift, harmonics, or temperature.
 
-00:24:23.887 --> 00:24:27.450
+00:25:34.338 --> 00:25:37.901
 If a fault looks just like load, no relay can find it.
 
-00:24:27.690 --> 00:24:31.743
+00:25:38.141 --> 00:25:42.194
 Downed conductors on dry pavement are the famous example.
 
-00:24:33.083 --> 00:24:35.409
+00:25:43.534 --> 00:25:45.859
 We can sort relays by what they do.
 
-00:24:35.649 --> 00:24:38.145
+00:25:46.099 --> 00:25:48.595
 Protective relays are the main subject.
 
-00:24:38.385 --> 00:24:44.209
+00:25:48.835 --> 00:25:54.659
 They detect a fault or dangerous condition and trip breakers, or at least raise an alarm.
 
-00:24:44.789 --> 00:24:47.967
+00:25:55.239 --> 00:25:58.418
 Regulating relays work in normal conditions.
 
-00:24:48.207 --> 00:24:54.287
+00:25:58.658 --> 00:26:04.738
 They keep voltage inside a band by moving transformer taps or by switching capacitors.
 
-00:24:54.527 --> 00:24:56.853
+00:26:04.978 --> 00:26:07.303
 They are not trying to respond to faults.
 
-00:24:57.433 --> 00:24:59.630
+00:26:07.883 --> 00:26:10.081
 The third group puts things back together.
 
-00:24:59.870 --> 00:25:03.710
+00:26:10.321 --> 00:26:14.161
 Reclosing relays restore a line after a temporary fault.
 
-00:25:03.950 --> 00:25:08.756
+00:26:14.401 --> 00:26:19.206
 Synchronism check relays confirm that the voltages on both sides of
 
-00:25:08.756 --> 00:25:13.059
+00:26:19.206 --> 00:26:23.510
 an open breaker are close in magnitude, angle and frequency.
 
-00:25:13.299 --> 00:25:19.230
+00:26:23.750 --> 00:26:29.681
 Synchronizing relays go further and actively close a generator breaker at the right instant.
 
-00:25:20.570 --> 00:25:25.583
+00:26:31.021 --> 00:26:36.034
 Monitoring relays check conditions, including the health of the protection itself.
 
-00:25:25.823 --> 00:25:33.311
+00:26:36.274 --> 00:26:43.762
 Examples are trip coil monitors, communication channel alarms, and detectors for a blown VT fuse.
 
-00:25:33.891 --> 00:25:36.238
+00:26:44.342 --> 00:26:46.689
 Auxiliary relays support the others.
 
-00:25:36.478 --> 00:25:41.379
+00:26:46.929 --> 00:26:51.830
 They multiply contacts so that one decision can trip six breakers, they
 
-00:25:41.379 --> 00:25:46.142
+00:26:51.830 --> 00:26:56.593
 add time delay, or they lock out equipment until someone inspects it.
 
-00:25:46.722 --> 00:25:53.037
+00:26:57.173 --> 00:27:03.487
 You can also classify by input quantity, such as current, voltage, frequency, or pressure.
 
-00:25:53.617 --> 00:25:57.350
+00:27:04.067 --> 00:27:07.801
 By operating principle, such as distance or differential.
 
-00:25:57.930 --> 00:26:01.663
+00:27:08.381 --> 00:27:12.114
 Or by technology and by the shape of the characteristic.
 
-00:26:01.903 --> 00:26:05.620
+00:27:12.354 --> 00:27:16.070
 One modern relay can belong to all of these classes at
 
-00:26:05.620 --> 00:26:09.818
+00:27:16.070 --> 00:27:20.269
 once, so these labels now describe functions more than boxes.
 
-00:26:11.158 --> 00:26:14.785
+00:27:21.609 --> 00:27:25.235
 After every disturbance, someone should grade the protection.
 
-00:26:15.025 --> 00:26:19.515
+00:27:25.475 --> 00:27:29.966
 A correct operation means the primary relays tripped as planned, the
 
-00:26:19.515 --> 00:26:24.006
+00:27:29.966 --> 00:27:34.457
 trouble was isolated in the expected time, and nothing else tripped.
 
-00:26:24.586 --> 00:26:28.937
+00:27:35.037 --> 00:27:39.388
 Occasionally a relay does exactly what it was set to do, and the
 
-00:26:28.937 --> 00:26:34.783
+00:27:39.388 --> 00:27:45.234
 result still surprises everyone, because the system was in a condition nobody studied.
 
-00:26:35.023 --> 00:26:37.285
+00:27:45.474 --> 00:27:47.735
 We call that correct but unexpected.
 
-00:26:37.525 --> 00:26:41.279
+00:27:47.975 --> 00:27:51.730
 It is a lesson for the setting engineer, not a relay defect.
 
-00:26:41.859 --> 00:26:43.843
+00:27:52.310 --> 00:27:54.294
 Overall, performance is good.
 
-00:26:44.083 --> 00:26:49.609
+00:27:54.534 --> 00:28:00.059
 Industry reporting consistently puts correct operations well above ninety percent.
 
-00:26:49.849 --> 00:26:56.505
+00:28:00.299 --> 00:28:06.955
 The remaining few percent matter because they turn up again and again in the history of large blackouts.
 
-00:26:57.845 --> 00:27:04.053
+00:28:08.295 --> 00:28:14.503
 An incorrect operation can be a failure to trip, a false trip, or a trip that came too late.
 
-00:27:04.633 --> 00:27:06.211
+00:28:15.083 --> 00:28:16.662
 The causes are familiar.
 
-00:27:06.451 --> 00:27:08.926
+00:28:16.902 --> 00:28:19.377
 Settings and logic errors lead the list.
 
-00:27:09.166 --> 00:27:14.755
+00:28:19.617 --> 00:28:25.206
 Then come misapplication, equipment failure, and human mistakes in wiring and testing.
 
-00:27:14.995 --> 00:27:18.473
+00:28:25.446 --> 00:28:28.923
 Notice that most of these are ours, not the relay's.
 
-00:27:19.053 --> 00:27:22.786
+00:28:29.503 --> 00:28:33.237
 Sometimes the evidence simply does not explain the event.
 
-00:27:23.026 --> 00:27:28.914
+00:28:33.477 --> 00:28:39.365
 We record it honestly as no conclusion, and we add monitoring so that next time we will know.
 
-00:27:29.154 --> 00:27:34.423
+00:28:39.605 --> 00:28:44.874
 An invented explanation is worse than none, because it closes the investigation.
 
-00:27:35.003 --> 00:27:37.563
+00:28:45.454 --> 00:28:48.014
 Tracking turns single events into knowledge.
 
-00:27:37.803 --> 00:27:42.075
+00:28:48.254 --> 00:28:52.526
 Record every operation, classify it, and look for patterns: the
 
-00:27:42.075 --> 00:27:46.550
+00:28:52.526 --> 00:28:57.001
 same relay model, the same setting philosophy, the same installer.
 
-00:27:46.790 --> 00:27:53.105
+00:28:57.241 --> 00:29:03.555
 In North America this is mandatory for the bulk system, and chapter sixteen covers the rules.
 
-00:27:54.445 --> 00:27:56.194
+00:29:04.895 --> 00:29:06.645
 How do we apply relays?
 
-00:27:56.434 --> 00:27:58.183
+00:29:06.885 --> 00:29:08.634
 Start by drawing the zones.
 
-00:27:58.423 --> 00:28:01.815
+00:29:08.874 --> 00:29:12.266
 Every item of equipment sits inside at least one.
 
-00:28:02.395 --> 00:28:08.603
-Give each zone primary protection, and make sure that some backup exists for each link in the chain.
+00:29:12.846 --> 00:29:15.001
+Give each zone primary protection.
 
-00:28:09.183 --> 00:28:16.117
+00:29:15.241 --> 00:29:21.427
+Backup is protection that operates independently of specified parts of the primary system.
+
+00:29:21.667 --> 00:29:26.361
+It covers a failure of the relay, the breaker, the CT or the battery.
+
+00:29:26.601 --> 00:29:30.462
+So make sure that some backup exists for each link in the chain.
+
+00:29:31.042 --> 00:29:37.975
 For important equipment, provide two independent primary schemes, often called system one and system two.
 
-00:28:16.357 --> 00:28:21.394
+00:29:38.215 --> 00:29:43.253
 Independence means separate CT windings, separate DC circuits, separate
 
-00:28:21.394 --> 00:28:25.722
+00:29:43.253 --> 00:29:47.581
 trip coils and, where possible, separate communication paths.
 
-00:28:26.302 --> 00:28:29.459
+00:29:48.161 --> 00:29:51.318
 Then test your design with one repeated question.
 
-00:28:29.699 --> 00:28:36.078
+00:29:51.558 --> 00:29:57.937
 For a fault here, which relay trips, which breaker opens, how fast, and what happens if that one fails?
 
-00:28:36.318 --> 00:28:40.627
+00:29:58.177 --> 00:30:02.486
 If you can answer it for every location, you have a protection scheme.
 
-00:28:41.967 --> 00:28:46.247
+00:30:03.826 --> 00:30:08.106
 Every zone in a power system falls into one of six groups:
 
-00:28:46.247 --> 00:28:52.594
+00:30:08.106 --> 00:30:14.452
 generators, with or without their unit transformers; transformers; buses; lines of all
 
-00:28:52.594 --> 00:28:58.202
+00:30:14.452 --> 00:30:20.061
 kinds; utilization equipment, mainly motors; and capacitor or reactor banks.
 
-00:28:58.442 --> 00:29:01.130
+00:30:20.301 --> 00:30:22.989
 Chapters eight to thirteen take them in turn.
 
-00:29:01.710 --> 00:29:06.016
+00:30:23.569 --> 00:30:27.875
 With CTs on both sides of the breaker, each zone uses the
 
-00:29:06.016 --> 00:29:09.945
+00:30:27.875 --> 00:30:31.803
 CTs on the far side, so the zones overlap around it.
 
-00:29:10.185 --> 00:29:12.915
+00:30:32.043 --> 00:30:34.774
 A fault between the CTs trips both zones.
 
-00:29:13.155 --> 00:29:16.761
+00:30:35.014 --> 00:30:38.619
 We lose a little more than necessary, but the fault is cleared.
 
-00:29:17.341 --> 00:29:22.589
+00:30:39.199 --> 00:30:44.447
 With CTs on one side only, look at a fault between the breaker and the CT.
 
-00:29:22.829 --> 00:29:26.463
+00:30:44.687 --> 00:30:48.321
 Zone X sees it and opens this breaker, but the fault
 
-00:29:26.463 --> 00:29:30.935
+00:30:48.321 --> 00:30:52.794
 is still connected to zone Y, whose relays consider it external.
 
-00:29:31.175 --> 00:29:35.528
+00:30:53.034 --> 00:30:57.387
 The fault continues until something else, usually breaker failure
 
-00:29:35.528 --> 00:29:38.877
+00:30:57.387 --> 00:31:00.735
 protection or a transfer trip, clears the far end.
 
-00:29:40.217 --> 00:29:42.798
+00:31:02.075 --> 00:31:04.657
 Before you set a relay, collect the facts.
 
-00:29:43.038 --> 00:29:47.573
+00:31:04.897 --> 00:31:09.431
 First, the system configuration: an up-to-date one-line diagram
 
-00:29:47.573 --> 00:29:51.315
+00:31:09.431 --> 00:31:13.174
 that shows breakers, taps, and normally open points.
 
-00:29:51.895 --> 00:29:53.431
+00:31:13.754 --> 00:31:15.290
 Second, equipment data.
 
-00:29:53.671 --> 00:29:59.879
+00:31:15.530 --> 00:31:21.738
 You need impedances, ratings, transformer winding connections, and how neutrals are grounded.
 
-00:30:00.119 --> 00:30:03.959
+00:31:21.978 --> 00:31:25.818
 Include the system frequency, voltage, and phase sequence.
 
-00:30:04.199 --> 00:30:09.319
+00:31:26.058 --> 00:31:31.178
 A wrong phase sequence quietly ruins directional and negative-sequence elements.
 
-00:30:09.899 --> 00:30:11.798
+00:31:31.758 --> 00:31:33.657
 Third, existing protection.
 
-00:30:12.038 --> 00:30:18.139
+00:31:33.897 --> 00:31:39.998
 You have to coordinate with the neighbors, and the people who work there know which relay has caused trouble.
 
-00:30:18.719 --> 00:30:20.597
+00:31:40.578 --> 00:31:42.455
 Fourth, operating practice.
 
-00:30:20.837 --> 00:30:26.511
+00:31:42.695 --> 00:31:48.370
 A line that is sometimes fed from the other direction needs settings that work both ways.
 
-00:30:27.851 --> 00:30:30.177
+00:31:49.710 --> 00:31:52.035
 Fifth, how important is the equipment?
 
-00:30:30.417 --> 00:30:34.043
+00:31:52.275 --> 00:31:55.902
 That answer sets the speed, the redundancy, and the budget.
 
-00:30:34.623 --> 00:30:36.245
+00:31:56.482 --> 00:31:58.103
 Sixth, a fault study.
 
-00:30:36.485 --> 00:30:39.194
+00:31:58.343 --> 00:32:01.053
 We need maximum and minimum values.
 
-00:30:39.434 --> 00:30:43.125
+00:32:01.293 --> 00:32:04.983
 Maximum current tests selectivity and CT performance.
 
-00:30:43.365 --> 00:30:49.295
+00:32:05.223 --> 00:32:11.154
 Minimum current tests sensitivity: will the relay see the weakest fault it is responsible for?
 
-00:30:49.875 --> 00:30:52.073
+00:32:11.734 --> 00:32:13.931
 Seventh, maximum load and swings.
 
-00:30:52.313 --> 00:30:58.542
+00:32:14.171 --> 00:32:20.401
 The relay must tolerate the heaviest legitimate load and any swing from which the system recovers.
 
-00:30:59.122 --> 00:31:04.882
+00:32:20.981 --> 00:32:26.741
 Eighth, the CTs and VTs: where they are, how they are connected, and in which ratio.
 
-00:31:05.462 --> 00:31:07.211
+00:32:27.321 --> 00:32:29.070
 And last, future growth.
 
-00:31:07.451 --> 00:31:14.107
+00:32:29.310 --> 00:32:35.966
 A new line or generator changes fault currents, and today's perfect setting may be wrong next year.
 
-00:31:15.447 --> 00:31:21.101
+00:32:37.306 --> 00:32:42.959
 The fault study deserves its own checklist, because this is where many setting errors begin.
 
-00:31:21.681 --> 00:31:24.987
+00:32:43.539 --> 00:32:46.846
 Ask for three-phase and for phase to ground faults.
 
-00:31:25.227 --> 00:31:29.473
+00:32:47.086 --> 00:32:51.331
 Phase relays are set from the first, ground relays from the second.
 
-00:31:30.053 --> 00:31:32.293
+00:32:51.911 --> 00:32:54.151
 Ask for the current through each relay.
 
-00:31:32.533 --> 00:31:38.570
+00:32:54.391 --> 00:33:00.429
 The total at the fault is what the breaker must handle, but a relay measures only its own branch.
 
-00:31:39.150 --> 00:31:44.846
+00:33:01.009 --> 00:33:06.705
 Ask for zero and negative sequence quantities, because directional elements need them.
 
-00:31:45.426 --> 00:31:51.549
+00:33:07.285 --> 00:33:13.407
 Ask for line-end faults: a fault at the far end of the line with the far breaker already open.
 
-00:31:51.789 --> 00:31:57.357
+00:33:13.647 --> 00:33:19.215
 The current distribution then changes, and this is often the limiting case for settings.
 
-00:31:57.937 --> 00:32:05.041
+00:33:19.795 --> 00:33:26.899
 And ask for both maximum and minimum system conditions, with one line or source out of service at a time.
 
-00:32:05.281 --> 00:32:09.867
+00:33:27.139 --> 00:33:31.726
 A setting must work on the hottest day, and at three in the morning in spring.
 
-00:32:10.447 --> 00:32:15.055
+00:33:32.306 --> 00:33:36.914
 Finally, make sure that every current in the report states its voltage level.
 
-00:32:15.295 --> 00:32:19.349
+00:33:37.154 --> 00:33:41.207
 Amps at one hundred thirty-eight kV are not amps at twelve.
 
-00:32:20.689 --> 00:32:23.441
-Here is how that information gets used.
+00:33:42.547 --> 00:33:43.913
+The idea first.
 
-00:32:23.681 --> 00:32:26.475
+00:33:44.153 --> 00:33:49.550
+An overcurrent relay must ignore the highest load, and it must see the weakest fault.
+
+00:33:49.790 --> 00:33:52.819
+So the pickup has to fit between these two currents.
+
+00:33:53.059 --> 00:33:55.683
+Let us check in two steps whether there is room.
+
+00:33:56.263 --> 00:33:57.607
+Here are the data.
+
+00:33:57.847 --> 00:34:00.642
 A feeder carries at most four hundred amps.
 
-00:32:26.715 --> 00:32:30.662
+00:34:00.882 --> 00:34:04.829
 The smallest phase fault at the far end is fifteen hundred amps.
 
-00:32:31.242 --> 00:32:36.703
+00:34:05.409 --> 00:34:10.870
 We want pickup safely above load, say one and a half times, which gives six hundred amps.
 
-00:32:37.283 --> 00:32:38.990
+00:34:11.450 --> 00:34:13.157
 Now check sensitivity.
 
-00:32:39.230 --> 00:32:44.265
+00:34:13.397 --> 00:34:18.431
 Fifteen hundred divided by six hundred is two and a half multiples of pickup.
 
-00:32:44.505 --> 00:32:48.409
+00:34:18.671 --> 00:34:22.575
 A common rule of thumb asks for at least one and a half to two.
 
-00:32:48.649 --> 00:32:52.617
+00:34:22.815 --> 00:34:26.783
 So this feeder can be protected with simple overcurrent relays.
 
-00:32:53.197 --> 00:32:58.146
+00:34:27.363 --> 00:34:32.313
 But suppose the source weakens and the minimum fault falls to seven hundred amps.
 
-00:32:58.386 --> 00:33:01.671
+00:34:32.553 --> 00:34:35.838
 Now we have only one point one seven times pickup.
 
-00:33:01.911 --> 00:33:04.151
+00:34:36.078 --> 00:34:38.318
 Load and fault almost look the same.
 
-00:33:04.391 --> 00:33:09.874
+00:34:38.558 --> 00:34:44.041
 Overcurrent is no longer the right principle, and we move to distance or differential.
 
-00:33:10.114 --> 00:33:14.039
+00:34:44.281 --> 00:34:48.206
 This simple comparison explains much of the rest of the course.
 
-00:33:15.379 --> 00:33:18.259
+00:34:49.546 --> 00:34:52.426
 Protection also lives inside an industry.
 
-00:33:18.499 --> 00:33:23.462
+00:34:52.666 --> 00:34:57.628
 For most of the twentieth century, one company typically owned the generators,
 
-00:33:23.462 --> 00:33:29.251
+00:34:57.628 --> 00:35:03.418
 the transmission and the distribution, so one protection group could coordinate everything.
 
-00:33:29.831 --> 00:33:35.496
+00:35:03.998 --> 00:35:09.662
 Restructuring, starting in the nineteen nineties in the United States, split those roles
 
-00:33:35.496 --> 00:33:41.095
+00:35:09.662 --> 00:35:15.262
 among different companies, with independent operators running the grid in many regions.
 
-00:33:41.675 --> 00:33:46.899
+00:35:15.842 --> 00:35:21.066
 Electricity ignores those boundaries, and generators are built where the business
 
-00:33:46.899 --> 00:33:50.123
+00:35:21.066 --> 00:35:24.290
 case is good, not always where the grid is strong.
 
-00:33:50.363 --> 00:33:54.772
+00:35:24.530 --> 00:35:28.939
 That can require special protection schemes, which take planned action
 
-00:33:54.772 --> 00:33:58.299
+00:35:28.939 --> 00:35:32.466
 to protect the system rather than one item of equipment.
 
-00:33:58.539 --> 00:34:01.185
+00:35:32.706 --> 00:35:35.351
 A line may have a different owner at each end.
 
-00:34:01.425 --> 00:34:05.909
+00:35:35.591 --> 00:35:40.075
 So settings, fault data, and event records must now be exchanged by
 
-00:34:05.909 --> 00:34:09.723
+00:35:40.075 --> 00:35:43.890
 agreement, where once you only had to walk down the hall.
 
-00:34:10.303 --> 00:34:16.097
+00:35:44.470 --> 00:35:50.264
 At the same time, wind, solar and storage connect through inverters, which supply
 
-00:34:16.097 --> 00:34:22.463
+00:35:50.264 --> 00:35:56.630
 limited fault current, and small generators appear on feeders designed for one-way power.
 
-00:34:22.703 --> 00:34:27.333
+00:35:56.870 --> 00:36:01.499
 Both weaken old assumptions, as we will see in chapters eight and twelve.
 
-00:34:28.673 --> 00:34:30.699
+00:36:02.839 --> 00:36:04.866
 What does this mean for daily work?
 
-00:34:30.939 --> 00:34:35.400
+00:36:05.106 --> 00:36:09.567
 First, requirements for connecting to the grid must be written down and
 
-00:34:35.400 --> 00:34:38.918
+00:36:09.567 --> 00:36:13.085
 equal for all, because a developer can now ask for them.
 
-00:34:39.498 --> 00:34:45.002
+00:36:13.665 --> 00:36:19.169
 Second, both sides must exchange and review settings before a plant is energized.
 
-00:34:45.242 --> 00:34:48.698
+00:36:19.409 --> 00:36:22.865
 A missing drawing is no longer a colleague's problem.
 
-00:34:48.938 --> 00:34:50.687
+00:36:23.105 --> 00:36:24.854
 It is a contract matter.
 
-00:34:51.267 --> 00:34:56.323
+00:36:25.434 --> 00:36:30.490
 Third, after a disturbance, records from several companies have to be combined.
 
-00:34:56.563 --> 00:35:02.003
+00:36:30.730 --> 00:36:36.170
 This requires accurate time stamps, from a satellite clock, and a willingness to share.
 
-00:35:02.583 --> 00:35:05.101
+00:36:36.750 --> 00:36:39.267
 And fourth, power flows follow markets.
 
-00:35:05.341 --> 00:35:10.375
+00:36:39.507 --> 00:36:44.542
 Lines run closer to their limits and in patterns that planners did not foresee.
 
-00:35:10.615 --> 00:35:14.498
+00:36:44.782 --> 00:36:48.665
 Settings that once had generous margin may now trip on load.
 
-00:35:14.738 --> 00:35:19.495
+00:36:48.905 --> 00:36:53.662
 Chapter sixteen returns to this, since it played a role in major blackouts.
 
-00:35:20.835 --> 00:35:22.201
+00:36:55.002 --> 00:36:56.367
 Finally, the rules.
 
-00:35:22.441 --> 00:35:27.057
+00:36:56.607 --> 00:37:01.223
 In the United States, after the two thousand three blackout,
 
-00:35:27.057 --> 00:35:32.211
+00:37:01.223 --> 00:37:06.378
 the Energy Policy Act of 2005 made reliability standards mandatory.
 
-00:35:32.451 --> 00:35:39.193
+00:37:06.618 --> 00:37:13.359
 FERC, the Federal Energy Regulatory Commission, is the government agency with authority to approve them.
 
-00:35:39.773 --> 00:35:44.205
+00:37:13.939 --> 00:37:18.372
 NERC, the North American Electric Reliability Corporation, writes
 
-00:35:44.205 --> 00:35:47.410
+00:37:18.372 --> 00:37:21.577
 and enforces them for the bulk electric system.
 
-00:35:47.650 --> 00:35:51.405
+00:37:21.817 --> 00:37:25.571
 Regional entities do much of the monitoring and auditing.
 
-00:35:51.985 --> 00:35:57.126
+00:37:26.151 --> 00:37:31.293
 The family that matters to us is called PRC, for protection and control.
 
-00:35:57.366 --> 00:36:09.398
+00:37:31.533 --> 00:37:43.565
 It includes PRC-004 on misoperations, PRC-005 on maintenance, and PRC-023 on relay loadability.
 
-00:36:09.638 --> 00:36:12.091
+00:37:43.805 --> 00:37:46.258
 Violations can bring large penalties.
 
-00:36:12.671 --> 00:36:17.727
+00:37:46.838 --> 00:37:51.894
 Do not confuse these with technical standards from IEEE, ANSI and IEC.
 
-00:36:17.967 --> 00:36:21.317
+00:37:52.134 --> 00:37:55.483
 Those tell you how equipment should perform and be applied.
 
-00:36:21.557 --> 00:36:26.698
+00:37:55.723 --> 00:38:00.865
 They are usually voluntary, unless a contract or a regulation adopts them.
 
-00:36:26.938 --> 00:36:30.074
+00:38:01.105 --> 00:38:04.241
 State commissions still regulate most distribution.
 
-00:36:30.314 --> 00:36:34.346
+00:38:04.481 --> 00:38:08.513
 And standards are revised, so always check the current version.
 
-00:36:35.686 --> 00:36:36.945
+00:38:09.853 --> 00:38:11.111
 Let us close.
 
-00:36:37.185 --> 00:36:43.969
+00:38:11.351 --> 00:38:18.135
 Protection acts after a fault, and tries to isolate the least amount of system in a justified time.
 
-00:36:44.549 --> 00:36:47.983
+00:38:18.715 --> 00:38:22.150
 It is a chain, and only as good as its weakest link.
 
-00:36:48.563 --> 00:36:54.238
+00:38:22.730 --> 00:38:28.405
 Dependability and security pull against each other, and every design chooses a balance.
 
-00:36:54.818 --> 00:36:57.783
+00:38:28.985 --> 00:38:31.950
 Zones overlap, and every zone has backup.
 
-00:36:58.363 --> 00:37:01.073
+00:38:32.530 --> 00:38:35.239
 Before the next chapter, try an exercise.
 
-00:37:01.313 --> 00:37:08.630
+00:38:35.479 --> 00:38:42.797
 Sketch a small substation, draw its zones, pick a fault, and ask what happens if one breaker fails to open.
 
-00:37:08.870 --> 00:37:15.889
+00:38:43.037 --> 00:38:50.055
 In chapter two we build the arithmetic that makes system calculations manageable: the per-unit system.

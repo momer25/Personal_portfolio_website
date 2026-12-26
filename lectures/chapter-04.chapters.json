@@ -28,35 +28,35 @@
   ]
  },
  {
-  "t": 182.83,
+  "t": 195.94,
   "title": "The general equations",
   "sections": [
    "4.6"
   ]
  },
  {
-  "t": 243.16,
+  "t": 270.19,
   "title": "Example: finding sequence components of a lopsided set",
   "sections": [
    "4.6"
   ]
  },
  {
-  "t": 289.5,
+  "t": 336.55,
   "title": "Why it works: the sequences are independent",
   "sections": [
    "4.7"
   ]
  },
  {
-  "t": 330.89,
+  "t": 377.95,
   "title": "Positive-sequence sources",
   "sections": [
    "4.8"
   ]
  },
  {
-  "t": 383.83,
+  "t": 430.89,
   "title": "Positive-sequence network",
   "sections": [
    "4.9",
@@ -64,35 +64,35 @@
   ]
  },
  {
-  "t": 437.65,
+  "t": 484.7,
   "title": "Negative-sequence network",
   "sections": [
    "4.9.2"
   ]
  },
  {
-  "t": 480.73,
+  "t": 527.78,
   "title": "Zero-sequence network: always different",
   "sections": [
    "4.9.3"
   ]
  },
  {
-  "t": 534.46,
+  "t": 581.51,
   "title": "Zero-sequence network of our example system",
   "sections": [
    "4.9.3"
   ]
  },
  {
-  "t": 593.6,
+  "t": 640.65,
   "title": "Reduce each network to one impedance",
   "sections": [
    "4.9.4"
   ]
  },
  {
-  "t": 651.14,
+  "t": 704.38,
   "title": "Connecting the networks, and what is in the fault",
   "sections": [
    "4.10",
@@ -101,28 +101,28 @@
   ]
  },
  {
-  "t": 716.4,
+  "t": 769.64,
   "title": "Three-phase fault",
   "sections": [
    "4.10.3"
   ]
  },
  {
-  "t": 734.61,
+  "t": 787.85,
   "title": "Phase-to-ground fault",
   "sections": [
    "4.10.4"
   ]
  },
  {
-  "t": 776.33,
+  "t": 829.58,
   "title": "Phase-to-phase fault",
   "sections": [
    "4.10.5"
   ]
  },
  {
-  "t": 815.01,
+  "t": 868.25,
   "title": "Two phases to ground, and other shunt conditions",
   "sections": [
    "4.10.6",
@@ -130,7 +130,7 @@
   ]
  },
  {
-  "t": 860.23,
+  "t": 913.48,
   "title": "Example: three-phase fault at bus G",
   "sections": [
    "4.11",
@@ -138,49 +138,56 @@
   ]
  },
  {
-  "t": 897.4,
+  "t": 961.14,
   "title": "Example: phase-to-ground fault at bus G",
   "sections": [
    "4.11.2"
   ]
  },
  {
-  "t": 962.09,
+  "t": 1042.31,
   "title": "Example: an autotransformer",
   "sections": [
    "4.12"
   ]
  },
  {
-  "t": 1024.23,
+  "t": 1104.44,
   "title": "Autotransformer: phase-to-ground fault at H",
   "sections": [
    "4.12.1"
   ]
  },
  {
-  "t": 1117.31,
+  "t": 1164.66,
+  "title": "Autotransformer: which way does the neutral current flow?",
+  "sections": [
+   "4.12.1"
+  ]
+ },
+ {
+  "t": 1235.46,
   "title": "Example: an open phase",
   "sections": [
    "4.13"
   ]
  },
  {
-  "t": 1196.76,
+  "t": 1321.04,
   "title": "Example: the broken conductor falls to ground",
   "sections": [
    "4.14"
   ]
  },
  {
-  "t": 1268.43,
+  "t": 1392.71,
   "title": "Series and simultaneous unbalances",
   "sections": [
    "4.15"
   ]
  },
  {
-  "t": 1318.83,
+  "t": 1443.12,
   "title": "Overview: how voltages and currents look at the fault",
   "sections": [
    "4.16",
@@ -188,42 +195,42 @@
   ]
  },
  {
-  "t": 1359.24,
+  "t": 1483.53,
   "title": "Comparing fault currents as Z0 changes",
   "sections": [
    "4.16.1"
   ]
  },
  {
-  "t": 1394.53,
+  "t": 1518.81,
   "title": "Voltage profiles during faults",
   "sections": [
    "4.16.2"
   ]
  },
  {
-  "t": 1436.33,
+  "t": 1560.61,
   "title": "Why healthy phases carry current in a loop",
   "sections": [
    "4.16.3"
   ]
  },
  {
-  "t": 1488.97,
+  "t": 1613.25,
   "title": "Which phases? The sequence angles tell you",
   "sections": [
    "4.16.4"
   ]
  },
  {
-  "t": 1545.35,
+  "t": 1669.63,
   "title": "Are sequence quantities real?",
   "sections": [
    "4.17"
   ]
  },
  {
-  "t": 1588.48,
+  "t": 1712.76,
   "title": "Appendix 4.1: from short-circuit MVA to impedance",
   "sections": [
    "A4.1",
@@ -232,7 +239,16 @@
   ]
  },
  {
-  "t": 1655.49,
+  "t": 1756.44,
+  "title": "Appendix 4.1: example, the system at bus H",
+  "sections": [
+   "A4.1",
+   "A4.1-1",
+   "A4.1-2"
+  ]
+ },
+ {
+  "t": 1789.44,
   "title": "Appendix 4.2: two-winding transformers",
   "sections": [
    "A4.2",
@@ -240,7 +256,7 @@
   ]
  },
  {
-  "t": 1723.15,
+  "t": 1857.43,
   "title": "Appendix 4.2: zero-sequence connections to know by heart",
   "sections": [
    "A4.2-1",
@@ -248,7 +264,7 @@
   ]
  },
  {
-  "t": 1780.71,
+  "t": 1915.0,
   "title": "Appendix 4.3: phase shift through wye-delta banks",
   "sections": [
    "A4.3",
@@ -256,7 +272,7 @@
   ]
  },
  {
-  "t": 1848.05,
+  "t": 1988.23,
   "title": "Appendix 4.4: one conductor over earth",
   "sections": [
    "A4.4",
@@ -265,7 +281,7 @@
   ]
  },
  {
-  "t": 1914.57,
+  "t": 2054.75,
   "title": "Mutual reactance and the three-phase matrix",
   "sections": [
    "A4.4-3",
@@ -274,28 +290,28 @@
   ]
  },
  {
-  "t": 1969.13,
+  "t": 2120.39,
   "title": "GMR and GMD in practice",
   "sections": [
    "A4.4-5"
   ]
  },
  {
-  "t": 2020.01,
+  "t": 2183.45,
   "title": "Real earth and ground wires",
   "sections": [
    "A4.4-6"
   ]
  },
  {
-  "t": 2091.81,
+  "t": 2255.25,
   "title": "Appendix 4.5: zero-sequence tests on a transformer",
   "sections": [
    "A4.5"
   ]
  },
  {
-  "t": 2160.23,
+  "t": 2323.67,
   "title": "What to remember from chapter 4",
   "sections": []
  }

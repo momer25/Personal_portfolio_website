@@ -51,680 +51,872 @@ The relay must be zero point two seconds slower than the
 00:01:10.563 --> 00:01:14.166
 recloser, and at least half a second faster than the fuse.
 
-00:01:15.506 --> 00:01:19.239
+00:01:15.506 --> 00:01:20.263
+The idea: the fuse is on the high side, and the relay on the low side.
+
+00:01:20.503 --> 00:01:22.893
+They see the same fault with different currents.
+
+00:01:23.133 --> 00:01:27.378
+So before we can compare the curves, we must bring them to one scale.
+
+00:01:27.618 --> 00:01:30.071
+And the factor depends on the type of fault.
+
+00:01:30.651 --> 00:01:34.385
 The fuse curve is in amperes at sixty-nine kV.
 
-00:01:19.479 --> 00:01:22.765
+00:01:34.625 --> 00:01:37.910
 The relay is in amperes at twelve point four seven.
 
-00:01:23.005 --> 00:01:25.906
+00:01:38.150 --> 00:01:41.051
 The voltage ratio is five point five three.
 
-00:01:26.486 --> 00:01:29.302
+00:01:41.631 --> 00:01:44.447
 For a three-phase fault, simply multiply.
 
-00:01:29.542 --> 00:01:32.486
+00:01:44.687 --> 00:01:47.631
 Five hundred forty-two becomes three thousand.
 
-00:01:33.066 --> 00:01:38.143
+00:01:48.211 --> 00:01:53.289
 For a phase-to-phase fault through the delta-wye bank, one of the fuses carries more.
 
-00:01:38.383 --> 00:01:44.783
+00:01:53.529 --> 00:01:59.929
 The fault current is only eighty-seven percent, but this fuse carries as much as for a three-phase fault.
 
-00:01:45.023 --> 00:01:47.285
+00:02:00.169 --> 00:02:02.430
 The factor is four point seven nine.
 
-00:01:47.865 --> 00:01:51.193
+00:02:03.010 --> 00:02:06.338
 For a ground fault, the fuse sees less, by root three.
 
-00:01:51.433 --> 00:01:53.523
+00:02:06.578 --> 00:02:08.669
 The factor is nine point five eight.
 
-00:01:53.763 --> 00:01:58.457
-Thirty-one hundred amperes are only three hundred twenty-four in the fuse.
+00:02:08.909 --> 00:02:14.818
+So thirty-one hundred amperes at the station are only three hundred twenty-four in the fuse.
 
-00:01:58.697 --> 00:02:00.595
+00:02:15.058 --> 00:02:16.957
 It is slow for ground faults.
 
-00:02:01.175 --> 00:02:04.781
+00:02:17.537 --> 00:02:21.142
 The lesson: one fuse has three curves on the other side.
 
-00:02:05.021 --> 00:02:09.458
+00:02:21.382 --> 00:02:25.819
 The phase-to-phase curve is the closest to the relay, so check that one.
 
-00:02:10.798 --> 00:02:13.251
+00:02:27.159 --> 00:02:29.399
+The plan: the load gives the pickup.
+
+00:02:29.639 --> 00:02:31.858
+The recloser gives the time dial.
+
+00:02:32.098 --> 00:02:34.274
+Then check the result against the fuse.
+
+00:02:34.854 --> 00:02:35.814
+Step one.
+
+00:02:36.054 --> 00:02:38.507
 Choose CTs of four hundred to five.
 
-00:02:13.491 --> 00:02:19.123
-The phase pickup: one point six times maximum load, four hundred eighty amperes.
+00:02:38.747 --> 00:02:42.918
+The phase pickup is one point six times the maximum load:
 
-00:02:19.703 --> 00:02:22.989
-At the recloser the multiple is three point three three.
+00:02:42.918 --> 00:02:47.089
+four hundred eighty amperes, or six amperes in the relay.
 
-00:02:23.229 --> 00:02:28.306
+00:02:47.669 --> 00:02:48.671
+Step two.
+
+00:02:48.911 --> 00:02:56.335
+At the recloser, the relay needs the time of the recloser plus the margin: zero point five five seconds.
+
+00:02:56.575 --> 00:03:02.399
+The multiple of pickup is sixteen hundred over four hundred eighty: three point three three.
+
+00:03:02.639 --> 00:03:07.717
 The very inverse curve gives two point four three seconds for a time dial of one.
 
-00:02:28.546 --> 00:02:31.234
-We need at least zero point five five.
-
-00:02:31.474 --> 00:02:35.719
+00:03:07.957 --> 00:03:12.202
 A dial of zero point two five gives zero point six one.
 
-00:02:36.299 --> 00:02:40.161
-Now the fuse, at twenty-six hundred amperes phase-to-phase.
+00:03:12.782 --> 00:03:17.091
+Step three, the fuse, at twenty-six hundred amperes phase-to-phase.
 
-00:02:40.401 --> 00:02:44.710
+00:03:17.331 --> 00:03:21.641
 The relay needs zero point three seconds, the fuse one point two.
 
-00:02:44.950 --> 00:02:47.211
+00:03:21.881 --> 00:03:24.142
 The margin is zero point nine.
 
-00:02:47.791 --> 00:02:52.506
-The instantaneous element: thirty percent above the fault at the recloser.
+00:03:24.382 --> 00:03:26.153
+We need only one half.
 
-00:02:52.746 --> 00:02:54.538
+00:03:26.733 --> 00:03:32.343
+Step four, the instantaneous element: thirty percent above the fault at the recloser.
+
+00:03:32.583 --> 00:03:34.375
 Two thousand eighty amperes.
 
-00:02:55.118 --> 00:03:00.003
-The ground element: two hundred forty amperes, dial zero point four five.
+00:03:34.955 --> 00:03:41.931
+Step five, the ground element in the same way: two hundred forty amperes, dial zero point four five.
 
-00:03:00.243 --> 00:03:05.683
-At the recloser it needs zero point five three seconds, against zero point three.
+00:03:42.171 --> 00:03:45.798
+At the recloser it needs zero point five three seconds.
 
-00:03:05.923 --> 00:03:09.379
-And its instantaneous at about seventeen hundred.
+00:03:46.038 --> 00:03:50.966
+The recloser needs zero point three, plus the margin, zero point five.
 
-00:03:09.959 --> 00:03:15.207
+00:03:51.206 --> 00:03:54.641
+And the instantaneous is at about seventeen hundred.
+
+00:03:55.221 --> 00:04:00.469
 Remember where we checked each gap: at the largest current that both devices see.
 
-00:03:15.447 --> 00:03:18.626
+00:04:00.709 --> 00:04:03.887
 For curves of this shape, that is where they are closest.
 
-00:03:19.966 --> 00:03:24.787
+00:04:05.227 --> 00:04:10.049
 A loop starts at the source bus G, and goes through H and R back to G.
 
-00:03:25.027 --> 00:03:30.766
+00:04:10.289 --> 00:04:16.027
 We set the three relays that look clockwise: one at G, three at H, five at R.
 
-00:03:31.006 --> 00:03:33.758
+00:04:16.267 --> 00:04:19.019
 CTI is zero point three seconds.
 
-00:03:34.338 --> 00:03:35.725
+00:04:19.599 --> 00:04:23.887
+The idea: every relay must wait for the next one in its direction.
+
+00:04:24.127 --> 00:04:29.013
+So we start with the one that has nobody to wait for, and go back around the loop.
+
+00:04:29.253 --> 00:04:32.154
+At each step we add the coordination interval.
+
+00:04:32.734 --> 00:04:34.121
 Where do we begin?
 
-00:03:35.965 --> 00:03:37.330
+00:04:34.361 --> 00:04:35.726
 With relay five.
 
-00:03:37.570 --> 00:03:41.901
+00:04:35.966 --> 00:04:40.297
 It looks at bus G, and the relays there do not see this direction.
 
-00:03:42.141 --> 00:03:44.039
+00:04:40.537 --> 00:04:42.435
 It has nobody to wait for.
 
-00:03:44.279 --> 00:03:45.730
+00:04:42.675 --> 00:04:44.126
 So it can be fast.
 
-00:03:45.970 --> 00:03:49.895
+00:04:44.366 --> 00:04:48.291
 Three hundred twenty amperes, dial zero point one five.
 
-00:03:50.475 --> 00:03:56.833
-For a fault just beyond R, fifteen hundred amperes, it needs zero point two one seconds.
+00:04:48.871 --> 00:04:55.101
+For a fault just beyond R, fifteen hundred amperes, the multiple is four point six nine.
 
-00:03:57.413 --> 00:04:02.085
+00:04:55.341 --> 00:04:57.965
+The curve gives zero point two one seconds.
+
+00:04:58.545 --> 00:05:03.217
 Relay three sees the same fault, and must wait zero point five one.
 
-00:04:02.325 --> 00:04:08.661
+00:05:03.457 --> 00:05:09.793
 With four hundred amperes, and a dial of zero point two six, we have zero point five two.
 
-00:04:09.241 --> 00:04:13.721
-Relay three, for a fault close to H, needs zero point two seven.
+00:05:10.373 --> 00:05:15.450
+Relay three, for a fault close to H, needs zero point two seven seconds.
 
-00:04:13.961 --> 00:04:17.566
+00:05:15.690 --> 00:05:19.295
 So relay one must take at least zero point five seven.
 
-00:04:17.806 --> 00:04:22.243
-Four hundred eighty amperes and a dial of zero point four four.
+00:05:19.535 --> 00:05:23.682
+With four hundred eighty amperes the multiple is five, and a
 
-00:04:22.823 --> 00:04:27.837
+00:05:23.682 --> 00:05:27.621
+dial of zero point four four gives zero point five eight.
+
+00:05:28.201 --> 00:05:33.214
 For a fault close to G, relay one trips in zero point three four seconds.
 
-00:04:28.077 --> 00:04:33.005
+00:05:33.454 --> 00:05:38.382
 Then repeat the procedure in the other direction for the relays at the other ends.
 
-00:04:34.345 --> 00:04:37.523
+00:05:39.722 --> 00:05:42.901
 Now add instantaneous relays to the same loop.
 
-00:04:37.763 --> 00:04:39.918
+00:05:43.141 --> 00:05:45.295
 They must not reach the far bus.
 
-00:04:40.158 --> 00:04:44.809
+00:05:45.535 --> 00:05:50.186
 So the setting is one point two times the largest current for a fault there.
 
-00:04:45.389 --> 00:04:47.970
+00:05:50.766 --> 00:05:53.347
 How much of the line does each one cover?
 
-00:04:48.210 --> 00:04:51.986
+00:05:53.587 --> 00:05:57.363
 The current falls with distance, as one over the impedance.
 
-00:04:52.566 --> 00:04:54.870
+00:05:57.943 --> 00:06:00.247
 Relay one: twenty-eight hundred eighty.
 
-00:04:55.110 --> 00:04:57.457
+00:06:00.487 --> 00:06:02.834
 It covers fifty-eight percent of the line.
 
-00:04:58.037 --> 00:05:01.429
+00:06:03.414 --> 00:06:06.806
 Relay three: eighteen hundred, fifty-six percent.
 
-00:05:02.009 --> 00:05:05.379
+00:06:07.386 --> 00:06:10.757
 Relay five: one thousand eighty, fifty-eight percent.
 
-00:05:05.959 --> 00:05:08.519
-Here is the calculation for relay one.
+00:06:11.337 --> 00:06:13.086
+How do we get the coverage?
 
-00:05:08.759 --> 00:05:12.919
-The inverse of the current is proportional to the total impedance.
+00:06:13.326 --> 00:06:18.681
+For relay one: the inverse of the current is proportional to the total impedance.
 
-00:05:13.159 --> 00:05:14.887
-So compare the inverses.
+00:06:18.921 --> 00:06:25.555
+From four thousand amperes at the near bus to twenty-four hundred at the far bus is the whole line.
 
-00:05:15.467 --> 00:05:19.691
+00:06:25.795 --> 00:06:29.998
+From four thousand to twenty-eight hundred eighty is the covered part.
+
+00:06:30.238 --> 00:06:32.478
+The ratio is fifty-eight percent.
+
+00:06:32.718 --> 00:06:37.902
+The simple formula of the lecture assumes that the current falls in a straight line.
+
+00:06:38.142 --> 00:06:39.763
+This one is more exact.
+
+00:06:40.343 --> 00:06:44.567
 In all three places, more than half of the line trips without delay.
 
-00:05:19.931 --> 00:05:25.265
+00:06:44.807 --> 00:06:50.141
 If the two currents were almost equal, an instantaneous relay would be useless.
 
-00:05:26.605 --> 00:05:28.845
+00:06:51.481 --> 00:06:53.721
 A fifteen MVA substation.
 
-00:05:29.085 --> 00:05:32.690
+00:06:53.961 --> 00:06:57.566
 The recloser at the low side is out of service, and bypassed.
 
-00:05:32.930 --> 00:05:38.711
+00:06:57.806 --> 00:07:03.587
 For some days the only protection of the feeder is the fuse at one hundred fifteen kV.
 
-00:05:38.951 --> 00:05:41.938
+00:07:03.827 --> 00:07:06.814
 It needs two hundred eighty amperes to open.
 
-00:05:42.178 --> 00:05:45.677
+00:07:07.054 --> 00:07:10.553
 How many miles of the line are protected for ground faults?
 
-00:05:46.257 --> 00:05:50.865
-Through the delta-wye bank, a ground fault of four thousand four hundred
+00:07:11.133 --> 00:07:17.938
+The plan: find the smallest fault current at twelve point four seven kV that opens the fuse.
 
-00:05:50.865 --> 00:05:55.025
-seventy amperes is needed to give two hundred eighty in the fuse.
+00:07:18.178 --> 00:07:21.399
+It gives the largest total impedance that is allowed.
 
-00:05:55.605 --> 00:06:01.727
-The total impedance of the three sequence networks may be three point one zero six per unit.
+00:07:21.639 --> 00:07:23.922
+Subtract the impedance of the station.
 
-00:06:01.967 --> 00:06:04.869
+00:07:24.162 --> 00:07:26.381
+What is left tells us how many miles.
+
+00:07:26.961 --> 00:07:27.921
+Step one.
+
+00:07:28.161 --> 00:07:33.153
+Through the delta-wye bank, multiply by the voltage ratio and by root three.
+
+00:07:33.393 --> 00:07:37.197
+A ground fault of four thousand four hundred seventy amperes
+
+00:07:37.197 --> 00:07:40.305
+is needed to give two hundred eighty in the fuse.
+
+00:07:40.885 --> 00:07:41.887
+Step two.
+
+00:07:42.127 --> 00:07:47.102
+The total impedance of the three sequence networks may be three times the
+
+00:07:47.102 --> 00:07:51.941
+base current over the fault current: three point one zero six per unit.
+
+00:07:52.181 --> 00:07:55.082
 The substation already uses one point six.
 
-00:06:05.449 --> 00:06:07.774
-One point five remains for the line.
+00:07:56.422 --> 00:07:57.830
+Step three, the line.
 
-00:06:08.014 --> 00:06:10.510
-Each mile needs two point five seven.
+00:07:58.070 --> 00:08:01.633
+Each mile has zero point eight ohms in positive and
 
-00:06:11.090 --> 00:06:14.226
-The fuse protects zero point five nine miles.
+00:08:01.633 --> 00:08:05.686
+in negative sequence, and two point four in zero sequence.
 
-00:06:14.466 --> 00:06:16.002
+00:08:05.926 --> 00:08:12.774
+Together four ohms, over the base of one point five five five: two point five seven per unit.
+
+00:08:13.354 --> 00:08:14.442
+Step four.
+
+00:08:14.682 --> 00:08:17.903
+One point five zero six is left for the line.
+
+00:08:18.143 --> 00:08:24.010
+Divided by two point five seven: the fuse protects zero point five nine miles.
+
+00:08:24.250 --> 00:08:25.786
 Not even one mile.
 
-00:06:16.582 --> 00:06:21.254
+00:08:26.366 --> 00:08:31.038
 The lesson: never bypass a recloser and trust the fuse on the high side.
 
-00:06:21.494 --> 00:06:25.654
+00:08:31.278 --> 00:08:35.438
 Beyond half a mile, a fault would burn until something is destroyed.
 
-00:06:26.994 --> 00:06:28.765
+00:08:36.778 --> 00:08:38.549
 Now transmission lines.
 
-00:06:29.005 --> 00:06:32.759
+00:08:38.789 --> 00:08:42.543
 Three lines in a row: G H, H R, and R S.
 
-00:06:32.999 --> 00:06:34.706
+00:08:42.783 --> 00:08:44.490
 Values in relay ohms.
 
-00:06:34.946 --> 00:06:38.786
+00:08:44.730 --> 00:08:48.570
 Set the distance relays for the line H R, at both ends.
 
-00:06:39.366 --> 00:06:41.350
-Zone one covers ninety percent.
+00:08:49.150 --> 00:08:55.059
+The idea of the three zones: zone one stays safely inside the line, at ninety percent.
 
-00:06:41.590 --> 00:06:44.833
-Zone two reaches fifty percent into the next line.
+00:08:55.299 --> 00:08:59.950
+Zone two covers the rest, and reaches fifty percent into the next line.
 
-00:06:45.073 --> 00:06:48.913
-Zone three covers one hundred twenty percent of the next line.
+00:09:00.190 --> 00:09:05.203
+Zone three is the backup, and covers one hundred twenty percent of the next line.
 
-00:06:49.493 --> 00:06:51.882
+00:09:05.783 --> 00:09:08.173
 Calculate both columns, then compare.
 
-00:06:52.122 --> 00:06:56.474
+00:09:08.413 --> 00:09:12.765
 The angles are nearly equal, so we may simply add the magnitudes.
 
-00:06:57.054 --> 00:07:01.342
+00:09:13.345 --> 00:09:17.633
 Zone one is the same at both ends: three point seven eight ohms.
 
-00:07:01.922 --> 00:07:05.719
+00:09:18.213 --> 00:09:22.010
 Zone two at H looks into R S: seven point two.
 
-00:07:05.959 --> 00:07:10.567
+00:09:22.250 --> 00:09:26.858
 At R it looks the other way, into G H: five point nine five.
 
-00:07:11.147 --> 00:07:14.454
+00:09:27.438 --> 00:09:30.745
 Zone three: eleven point four, and eight point four.
 
-00:07:15.034 --> 00:07:20.581
+00:09:31.325 --> 00:09:36.871
 Always check zone two: it must reach at least one hundred twenty percent of its own line.
 
-00:07:20.821 --> 00:07:21.759
+00:09:37.111 --> 00:09:38.050
 Both do.
 
-00:07:23.099 --> 00:07:29.371
+00:09:39.390 --> 00:09:45.662
 Now draw the zones at H as mho circles, with the maximum reach at seventy-five degrees.
 
-00:07:29.611 --> 00:07:34.113
+00:09:45.902 --> 00:09:50.403
 Then ask: how much load can the line carry before zone three operates?
 
-00:07:34.353 --> 00:07:39.857
+00:09:50.643 --> 00:09:56.147
 The power factor is zero point eight seven, an angle of twenty-nine and a half degrees.
 
-00:07:40.437 --> 00:07:46.197
+00:09:56.727 --> 00:10:00.183
+The idea: the relay sees the load as an impedance.
+
+00:10:00.423 --> 00:10:02.919
+The more load, the smaller this impedance.
+
+00:10:03.159 --> 00:10:07.319
+So find the point where the load enters the circle of zone three.
+
+00:10:07.899 --> 00:10:13.659
 The reach of a mho circle at another angle is the setting, times the cosine of the difference.
 
-00:07:46.777 --> 00:07:52.025
-At the load angle: eleven point four, times zero point seven: eight ohms.
+00:10:14.239 --> 00:10:18.928
+Step one, at the load angle: eleven point four, times the cosine
 
-00:07:52.605 --> 00:07:55.271
-In primary ohms, times ten: eighty.
+00:10:18.928 --> 00:10:23.178
+of forty-five and a half degrees: eight ohms in the relay.
 
-00:07:55.511 --> 00:07:59.031
-The limit is one hundred thirty-eight squared, over eighty.
+00:10:23.758 --> 00:10:24.761
+Step two.
 
-00:07:59.271 --> 00:08:01.341
-Two hundred thirty-eight MVA.
+00:10:25.001 --> 00:10:29.096
+In primary ohms, multiply by the VT ratio over the
 
-00:08:01.921 --> 00:08:05.569
+00:10:29.096 --> 00:10:34.174
+CT ratio, twelve hundred over one hundred twenty: eighty ohms.
+
+00:10:34.414 --> 00:10:40.686
+The power is the voltage squared over the impedance: one hundred thirty-eight squared, over eighty.
+
+00:10:40.926 --> 00:10:43.635
+The limit is two hundred thirty-eight MVA.
+
+00:10:44.215 --> 00:10:47.863
 If the line carries more, zone three trips a healthy line.
 
-00:08:05.809 --> 00:08:08.582
+00:10:48.103 --> 00:10:50.877
 This has happened in several large blackouts.
 
-00:08:08.822 --> 00:08:11.595
+00:10:51.117 --> 00:10:53.890
 Always check against the emergency rating.
 
-00:08:12.935 --> 00:08:14.151
+00:10:55.230 --> 00:10:56.446
 The same line.
 
-00:08:14.391 --> 00:08:19.170
+00:10:56.686 --> 00:11:01.465
 But now zone three at H looks backward, as in a blocking pilot scheme.
 
-00:08:19.410 --> 00:08:24.722
+00:11:01.705 --> 00:11:07.017
 It covers one hundred fifty percent of the line behind: five point two five ohms.
 
-00:08:25.302 --> 00:08:28.715
+00:11:07.597 --> 00:11:11.010
 Now zone two limits the load in the forward direction.
 
-00:08:28.955 --> 00:08:31.686
-Five ohms in the relay, fifty primary.
+00:11:11.250 --> 00:11:12.935
+We calculate as before.
 
-00:08:31.926 --> 00:08:34.443
-Three hundred seventy-seven MVA.
+00:11:13.175 --> 00:11:20.429
+Seven point two times the cosine of forty-five and a half: five ohms in the relay, fifty primary.
 
-00:08:35.023 --> 00:08:40.442
+00:11:20.669 --> 00:11:26.898
+One hundred thirty-eight squared over fifty point five is three hundred seventy-seven MVA.
+
+00:11:27.478 --> 00:11:32.897
 For load in the other direction, the reversed zone limits it to five hundred seventeen.
 
-00:08:41.022 --> 00:08:43.625
+00:11:33.477 --> 00:11:36.079
 The line can carry fifty-eight percent more.
 
-00:08:43.865 --> 00:08:46.873
+00:11:36.319 --> 00:11:39.327
 The price: no remote backup from zone three.
 
-00:08:47.113 --> 00:08:49.907
+00:11:39.567 --> 00:11:42.362
 So local breaker-failure protection is needed.
 
-00:08:50.487 --> 00:08:56.162
+00:11:42.942 --> 00:11:48.617
 The reversed zone has a new task: it sends the blocking signal for faults behind H.
 
-00:08:56.402 --> 00:09:00.178
+00:11:48.857 --> 00:11:52.633
 So it must reach farther back than the zone two of the other end.
 
-00:09:00.418 --> 00:09:04.749
+00:11:52.873 --> 00:11:57.203
 Remote zone two goes one point seven five ohms past H.
 
-00:09:04.989 --> 00:09:06.973
+00:11:57.443 --> 00:11:59.427
 We have five point two five.
 
-00:09:07.213 --> 00:09:07.917
+00:11:59.667 --> 00:12:00.371
 Good.
 
-00:09:09.257 --> 00:09:11.305
+00:12:01.711 --> 00:12:03.759
 A line goes from M to S.
 
-00:09:11.545 --> 00:09:14.702
+00:12:03.999 --> 00:12:07.157
 At S two more lines begin, to L and to P.
 
-00:09:14.942 --> 00:09:17.523
+00:12:07.397 --> 00:12:09.978
 And at S other sources are connected.
 
-00:09:17.763 --> 00:09:21.027
+00:12:10.218 --> 00:12:13.482
 The relay at M should see faults on these next lines.
 
-00:09:21.267 --> 00:09:23.571
+00:12:13.722 --> 00:12:16.026
 But it measures only its own current.
 
-00:09:24.151 --> 00:09:29.314
+00:12:16.606 --> 00:12:21.769
 The voltage at the relay contains the drop of the total current in the second line.
 
-00:09:29.554 --> 00:09:32.626
+00:12:22.009 --> 00:12:25.081
 The relay divides by its own current only.
 
-00:09:32.866 --> 00:09:34.807
+00:12:25.321 --> 00:12:27.262
 So the second line looks longer.
 
-00:09:35.387 --> 00:09:38.331
+00:12:27.842 --> 00:12:30.786
 A fault at L, with maximum generation.
 
-00:09:38.571 --> 00:09:42.753
+00:12:31.026 --> 00:12:35.207
 M gives three hundred MVA, S gives four hundred fifty.
 
-00:09:42.993 --> 00:09:44.635
-The factor is two and a half.
+00:12:35.447 --> 00:12:39.543
+The factor is seven hundred fifty over three hundred: two and a half.
 
-00:09:44.875 --> 00:09:50.230
-The relay sees eighty-two and a half percent, though the real impedance is forty-five.
+00:12:39.783 --> 00:12:43.574
+The relay sees twenty plus twenty-five times two and a half:
 
-00:09:50.810 --> 00:09:54.863
+00:12:43.574 --> 00:12:48.061
+eighty-two and a half percent, though the true impedance is forty-five.
+
+00:12:48.641 --> 00:12:52.694
 With minimum generation the factor is one point seven five.
 
-00:09:55.103 --> 00:09:56.639
+00:12:52.934 --> 00:12:54.470
 Sixty-four percent.
 
-00:09:57.219 --> 00:10:00.313
-So how much of the next lines do the zones cover?
+00:12:55.810 --> 00:13:00.823
+How much of the next line does zone two cover, if it is set to seventy percent?
 
-00:10:00.553 --> 00:10:04.627
+00:13:01.063 --> 00:13:03.687
+Subtract the twenty percent of the first line.
+
+00:13:03.927 --> 00:13:05.058
+Fifty remain.
+
+00:13:05.298 --> 00:13:10.802
+The line S L looks like twenty-five times two and a half, sixty-two and a half percent.
+
+00:13:11.042 --> 00:13:13.538
+So zone two covers eighty percent of it.
+
+00:13:14.118 --> 00:13:16.678
+In the same way we get the other values.
+
+00:13:16.918 --> 00:13:20.993
 Zone two is set to seventy percent, zone three to one hundred.
 
-00:10:05.207 --> 00:10:11.287
+00:13:21.573 --> 00:13:27.653
 Zone two covers eighty percent of S L with maximum generation, and all of it with minimum.
 
-00:10:11.527 --> 00:10:14.194
+00:13:27.893 --> 00:13:30.559
 For S P: fifty-seven, and eighty-two.
 
-00:10:14.774 --> 00:10:16.971
+00:13:31.139 --> 00:13:33.337
 Zone three covers S L always.
 
-00:10:17.211 --> 00:10:21.307
+00:13:33.577 --> 00:13:37.673
 But the end of S P is not covered with maximum generation.
 
-00:10:21.887 --> 00:10:26.709
-And zone three already limits the load to one hundred forty-three MVA.
+00:13:38.253 --> 00:13:40.663
+And zone three also limits the load.
 
-00:10:26.949 --> 00:10:29.082
+00:13:40.903 --> 00:13:45.619
+At the load angle it reaches zero point seven per unit, so
+
+00:13:45.619 --> 00:13:51.229
+one hundred MVA over zero point seven is one hundred forty-three MVA.
+
+00:13:51.469 --> 00:13:53.602
 We cannot simply reach farther.
 
-00:10:29.322 --> 00:10:31.775
+00:13:53.842 --> 00:13:56.295
 That is the dilemma of remote backup.
 
-00:10:33.115 --> 00:10:35.526
+00:13:57.635 --> 00:14:00.046
 A line of zero point three per unit.
 
-00:10:35.766 --> 00:10:41.761
+00:14:00.286 --> 00:14:06.281
 A three-phase fault at seventy-five percent from G, with an arc resistance of ten ohms.
 
-00:10:42.001 --> 00:10:46.118
+00:14:06.521 --> 00:14:12.622
+On a base of one hundred MVA, that is zero point zero seven five six per unit.
+
+00:14:12.862 --> 00:14:16.979
 The voltages at the ends were thirty degrees apart before the fault.
 
-00:10:46.698 --> 00:10:50.020
+00:14:17.559 --> 00:14:20.882
 The currents from the two ends are two point two at
 
-00:10:50.020 --> 00:10:53.994
+00:14:20.882 --> 00:14:24.855
 minus thirty-five, and two point four at minus fifty degrees.
 
-00:10:54.574 --> 00:10:56.494
+00:14:25.435 --> 00:14:27.355
 The arc carries both currents.
 
-00:10:56.734 --> 00:10:59.550
+00:14:27.595 --> 00:14:30.411
 Each relay divides only by its own.
 
-00:10:59.790 --> 00:11:04.590
+00:14:30.651 --> 00:14:35.451
 So the resistance looks larger, and it is turned by the angle between the currents.
 
-00:11:05.170 --> 00:11:12.509
+00:14:36.031 --> 00:14:43.370
 Zone one is a mho circle at both ends, set to ninety percent, with its maximum at seventy-five degrees.
 
-00:11:12.749 --> 00:11:14.413
+00:14:43.610 --> 00:14:45.274
 Which relay operates?
 
-00:11:14.653 --> 00:11:16.146
+00:14:45.514 --> 00:14:47.007
 Pause, and calculate.
 
-00:11:17.486 --> 00:11:18.830
+00:14:48.347 --> 00:14:50.459
+The plan is the same for each end.
+
+00:14:50.699 --> 00:14:53.707
+Add the line part and the arc part as phasors.
+
+00:14:53.947 --> 00:14:56.422
+This is the impedance that the relay sees.
+
+00:14:56.662 --> 00:15:00.353
+Then find the reach of the circle at the same angle, and compare.
+
+00:15:00.933 --> 00:15:02.277
 The relay at G.
 
-00:11:19.070 --> 00:11:22.035
-The line part is zero point two two five.
+00:15:02.517 --> 00:15:08.341
+The line part is seventy-five percent of zero point three: zero point two two five.
 
-00:11:22.275 --> 00:11:27.566
+00:15:08.581 --> 00:15:13.871
 The arc appears as zero point one five seven, tilted down by eight degrees.
 
-00:11:27.806 --> 00:11:32.094
+00:15:14.111 --> 00:15:18.399
 The sum is zero point two seven nine, at forty-six degrees.
 
-00:11:32.674 --> 00:11:37.239
+00:15:18.979 --> 00:15:23.139
+Zone one is ninety percent of the line, zero point two seven.
+
+00:15:23.379 --> 00:15:27.945
 At forty-six degrees, the circle reaches zero point two three six.
 
-00:11:37.479 --> 00:11:38.823
+00:15:28.185 --> 00:15:30.425
+The fault appears farther away than that.
+
+00:15:30.665 --> 00:15:32.009
 We are outside.
 
-00:11:39.063 --> 00:11:41.410
+00:15:32.249 --> 00:15:34.595
 Zone one at G does not operate.
 
-00:11:41.990 --> 00:11:43.355
+00:15:35.175 --> 00:15:36.541
 The relay at H.
 
-00:11:43.595 --> 00:11:45.238
-The line part is short.
+00:15:36.781 --> 00:15:40.173
+The line part is short, only twenty-five percent.
 
-00:11:45.478 --> 00:11:48.038
+00:15:40.413 --> 00:15:42.973
 The arc is tilted up by seven degrees.
 
-00:11:48.278 --> 00:11:51.947
+00:15:43.213 --> 00:15:46.882
 The sum is zero point one eight one, at thirty degrees.
 
-00:11:52.527 --> 00:11:55.813
+00:15:47.462 --> 00:15:50.747
 Here the circle reaches zero point one nine three.
 
-00:11:56.053 --> 00:11:57.653
+00:15:50.987 --> 00:15:52.587
 We are inside, just.
 
-00:11:57.893 --> 00:11:59.215
+00:15:52.827 --> 00:15:54.150
 H operates.
 
-00:11:59.795 --> 00:12:01.843
+00:15:54.730 --> 00:15:56.778
 And now something good happens.
 
-00:12:02.083 --> 00:12:07.779
+00:15:57.018 --> 00:16:02.714
 When H opens, its current disappears, and the arc no longer looks larger at G.
 
-00:12:08.019 --> 00:12:12.094
+00:16:02.954 --> 00:16:07.029
 G sees zero point two four nine at sixty-three degrees.
 
-00:12:12.334 --> 00:12:15.214
+00:16:07.269 --> 00:16:10.149
 The circle reaches zero point two six four.
 
-00:12:15.454 --> 00:12:17.438
+00:16:10.389 --> 00:16:12.373
 Now G operates also.
 
-00:12:18.018 --> 00:12:20.045
+00:16:12.953 --> 00:16:14.979
 This is called sequential tripping.
 
-00:12:20.285 --> 00:12:22.482
+00:16:15.219 --> 00:16:17.417
 It is slower, but the fault is cleared.
 
-00:12:22.722 --> 00:12:28.311
+00:16:17.657 --> 00:16:23.246
 With a quadrilateral characteristic, or a pilot scheme, both ends would trip at once.
 
-00:12:29.651 --> 00:12:34.110
+00:16:24.586 --> 00:16:29.045
 A transformer with a tap changer is connected directly to a line.
 
-00:12:34.350 --> 00:12:37.465
+00:16:29.285 --> 00:16:32.399
 There are no instrument transformers at the high side.
 
-00:12:37.705 --> 00:12:43.059
+00:16:32.639 --> 00:16:37.994
 So the distance relay at thirty-four kV must look through the bank into the line.
 
-00:12:43.299 --> 00:12:47.907
+00:16:38.234 --> 00:16:42.842
 Zone one must never reach past bus H, whatever the tap position is.
 
-00:12:48.487 --> 00:12:51.111
-All values are referred to the low side.
+00:16:43.422 --> 00:16:48.542
+The idea: when the tap changes, the impedance seen by the relay changes too.
 
-00:12:51.351 --> 00:12:54.103
+00:16:48.782 --> 00:16:52.686
+A zone one that is correct for one tap can overreach at another.
+
+00:16:52.926 --> 00:16:57.385
+So we calculate all taps, and set the relay for the smallest value.
+
+00:16:57.965 --> 00:17:01.079
+For the middle tap, the transformer has eight percent.
+
+00:17:01.319 --> 00:17:06.247
+Times the voltage squared over the rating, that is three point one seven ohms.
+
+00:17:06.487 --> 00:17:10.199
+The line has twelve ohms at one hundred fifteen kV.
+
+00:17:10.439 --> 00:17:17.266
+Seen from the low side, multiply by the voltage ratio squared: one point zero eight ohms.
+
+00:17:17.846 --> 00:17:20.747
+The other taps are calculated in the same way.
+
+00:17:20.987 --> 00:17:23.739
 Both the bank and the line change with the tap.
 
-00:12:54.683 --> 00:12:58.502
+00:17:24.319 --> 00:17:28.138
 High tap: three point six, and one point three one ohms.
 
-00:12:59.082 --> 00:13:02.645
+00:17:28.718 --> 00:17:32.281
 Middle: three point one seven, and one point zero eight.
 
-00:13:03.225 --> 00:13:07.598
+00:17:32.861 --> 00:17:37.234
 Low tap: two point seven six, and zero point eight seven five.
 
-00:13:08.178 --> 00:13:12.914
+00:17:38.574 --> 00:17:43.310
 We take ninety-nine percent of the transformer, and ninety percent of the line.
 
-00:13:13.154 --> 00:13:17.634
+00:17:43.550 --> 00:17:48.030
 The smallest result is with the lowest tap: three point five two ohms.
 
-00:13:17.874 --> 00:13:19.837
+00:17:48.270 --> 00:17:50.233
 A larger setting could overreach.
 
-00:13:20.417 --> 00:13:23.595
+00:17:50.813 --> 00:17:53.991
 With this setting, how much of the line is protected?
 
-00:13:23.835 --> 00:13:26.118
-With the lowest tap eighty-seven percent.
+00:17:54.231 --> 00:17:57.517
+Subtract the transformer, and divide by the line.
 
-00:13:26.358 --> 00:13:27.979
-In the middle, thirty-two.
+00:17:57.757 --> 00:18:04.498
+In the middle position: three point five two minus three point one seven, over one point zero eight.
 
-00:13:28.219 --> 00:13:30.737
+00:18:04.738 --> 00:18:06.103
+Thirty-two percent.
+
+00:18:06.343 --> 00:18:08.903
+With the lowest tap, eighty-seven percent.
+
+00:18:09.143 --> 00:18:11.661
 With the highest tap, nothing at all.
 
-00:13:30.977 --> 00:13:34.027
+00:18:11.901 --> 00:18:14.951
 Zone one does not even get through the transformer.
 
-00:13:34.607 --> 00:13:39.535
+00:18:15.531 --> 00:18:20.459
 So for a short line behind a transformer, this protection is not acceptable.
 
-00:13:39.775 --> 00:13:44.511
+00:18:20.699 --> 00:18:25.435
 Install instrument transformers at the high side, or use a pilot scheme.
 
-00:13:45.851 --> 00:13:49.905
+00:18:26.775 --> 00:18:30.829
 The same transformer, but now the line is sixty miles long.
 
-00:13:50.145 --> 00:13:54.369
+00:18:31.069 --> 00:18:35.293
 Seen from the low side, its impedance is four times larger.
 
-00:13:54.949 --> 00:13:58.874
+00:18:35.873 --> 00:18:39.798
 The lowest tap again decides: five point eight nine ohms.
 
-00:13:59.454 --> 00:14:00.926
+00:18:40.378 --> 00:18:41.850
 Compare the two lines.
 
-00:14:01.506 --> 00:14:04.621
+00:18:42.430 --> 00:18:45.545
 Lowest tap: eighty-seven, and eighty-nine percent.
 
-00:14:05.201 --> 00:14:07.761
+00:18:46.125 --> 00:18:48.685
 Middle tap: thirty-two, and sixty-three.
 
-00:14:08.341 --> 00:14:10.922
+00:18:49.265 --> 00:18:51.846
 Highest tap: nothing, and forty-four.
 
-00:14:11.502 --> 00:14:16.259
+00:18:52.426 --> 00:18:57.183
 The lesson: with a long line, the uncertainty of the transformer matters less.
 
-00:14:16.499 --> 00:14:20.382
+00:18:57.423 --> 00:19:01.306
 It becomes usable, but it is still far from ninety percent.
 
-00:14:20.622 --> 00:14:25.081
+00:19:01.546 --> 00:19:06.005
 Instrument transformers on the line side remain the right solution.
 
-00:14:26.421 --> 00:14:27.594
+00:19:07.345 --> 00:19:08.518
 The last one.
 
-00:14:27.834 --> 00:14:33.146
+00:19:08.758 --> 00:19:14.070
 A line ends at an autotransformer, the one from the problems of chapter four.
 
-00:14:33.386 --> 00:14:35.797
+00:19:14.310 --> 00:19:16.721
 We need a directional ground relay.
 
-00:14:36.037 --> 00:14:37.935
+00:19:16.961 --> 00:19:18.859
 Which quantity should polarize it?
 
-00:14:38.515 --> 00:14:42.462
+00:19:19.439 --> 00:19:23.386
 Compare the candidates for ground faults on both sides of the bank.
 
-00:14:43.042 --> 00:14:44.983
+00:19:23.966 --> 00:19:25.907
 The neutral current reverses.
 
-00:14:45.223 --> 00:14:46.503
+00:19:26.147 --> 00:19:27.427
 Never use it here.
 
-00:14:47.083 --> 00:14:50.411
+00:19:28.007 --> 00:19:31.335
 The tertiary current keeps its direction in this system.
 
-00:14:50.651 --> 00:14:57.990
+00:19:31.575 --> 00:19:38.914
 It is possible, but it needs a CT inside of the delta, and must be checked after each change of the system.
 
-00:14:58.570 --> 00:15:05.077
+00:19:39.494 --> 00:19:46.001
 Zero-sequence voltage at the one hundred fifteen kV bus: fifty-four and forty volts.
 
-00:15:05.317 --> 00:15:06.341
+00:19:46.241 --> 00:19:47.265
 That is good.
 
-00:15:06.581 --> 00:15:13.087
+00:19:47.505 --> 00:19:54.011
 But at a bus with very strong grounding, and a fault far away, only one or two volts may remain.
 
-00:15:13.667 --> 00:15:17.529
+00:19:54.591 --> 00:19:58.453
 Negative-sequence voltage: twenty-four and fourteen volts.
 
-00:15:17.769 --> 00:15:24.233
+00:19:58.693 --> 00:20:05.157
 It does not depend on grounding, and it is not disturbed by the mutual coupling of parallel lines.
 
-00:15:24.813 --> 00:15:27.799
+00:20:05.737 --> 00:20:08.723
 The recommendation: negative sequence first.
 
-00:15:28.039 --> 00:15:31.751
+00:20:08.963 --> 00:20:12.675
 Zero sequence as an alternative where V two is small.
 
-00:15:31.991 --> 00:15:35.511
+00:20:12.915 --> 00:20:16.435
 Digital relays can choose the best one for each fault.
 
-00:15:36.851 --> 00:15:38.110
+00:20:17.775 --> 00:20:19.034
 What should you keep?
 
-00:15:38.350 --> 00:15:42.958
+00:20:19.274 --> 00:20:23.882
 First: refer every curve to one voltage, and check each type of fault.
 
-00:15:43.538 --> 00:15:49.042
+00:20:24.462 --> 00:20:29.966
 Second: the cosine formula of the mho circle gives you load limits, and arc coverage.
 
-00:15:49.622 --> 00:15:52.459
+00:20:30.546 --> 00:20:33.383
 Third: infeed makes faults look farther away.
 
-00:15:52.699 --> 00:15:55.878
+00:20:33.623 --> 00:20:36.802
 After the other end has opened, they look closer.
 
-00:15:56.458 --> 00:16:01.343
+00:20:37.382 --> 00:20:42.267
 And last: zone one is always set for the case with the smallest impedance.
 
-00:16:01.583 --> 00:16:03.311
+00:20:42.507 --> 00:20:44.235
 Next: pilot protection.

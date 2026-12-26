@@ -19,35 +19,63 @@
   ]
  },
  {
-  "t": 122.43,
+  "t": 126.45,
+  "title": "Three machines on a synchronizing bus: ground fault and relay",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 177.09,
   "title": "A unit generator with a high-resistance neutral: the question",
   "sections": [
    "8.2"
   ]
  },
  {
-  "t": 171.93,
+  "t": 226.59,
   "title": "A unit generator with a high-resistance neutral: the solution",
   "sections": [
    "8.2"
   ]
  },
  {
-  "t": 250.15,
+  "t": 316.75,
+  "title": "A unit generator with a high-resistance neutral: the relays",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 376.97,
   "title": "Loss of excitation: from the P\u2013Q plane to R\u2013X",
   "sections": [
    "8.3"
   ]
  },
  {
-  "t": 336.78,
+  "t": 441.28,
+  "title": "Loss of excitation: the relay setting",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 500.34,
   "title": "A radial generator and its overvoltage relay",
   "sections": [
    "8.4"
   ]
  },
  {
-  "t": 416.8,
+  "t": 572.01,
+  "title": "A radial generator: what does work?",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 621.56,
   "title": "What to remember from these problems",
   "sections": []
  }

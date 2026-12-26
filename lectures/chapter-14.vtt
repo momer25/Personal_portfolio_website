@@ -63,1331 +63,1370 @@ Many large blackouts were made worse by a relay that tripped a healthy line at t
 00:01:18.078 --> 00:01:19.785
 Let us start with power.
 
-00:01:20.025 --> 00:01:25.421
-If we neglect resistance, the power between two systems is the product of the two
+00:01:20.025 --> 00:01:25.849
+The idea is that power flows because the voltages at the two ends have different angles.
 
-00:01:25.421 --> 00:01:31.417
-voltages, divided by the reactance between them, times the sine of the angle between them.
+00:01:26.089 --> 00:01:31.435
+If we neglect resistance, the power is the product of the two voltages, divided
 
-00:01:31.997 --> 00:01:34.322
-So power flows because of the angle.
+00:01:31.435 --> 00:01:36.307
+by the reactance between them, times the sine of the angle between them.
 
-00:01:34.562 --> 00:01:39.575
-With no angle there is no power, and the most you can get is at ninety degrees.
+00:01:36.887 --> 00:01:38.914
+With no angle there is no power.
 
-00:01:40.155 --> 00:01:41.350
+00:01:39.154 --> 00:01:43.719
+The sine is largest at ninety degrees, so that is the most you can get.
+
+00:01:44.299 --> 00:01:45.494
 An example.
 
-00:01:41.590 --> 00:01:46.902
+00:01:45.734 --> 00:01:51.046
 Three hundred forty-five kilovolts on both sides, and sixty ohms between them.
 
-00:01:47.142 --> 00:01:51.174
-The maximum is one thousand nine hundred eighty-four megawatts.
+00:01:51.286 --> 00:01:58.774
+Three hundred forty-five squared over sixty: the maximum is one thousand nine hundred eighty-four megawatts.
 
-00:01:51.754 --> 00:01:55.807
-We send one thousand megawatts, so the angle is thirty degrees.
+00:01:59.354 --> 00:02:01.551
+We send one thousand megawatts.
 
-00:01:56.047 --> 00:02:00.527
+00:02:01.791 --> 00:02:07.551
+One thousand over the maximum is the sine of the angle, so the angle is thirty degrees.
+
+00:02:07.791 --> 00:02:12.271
 Now one line is opened and the reactance rises to ninety ohms.
 
-00:02:00.767 --> 00:02:07.701
+00:02:12.511 --> 00:02:19.445
 The maximum falls to thirteen hundred twenty-two, and the same power needs an angle of forty-nine degrees.
 
-00:02:08.281 --> 00:02:12.355
+00:02:20.025 --> 00:02:24.099
 To transmit more, raise the voltage or reduce the reactance.
 
-00:02:12.595 --> 00:02:19.379
+00:02:24.339 --> 00:02:31.123
 That is the reason for extra high voltage lines, for parallel lines, and for series capacitors.
 
-00:02:20.719 --> 00:02:25.242
+00:02:32.463 --> 00:02:36.986
 If load grows slowly, the angle grows a little and the power follows.
 
-00:02:25.482 --> 00:02:32.437
+00:02:37.226 --> 00:02:44.181
 As long as we are on the left side of the curve, more angle means more power, and the machines hold together.
 
-00:02:33.017 --> 00:02:35.577
+00:02:44.761 --> 00:02:47.321
 Beyond ninety degrees it is the reverse.
 
-00:02:35.817 --> 00:02:40.745
+00:02:47.561 --> 00:02:52.489
 More angle gives less power, so the generator speeds up more, and it is lost.
 
-00:02:41.325 --> 00:02:46.765
+00:02:53.069 --> 00:02:58.509
 In practice we operate far below that limit, so that there is room for disturbances.
 
-00:02:47.005 --> 00:02:50.034
+00:02:58.749 --> 00:03:01.778
 Voltage regulators and governors keep us there.
 
-00:02:51.374 --> 00:02:52.462
+00:03:03.118 --> 00:03:04.206
 Now a fault.
 
-00:02:52.702 --> 00:02:56.819
+00:03:04.446 --> 00:03:08.563
 The electrical power that can leave the generator drops at once.
 
-00:02:57.059 --> 00:03:01.795
+00:03:08.803 --> 00:03:13.539
 But the turbine still pushes with the same power, because steam valves are slow.
 
-00:03:02.035 --> 00:03:04.254
+00:03:13.779 --> 00:03:15.998
 The difference accelerates the rotor.
 
-00:03:04.494 --> 00:03:06.457
+00:03:16.238 --> 00:03:18.201
 On the curve, this is area one.
 
-00:03:07.037 --> 00:03:13.735
+00:03:18.781 --> 00:03:25.479
 When the fault is cleared, the angle is larger than before, and more power leaves than the turbine delivers.
 
-00:03:13.975 --> 00:03:15.341
+00:03:25.719 --> 00:03:27.085
 The rotor is braked.
 
-00:03:15.581 --> 00:03:17.053
+00:03:27.325 --> 00:03:28.797
 This is area two.
 
-00:03:17.633 --> 00:03:19.937
+00:03:29.377 --> 00:03:31.681
 The energy gained must be given back.
 
-00:03:20.177 --> 00:03:25.531
+00:03:31.921 --> 00:03:37.275
 If the available area two is at least as large as area one, the rotor swings back.
 
-00:03:25.771 --> 00:03:29.675
+00:03:37.515 --> 00:03:41.419
 If not, it runs past the critical point and falls out of step.
 
-00:03:30.255 --> 00:03:32.069
+00:03:41.999 --> 00:03:43.813
 This is where relays come in.
 
-00:03:32.309 --> 00:03:36.213
+00:03:44.053 --> 00:03:47.957
 Every cycle we save in clearing the fault makes area one smaller.
 
-00:03:36.453 --> 00:03:41.359
+00:03:48.197 --> 00:03:53.103
 Pilot schemes from chapter thirteen are often bought for exactly this reason.
 
-00:03:41.939 --> 00:03:47.465
+00:03:53.683 --> 00:03:59.209
 The rotor speed rises in proportion to the time, and the angle to the square of the time.
 
-00:03:47.705 --> 00:03:54.915
+00:03:59.449 --> 00:04:06.659
 Clearing in thirty cycles instead of six gives not five times, but about twenty-five times the angle gain.
 
-00:03:56.255 --> 00:03:59.925
+00:04:07.999 --> 00:04:11.669
 If the systems lose synchronism, one slips past the other.
 
-00:04:00.165 --> 00:04:06.223
+00:04:11.909 --> 00:04:17.967
 The angle runs through ninety, one hundred eighty, three hundred sixty degrees, and starts again.
 
-00:04:06.803 --> 00:04:09.299
+00:04:18.547 --> 00:04:21.043
 Two simple formulas tell what we see.
 
-00:04:09.539 --> 00:04:12.355
+00:04:21.283 --> 00:04:24.099
 The current grows with the sine of half the angle.
 
-00:04:12.595 --> 00:04:17.438
+00:04:24.339 --> 00:04:29.182
 The voltage in the electrical middle falls with the cosine of half the angle.
 
-00:04:18.018 --> 00:04:23.031
-With half per unit of reactance: at sixty degrees, two per unit of current.
+00:04:29.762 --> 00:04:34.209
+With half per unit of reactance: at sixty degrees, twice the sine
 
-00:04:23.271 --> 00:04:28.775
-At one hundred eighty degrees, four per unit, and the voltage in the middle is zero.
+00:04:34.209 --> 00:04:37.698
+of thirty over one half is two per unit of current.
 
-00:04:29.355 --> 00:04:31.361
+00:04:37.938 --> 00:04:42.472
+At one hundred eighty degrees, twice the sine of ninety over one half
+
+00:04:42.472 --> 00:04:46.151
+is four per unit, and the voltage in the middle is zero.
+
+00:04:46.731 --> 00:04:48.737
 High current and no voltage.
 
-00:04:31.601 --> 00:04:35.334
+00:04:48.977 --> 00:04:52.710
 To a distance relay near the middle, that is a three-phase fault.
 
-00:04:35.574 --> 00:04:37.089
+00:04:52.950 --> 00:04:54.465
 And it is not one.
 
-00:04:37.329 --> 00:04:39.483
+00:04:54.705 --> 00:04:56.859
 That is the problem of this chapter.
 
-00:04:40.063 --> 00:04:45.085
+00:04:57.439 --> 00:05:02.461
 With today's large units on strong systems, the electrical center often
 
-00:04:45.085 --> 00:04:49.258
+00:05:02.461 --> 00:05:06.634
 lies in the step-up transformer or in the generator itself.
 
-00:04:49.498 --> 00:04:54.490
+00:05:06.874 --> 00:05:11.866
 That is why generators need their own out-of-step relay, as in chapter eight.
 
-00:04:55.830 --> 00:05:00.481
+00:05:13.206 --> 00:05:17.857
 Draw the total impedance between the two sources on the R X diagram.
 
-00:05:00.721 --> 00:05:05.636
+00:05:18.097 --> 00:05:23.012
 When both voltages are equal, the impedance seen by the relay moves along a
 
-00:05:05.636 --> 00:05:10.747
+00:05:23.012 --> 00:05:28.123
 straight line, which cuts the system impedance in the middle at a right angle.
 
-00:05:11.327 --> 00:05:15.373
+00:05:28.703 --> 00:05:32.749
 The distance from that middle depends only on the angle: half
 
-00:05:15.373 --> 00:05:19.221
+00:05:32.749 --> 00:05:36.597
 the total impedance times the cotangent of half the angle.
 
-00:05:19.801 --> 00:05:25.731
-For a total of sixty ohms: at thirty degrees the point is one hundred twelve ohms away.
+00:05:37.177 --> 00:05:42.339
+For a total of sixty ohms, take thirty times the cotangent of half the angle.
 
-00:05:25.971 --> 00:05:28.190
+00:05:42.579 --> 00:05:46.227
+At thirty degrees the point is one hundred twelve ohms away.
+
+00:05:46.467 --> 00:05:48.131
+At sixty, fifty-two.
+
+00:05:48.371 --> 00:05:50.590
 At ninety degrees, thirty ohms.
 
-00:05:28.430 --> 00:05:31.075
+00:05:50.830 --> 00:05:53.475
 At one hundred twenty degrees, seventeen.
 
-00:05:31.315 --> 00:05:34.665
+00:05:53.715 --> 00:05:57.065
 And at one hundred eighty, it sits on the line itself.
 
-00:05:35.245 --> 00:05:41.047
+00:05:57.645 --> 00:06:03.447
 If one voltage is larger, the path bends into a circle, around one end or the other.
 
-00:05:41.627 --> 00:05:45.147
+00:06:04.027 --> 00:06:07.547
 A stable swing approaches, stops, and turns around.
 
-00:05:45.387 --> 00:05:51.041
+00:06:07.787 --> 00:06:13.441
 An unstable swing runs right through, and comes back from the other side in the next slip.
 
-00:05:52.381 --> 00:05:54.258
+00:06:14.781 --> 00:06:16.658
 Which protections feel the swing?
 
-00:05:54.838 --> 00:05:59.787
+00:06:17.238 --> 00:06:22.187
 Zone one is short, so the swing reaches it only at large angles, if at all.
 
-00:06:00.367 --> 00:06:05.466
+00:06:22.767 --> 00:06:27.866
 Zone two may see it, but a normal swing leaves again before the timer is finished.
 
-00:06:06.046 --> 00:06:10.249
+00:06:28.446 --> 00:06:32.649
 Zone three has the longest reach, so it is the most exposed.
 
-00:06:10.489 --> 00:06:14.265
+00:06:32.889 --> 00:06:36.665
 Several blackouts have a zone three trip at the start of the story.
 
-00:06:14.845 --> 00:06:19.922
+00:06:37.245 --> 00:06:42.322
 Phase overcurrent relays are set above load, and they are slow at swing current.
 
-00:06:20.162 --> 00:06:21.698
+00:06:42.562 --> 00:06:44.098
 Normally they are fine.
 
-00:06:22.278 --> 00:06:26.417
+00:06:44.678 --> 00:06:48.817
 Differential and phase comparison schemes do not care at all.
 
-00:06:26.657 --> 00:06:28.214
+00:06:49.057 --> 00:06:50.614
 What goes in, comes out.
 
-00:06:28.794 --> 00:06:32.655
+00:06:51.194 --> 00:06:55.055
 And ground relays do not see it, because a swing is balanced.
 
-00:06:32.895 --> 00:06:34.709
+00:06:55.295 --> 00:06:57.109
 There is no zero sequence.
 
-00:06:36.049 --> 00:06:38.097
+00:06:58.449 --> 00:07:00.497
 Let us follow a typical case.
 
-00:06:38.337 --> 00:06:44.651
+00:07:00.737 --> 00:07:07.051
 A strong five hundred kilovolt line and a weak one hundred fifteen kilovolt path in parallel.
 
-00:06:44.891 --> 00:06:46.683
+00:07:07.291 --> 00:07:09.083
 A fault hits the strong line.
 
-00:06:46.923 --> 00:06:49.355
+00:07:09.323 --> 00:07:11.755
 The relay on the weak line sees a jump.
 
-00:06:49.935 --> 00:06:54.735
+00:07:12.335 --> 00:07:17.135
 The near breaker opens after four cycles, the far breaker a little later.
 
-00:06:54.975 --> 00:06:57.578
+00:07:17.375 --> 00:07:19.978
 The fault is gone, but so is the strong line.
 
-00:06:58.158 --> 00:07:01.123
+00:07:20.558 --> 00:07:23.523
 All the power now tries to go through the weak line.
 
-00:07:01.363 --> 00:07:07.337
+00:07:23.763 --> 00:07:29.737
 The angle grows, and the impedance walks towards the relay, first quickly, then more slowly.
 
-00:07:07.917 --> 00:07:12.375
+00:07:30.317 --> 00:07:34.775
 After half a second the near breaker recloses, and the fault is still there.
 
-00:07:12.615 --> 00:07:14.258
+00:07:35.015 --> 00:07:36.658
 The second push is too much.
 
-00:07:14.498 --> 00:07:18.658
+00:07:36.898 --> 00:07:41.058
 The impedance crosses the line, and the two systems are out of step.
 
-00:07:19.238 --> 00:07:24.038
+00:07:41.638 --> 00:07:46.438
 If the fault was only temporary, the reclosing brings the strong line back.
 
-00:07:24.278 --> 00:07:29.654
+00:07:46.678 --> 00:07:52.054
 The impedance turns round and spirals to its normal point over the next two seconds.
 
-00:07:29.894 --> 00:07:32.603
+00:07:52.294 --> 00:07:55.003
 The same scheme, two very different results.
 
-00:07:33.943 --> 00:07:36.354
+00:07:56.343 --> 00:07:58.754
 How can a relay tell a swing from a fault?
 
-00:07:36.594 --> 00:07:37.597
+00:07:58.994 --> 00:07:59.997
 By speed.
 
-00:07:37.837 --> 00:07:41.847
+00:08:00.237 --> 00:08:04.247
 A fault jumps from load to its final point within milliseconds.
 
-00:07:42.087 --> 00:07:43.623
+00:08:04.487 --> 00:08:06.023
 A swing has to walk.
 
-00:07:44.203 --> 00:07:50.262
+00:08:06.603 --> 00:08:12.662
 So use two characteristics, one inside the other: two circles, or two pairs of blinders.
 
-00:07:50.842 --> 00:07:55.834
+00:08:13.242 --> 00:08:18.234
 If the outer one operates, and the inner one follows clearly later, it is a swing.
 
-00:07:56.074 --> 00:07:59.850
+00:08:18.474 --> 00:08:22.250
 If both operate at almost the same time, it is a fault.
 
-00:08:00.430 --> 00:08:01.283
+00:08:22.830 --> 00:08:23.683
 Numbers.
 
-00:08:01.523 --> 00:08:06.003
+00:08:23.923 --> 00:08:28.403
 Outer blinder at the ninety degree point, inner at one hundred twenty.
 
-00:08:06.243 --> 00:08:11.961
-With one slip per second, thirty degrees take eighty-three milliseconds: five cycles.
+00:08:28.643 --> 00:08:32.590
+One slip per second is three hundred sixty degrees per second.
 
-00:08:12.541 --> 00:08:17.767
-Set the timer at thirty milliseconds, and we detect slips up to two point eight hertz.
+00:08:32.830 --> 00:08:37.054
+So thirty degrees take eighty-three milliseconds: five cycles.
 
-00:08:18.007 --> 00:08:21.101
-A fault passes the same distance in less than ten.
+00:08:37.634 --> 00:08:39.810
+Set the timer at thirty milliseconds.
 
-00:08:21.681 --> 00:08:26.118
+00:08:40.050 --> 00:08:44.129
+A swing that crosses thirty degrees in exactly that time slips
+
+00:08:44.129 --> 00:08:47.879
+at two point eight hertz, so we detect everything slower.
+
+00:08:48.119 --> 00:08:52.130
+A fault passes the same distance in less than ten milliseconds.
+
+00:08:52.710 --> 00:08:57.147
 One condition: the outer blinder must not touch the maximum load.
 
-00:08:26.358 --> 00:08:33.569
+00:08:57.387 --> 00:09:04.598
 On long, heavily loaded lines this is the hard part, and it is why blinders are used rather than circles.
 
-00:08:34.909 --> 00:08:38.151
+00:09:05.938 --> 00:09:09.181
 Once we have detected a swing, there are two choices.
 
-00:08:38.391 --> 00:08:39.949
+00:09:09.421 --> 00:09:10.978
 The first is blocking.
 
-00:08:40.189 --> 00:08:43.239
+00:09:11.218 --> 00:09:14.269
 The distance zones are held back while the swing passes.
 
-00:08:43.819 --> 00:08:45.227
+00:09:14.849 --> 00:09:16.257
 The second is tripping.
 
-00:08:45.467 --> 00:08:49.435
+00:09:16.497 --> 00:09:20.465
 If the systems really are out of step, they must be separated.
 
-00:08:49.675 --> 00:08:51.467
+00:09:20.705 --> 00:09:22.497
 But at a place that we choose.
 
-00:08:52.047 --> 00:08:56.890
+00:09:23.077 --> 00:09:27.919
 The best place leaves both islands with about as much generation as load.
 
-00:08:57.130 --> 00:09:00.565
+00:09:28.159 --> 00:09:31.594
 That is seldom the place where the electrical center lies.
 
-00:09:01.145 --> 00:09:04.643
+00:09:32.174 --> 00:09:35.673
 Do not open the breaker near one hundred eighty degrees.
 
-00:09:04.883 --> 00:09:08.958
+00:09:35.913 --> 00:09:39.987
 The voltage across it is up to twice normal, and it may fail.
 
-00:09:09.198 --> 00:09:14.019
+00:09:40.227 --> 00:09:45.049
 So trip on the way out, when the angle has come around to a comfortable value.
 
-00:09:14.599 --> 00:09:17.138
+00:09:45.629 --> 00:09:48.167
 And a real fault may happen during the swing.
 
-00:09:17.378 --> 00:09:24.567
+00:09:48.407 --> 00:09:55.597
 So blocking is removed when negative or zero sequence current appears, or when there is a sudden change.
 
-00:09:25.907 --> 00:09:28.745
+00:09:56.937 --> 00:09:59.774
 Now a happier subject: putting lines back.
 
-00:09:28.985 --> 00:09:33.486
+00:10:00.014 --> 00:10:04.515
 Eighty to ninety percent of the faults on overhead lines are temporary.
 
-00:09:33.726 --> 00:09:40.446
+00:10:04.755 --> 00:10:11.475
 Lightning jumps over an insulator, wind swings two conductors together, a branch falls and burns.
 
-00:09:41.026 --> 00:09:47.661
+00:10:12.055 --> 00:10:18.690
 Open the line long enough, and the arc goes out, the hot gas blows away, and the line is healthy again.
 
-00:09:48.241 --> 00:09:49.222
+00:10:19.270 --> 00:10:20.251
 How long?
 
-00:09:49.462 --> 00:09:53.814
+00:10:20.491 --> 00:10:24.843
 A practical formula gives the dead time in cycles: ten and a
 
-00:09:53.814 --> 00:09:59.254
+00:10:24.843 --> 00:10:30.283
 half, plus the line voltage in kilovolts divided by thirty-four point five.
 
-00:09:59.834 --> 00:10:03.909
-For one hundred thirty-eight kilovolts, fourteen and a half cycles.
+00:10:30.863 --> 00:10:36.559
+For one hundred thirty-eight kilovolts, ten and a half plus four: fourteen and a half cycles.
 
-00:10:04.149 --> 00:10:07.178
+00:10:36.799 --> 00:10:39.829
 For three hundred forty-five, twenty and a half.
 
-00:10:07.418 --> 00:10:11.599
+00:10:40.069 --> 00:10:44.250
 For five hundred, twenty-five cycles, or point four two seconds.
 
-00:10:12.179 --> 00:10:17.299
+00:10:44.830 --> 00:10:49.950
 With single-pole tripping, the two live phases keep feeding the arc by coupling.
 
-00:10:17.539 --> 00:10:20.590
+00:10:50.190 --> 00:10:53.241
 Give it more time, roughly half as much again.
 
-00:10:21.170 --> 00:10:24.285
+00:10:53.821 --> 00:10:56.935
 And cables: there the insulation is destroyed.
 
-00:10:24.525 --> 00:10:25.869
+00:10:57.175 --> 00:10:58.519
 Do not reclose.
 
-00:10:27.209 --> 00:10:31.475
+00:10:59.859 --> 00:11:04.126
 On a radial feeder there is nobody at the other end to worry about.
 
-00:10:31.715 --> 00:10:36.067
+00:11:04.366 --> 00:11:08.718
 So the breaker or recloser tries several times, and then locks out.
 
-00:10:36.307 --> 00:10:38.526
+00:11:08.958 --> 00:11:11.177
 After that a person must close it.
 
-00:10:39.106 --> 00:10:43.707
+00:11:11.757 --> 00:11:16.358
 Typical times: the first try after a fraction of a second, the second
 
-00:10:43.707 --> 00:10:48.109
+00:11:16.358 --> 00:11:20.759
 after fifteen to thirty seconds, the third after a minute or more.
 
-00:10:48.689 --> 00:10:52.849
+00:11:21.339 --> 00:11:25.499
 Fast trips first protect the lateral fuses in a temporary fault.
 
-00:10:53.089 --> 00:10:57.121
+00:11:25.739 --> 00:11:29.771
 Slower trips later let the fuse blow, if the fault is permanent.
 
-00:10:57.361 --> 00:11:00.646
+00:11:30.011 --> 00:11:33.297
 So only the lateral goes out, not the whole feeder.
 
-00:11:01.226 --> 00:11:05.855
+00:11:33.877 --> 00:11:38.506
 Large motors keep a voltage for a short while after the feeder opens.
 
-00:11:06.095 --> 00:11:09.722
+00:11:38.746 --> 00:11:42.373
 Closing against that voltage out of phase can break shafts.
 
-00:11:09.962 --> 00:11:12.138
+00:11:42.613 --> 00:11:44.789
 Wait until it is below a third.
 
-00:11:12.718 --> 00:11:18.777
+00:11:45.369 --> 00:11:51.427
 And generators on the feeder, such as solar or wind plants, must be disconnected first.
 
-00:11:19.017 --> 00:11:22.963
+00:11:51.667 --> 00:11:55.614
 Otherwise they keep the arc alive, and we close out of phase.
 
-00:11:23.203 --> 00:11:28.771
+00:11:55.854 --> 00:12:01.422
 If this is not certain, delay the reclose or supervise it with a check for dead line.
 
-00:11:30.111 --> 00:11:34.933
+00:12:02.762 --> 00:12:07.583
 On a line between two stations, both ends must open to kill the arc.
 
-00:11:35.173 --> 00:11:41.530
+00:12:07.823 --> 00:12:14.181
 So high-speed reclosing only makes sense if both ends trip at high speed, with a pilot scheme.
 
-00:11:42.110 --> 00:11:46.611
+00:12:14.761 --> 00:12:19.262
 And during the dead time, other lines must hold the two stations together.
 
-00:11:46.851 --> 00:11:50.243
+00:12:19.502 --> 00:12:22.894
 Otherwise the angle drifts, and we close out of phase.
 
-00:11:50.823 --> 00:11:56.541
+00:12:23.474 --> 00:12:29.191
 If the reclose succeeds, the transfer capability is back at once, which helps stability.
 
-00:11:56.781 --> 00:11:59.597
+00:12:29.431 --> 00:12:32.247
 If it fails, the system gets a second fault.
 
-00:11:59.837 --> 00:12:03.015
+00:12:32.487 --> 00:12:35.666
 So usually only one high-speed try is made.
 
-00:12:03.595 --> 00:12:07.371
+00:12:36.246 --> 00:12:40.022
 Near large generators, avoid high-speed reclosing.
 
-00:12:07.611 --> 00:12:10.833
+00:12:40.262 --> 00:12:43.483
 A second fault or a big angle strains the shaft.
 
-00:12:11.073 --> 00:12:15.574
+00:12:43.723 --> 00:12:48.225
 Many companies wait ten seconds there, or use a check for synchronism.
 
-00:12:16.154 --> 00:12:20.031
+00:12:48.805 --> 00:12:52.682
 And there are many conditions that block reclosing: a bus
 
-00:12:20.031 --> 00:12:24.453
+00:12:52.682 --> 00:12:57.103
 fault, a transformer fault, breaker failure, or a manual opening.
 
-00:12:25.793 --> 00:12:28.971
+00:12:58.443 --> 00:13:01.622
 When the reclosing is delayed, one end goes first.
 
-00:12:29.211 --> 00:12:33.798
+00:13:01.862 --> 00:13:06.449
 It checks that its bus is alive and the line is dead, and then closes.
 
-00:12:34.038 --> 00:12:35.489
+00:13:06.689 --> 00:13:08.139
 This tests the line.
 
-00:12:36.069 --> 00:12:41.487
+00:13:08.719 --> 00:13:14.138
 If the line holds, the other end now has voltage on both sides of the open breaker.
 
-00:12:41.727 --> 00:12:49.450
+00:13:14.378 --> 00:13:22.101
 It closes only if the synchronism check relay agrees: small angle, similar voltages, and almost no slip.
 
-00:12:50.030 --> 00:12:54.595
+00:13:22.681 --> 00:13:27.246
 The voltage across the open breaker is twice the sine of half the angle.
 
-00:12:54.835 --> 00:12:57.929
+00:13:27.486 --> 00:13:30.579
 At twenty degrees, point three five per unit.
 
-00:12:58.169 --> 00:13:00.579
+00:13:30.819 --> 00:13:33.230
 At sixty degrees, a full per unit.
 
-00:13:01.159 --> 00:13:03.357
+00:13:33.810 --> 00:13:36.007
 The relay measures slip by time.
 
-00:13:03.597 --> 00:13:07.431
-If the angle must stay within plus or minus twenty degrees
+00:13:36.247 --> 00:13:40.698
+If the angle must stay within plus or minus twenty degrees for two
 
-00:13:07.431 --> 00:13:11.597
-for two seconds, the largest slip is twenty degrees per second.
+00:13:40.698 --> 00:13:45.890
+seconds, it may move forty degrees in two seconds, twenty degrees per second.
 
-00:13:11.837 --> 00:13:14.418
-That is only point zero five six hertz.
+00:13:46.130 --> 00:13:50.781
+Over three hundred sixty, that is only point zero five six hertz.
 
-00:13:14.998 --> 00:13:16.491
+00:13:51.361 --> 00:13:52.854
 Which end should test?
 
-00:13:16.731 --> 00:13:22.982
+00:13:53.094 --> 00:13:59.345
 The one where a second fault does the least harm: normally the weaker one, away from generators.
 
-00:13:24.322 --> 00:13:28.569
+00:14:00.685 --> 00:14:04.932
 If a transformer is connected to the line without its own breaker,
 
-00:13:28.569 --> 00:13:32.237
+00:14:04.932 --> 00:14:08.599
 a line trip may come from a fault inside the transformer.
 
-00:13:32.817 --> 00:13:36.806
+00:14:09.179 --> 00:14:13.169
 Reclosing into an internal transformer fault can burst the tank.
 
-00:13:37.046 --> 00:13:38.859
+00:14:13.409 --> 00:14:15.222
 So never do it blindly.
 
-00:13:39.439 --> 00:13:43.937
+00:14:15.802 --> 00:14:20.300
 If the transformer differential operates, it sends a transfer trip to
 
-00:13:43.937 --> 00:13:47.653
+00:14:20.300 --> 00:14:24.015
 the other end, and that trip also blocks reclosing there.
 
-00:13:48.233 --> 00:13:53.822
+00:14:24.595 --> 00:14:30.185
 A good solution: a motor-operated switch disconnects the transformer while the line is
 
-00:13:53.822 --> 00:13:57.982
+00:14:30.185 --> 00:14:34.345
 dead, and then the line may be reclosed for all other customers.
 
-00:13:58.562 --> 00:14:00.802
+00:14:34.925 --> 00:14:37.165
 Shunt reactors follow the same rule.
 
-00:14:01.042 --> 00:14:04.919
+00:14:37.405 --> 00:14:41.282
 In addition, reactor and line capacitance can ring for a
 
-00:14:04.919 --> 00:14:08.658
+00:14:41.282 --> 00:14:45.021
 while after opening, at a frequency below sixty hertz.
 
-00:14:08.898 --> 00:14:10.989
+00:14:45.261 --> 00:14:47.351
 The arc needs more time to die.
 
-00:14:12.329 --> 00:14:15.422
+00:14:48.691 --> 00:14:51.785
 A synchronism check relay only gives permission.
 
-00:14:15.662 --> 00:14:21.294
+00:14:52.025 --> 00:14:57.657
 It is meant for systems that are still tied together somewhere, so the slip is nearly zero.
 
-00:14:21.874 --> 00:14:24.946
+00:14:58.237 --> 00:15:01.309
 An automatic synchronizer is another device.
 
-00:14:25.186 --> 00:14:30.391
+00:15:01.549 --> 00:15:06.754
 It connects two systems that turn independently, such as a generator with the grid.
 
-00:14:30.971 --> 00:14:34.854
+00:15:07.334 --> 00:15:11.217
 The point is this: the breaker takes several cycles to close.
 
-00:14:35.094 --> 00:14:38.486
+00:15:11.457 --> 00:15:14.849
 So the command must be given before the angle is zero.
 
-00:14:39.066 --> 00:14:40.261
-An example.
+00:15:15.429 --> 00:15:16.538
+How early?
 
-00:14:40.501 --> 00:14:44.639
-A slip of a tenth of a hertz is thirty-six degrees per second.
+00:15:16.778 --> 00:15:20.965
+The angle that passes while the breaker closes: three hundred
 
-00:14:44.879 --> 00:14:47.461
-The breaker needs eighty-three milliseconds.
+00:15:20.965 --> 00:15:24.671
+sixty degrees, times the slip, times the closing time.
 
-00:14:47.701 --> 00:14:51.818
+00:15:24.911 --> 00:15:30.650
+A slip of a tenth of a hertz and a breaker of eighty-three milliseconds give three degrees.
+
+00:15:30.890 --> 00:15:35.007
 So give the command three degrees before the voltages coincide.
 
-00:14:52.398 --> 00:14:56.267
+00:15:35.587 --> 00:15:39.457
 Typical limits for a large generator: a small slip, less
 
-00:14:56.267 --> 00:15:00.206
+00:15:39.457 --> 00:15:43.395
 than ten degrees, and five percent of voltage difference.
 
-00:15:00.446 --> 00:15:04.691
+00:15:43.635 --> 00:15:47.881
 Separate synchronizers also adjust the governor and voltage first.
 
-00:15:06.031 --> 00:15:08.975
+00:15:49.221 --> 00:15:52.165
 Now the next problem: too little generation.
 
-00:15:09.215 --> 00:15:15.807
+00:15:52.405 --> 00:15:58.997
 A part of the system is cut off, with eight hundred megawatts of generation and one thousand of load.
 
-00:15:16.047 --> 00:15:20.165
+00:15:59.237 --> 00:16:03.354
 The missing two hundred megawatts are taken from the rotating masses.
 
-00:15:20.405 --> 00:15:22.837
+00:16:03.594 --> 00:16:06.026
 They slow down, and the frequency falls.
 
-00:15:23.417 --> 00:15:24.505
+00:16:06.606 --> 00:16:07.694
 How fast?
 
-00:15:24.745 --> 00:15:31.913
+00:16:07.934 --> 00:16:15.102
 The deficit relative to the generation, times rated frequency, divided by twice the inertia constant.
 
-00:15:32.493 --> 00:15:36.585
+00:16:15.682 --> 00:16:19.774
 With an inertia constant of four seconds: a quarter, times
 
-00:15:36.585 --> 00:15:40.535
+00:16:19.774 --> 00:16:23.725
 sixty over eight: about one point nine hertz per second.
 
-00:15:40.775 --> 00:15:44.295
-In a little over one second we are at fifty-eight hertz.
+00:16:23.965 --> 00:16:28.210
+Two hertz are lost in a little over one second, and we are at fifty-eight.
 
-00:15:44.875 --> 00:15:48.267
+00:16:28.790 --> 00:16:32.182
 Governors open the valves, but that takes many seconds.
 
-00:15:48.507 --> 00:15:51.366
+00:16:32.422 --> 00:16:35.281
 For a sudden, large deficit it is too late.
 
-00:15:51.946 --> 00:15:55.601
+00:16:35.861 --> 00:16:39.515
 And large steam turbines must not run long below about
 
-00:15:55.601 --> 00:15:59.797
+00:16:39.515 --> 00:16:43.711
 fifty-eight and a half hertz, because the long blades vibrate.
 
-00:16:00.037 --> 00:16:04.815
+00:16:43.951 --> 00:16:48.730
 At about fifty-seven, the plants trip themselves, and the island goes dark.
 
-00:16:05.395 --> 00:16:08.489
+00:16:49.310 --> 00:16:52.403
 So we must drop some load, fast, to save the rest.
 
-00:16:08.729 --> 00:16:10.179
+00:16:52.643 --> 00:16:54.094
 That is load shedding.
 
-00:16:10.419 --> 00:16:12.233
+00:16:54.334 --> 00:16:56.147
 Or better: load saving.
 
-00:16:13.573 --> 00:16:15.066
+00:16:57.487 --> 00:16:58.981
 How do we design it?
 
-00:16:15.306 --> 00:16:16.543
+00:16:59.221 --> 00:17:00.458
 First, how much.
 
-00:16:16.783 --> 00:16:20.687
+00:17:00.698 --> 00:17:04.602
 The total has to cover the largest deficit we can imagine.
 
-00:16:20.927 --> 00:16:25.450
+00:17:04.842 --> 00:17:09.365
 In practice, a quarter to one half of the load, in three to five steps.
 
-00:16:26.030 --> 00:16:26.734
+00:17:09.945 --> 00:17:10.649
 When?
 
-00:16:26.974 --> 00:16:31.795
+00:17:10.889 --> 00:17:15.710
 The first step should not react to a dip from which the system recovers by itself.
 
-00:16:32.035 --> 00:16:35.385
+00:17:15.950 --> 00:17:19.299
 The last step must act before the turbines are in danger.
 
-00:16:35.625 --> 00:16:41.363
+00:17:19.539 --> 00:17:25.278
 So everything is squeezed between about fifty-nine point seven and fifty-eight and a half hertz.
 
-00:16:41.943 --> 00:16:44.866
+00:17:25.858 --> 00:17:28.781
 And between the steps there must be enough distance.
 
-00:16:45.106 --> 00:16:49.671
+00:17:29.021 --> 00:17:33.586
 While the relay counts and the breaker opens, the frequency is still falling.
 
-00:16:50.251 --> 00:16:55.371
-Six cycles for the relay and five for the breaker, together point one eight seconds.
+00:17:34.166 --> 00:17:40.246
+Six cycles for the relay and five for the breaker are eleven cycles, point one eight seconds.
 
-00:16:55.611 --> 00:17:00.091
+00:17:40.486 --> 00:17:44.966
 At one point nine hertz per second, another third of a hertz is lost.
 
-00:17:00.671 --> 00:17:05.593
-So steps at fifty-nine point three, fifty-eight point nine and fifty-eight
+00:17:45.546 --> 00:17:49.087
+So the steps need about four tenths of a hertz between them.
 
-00:17:05.593 --> 00:17:08.586
-point five are about as close as they can be.
+00:17:49.327 --> 00:17:56.410
+Fifty-nine point three, fifty-eight point nine and fifty-eight point five are about as close as they can be.
 
-00:17:09.166 --> 00:17:10.745
+00:17:56.990 --> 00:17:58.569
 Do not shed too much.
 
-00:17:10.985 --> 00:17:17.043
+00:17:58.809 --> 00:18:04.867
 Then the frequency overshoots, generators trip on overspeed, and the voltage gets too high.
 
-00:17:18.383 --> 00:17:20.090
+00:18:06.207 --> 00:18:07.914
 Let us watch it work.
 
-00:17:20.330 --> 00:17:22.485
-One thousand against eight hundred.
+00:18:08.154 --> 00:18:12.485
+One thousand against eight hundred, and one point nine hertz per second.
 
-00:17:22.725 --> 00:17:27.269
-After point three seven seconds we reach fifty-nine point three hertz.
+00:18:12.725 --> 00:18:17.951
+Point seven hertz are lost after point three seven seconds, and step one picks up.
 
-00:17:27.509 --> 00:17:28.874
-Step one picks up.
+00:18:18.531 --> 00:18:23.609
+The breakers open point one eight seconds later, just below fifty-nine hertz.
 
-00:17:29.454 --> 00:17:32.718
-The breakers open at about fifty-nine point zero.
-
-00:17:32.958 --> 00:17:35.070
+00:18:23.849 --> 00:18:25.961
 One hundred megawatts are off.
 
-00:17:35.310 --> 00:17:38.019
-The deficit is halved, and so is the slope.
+00:18:26.201 --> 00:18:31.150
+The deficit is halved, and so is the slope: nine tenths of a hertz per second.
 
-00:17:38.599 --> 00:17:41.586
+00:18:31.730 --> 00:18:34.717
 At fifty-eight point nine, step two picks up.
 
-00:17:41.826 --> 00:17:44.407
+00:18:34.957 --> 00:18:37.538
 It opens at fifty-eight point seven three.
 
-00:17:44.647 --> 00:17:49.063
+00:18:37.778 --> 00:18:42.194
 Now load and generation are equal, and the frequency stops falling.
 
-00:17:49.643 --> 00:17:51.478
+00:18:42.774 --> 00:18:44.609
 Step three stays in reserve.
 
-00:17:51.718 --> 00:17:55.665
+00:18:44.849 --> 00:18:48.795
 From here the governors bring the frequency slowly back to sixty.
 
-00:17:56.245 --> 00:18:01.813
+00:18:49.375 --> 00:18:54.943
 If it would hang there, a small additional step with a long delay gives a last push upward.
 
-00:18:03.153 --> 00:18:04.625
+00:18:56.283 --> 00:18:57.755
 Where are the relays?
 
-00:18:04.865 --> 00:18:06.678
+00:18:57.995 --> 00:18:59.809
 The classic answer is local.
 
-00:18:06.918 --> 00:18:12.379
+00:19:00.049 --> 00:19:05.510
 In each distribution station, one underfrequency relay trips a group of feeders.
 
-00:18:12.619 --> 00:18:14.369
+00:19:05.750 --> 00:19:07.499
 Simple and independent.
 
-00:18:14.949 --> 00:18:19.578
+00:19:08.079 --> 00:19:12.709
 Distributed: every feeder relay has its own frequency function today.
 
-00:18:19.818 --> 00:18:24.682
+00:19:12.949 --> 00:19:17.813
 A failure affects one feeder only, and the load can be selected exactly.
 
-00:18:25.262 --> 00:18:29.565
+00:19:18.393 --> 00:19:22.696
 Centralized: all measurements go to a computer that knows the load
 
-00:18:29.565 --> 00:18:33.411
+00:19:22.696 --> 00:19:26.542
 of every feeder at this moment, and drops the right amount.
 
-00:18:33.651 --> 00:18:36.595
+00:19:26.782 --> 00:19:29.726
 It is smart, but it depends on communication.
 
-00:18:37.175 --> 00:18:38.349
+00:19:30.306 --> 00:19:31.479
 Which feeders?
 
-00:18:38.589 --> 00:18:44.029
+00:19:31.719 --> 00:19:37.159
 Not those with hospitals, water supply, or the auxiliaries of power stations.
 
-00:18:44.269 --> 00:18:50.242
+00:19:37.399 --> 00:19:43.373
 And not those with a lot of rooftop generation: dropping them would make the deficit larger.
 
-00:18:51.582 --> 00:18:53.545
+00:19:44.713 --> 00:19:46.675
 The relay itself is simple.
 
-00:18:53.785 --> 00:18:58.478
+00:19:46.915 --> 00:19:51.609
 It counts the time between zero crossings of the voltage, very exactly.
 
-00:18:59.058 --> 00:19:00.423
+00:19:52.189 --> 00:19:53.554
 But there is a trap.
 
-00:19:00.663 --> 00:19:03.010
+00:19:53.794 --> 00:19:56.141
 The station loses its supply line.
 
-00:19:03.250 --> 00:19:09.330
+00:19:56.381 --> 00:20:02.461
 The motors on its feeders keep turning and generate a dying voltage, whose frequency is falling.
 
-00:19:09.570 --> 00:19:13.005
+00:20:02.701 --> 00:20:06.135
 The relay sees low frequency and trips all feeders.
 
-00:19:13.245 --> 00:19:16.402
+00:20:06.375 --> 00:20:09.533
 When the supply returns, the customers stay dark.
 
-00:19:16.982 --> 00:19:21.140
+00:20:10.113 --> 00:20:14.271
 The remedy: block the relay if the voltage is low, or if there
 
-00:19:21.140 --> 00:19:25.835
+00:20:14.271 --> 00:20:18.966
 is no current through the transformer, and add a delay of some cycles.
 
-00:19:26.415 --> 00:19:29.914
+00:20:19.546 --> 00:20:23.045
 Another trap: early relays drifted from their settings.
 
-00:19:30.154 --> 00:19:32.522
+00:20:23.285 --> 00:20:25.653
 With digital relays that is history.
 
-00:19:32.762 --> 00:19:36.239
+00:20:25.893 --> 00:20:29.370
 Where security is important, two relays must agree.
 
-00:19:36.819 --> 00:19:39.891
+00:20:29.950 --> 00:20:33.022
 Some schemes use the rate of change of frequency.
 
-00:19:40.131 --> 00:19:44.782
+00:20:33.262 --> 00:20:37.913
 It recognizes a large deficit before the frequency has fallen far.
 
-00:19:45.022 --> 00:19:48.990
+00:20:38.153 --> 00:20:42.121
 But local swings also give fast changes, so it needs care.
 
-00:19:49.570 --> 00:19:51.682
+00:20:42.701 --> 00:20:44.813
 The experience since then is good.
 
-00:19:51.922 --> 00:19:54.247
+00:20:45.053 --> 00:20:47.378
 Such schemes have saved large areas.
 
-00:19:54.487 --> 00:20:01.229
+00:20:47.618 --> 00:20:54.359
 After the event, bring the load back in small blocks, when the frequency is normal and there is reserve.
 
-00:20:02.569 --> 00:20:04.617
+00:20:55.699 --> 00:20:57.747
 A factory is a small system.
 
-00:20:04.857 --> 00:20:08.867
+00:20:57.987 --> 00:21:01.998
 It uses thirty megawatts, makes ten itself, and buys twenty.
 
-00:20:09.107 --> 00:20:11.347
+00:21:02.238 --> 00:21:04.478
 Now the tie to the utility opens.
 
-00:20:11.927 --> 00:20:14.274
+00:21:05.058 --> 00:21:07.405
 The deficit is twice the generation.
 
-00:20:14.514 --> 00:20:20.125
+00:21:07.645 --> 00:21:13.255
 With an inertia constant of three seconds, the frequency falls at twenty hertz per second.
 
-00:20:20.365 --> 00:20:22.498
+00:21:13.495 --> 00:21:15.629
 One hertz in fifty milliseconds.
 
-00:20:22.738 --> 00:20:25.170
+00:21:15.869 --> 00:21:18.301
 No sequence of steps can follow this.
 
-00:20:25.750 --> 00:20:30.273
+00:21:18.881 --> 00:21:23.403
 So use one large step, and drop all less important load at once.
 
-00:20:30.853 --> 00:20:33.605
+00:21:23.983 --> 00:21:26.735
 Even better: do not wait for the frequency.
 
-00:20:33.845 --> 00:20:38.645
+00:21:26.975 --> 00:21:31.775
 When the tie breaker opens, its contact trips the chosen load directly.
 
-00:20:39.225 --> 00:20:43.897
+00:21:32.355 --> 00:21:37.027
 And the plant should separate itself, if the utility is the one in trouble.
 
-00:20:44.137 --> 00:20:48.766
+00:21:37.267 --> 00:21:41.897
 Relays for power direction, frequency and voltage at the tie do this.
 
-00:20:50.106 --> 00:20:51.621
+00:21:43.237 --> 00:21:44.751
 Now the other sickness.
 
-00:20:51.861 --> 00:20:56.746
+00:21:44.991 --> 00:21:49.877
 The frequency is perfect, and still the system dies: the voltage collapses.
 
-00:20:56.986 --> 00:21:00.229
+00:21:50.117 --> 00:21:53.359
 What is missing is not megawatts, but megavars.
 
-00:21:00.809 --> 00:21:06.675
+00:21:53.939 --> 00:21:59.806
 Every line has a maximum load that depends on its reactance and on the power factor.
 
-00:21:06.915 --> 00:21:10.734
+00:22:00.046 --> 00:22:03.865
 The curve of voltage against power has the shape of a nose.
 
-00:21:11.314 --> 00:21:18.717
-For one per unit voltage and half per unit reactance: with unity power factor, the nose is at one per unit.
+00:22:04.445 --> 00:22:09.565
+For one per unit voltage and half per unit reactance, the first factor is one.
 
-00:21:18.957 --> 00:21:22.775
-With only a slightly lagging load it is at point seven two.
+00:22:09.805 --> 00:22:13.581
+With unity power factor, the nose is at one per unit.
 
-00:21:23.015 --> 00:21:26.834
-With capacitors that make it leading, at one point three eight.
+00:22:13.821 --> 00:22:20.754
+With only a slightly lagging load, the sine is point three one, and the nose moves to point seven two.
 
-00:21:27.414 --> 00:21:29.547
+00:22:20.994 --> 00:22:27.458
+With capacitors that make the load leading, the sine becomes negative, and we get one point three eight.
+
+00:22:28.038 --> 00:22:30.171
 Near the nose, a spiral begins.
 
-00:21:29.787 --> 00:21:31.174
+00:22:30.411 --> 00:22:31.798
 The voltage falls.
 
-00:21:31.414 --> 00:21:34.337
+00:22:32.038 --> 00:22:34.961
 Motors and regulated loads draw more current.
 
-00:21:34.577 --> 00:21:38.843
+00:22:35.201 --> 00:22:39.467
 The lines consume more reactive power, with the square of the current.
 
-00:21:39.083 --> 00:21:42.369
+00:22:39.707 --> 00:22:42.993
 Capacitors give less, with the square of the voltage.
 
-00:21:42.609 --> 00:21:44.422
+00:22:43.233 --> 00:22:45.046
 And the voltage falls again.
 
-00:21:45.002 --> 00:21:47.498
+00:22:45.626 --> 00:22:48.122
 Transformer tap changers make it worse.
 
-00:21:47.738 --> 00:21:53.989
+00:22:48.362 --> 00:22:54.613
 They restore the voltage for the customers, and so they restore the load which the line cannot carry.
 
-00:21:54.569 --> 00:22:01.353
+00:22:55.193 --> 00:23:01.977
 It can take a few seconds, when air conditioners stall after a fault, or many minutes on a hot afternoon.
 
-00:22:02.693 --> 00:22:03.717
+00:23:03.317 --> 00:23:04.341
 What helps?
 
-00:22:03.957 --> 00:22:05.557
+00:23:04.581 --> 00:23:06.181
 First of all, planning.
 
-00:22:05.797 --> 00:22:09.282
+00:23:06.421 --> 00:23:09.906
 Reactive power does not travel well, so it must be
 
-00:22:09.282 --> 00:22:14.650
+00:23:09.906 --> 00:23:15.274
 made near the load: capacitors, generators, and fast electronic compensators.
 
-00:22:15.230 --> 00:22:21.609
+00:23:15.854 --> 00:23:22.233
 Then automatic control: switch capacitors in, switch reactors off, block the tap changers.
 
-00:22:22.189 --> 00:22:25.431
+00:23:22.813 --> 00:23:26.055
 The last defense is undervoltage load shedding.
 
-00:22:25.671 --> 00:22:30.407
+00:23:26.295 --> 00:23:31.031
 Typically at about ninety percent of normal voltage, after some seconds.
 
-00:22:30.987 --> 00:22:33.206
+00:23:31.611 --> 00:23:33.830
 It has to stay calm during a fault.
 
-00:22:33.446 --> 00:22:39.931
+00:23:34.070 --> 00:23:40.555
 So it demands that all three voltages are low and balanced, for longer than any fault takes to clear.
 
-00:22:40.511 --> 00:22:43.989
-A slow fault in zone two takes point four seconds.
+00:23:41.135 --> 00:23:47.471
+A slow fault in zone two takes point three seconds plus point one for the breaker: point four.
 
-00:22:44.229 --> 00:22:46.426
-A delay of three seconds is safe.
+00:23:47.711 --> 00:23:50.805
+A delay of three seconds is seven times longer.
 
-00:22:47.006 --> 00:22:51.315
+00:23:51.045 --> 00:23:51.791
+Safe.
+
+00:23:52.371 --> 00:23:56.681
 Operators can shed load by hand, following a prepared plan.
 
-00:22:51.555 --> 00:22:56.313
+00:23:56.921 --> 00:24:01.678
 But it is a heavy decision, and in a fast collapse there is no time for it.
 
-00:22:57.653 --> 00:23:03.562
+00:24:03.018 --> 00:24:08.927
 We come to the last part of the chapter, to something humble: a few wires, contacts, and a battery.
 
-00:23:03.802 --> 00:23:08.175
+00:24:09.167 --> 00:24:13.541
 The best relay is useless if its decision does not reach the breaker.
 
-00:23:08.755 --> 00:23:12.861
+00:24:14.121 --> 00:24:18.226
 The trip circuit goes from the battery, over a fuse, the relay
 
-00:23:12.861 --> 00:23:17.033
+00:24:18.226 --> 00:24:22.398
 contact, an auxiliary contact of the breaker, to the trip coil.
 
-00:23:17.613 --> 00:23:20.919
+00:24:22.978 --> 00:24:26.285
 The contact fifty-two a opens together with the breaker.
 
-00:23:21.159 --> 00:23:23.655
+00:24:26.525 --> 00:24:29.021
 So it interrupts the current of the coil.
 
-00:23:23.895 --> 00:23:26.946
+00:24:29.261 --> 00:24:32.311
 The small contact of the relay could not do that.
 
-00:23:27.526 --> 00:23:31.323
+00:24:32.891 --> 00:24:36.689
 A large station has many kilometers of control wire.
 
-00:23:31.563 --> 00:23:33.291
+00:24:36.929 --> 00:24:38.657
 Most hidden errors are there.
 
-00:23:33.531 --> 00:23:38.374
+00:24:38.897 --> 00:24:43.739
 New stations replace most of it with a few fibers and digital messages.
 
-00:23:38.954 --> 00:23:43.861
+00:24:44.319 --> 00:24:49.226
 And two protection systems should not share cables, fuses, or trip coils.
 
-00:23:44.101 --> 00:23:48.751
+00:24:49.466 --> 00:24:54.117
 One digger, one fire, or one blown fuse must not take out both.
 
-00:23:50.091 --> 00:23:52.246
+00:24:55.457 --> 00:24:57.611
 Why direct current from a battery?
 
-00:23:52.486 --> 00:23:57.286
+00:24:57.851 --> 00:25:02.651
 Because the relays must work when the AC voltage has collapsed: during a fault.
 
-00:23:57.866 --> 00:24:02.047
+00:25:03.231 --> 00:25:07.413
 A charger supplies the normal load and keeps the battery full.
 
-00:24:02.287 --> 00:24:05.722
+00:25:07.653 --> 00:25:11.087
 One hundred twenty-five volts is the usual level.
 
-00:24:06.302 --> 00:24:08.969
+00:25:11.667 --> 00:25:14.334
 A lead battery for this has sixty cells.
 
-00:24:09.209 --> 00:24:14.777
+00:25:14.574 --> 00:25:20.142
 If the charger fails, it must carry five amps for eight hours: forty ampere-hours.
 
-00:24:15.017 --> 00:24:17.683
+00:25:20.382 --> 00:25:23.049
 And at the end it must still trip all breakers.
 
-00:24:18.263 --> 00:24:20.546
+00:25:23.629 --> 00:25:25.911
 A trip coil draws about ten amps.
 
-00:24:20.786 --> 00:24:26.034
-In one hundred meters of thin cable, there and back, we lose about nine volts.
+00:25:26.151 --> 00:25:30.401
+One hundred meters of thin cable, there and back, have zero
 
-00:24:26.274 --> 00:24:30.541
+00:25:30.401 --> 00:25:34.002
+point eight six ohms, so we lose about nine volts.
+
+00:25:34.242 --> 00:25:38.509
 That is allowed, because trip coils must work down to seventy volts.
 
-00:24:31.121 --> 00:24:33.105
+00:25:39.089 --> 00:25:41.073
 The battery is not grounded.
 
-00:24:33.345 --> 00:24:38.386
+00:25:41.313 --> 00:25:46.354
 One accidental ground does not disturb anything, but must be found, because
 
-00:24:38.386 --> 00:24:41.814
+00:25:46.354 --> 00:25:49.782
 a second one can trip a breaker, or prevent a trip.
 
-00:24:42.394 --> 00:24:45.445
+00:25:50.362 --> 00:25:53.413
 Each circuit has its own fuse or small breaker.
 
-00:24:45.685 --> 00:24:48.970
+00:25:53.653 --> 00:25:56.938
 And important stations have two complete batteries.
 
-00:24:50.310 --> 00:24:53.233
+00:25:58.278 --> 00:26:01.201
 Which devices do we find in a trip circuit?
 
-00:24:53.473 --> 00:24:55.179
+00:26:01.441 --> 00:26:03.147
 First auxiliary relays.
 
-00:24:55.419 --> 00:24:59.729
+00:26:03.387 --> 00:26:07.697
 The protective relay has one contact, but many things have to happen.
 
-00:24:59.969 --> 00:25:03.979
+00:26:07.937 --> 00:26:11.947
 An auxiliary relay (94) multiplies the contact.
 
-00:25:04.559 --> 00:25:08.506
+00:26:12.527 --> 00:26:16.474
 It costs time, between a quarter of a cycle and two cycles.
 
-00:25:08.746 --> 00:25:11.349
+00:26:16.714 --> 00:26:19.317
 On a fast scheme every one of them counts.
 
-00:25:11.929 --> 00:25:13.891
+00:26:19.897 --> 00:26:21.859
 It must also be insensitive.
 
-00:25:14.131 --> 00:25:21.726
+00:26:22.099 --> 00:26:29.694
 On long control cables, a ground in the DC system can discharge enough charge to pick up a sensitive relay.
 
-00:25:21.966 --> 00:25:23.566
+00:26:29.934 --> 00:26:31.534
 That has tripped stations.
 
-00:25:24.146 --> 00:25:26.087
+00:26:32.114 --> 00:26:34.055
 The lockout relay is special.
 
-00:25:26.327 --> 00:25:28.482
+00:26:34.295 --> 00:26:36.450
 It is a strong switch with a spring.
 
-00:25:28.722 --> 00:25:35.463
+00:26:36.690 --> 00:26:43.431
 It trips, and then stays in this position, and prevents all closing, until a person comes and turns it back.
 
-00:25:36.043 --> 00:25:42.657
+00:26:44.011 --> 00:26:50.625
 Use it where the damage is probably permanent: transformers, buses, generators, breaker failure.
 
-00:25:42.897 --> 00:25:46.331
+00:26:50.865 --> 00:26:54.299
 Someone should look before the equipment is energized again.
 
-00:25:47.671 --> 00:25:49.335
+00:26:55.639 --> 00:26:57.303
 The target tells who did it.
 
-00:25:49.575 --> 00:25:53.906
+00:26:57.543 --> 00:27:01.874
 A small flag, or a light, which stays until somebody resets it.
 
-00:25:54.146 --> 00:25:57.602
+00:27:02.114 --> 00:27:05.570
 The digital relay adds a complete record of the event.
 
-00:25:58.182 --> 00:26:00.294
+00:27:06.150 --> 00:27:08.262
 The seal-in is a clever detail.
 
-00:26:00.534 --> 00:26:03.265
+00:27:08.502 --> 00:27:11.233
 A small coil is in series with the trip coil.
 
-00:26:03.505 --> 00:26:09.201
+00:27:11.473 --> 00:27:17.169
 As soon as trip current flows, it closes a contact in parallel with the relay contact.
 
-00:26:09.781 --> 00:26:13.109
+00:27:17.749 --> 00:27:21.077
 Now the delicate relay contact may bounce or open.
 
-00:26:13.349 --> 00:26:19.407
+00:27:21.317 --> 00:27:27.375
 The trip continues until the breaker has opened, and contact fifty-two a interrupts the current.
 
-00:26:19.987 --> 00:26:21.822
+00:27:27.955 --> 00:27:29.790
 The coil must match the current.
 
-00:26:22.062 --> 00:26:27.246
+00:27:30.030 --> 00:27:35.214
 The two amp tap has very little resistance and is used with breaker trip coils.
 
-00:26:27.486 --> 00:26:32.030
+00:27:35.454 --> 00:27:39.998
 The point two amp tap is for auxiliary relays with a small current.
 
-00:26:32.610 --> 00:26:34.402
+00:27:40.578 --> 00:27:42.370
 A mistake here is serious.
 
-00:26:34.642 --> 00:26:37.223
+00:27:42.610 --> 00:27:45.191
 The sensitive tap has about seven ohms.
 
-00:26:37.463 --> 00:26:42.541
+00:27:45.431 --> 00:27:50.509
 With a ten amp trip coil it would take seventy volts, and the breaker would not trip.
 
-00:26:43.881 --> 00:26:48.339
+00:27:51.849 --> 00:27:56.307
 Test switches make it possible to test a relay without tripping the breaker.
 
-00:26:48.919 --> 00:26:53.719
+00:27:56.887 --> 00:28:01.687
 But if a switch is left open, there is no protection, and nobody notices.
 
-00:26:53.959 --> 00:26:56.199
+00:28:01.927 --> 00:28:04.167
 So its position should give an alarm.
 
-00:26:56.779 --> 00:26:59.659
+00:28:04.747 --> 00:28:07.627
 Diodes allow current in only one direction.
 
-00:26:59.899 --> 00:27:04.039
+00:28:07.867 --> 00:28:12.007
 If relay one is to trip breakers A and B, but relay two only
 
-00:27:04.039 --> 00:27:08.731
+00:28:12.007 --> 00:28:16.699
 B, a diode prevents relay two from tripping A through the back door.
 
-00:27:09.311 --> 00:27:13.002
+00:28:17.279 --> 00:28:20.970
 The trip coil does not open the breaker by its own force.
 
-00:27:13.242 --> 00:27:15.653
+00:28:21.210 --> 00:28:23.621
 It only releases a latch or a valve.
 
-00:27:15.893 --> 00:27:19.050
+00:28:23.861 --> 00:28:27.018
 The energy waits in a spring or in compressed gas.
 
-00:27:19.630 --> 00:27:21.699
+00:28:27.598 --> 00:28:29.667
 The coil is built for a short pulse.
 
-00:27:21.939 --> 00:27:25.630
+00:28:29.907 --> 00:28:33.598
 If the breaker is stuck and the current stays, the coil burns.
 
-00:27:25.870 --> 00:27:30.265
+00:28:33.838 --> 00:28:38.233
 Important breakers have two coils, one for each protection system.
 
-00:27:31.605 --> 00:27:33.461
+00:28:39.573 --> 00:28:41.429
 How do we put these together?
 
-00:27:33.701 --> 00:27:38.245
+00:28:41.669 --> 00:28:46.213
 For a single breaker, the relay contact goes directly to the trip coil.
 
-00:27:38.485 --> 00:27:40.085
+00:28:46.453 --> 00:28:48.053
 Few parts, high speed.
 
-00:27:40.665 --> 00:27:46.297
+00:28:48.633 --> 00:28:54.265
 In a ring bus or a breaker-and-a-half station, a line fault must trip two breakers.
 
-00:27:46.537 --> 00:27:51.251
+00:28:54.505 --> 00:28:59.219
 Each has its own battery circuit, and they must not be connected with each other.
 
-00:27:51.491 --> 00:27:57.059
+00:28:59.459 --> 00:29:05.027
 So use an auxiliary relay, or simply separate outputs of the digital relay.
 
-00:27:57.639 --> 00:28:00.711
+00:29:05.607 --> 00:29:08.679
 At the highest voltages everything is doubled.
 
-00:28:00.951 --> 00:28:04.279
+00:29:08.919 --> 00:29:12.247
 System A trips the first coil from the first battery.
 
-00:28:04.519 --> 00:28:07.847
+00:29:12.487 --> 00:29:15.815
 System B trips the second coil from the second battery.
 
-00:28:08.427 --> 00:28:13.462
+00:29:16.395 --> 00:29:21.430
 And always remember: every additional contact in series may fail to close.
 
-00:28:13.702 --> 00:28:17.691
+00:29:21.670 --> 00:29:25.659
 Every additional contact in parallel may close by mistake.
 
-00:28:17.931 --> 00:28:20.534
+00:29:25.899 --> 00:29:28.502
 Simple circuits are reliable circuits.
 
-00:28:21.114 --> 00:28:27.429
-If one contact fails once in a thousand operations, three in series fail about three times.
+00:29:29.082 --> 00:29:35.653
+If one contact fails once in a thousand operations, three in series fail three times in a thousand.
 
-00:28:27.669 --> 00:28:33.429
-But two complete independent systems fail together only once in one hundred thousand.
+00:29:35.893 --> 00:29:41.057
+But two complete independent systems must fail at the same moment: multiply
 
-00:28:34.769 --> 00:28:37.435
+00:29:41.057 --> 00:29:45.258
+the two numbers, and it is only once in one hundred thousand.
+
+00:29:46.598 --> 00:29:49.265
 How do we know that the trip circuit is healthy?
 
-00:28:37.675 --> 00:28:38.806
+00:29:49.505 --> 00:29:50.635
 With a lamp.
 
-00:28:39.046 --> 00:28:42.620
+00:29:50.875 --> 00:29:54.449
 The red lamp is connected across the relay contact, so a
 
-00:28:42.620 --> 00:28:46.577
+00:29:54.449 --> 00:29:58.406
 small current always flows through the lamp and the trip coil.
 
-00:28:47.157 --> 00:28:51.850
+00:29:58.986 --> 00:30:03.679
 If it is on, then the battery, the fuse, the wires and the coil are all good.
 
-00:28:52.090 --> 00:28:54.885
+00:30:03.919 --> 00:30:06.714
 The lamp also says that the breaker is closed.
 
-00:28:55.125 --> 00:28:58.965
+00:30:06.954 --> 00:30:10.794
 If it goes off while the breaker is closed, something is broken.
 
-00:28:59.545 --> 00:29:01.443
-The lamp draws fifty milliamps.
+00:30:11.374 --> 00:30:18.350
+A lamp circuit of twenty-five hundred ohms draws only fifty milliamps from one hundred twenty-five volts.
 
-00:29:01.683 --> 00:29:04.798
+00:30:18.590 --> 00:30:21.705
 The coil needs several amps, so it does not move.
 
-00:29:05.378 --> 00:29:09.398
+00:30:22.285 --> 00:30:26.305
 Where nobody sees the lamp, a sensitive relay or an input
 
-00:29:09.398 --> 00:29:13.207
+00:30:26.305 --> 00:30:30.114
 of the digital relay does the same and sends an alarm.
 
-00:29:13.787 --> 00:29:20.042
+00:30:30.694 --> 00:30:36.948
 Other alarms: battery voltage too low or too high, charger failure, ground in the
 
-00:29:20.042 --> 00:29:25.755
+00:30:36.948 --> 00:30:42.662
 DC system, a blown fuse, and a failure found by the relay's own self-test.
 
-00:29:26.335 --> 00:29:32.415
+00:30:43.242 --> 00:30:49.322
 And the green lamp, connected by a contact fifty-two b, tells that the breaker is open.
 
-00:29:33.755 --> 00:29:38.641
+00:30:50.662 --> 00:30:55.547
 Finally, special protection schemes, also called remedial action schemes.
 
-00:29:38.881 --> 00:29:41.270
+00:30:55.787 --> 00:30:58.177
 They do not protect a piece of equipment.
 
-00:29:41.510 --> 00:29:46.651
+00:30:58.417 --> 00:31:03.558
 They protect the whole system against a particular, rare combination of events.
 
-00:29:47.231 --> 00:29:48.426
+00:31:04.138 --> 00:31:05.333
 An example.
 
-00:29:48.666 --> 00:29:53.765
+00:31:05.573 --> 00:31:10.671
 A plant with two units of nine hundred megawatts is connected by two lines.
 
-00:29:54.005 --> 00:29:59.487
+00:31:10.911 --> 00:31:16.394
 One line alone can carry only twelve hundred megawatts without loss of stability.
 
-00:30:00.067 --> 00:30:06.489
+00:31:16.974 --> 00:31:23.395
 If one line is lost at full output, eighteen hundred megawatts would press on the remaining line.
 
-00:30:06.729 --> 00:30:08.947
+00:31:23.635 --> 00:31:25.854
 So the scheme trips one unit at once.
 
-00:30:09.187 --> 00:30:12.131
+00:31:26.094 --> 00:31:29.038
 Nine hundred remain, and the plant is stable.
 
-00:30:12.711 --> 00:30:15.911
+00:31:29.618 --> 00:31:32.818
 Below twelve hundred megawatts nothing is necessary.
 
-00:30:16.151 --> 00:30:19.053
+00:31:33.058 --> 00:31:35.959
 So the scheme is armed only above this value.
 
-00:30:19.633 --> 00:30:27.121
+00:31:36.539 --> 00:31:44.027
 Other actions are possible: shedding load, a braking resistor, switching capacitors, or opening a tie line.
 
-00:30:28.461 --> 00:30:30.039
+00:31:45.367 --> 00:31:46.946
 Why are they popular?
 
-00:30:30.279 --> 00:30:31.645
+00:31:47.186 --> 00:31:48.551
 Because they are cheap.
 
-00:30:31.885 --> 00:30:37.901
+00:31:48.791 --> 00:31:54.807
 A few relays and channels, instead of a new line that costs hundreds of millions and ten years.
 
-00:30:38.481 --> 00:30:40.315
+00:31:55.387 --> 00:31:57.222
 But the risk does not disappear.
 
-00:30:40.555 --> 00:30:44.395
+00:31:57.462 --> 00:32:01.302
 If the scheme fails when it is needed, the system may collapse.
 
-00:30:44.635 --> 00:30:48.667
+00:32:01.542 --> 00:32:05.574
 If it operates wrongly, a large unit trips for no reason.
 
-00:30:49.247 --> 00:30:53.941
+00:32:06.154 --> 00:32:10.847
 So these schemes are doubled, with two channels, and often with voting logic.
 
-00:30:54.521 --> 00:30:56.419
+00:32:11.427 --> 00:32:13.326
 And they influence each other.
 
-00:30:56.659 --> 00:31:01.971
+00:32:13.566 --> 00:32:18.878
 A region full of such schemes is hard to understand, even for its operators.
 
-00:31:02.211 --> 00:31:05.369
+00:32:19.118 --> 00:32:22.275
 They must be reviewed whenever the network changes.
 
-00:31:05.949 --> 00:31:10.649
+00:32:22.855 --> 00:32:27.556
 The advice from experience: use a special scheme as a bridge until
 
-00:31:10.649 --> 00:31:15.207
+00:32:27.556 --> 00:32:32.114
 the real reinforcement is built, or for a very improbable event.
 
-00:31:15.447 --> 00:31:16.813
+00:32:32.354 --> 00:32:33.719
 Not as a habit.
 
-00:31:18.153 --> 00:31:19.390
+00:32:35.059 --> 00:32:36.297
 Let us collect.
 
-00:31:19.630 --> 00:31:22.105
+00:32:36.537 --> 00:32:39.011
 A swing looks like a fault but moves slowly.
 
-00:31:22.345 --> 00:31:25.715
+00:32:39.251 --> 00:32:42.622
 Decide on purpose where to block and where to separate.
 
-00:31:26.295 --> 00:31:31.309
+00:32:43.202 --> 00:32:48.215
 Reclosing brings most overhead lines back, if the dead time is long enough.
 
-00:31:31.889 --> 00:31:37.030
+00:32:48.795 --> 00:32:53.937
 Low frequency means missing megawatts, low voltage means missing megavars.
 
-00:31:37.610 --> 00:31:40.703
+00:32:54.517 --> 00:32:57.610
 And never forget the wires, the battery, and the coil.
 
-00:31:41.283 --> 00:31:42.670
+00:32:58.190 --> 00:32:59.577
 A question for you.
 
-00:31:42.910 --> 00:31:47.628
+00:32:59.817 --> 00:33:04.535
 An island has six hundred megawatts of generation and seven hundred
 
-00:31:47.628 --> 00:31:51.571
+00:33:04.535 --> 00:33:08.478
 fifty of load, with an inertia constant of five seconds.
 
-00:31:51.811 --> 00:31:56.590
+00:33:08.718 --> 00:33:13.497
 How fast does the frequency fall, and when is fifty-nine point three reached?
 
-00:31:56.830 --> 00:31:59.582
+00:33:13.737 --> 00:33:16.489
 The deficit is a quarter of the generation.
 
-00:31:59.822 --> 00:32:04.110
+00:33:16.729 --> 00:33:21.017
 A quarter times sixty over ten is one and a half hertz per second.
 
-00:32:04.350 --> 00:32:07.827
+00:33:21.257 --> 00:33:24.734
 Point seven hertz are lost in point four seven seconds.
 
-00:32:08.067 --> 00:32:13.401
+00:33:24.974 --> 00:33:30.307
 In the next chapter we look inside the modern relay itself: the microprocessor.

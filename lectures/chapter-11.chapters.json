@@ -40,91 +40,91 @@
   ]
  },
  {
-  "t": 312.86,
+  "t": 344.92,
   "title": "The general plan",
   "sections": [
    "11.5"
   ]
  },
  {
-  "t": 354.03,
+  "t": 386.09,
   "title": "Phase faults: instantaneous overcurrent",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 411.75,
+  "t": 451.87,
   "title": "What the source must be",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 468.96,
+  "t": 516.19,
   "title": "Differential protection",
   "sections": [
    "11.7"
   ]
  },
  {
-  "t": 532.26,
+  "t": 586.31,
   "title": "Ground faults",
   "sections": [
    "11.8"
   ]
  },
  {
-  "t": 604.38,
+  "t": 668.42,
   "title": "Thermal protection: running overload",
   "sections": [
    "11.9"
   ]
  },
  {
-  "t": 658.46,
+  "t": 722.5,
   "title": "Thermal protection: locked rotor",
   "sections": [
    "11.9"
   ]
  },
  {
-  "t": 726.41,
+  "t": 800.13,
   "title": "When the start is longer than the stall limit",
   "sections": [
    "11.9"
   ]
  },
  {
-  "t": 760.09,
+  "t": 833.81,
   "title": "Locked rotor on large motors: speed switch and distance relay",
   "sections": [
    "11.10"
   ]
  },
  {
-  "t": 830.18,
+  "t": 913.4,
   "title": "Unbalance: a small voltage, a large current",
   "sections": [
    "11.11"
   ]
  },
  {
-  "t": 887.68,
+  "t": 973.68,
   "title": "The worst unbalance: an open phase",
   "sections": [
    "11.11"
   ]
  },
  {
-  "t": 952.01,
+  "t": 1038.01,
   "title": "Open phase behind a delta\u2013wye transformer",
   "sections": [
    "11.11"
   ]
  },
  {
-  "t": 1002.08,
+  "t": 1100.21,
   "title": "Detecting unbalance",
   "sections": [
    "11.11",
@@ -132,63 +132,63 @@
   ]
  },
  {
-  "t": 1072.86,
+  "t": 1175.47,
   "title": "Undervoltage",
   "sections": [
    "11.13"
   ]
  },
  {
-  "t": 1129.73,
+  "t": 1232.33,
   "title": "Bus transfer and reclosing: voltage out of step",
   "sections": [
    "11.14"
   ]
  },
  {
-  "t": 1194.67,
+  "t": 1300.82,
   "title": "Reclosing of the utility line",
   "sections": [
    "11.14"
   ]
  },
  {
-  "t": 1250.58,
+  "t": 1357.69,
   "title": "Repeated starts and jogging",
   "sections": [
    "11.15"
   ]
  },
  {
-  "t": 1309.17,
+  "t": 1416.28,
   "title": "Multifunction digital relays",
   "sections": [
    "11.16"
   ]
  },
  {
-  "t": 1360.34,
+  "t": 1467.45,
   "title": "Synchronous motors: what is added",
   "sections": [
    "11.17"
   ]
  },
  {
-  "t": 1427.18,
+  "t": 1534.3,
   "title": "Summary: typical protection",
   "sections": [
    "11.18"
   ]
  },
  {
-  "t": 1462.46,
+  "t": 1569.58,
   "title": "Practical considerations",
   "sections": [
    "11.19"
   ]
  },
  {
-  "t": 1517.82,
+  "t": 1624.93,
   "title": "What to remember from chapter 11",
   "sections": []
  }

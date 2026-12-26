@@ -26,28 +26,28 @@
   ]
  },
  {
-  "t": 170.03,
+  "t": 205.91,
   "title": "From samples to a phasor",
   "sections": [
    "15.2"
   ]
  },
  {
-  "t": 221.38,
+  "t": 285.98,
   "title": "Programmable logic controllers",
   "sections": [
    "15.3"
   ]
  },
  {
-  "t": 265.23,
+  "t": 329.83,
   "title": "Learning to live with them",
   "sections": [
    "15.4"
   ]
  },
  {
-  "t": 318.97,
+  "t": 386.08,
   "title": "Programming: OR, AND, NOT",
   "sections": [
    "15.5",
@@ -55,21 +55,21 @@
   ]
  },
  {
-  "t": 360.04,
+  "t": 427.16,
   "title": "Rules that make logic simple",
   "sections": [
    "15.5.1"
   ]
  },
  {
-  "t": 397.07,
+  "t": 464.18,
   "title": "Example: two out of three",
   "sections": [
    "15.5.1"
   ]
  },
  {
-  "t": 448.58,
+  "t": 521.36,
   "title": "Building blocks inside the relay",
   "sections": [
    "15.5.2",
@@ -77,7 +77,7 @@
   ]
  },
  {
-  "t": 499.2,
+  "t": 575.89,
   "title": "Analog values, mathematics, settings",
   "sections": [
    "15.5.4",
@@ -86,14 +86,14 @@
   ]
  },
  {
-  "t": 550.08,
+  "t": 636.37,
   "title": "Why everyone changed",
   "sections": [
    "15.6"
   ]
  },
  {
-  "t": 601.41,
+  "t": 696.05,
   "title": "Better protection for feeders",
   "sections": [
    "15.7",
@@ -101,35 +101,35 @@
   ]
  },
  {
-  "t": 659.35,
+  "t": 757.43,
   "title": "More on distribution: setting groups, cold load, fuses",
   "sections": [
    "15.7.1"
   ]
  },
  {
-  "t": 706.51,
+  "t": 809.47,
   "title": "Better protection for transmission",
   "sections": [
    "15.7.2"
   ]
  },
  {
-  "t": 752.65,
+  "t": 855.6,
   "title": "All eggs in one basket?",
   "sections": [
    "15.8"
   ]
  },
  {
-  "t": 804.04,
+  "t": 915.24,
   "title": "Less wire",
   "sections": [
    "15.9"
   ]
  },
  {
-  "t": 856.72,
+  "t": 967.92,
   "title": "Event reports: the relay's diary",
   "sections": [
    "15.10",
@@ -137,56 +137,56 @@
   ]
  },
  {
-  "t": 917.89,
+  "t": 1038.08,
   "title": "Reading a report: three detective stories",
   "sections": [
    "15.10"
   ]
  },
  {
-  "t": 963.96,
+  "t": 1084.15,
   "title": "Commissioning and testing",
   "sections": [
    "15.11"
   ]
  },
  {
-  "t": 1035.41,
+  "t": 1164.4,
   "title": "Settings on paper: keep control",
   "sections": [
    "15.12"
   ]
  },
  {
-  "t": 1080.61,
+  "t": 1209.6,
   "title": "Fault location: how it works",
   "sections": [
    "15.13"
   ]
  },
  {
-  "t": 1137.9,
+  "t": 1286.77,
   "title": "Better ways to find the fault",
   "sections": [
    "15.13"
   ]
  },
  {
-  "t": 1190.7,
+  "t": 1351.7,
   "title": "Substation automation",
   "sections": [
    "15.14"
   ]
  },
  {
-  "t": 1245.16,
+  "t": 1406.16,
   "title": "Observations from practice",
   "sections": [
    "15.15"
   ]
  },
  {
-  "t": 1287.91,
+  "t": 1448.91,
   "title": "What to remember from chapter 15",
   "sections": []
  }

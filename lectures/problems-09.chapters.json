@@ -12,84 +12,105 @@
   ]
  },
  {
-  "t": 81.5,
+  "t": 108.47,
   "title": "Differential relay for the same bank",
   "sections": [
    "9.2"
   ]
  },
  {
-  "t": 151.86,
+  "t": 198.1,
   "title": "Three single-phase units, and one fails",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 225.77,
+  "t": 248.79,
+  "title": "One unit fails: open delta",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 287.12,
   "title": "A zigzag bank inside the differential zone: the question",
   "sections": [
    "9.4"
   ]
  },
  {
-  "t": 265.38,
+  "t": 326.74,
   "title": "A zigzag bank inside the differential zone: the solution",
   "sections": [
    "9.4"
   ]
  },
  {
-  "t": 340.15,
+  "t": 366.35,
+  "title": "A zigzag bank inside the differential zone: what the relay sees",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 436.3,
   "title": "Two banks, one differential",
   "sections": [
    "9.5"
   ]
  },
  {
-  "t": 428.49,
+  "t": 524.64,
   "title": "Restricted ground fault: 87G",
   "sections": [
    "9.6"
   ]
  },
  {
-  "t": 480.5,
+  "t": 607.27,
   "title": "An arcing fault at 480 volts",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 551.93,
+  "t": 717.09,
   "title": "Fuses for a capacitor bank",
   "sections": [
    "9.8"
   ]
  },
  {
-  "t": 599.03,
+  "t": 777.36,
   "title": "Voltage differential for a large capacitor bank: the question",
   "sections": [
    "9.9"
   ]
  },
  {
-  "t": 646.65,
+  "t": 824.98,
   "title": "Voltage differential for a large capacitor bank: the solution",
   "sections": [
    "9.9"
   ]
  },
  {
-  "t": 700.82,
+  "t": 882.32,
+  "title": "Voltage differential: alarm and trip",
+  "sections": [
+   "9.9"
+  ]
+ },
+ {
+  "t": 921.7,
   "title": "Phases exchanged on the high side",
   "sections": [
    "9.10"
   ]
  },
  {
-  "t": 781.89,
+  "t": 1019.78,
   "title": "What to remember from these problems",
   "sections": []
  }

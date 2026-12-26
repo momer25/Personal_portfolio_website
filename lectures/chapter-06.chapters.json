@@ -20,77 +20,77 @@
   ]
  },
  {
-  "t": 154.79,
+  "t": 172.46,
   "title": "Three shapes of characteristic",
   "sections": [
    "6.2"
   ]
  },
  {
-  "t": 218.82,
+  "t": 242.79,
   "title": "Overcurrent: where must the setting lie?",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 295.11,
+  "t": 338.31,
   "title": "The basic problem: where does my zone end?",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 338.51,
+  "t": 381.72,
   "title": "Solution 1: time",
   "sections": [
    "6.3.1"
   ]
  },
  {
-  "t": 383.37,
+  "t": 432.92,
   "title": "Solution 2: communication",
   "sections": [
    "6.3.2"
   ]
  },
  {
-  "t": 423.81,
+  "t": 473.36,
   "title": "Backup: remote versus local",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 487.52,
+  "t": 537.07,
   "title": "Four generations of relay design",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 525.22,
+  "t": 574.77,
   "title": "The induction disk time-overcurrent relay",
   "sections": [
    "6.5.1"
   ]
  },
  {
-  "t": 591.88,
+  "t": 641.43,
   "title": "Inverse curves: which one, and when?",
   "sections": [
    "6.5.1"
   ]
  },
  {
-  "t": 647.75,
+  "t": 740.08,
   "title": "Instantaneous units: clapper, plunger, cup",
   "sections": [
    "6.5.2"
   ]
  },
  {
-  "t": 702.98,
+  "t": 801.77,
   "title": "Direction and power; the polar unit",
   "sections": [
    "6.5.3",
@@ -98,7 +98,7 @@
   ]
  },
  {
-  "t": 754.69,
+  "t": 853.48,
   "title": "Distance relays: measuring impedance",
   "sections": [
    "6.5.5",
@@ -106,7 +106,7 @@
   ]
  },
  {
-  "t": 821.4,
+  "t": 937.75,
   "title": "The R\u2013X diagram and five shapes",
   "sections": [
    "6.5.6",
@@ -115,28 +115,28 @@
   ]
  },
  {
-  "t": 884.62,
+  "t": 1019.61,
   "title": "The mho circle and load",
   "sections": [
    "6.5.7"
   ]
  },
  {
-  "t": 960.46,
+  "t": 1126.49,
   "title": "Two zones protect a line",
   "sections": [
    "6.5.7"
   ]
  },
  {
-  "t": 1017.53,
+  "t": 1194.16,
   "title": "Single-phase mho units",
   "sections": [
    "6.5.8"
   ]
  },
  {
-  "t": 1080.98,
+  "t": 1257.61,
   "title": "Polyphase units: watch the phase sequence",
   "sections": [
    "6.5.9",
@@ -145,28 +145,28 @@
   ]
  },
  {
-  "t": 1153.45,
+  "t": 1330.08,
   "title": "Ground distance: why V over I is not enough",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 1197.87,
+  "t": 1394.54,
   "title": "Correcting the ground distance measurement",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 1272.3,
+  "t": 1482.43,
   "title": "Inside a microprocessor relay",
   "sections": [
    "6.7"
   ]
  },
  {
-  "t": 1342.46,
+  "t": 1561.86,
   "title": "What digital relays changed, and what they did not",
   "sections": [
    "6.8",
@@ -174,7 +174,7 @@
   ]
  },
  {
-  "t": 1385.36,
+  "t": 1604.76,
   "title": "What to remember from chapter 6",
   "sections": []
  }

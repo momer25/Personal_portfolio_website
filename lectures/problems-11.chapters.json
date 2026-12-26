@@ -12,14 +12,14 @@
   ]
  },
  {
-  "t": 89.13,
+  "t": 125.29,
   "title": "Add a short delay",
   "sections": [
    "11.2"
   ]
  },
  {
-  "t": 144.8,
+  "t": 180.97,
   "title": "Two smaller motors from the same source",
   "sections": [
    "11.3",
@@ -27,28 +27,43 @@
   ]
  },
  {
-  "t": 210.57,
+  "t": 225.44,
+  "title": "Two smaller motors, compared",
+  "sections": [
+   "11.3",
+   "11.4"
+  ]
+ },
+ {
+  "t": 285.95,
   "title": "Motors feed the fault: the question",
   "sections": [
    "11.5"
   ]
  },
  {
-  "t": 242.29,
+  "t": 317.68,
   "title": "Motors feed the fault: the solution",
   "sections": [
    "11.5"
   ]
  },
  {
-  "t": 316.86,
+  "t": 386.5,
+  "title": "Motors feed the fault: the relay settings",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 421.17,
   "title": "One fuse opens: what does the motor see?",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 397.72,
+  "t": 523.19,
   "title": "What to remember from these problems",
   "sections": []
  }

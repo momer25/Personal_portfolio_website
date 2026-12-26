@@ -33,281 +33,428 @@ Then choose the CTs for the generator differential, with a pickup of zero point 
 00:00:51.390 --> 00:00:53.011
 Does it see both faults?
 
-00:00:54.351 --> 00:01:03.098
-On one hundred MVA, each generator has zero point five six, and each reactor zero point one zero five.
+00:00:54.351 --> 00:00:56.933
+The plan: bring everything to one base.
 
-00:01:03.678 --> 00:01:08.947
-At the synchronizing bus, the utility stands in parallel with the two other machines.
+00:00:57.173 --> 00:01:03.722
+Then reduce the system step by step to a single reactance, seen from the terminals of our machine.
 
-00:01:09.187 --> 00:01:10.915
+00:01:03.962 --> 00:01:06.757
+After that, the fault currents take one line each.
+
+00:01:07.337 --> 00:01:10.387
+Step one, one base of one hundred MVA.
+
+00:01:10.627 --> 00:01:15.449
+Each generator: fourteen percent times four, zero point five six.
+
+00:01:15.689 --> 00:01:22.963
+The base impedance is one point nine zero four ohms, so each reactor is zero point one zero five.
+
+00:01:23.543 --> 00:01:25.613
+Step two, the synchronizing bus.
+
+00:01:25.853 --> 00:01:31.805
+The two other machines, each with its reactor, are in parallel: zero point three three three.
+
+00:01:32.045 --> 00:01:36.034
+The utility with zero point five stands in parallel with them.
+
+00:01:36.274 --> 00:01:38.002
 Together: zero point two.
 
-00:01:11.495 --> 00:01:15.762
+00:01:38.582 --> 00:01:39.649
+Step three.
+
+00:01:39.889 --> 00:01:44.155
 Add the reactor of our machine: zero point three zero five.
 
-00:01:16.002 --> 00:01:20.589
+00:01:44.395 --> 00:01:48.982
 In parallel with the machine itself, we have zero point one nine seven.
 
-00:01:21.169 --> 00:01:24.838
-Three-phase fault: twenty-one thousand two hundred amperes.
+00:01:49.562 --> 00:01:51.503
+Step four, the three-phase fault.
 
-00:01:25.078 --> 00:01:29.025
+00:01:51.743 --> 00:01:55.797
+The base current is four thousand one hundred eighty-four amperes.
+
+00:01:56.037 --> 00:02:01.370
+Divided by zero point one nine seven: twenty-one thousand two hundred amperes.
+
+00:02:01.610 --> 00:02:05.557
 One third comes from the machine itself, two thirds from the rest.
 
-00:01:29.605 --> 00:01:33.807
-The ground fault: ten per unit of resistance controls everything.
+00:02:06.897 --> 00:02:08.731
+Step five, the ground fault.
 
-00:01:34.047 --> 00:01:36.373
+00:02:08.971 --> 00:02:12.897
+Three times the base current over the sum of the three impedances.
+
+00:02:13.137 --> 00:02:20.006
+The only zero-sequence path is the grounding bank, and its ten per unit of resistance controls everything.
+
+00:02:20.246 --> 00:02:22.571
 Eleven hundred forty-five amperes.
 
-00:01:36.953 --> 00:01:39.875
+00:02:23.151 --> 00:02:24.751
+Step six, the CTs.
+
+00:02:24.991 --> 00:02:27.914
 Full load is one thousand forty-six amperes.
 
-00:01:40.115 --> 00:01:42.206
-Choose fifteen hundred to five.
+00:02:28.154 --> 00:02:31.994
+Choose fifteen hundred to five, a ratio of three hundred.
 
-00:01:42.446 --> 00:01:45.923
-The relay pickup is then forty-five amperes primary.
+00:02:32.234 --> 00:02:38.890
+The relay pickup is then three hundred times zero point one five: forty-five amperes primary.
 
-00:01:46.503 --> 00:01:50.109
+00:02:39.470 --> 00:02:40.921
+Step seven, compare.
+
+00:02:41.161 --> 00:02:44.766
 The three-phase fault is four hundred seventy times pickup.
 
-00:01:50.349 --> 00:01:52.845
+00:02:45.006 --> 00:02:47.502
 The ground fault is still twenty-five times.
 
-00:01:53.085 --> 00:01:55.495
+00:02:47.742 --> 00:02:50.153
 The differential sees both at the terminals.
 
-00:01:55.735 --> 00:02:01.538
+00:02:50.393 --> 00:02:56.195
 Deep in the winding, near the neutral, the driving voltage is smaller, and so is the current.
 
-00:02:02.878 --> 00:02:07.763
+00:02:57.535 --> 00:03:02.421
 A unit-connected generator: two hundred MVA, twenty kV.
 
-00:02:08.003 --> 00:02:12.800
+00:03:02.661 --> 00:03:07.458
 The neutral is grounded through a distribution transformer, twenty kV to
 
-00:02:12.800 --> 00:02:16.665
+00:03:07.458 --> 00:03:11.322
 two hundred forty volts, with a resistor on the secondary.
 
-00:02:17.245 --> 00:02:23.730
+00:03:11.902 --> 00:03:18.387
 The ground fault current depends on the capacitance of everything connected at the generator voltage.
 
-00:02:24.310 --> 00:02:28.214
+00:03:18.967 --> 00:03:22.871
 The generator winding: zero point three microfarads.
 
-00:02:28.794 --> 00:02:32.015
+00:03:23.451 --> 00:03:26.673
 The surge capacitors: zero point two five.
 
-00:02:32.595 --> 00:02:38.569
+00:03:27.253 --> 00:03:33.226
 Leads, transformer windings and voltage transformers: zero point zero five one.
 
-00:02:38.809 --> 00:02:41.326
+00:03:33.466 --> 00:03:35.983
 The sum is zero point six zero one.
 
-00:02:41.906 --> 00:02:46.045
+00:03:36.563 --> 00:03:40.702
 Size the resistor so that its power equals the charging power.
 
-00:02:46.285 --> 00:02:51.042
+00:03:40.942 --> 00:03:45.699
 Then find the ground fault, the three-phase fault, and check the ground relays.
 
-00:02:52.382 --> 00:02:58.121
-In a ground fault, the capacitive current is three omega C times the phase voltage.
+00:03:47.039 --> 00:03:51.775
+The idea: in a ground fault, a capacitive current flows, whatever we do.
 
-00:02:58.361 --> 00:03:00.494
-Seven point eight five amperes.
+00:03:52.015 --> 00:03:57.541
+If the resistor carries the same amount, the overvoltage of an arcing fault stays low.
 
-00:03:01.074 --> 00:03:04.701
-The resistor should carry the same: seven point eight five.
+00:03:57.781 --> 00:04:00.149
+So we start with the capacitive current.
 
-00:03:04.941 --> 00:03:08.013
+00:04:00.729 --> 00:04:06.467
+Step one: the capacitive current is three times omega C times the phase voltage.
+
+00:04:06.707 --> 00:04:11.303
+Zero point six zero one microfarads and eleven thousand five
+
+00:04:11.303 --> 00:04:16.051
+hundred forty-seven volts give seven point eight five amperes.
+
+00:04:16.631 --> 00:04:17.634
+Step two.
+
+00:04:17.874 --> 00:04:23.399
+The resistor should carry the same: seven point eight five amperes, seen from the primary.
+
+00:04:23.639 --> 00:04:26.711
 The transformer ratio is eighty-three to one.
 
-00:03:08.253 --> 00:03:14.503
+00:04:26.951 --> 00:04:33.202
 So at the secondary: six hundred fifty-four amperes, at one hundred thirty-eight point six volts.
 
-00:03:15.083 --> 00:03:20.374
-The resistor has zero point two one two ohms, and must take ninety kilowatts.
+00:04:33.782 --> 00:04:36.022
+Step three: voltage over current.
 
-00:03:20.954 --> 00:03:23.215
-The two currents are at right angles.
+00:04:36.262 --> 00:04:39.419
+The resistor has zero point two one two ohms.
 
-00:03:23.455 --> 00:03:26.250
-The total ground fault is eleven amperes.
+00:04:39.659 --> 00:04:43.414
+Voltage times current: it must take ninety kilowatts.
 
-00:03:26.830 --> 00:03:31.438
-The three-phase fault is about fifty-eight kiloamperes, half from each side.
+00:04:43.994 --> 00:04:46.127
+Step four, the total ground fault.
 
-00:03:31.678 --> 00:03:33.726
-That is five thousand times more.
+00:04:46.367 --> 00:04:50.677
+The resistor current and the capacitive current are at right angles.
 
-00:03:34.306 --> 00:03:37.997
-The differential relay has eight thousand to five CTs.
+00:04:50.917 --> 00:04:54.117
+The root of the sum of their squares is eleven amperes.
 
-00:03:38.237 --> 00:03:40.626
-It needs two hundred forty amperes.
+00:04:54.697 --> 00:04:56.659
+Step five, the three-phase fault.
 
-00:03:40.866 --> 00:03:43.021
+00:04:56.899 --> 00:05:01.230
+The base current is five thousand seven hundred seventy-four amperes.
+
+00:05:01.470 --> 00:05:05.523
+The generator with twenty percent gives twenty-nine kiloamperes.
+
+00:05:05.763 --> 00:05:10.222
+The system with the transformer, twelve plus eight percent, gives the same.
+
+00:05:10.462 --> 00:05:15.859
+Together about fifty-eight kiloamperes, five thousand times more than the ground fault.
+
+00:05:17.199 --> 00:05:19.183
+Now we know the fault currents.
+
+00:05:19.423 --> 00:05:21.813
+Which relay can see eleven amperes?
+
+00:05:22.053 --> 00:05:28.559
+We check them one by one: the differential, the voltage relay, and the overcurrent relay in the neutral.
+
+00:05:29.139 --> 00:05:34.835
+The differential relay has eight thousand to five CTs, a ratio of sixteen hundred.
+
+00:05:35.075 --> 00:05:39.449
+Times zero point one five, it needs two hundred forty amperes.
+
+00:05:39.689 --> 00:05:41.843
 So it is blind for the ground fault.
 
-00:03:43.601 --> 00:03:50.235
+00:05:42.423 --> 00:05:49.058
 The voltage relay across the resistor sees one hundred thirty-eight volts, twenty-five times its pickup.
 
-00:03:50.475 --> 00:03:54.571
-So it covers the winding down to about four percent from the neutral.
+00:05:49.298 --> 00:05:52.135
+Closer to the neutral, the voltage is smaller.
 
-00:03:54.811 --> 00:03:58.801
-The last part needs a third harmonic or an injection scheme.
+00:05:52.375 --> 00:05:55.917
+At four percent of the winding it just reaches the pickup.
 
-00:03:59.381 --> 00:04:06.527
-As a backup, an overcurrent relay with an eight hundred to five CT gets four amperes for a full fault.
+00:05:56.157 --> 00:06:00.935
+So the last four percent need a third harmonic or an injection scheme.
 
-00:04:06.767 --> 00:04:09.263
+00:06:01.515 --> 00:06:06.870
+As a backup, an overcurrent relay stands in the secondary of the grounding transformer.
+
+00:06:07.110 --> 00:06:13.339
+Six hundred fifty-four amperes over one hundred sixty: it gets four amperes for a full fault.
+
+00:06:13.579 --> 00:06:16.075
 A half ampere is a reasonable pickup.
 
-00:04:10.603 --> 00:04:15.211
+00:06:17.415 --> 00:06:22.023
 A sixty MVA generator needs a loss-of-excitation relay.
 
-00:04:15.451 --> 00:04:17.819
+00:06:22.263 --> 00:06:24.631
 We know its limits in terms of power.
 
-00:04:18.059 --> 00:04:20.449
+00:06:24.871 --> 00:06:27.261
 The relay works in terms of impedance.
 
-00:04:20.689 --> 00:04:22.438
+00:06:27.501 --> 00:06:29.250
 So we need to translate.
 
-00:04:23.018 --> 00:04:28.565
+00:06:29.830 --> 00:06:36.998
+The idea: every operating point of the machine, with its P and Q, is one point in the impedance plane.
+
+00:06:37.238 --> 00:06:41.270
+So we translate the limits, and draw them in the plane of the relay.
+
+00:06:41.850 --> 00:06:47.397
 The translation: impedance equals voltage squared over the conjugate of the power.
 
-00:04:28.805 --> 00:04:32.495
+00:06:47.637 --> 00:06:51.327
 Q is negative when the machine absorbs reactive power.
 
-00:04:33.075 --> 00:04:40.670
+00:06:51.907 --> 00:06:59.502
 Take one point of the underexcited capability curve: P zero point six, absorbing zero point four.
 
-00:04:40.910 --> 00:04:46.094
+00:06:59.742 --> 00:07:04.926
 The impedance is one point one five, minus j zero point seven seven.
 
-00:04:46.674 --> 00:04:50.237
+00:07:05.506 --> 00:07:09.069
 The steady-state stability limit also becomes a circle.
 
-00:04:50.477 --> 00:04:58.050
-Its center is at minus j zero point six seven five, and its radius is zero point nine two five.
+00:07:09.309 --> 00:07:16.093
+Half the difference of the two reactances gives its center, at minus j zero point six seven five.
 
-00:04:58.630 --> 00:04:59.995
+00:07:16.333 --> 00:07:20.386
+Half their sum gives its radius, zero point nine two five.
+
+00:07:21.726 --> 00:07:23.091
 The relay circle.
 
-00:05:00.235 --> 00:05:03.464
-The usual setting: an offset of half the transient
+00:07:23.331 --> 00:07:28.862
+The usual setting: an offset of half the transient reactance, zero point one
 
-00:05:03.464 --> 00:05:07.403
-reactance, and a diameter equal to the synchronous reactance.
+00:07:28.862 --> 00:07:33.955
+two, and a diameter equal to the synchronous reactance, one point six.
 
-00:05:07.983 --> 00:05:11.999
-Check: the capability point is one point one six away from
+00:07:34.195 --> 00:07:40.873
+So the center is at zero point one two plus zero point eight, minus j zero point nine two.
 
-00:05:11.999 --> 00:05:15.599
-the center, but the radius is only zero point eight.
+00:07:41.453 --> 00:07:44.973
+Check: is the capability point outside of the relay circle?
 
-00:05:15.839 --> 00:05:17.610
+00:07:45.213 --> 00:07:51.314
+Its distance from the center is one point one six, but the radius is only zero point eight.
+
+00:07:51.554 --> 00:07:53.325
 It is safely outside.
 
-00:05:17.850 --> 00:05:20.154
+00:07:53.565 --> 00:07:55.869
 The machine can be used to its limit.
 
-00:05:20.734 --> 00:05:22.398
+00:07:56.449 --> 00:07:58.113
 And now real settings.
 
-00:05:22.638 --> 00:05:30.595
-One per unit is three point one seven four ohms primary, times five: fifteen point eight seven relay ohms.
+00:07:58.353 --> 00:08:02.257
+One per unit is three point one seven four ohms primary.
 
-00:05:30.835 --> 00:05:35.891
+00:08:02.497 --> 00:08:06.405
+Times the CT ratio over the VT ratio, six hundred
+
+00:08:06.405 --> 00:08:11.350
+over one hundred twenty: fifteen point eight seven relay ohms.
+
+00:08:11.590 --> 00:08:14.150
+Multiply both settings by this value.
+
+00:08:14.390 --> 00:08:19.446
 The offset is one point nine ohms, and the diameter twenty-five point four.
 
-00:05:37.231 --> 00:05:44.229
+00:08:20.786 --> 00:08:27.783
 A power plant stands at the end of a long radial line, forty miles at one hundred thirty-eight kV.
 
-00:05:44.469 --> 00:05:48.138
+00:08:28.023 --> 00:08:31.693
 The far bus is held at exactly one hundred thirty-eight.
 
-00:05:48.718 --> 00:05:53.177
+00:08:32.273 --> 00:08:36.731
 The plant has an overvoltage relay, set at one hundred six percent.
 
-00:05:53.417 --> 00:05:59.646
+00:08:36.971 --> 00:08:43.201
 The grid operator asks for eighty megawatts and twenty-five megavars, delivered at the far bus.
 
-00:05:59.886 --> 00:06:00.953
+00:08:43.441 --> 00:08:44.507
 Will it work?
 
-00:06:01.533 --> 00:06:04.925
-The current is three hundred fifty-one amperes, lagging.
+00:08:45.087 --> 00:08:48.543
+The plan: find the current from the power at the far bus.
 
-00:06:05.505 --> 00:06:07.595
-Add the voltage drop of the line.
+00:08:48.783 --> 00:08:53.669
+Calculate the voltage drop along the line, and add it to the far voltage.
 
-00:06:07.835 --> 00:06:13.659
-The plant must hold one hundred forty-nine point four kV, one hundred eight percent.
+00:08:53.909 --> 00:08:55.871
+That is the voltage at the plant.
 
-00:06:13.899 --> 00:06:17.483
-The relay sees one hundred twenty-four point five volts.
+00:08:56.111 --> 00:08:58.181
+Then compare it with the relay setting.
 
-00:06:17.723 --> 00:06:18.683
+00:08:58.761 --> 00:08:59.721
+Step one.
+
+00:08:59.961 --> 00:09:03.611
+Power over root three times the voltage: the current
+
+00:09:03.611 --> 00:09:08.174
+is three hundred fifty-one amperes, lagging by seventeen degrees.
+
+00:09:08.754 --> 00:09:09.757
+Step two.
+
+00:09:09.997 --> 00:09:12.983
+Add the voltage drop of the line, as a phasor.
+
+00:09:13.223 --> 00:09:18.023
+The magnitude at the plant is one hundred forty-nine point four kV.
+
+00:09:18.263 --> 00:09:20.695
+That is one hundred eight point three percent.
+
+00:09:20.935 --> 00:09:24.585
+The relay sees one hundred twenty-four point five volts,
+
+00:09:24.585 --> 00:09:28.039
+and its setting is one hundred twenty-one point nine.
+
+00:09:28.279 --> 00:09:29.239
 It trips.
 
-00:06:18.923 --> 00:06:20.566
+00:09:29.479 --> 00:09:31.122
 The request cannot be met.
 
-00:06:21.146 --> 00:06:25.946
-The plant must send eighty-three megawatts, and almost thirty-seven megavars.
+00:09:32.462 --> 00:09:34.553
+Step three, what must the plant send?
 
-00:06:26.186 --> 00:06:29.514
-The line consumes three megawatts and twelve megavars.
+00:09:34.793 --> 00:09:40.425
+The line consumes three times the current squared times its resistance: three megawatts.
 
-00:06:30.094 --> 00:06:33.640
-With zero megavars at the far bus, the plant voltage
+00:09:40.665 --> 00:09:43.481
+With the reactance: almost twelve megavars.
 
-00:06:33.640 --> 00:06:38.073
-is one hundred forty-three point eight, one hundred four percent.
+00:09:43.721 --> 00:09:48.649
+So the plant must send eighty-three megawatts, and almost thirty-seven megavars.
 
-00:06:38.313 --> 00:06:39.913
+00:09:49.229 --> 00:09:53.773
+Step four, the same calculation with zero megavars at the far bus.
+
+00:09:54.013 --> 00:09:59.239
+The plant voltage is one hundred forty-three point eight, one hundred four percent.
+
+00:09:59.479 --> 00:10:02.829
+The relay sees one hundred nineteen point nine volts.
+
+00:10:03.069 --> 00:10:04.669
 That is below the setting.
 
-00:06:40.153 --> 00:06:41.347
+00:10:04.909 --> 00:10:06.103
 So this works.
 
-00:06:41.927 --> 00:06:48.519
+00:10:06.683 --> 00:10:13.275
 The lesson: on a transmission line, reactive power moves the voltage, much more than active power.
 
-00:06:48.759 --> 00:06:52.599
+00:10:13.515 --> 00:10:17.355
 And relay settings must fit the way the plant will be operated.
 
-00:06:52.839 --> 00:06:55.911
+00:10:17.595 --> 00:10:20.667
 Protection people and operators must talk to each other.
 
-00:06:57.251 --> 00:06:58.510
+00:10:22.007 --> 00:10:23.266
 What should you keep?
 
-00:06:58.750 --> 00:07:03.870
+00:10:23.506 --> 00:10:28.626
 First: with high-resistance grounding, the differential cannot see ground faults.
 
-00:07:04.110 --> 00:07:06.841
+00:10:28.866 --> 00:10:31.597
 The voltage relay is the main protection.
 
-00:07:07.421 --> 00:07:10.919
+00:10:32.177 --> 00:10:35.675
 Second: Z equals V squared over P minus j Q.
 
-00:07:11.159 --> 00:07:13.762
+00:10:35.915 --> 00:10:38.518
 It connects operation with relay settings.
 
-00:07:14.342 --> 00:07:17.990
+00:10:39.098 --> 00:10:42.746
 Third: the relay must stay outside of the capability curve.
 
-00:07:18.570 --> 00:07:21.343
+00:10:43.326 --> 00:10:46.099
 And last: settings can limit operation.
 
-00:07:21.583 --> 00:07:23.055
+00:10:46.339 --> 00:10:47.811
 Always check both.
 
-00:07:23.295 --> 00:07:24.831
+00:10:48.051 --> 00:10:49.587
 Next: transformers.

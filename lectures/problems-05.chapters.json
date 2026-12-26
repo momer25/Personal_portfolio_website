@@ -12,42 +12,49 @@
   ]
  },
  {
-  "t": 61.83,
+  "t": 79.52,
   "title": "Which tap of the CT? The solution",
   "sections": [
    "5.1"
   ]
  },
  {
-  "t": 130.03,
+  "t": 147.72,
   "title": "The smallest ratio for a ground relay",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 186.09,
+  "t": 216.42,
   "title": "How large is the error?",
   "sections": [
    "5.3"
   ]
  },
  {
-  "t": 256.03,
+  "t": 300.48,
   "title": "The most sensitive tap is not the lowest",
   "sections": [
    "5.4"
   ]
  },
  {
-  "t": 328.41,
+  "t": 354.53,
+  "title": "The most sensitive tap: all taps compared",
+  "sections": [
+   "5.4"
+  ]
+ },
+ {
+  "t": 392.69,
   "title": "The burden of a voltage transformer during a fault",
   "sections": [
    "5.5"
   ]
  },
  {
-  "t": 401.36,
+  "t": 489.01,
   "title": "What to remember from these problems",
   "sections": []
  }

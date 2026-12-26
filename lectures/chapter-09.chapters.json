@@ -12,7 +12,7 @@
   ]
  },
  {
-  "t": 73.07,
+  "t": 85.69,
   "title": "Four things that upset a transformer differential",
   "sections": [
    "9.2",
@@ -20,42 +20,42 @@
   ]
  },
  {
-  "t": 113.05,
+  "t": 125.67,
   "title": "Magnetizing inrush",
   "sections": [
    "9.3.1"
   ]
  },
  {
-  "t": 167.97,
+  "t": 180.59,
   "title": "Three occasions for inrush",
   "sections": [
    "9.3.1"
   ]
  },
  {
-  "t": 228.52,
+  "t": 241.13,
   "title": "Overexcitation",
   "sections": [
    "9.3.2"
   ]
  },
  {
-  "t": 264.08,
+  "t": 276.7,
   "title": "CT saturation",
   "sections": [
    "9.3.3"
   ]
  },
  {
-  "t": 304.05,
+  "t": 316.67,
   "title": "Telling inrush from a fault",
   "sections": [
    "9.4"
   ]
  },
  {
-  "t": 355.9,
+  "t": 368.52,
   "title": "Connecting the relay: rules",
   "sections": [
    "9.5",
@@ -63,7 +63,7 @@
   ]
  },
  {
-  "t": 403.36,
+  "t": 415.97,
   "title": "The classic recipe: wye CTs on delta, delta CTs on wye",
   "sections": [
    "9.6",
@@ -71,28 +71,35 @@
   ]
  },
  {
-  "t": 454.73,
+  "t": 467.35,
   "title": "Example 1: matching a 40 MVA bank",
   "sections": [
    "9.6.2"
   ]
  },
  {
-  "t": 527.22,
+  "t": 526.4,
+  "title": "Example 1: choosing the taps",
+  "sections": [
+   "9.6.2"
+  ]
+ },
+ {
+  "t": 564.7,
   "title": "Load tap changers",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 567.7,
+  "t": 607.04,
   "title": "Example 2: three windings",
   "sections": [
    "9.8"
   ]
  },
  {
-  "t": 633.72,
+  "t": 691.4,
   "title": "Buried tertiary, and auxiliary CTs",
   "sections": [
    "9.8",
@@ -100,35 +107,35 @@
   ]
  },
  {
-  "t": 669.75,
+  "t": 727.43,
   "title": "Paralleling CTs: when does it go wrong?",
   "sections": [
    "9.10"
   ]
  },
  {
-  "t": 714.39,
+  "t": 781.93,
   "title": "Star-connected CTs on a grounded wye: zero-sequence trap",
   "sections": [
    "9.11"
   ]
  },
  {
-  "t": 769.67,
+  "t": 837.21,
   "title": "Banks of three single-phase units",
   "sections": [
    "9.12"
   ]
  },
  {
-  "t": 809.08,
+  "t": 876.62,
   "title": "Ground differential (87N, REF)",
   "sections": [
    "9.13"
   ]
  },
  {
-  "t": 865.4,
+  "t": 945.59,
   "title": "No breaker at the transformer: how to trip?",
   "sections": [
    "9.14",
@@ -138,7 +145,7 @@
   ]
  },
  {
-  "t": 914.64,
+  "t": 994.84,
   "title": "Mechanical protection: gas and pressure",
   "sections": [
    "9.15",
@@ -147,70 +154,77 @@
   ]
  },
  {
-  "t": 974.68,
+  "t": 1063.49,
   "title": "Grounding transformers",
   "sections": [
    "9.16"
   ]
  },
  {
-  "t": 1015.17,
+  "t": 1103.98,
   "title": "Ground differential with a directional relay",
   "sections": [
    "9.17"
   ]
  },
  {
-  "t": 1081.01,
+  "t": 1181.18,
   "title": "Regulating transformers",
   "sections": [
    "9.18"
   ]
  },
  {
-  "t": 1118.12,
+  "t": 1218.29,
   "title": "Overcurrent protection for transformers",
   "sections": [
    "9.19"
   ]
  },
  {
-  "t": 1169.4,
+  "t": 1269.57,
   "title": "How much through fault can a transformer survive?",
   "sections": [
    "9.20"
   ]
  },
  {
-  "t": 1229.13,
+  "t": 1339.79,
   "title": "Faults seen through a delta\u2013wye bank",
   "sections": [
    "9.21"
   ]
  },
  {
-  "t": 1283.99,
+  "t": 1394.65,
   "title": "Example 3: industrial 5 MVA transformer with fuses",
   "sections": [
    "9.21.1"
   ]
  },
  {
-  "t": 1348.79,
+  "t": 1434.31,
+  "title": "Example 3: choosing and checking the fuse",
+  "sections": [
+   "9.21.1"
+  ]
+ },
+ {
+  "t": 1492.69,
   "title": "Example 4: distribution transformer with reclosers",
   "sections": [
    "9.21.2"
   ]
  },
  {
-  "t": 1404.93,
+  "t": 1555.08,
   "title": "Example 5: 24/32/40 MVA substation with relays",
   "sections": [
    "9.21.3"
   ]
  },
  {
-  "t": 1464.83,
+  "t": 1639.01,
   "title": "Thermal protection and overvoltage",
   "sections": [
    "9.22",
@@ -218,7 +232,7 @@
   ]
  },
  {
-  "t": 1517.22,
+  "t": 1691.4,
   "title": "Typical protection: single transformers",
   "sections": [
    "9.24",
@@ -226,14 +240,14 @@
   ]
  },
  {
-  "t": 1559.4,
+  "t": 1733.58,
   "title": "Parallel transformers with a bus tie",
   "sections": [
    "9.24.2"
   ]
  },
  {
-  "t": 1621.94,
+  "t": 1796.11,
   "title": "Reverse phase, and redundancy for bulk power",
   "sections": [
    "9.24.2",
@@ -241,7 +255,7 @@
   ]
  },
  {
-  "t": 1654.74,
+  "t": 1828.92,
   "title": "Shunt reactors: what are they for?",
   "sections": [
    "9.25",
@@ -250,14 +264,14 @@
   ]
  },
  {
-  "t": 1715.93,
+  "t": 1890.11,
   "title": "Reactor protection",
   "sections": [
    "9.25.3"
   ]
  },
  {
-  "t": 1760.41,
+  "t": 1934.59,
   "title": "Why shunt capacitors?",
   "sections": [
    "9.26",
@@ -265,84 +279,84 @@
   ]
  },
  {
-  "t": 1806.23,
+  "t": 1985.19,
   "title": "Shunt capacitors on power systems",
   "sections": [
    "9.28"
   ]
  },
  {
-  "t": 1837.59,
+  "t": 2016.55,
   "title": "How a capacitor bank is built",
   "sections": [
    "9.29"
   ]
  },
  {
-  "t": 1880.63,
+  "t": 2059.59,
   "title": "Distribution capacitor banks",
   "sections": [
    "9.30"
   ]
  },
  {
-  "t": 1929.41,
+  "t": 2114.16,
   "title": "Large banks: the design rule of 110%",
   "sections": [
    "9.31"
   ]
  },
  {
-  "t": 1993.46,
+  "t": 2182.52,
   "title": "Unbalance protection of large banks",
   "sections": [
    "9.32"
   ]
  },
  {
-  "t": 2058.13,
+  "t": 2262.73,
   "title": "Other protection of large banks",
   "sections": [
    "9.32"
   ]
  },
  {
-  "t": 2107.3,
+  "t": 2311.9,
   "title": "Series capacitor banks",
   "sections": [
    "9.33"
   ]
  },
  {
-  "t": 2156.4,
+  "t": 2371.08,
   "title": "What experience teaches about capacitor banks",
   "sections": [
    "9.34"
   ]
  },
  {
-  "t": 2195.34,
+  "t": 2410.02,
   "title": "Digital relays, part 1: magnitude",
   "sections": [
    "A9.1"
   ]
  },
  {
-  "t": 2248.09,
+  "t": 2462.78,
   "title": "Digital relays, part 2: phase angle and zero sequence",
   "sections": [
    "A9.1"
   ]
  },
  {
-  "t": 2299.36,
+  "t": 2519.38,
   "title": "Vector groups and crossed phases",
   "sections": [
    "A9.1"
   ]
  },
  {
-  "t": 2352.69,
+  "t": 2572.71,
   "title": "What to remember from chapter 9",
   "sections": []
  }

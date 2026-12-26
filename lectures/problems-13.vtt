@@ -36,116 +36,179 @@ The equipment adds another error of zero point two milliseconds.
 00:00:43.995 --> 00:00:49.286
 How large is the false differential current at full load, and what slope is needed?
 
-00:00:49.866 --> 00:00:53.002
-The error is half of the difference: one point two.
+00:00:49.866 --> 00:00:55.221
+The plan: a wrong time means that the relay compares two currents of different moments.
 
-00:00:53.242 --> 00:00:56.719
+00:00:55.461 --> 00:00:57.679
+So first find the error in time.
+
+00:00:57.919 --> 00:00:59.541
+Turn it into an angle.
+
+00:00:59.781 --> 00:01:01.765
+The angle gives a false current.
+
+00:01:02.005 --> 00:01:04.074
+And the false current gives the slope.
+
+00:01:04.654 --> 00:01:05.614
+Step one.
+
+00:01:05.854 --> 00:01:10.931
+The relay divides by two, so the error is half of the difference: one point two.
+
+00:01:11.171 --> 00:01:14.649
 Plus zero point two: one point four milliseconds.
 
-00:00:57.299 --> 00:01:01.865
-At sixty hertz one cycle is sixteen point six seven milliseconds.
+00:01:15.229 --> 00:01:16.231
+Step two.
 
-00:01:02.105 --> 00:01:05.262
+00:01:16.471 --> 00:01:23.319
+At sixty hertz one cycle, three hundred sixty degrees, takes sixteen point six seven milliseconds.
+
+00:01:23.559 --> 00:01:26.717
 So one point four milliseconds is thirty degrees.
 
-00:01:05.842 --> 00:01:12.647
-Two equal currents, thirty degrees apart, leave a difference of two times the sine of fifteen degrees.
+00:01:28.057 --> 00:01:29.123
+Step three.
 
-00:01:12.887 --> 00:01:14.807
+00:01:29.363 --> 00:01:35.046
+Two equal currents, thirty degrees apart, leave a difference of two times the current
+
+00:01:35.046 --> 00:01:39.859
+times the sine of half the angle: two times the sine of fifteen degrees.
+
+00:01:40.099 --> 00:01:42.019
 Zero point five two per unit.
 
-00:01:15.047 --> 00:01:17.117
+00:01:42.259 --> 00:01:44.329
 Half of the load looks like a fault.
 
-00:01:17.697 --> 00:01:21.707
+00:01:44.909 --> 00:01:45.997
+Step four.
+
+00:01:46.237 --> 00:01:49.949
+The slope is the operating current over the restraint current.
+
+00:01:50.189 --> 00:01:54.199
 The restraint is the larger of the two currents: one per unit.
 
-00:01:21.947 --> 00:01:26.342
+00:01:54.439 --> 00:01:58.834
 With a margin of twenty percent, the slope must be sixty-three percent.
 
-00:01:26.582 --> 00:01:27.947
+00:01:59.074 --> 00:02:00.439
 That is very high.
 
-00:01:28.527 --> 00:01:34.607
+00:02:01.019 --> 00:02:07.099
 The better solution is a symmetrical channel, or time from GPS satellites at both ends.
 
-00:01:34.847 --> 00:01:40.309
+00:02:07.339 --> 00:02:12.801
 Then a slope of twenty or thirty percent is enough, and the relay is far more sensitive.
 
-00:01:41.649 --> 00:01:43.867
+00:02:14.141 --> 00:02:16.359
 Now the other side of the question.
 
-00:01:44.107 --> 00:01:47.755
+00:02:16.599 --> 00:02:20.247
 A line carries two thousand amperes of load from A to B.
 
-00:01:47.995 --> 00:01:50.790
+00:02:20.487 --> 00:02:23.282
 Then a ground fault with high resistance appears.
 
-00:01:51.030 --> 00:01:54.891
+00:02:23.522 --> 00:02:27.383
 A sends nine hundred amperes into it, and B five hundred.
 
-00:01:55.131 --> 00:01:57.179
+00:02:27.623 --> 00:02:29.671
 Does the differential relay see this?
 
-00:01:57.759 --> 00:01:59.402
-At A, load and fault add.
+00:02:30.251 --> 00:02:33.857
+The plan: at each end, the relay measures load plus fault.
 
-00:01:59.642 --> 00:02:02.821
+00:02:34.097 --> 00:02:35.697
+Find these two currents.
+
+00:02:35.937 --> 00:02:38.198
+Their sum is the operating current.
+
+00:02:38.438 --> 00:02:40.486
+The larger one is the restraint.
+
+00:02:40.726 --> 00:02:43.521
+Their ratio tells us which slope still trips.
+
+00:02:44.101 --> 00:02:45.061
+Step one.
+
+00:02:45.301 --> 00:02:47.541
+At A, load and fault add as phasors.
+
+00:02:47.781 --> 00:02:50.959
 Two thousand eight hundred seventy-nine amperes.
 
-00:02:03.401 --> 00:02:06.409
+00:02:51.539 --> 00:02:52.542
+Step two.
+
+00:02:52.782 --> 00:02:55.790
 At B, the load flows out, so it is negative.
 
-00:02:06.649 --> 00:02:11.619
+00:02:56.030 --> 00:03:01.001
 With the fault current we get fifteen hundred sixty-one amperes, still flowing out.
 
-00:02:12.199 --> 00:02:13.799
+00:03:01.581 --> 00:03:02.647
+Step three.
+
+00:03:02.887 --> 00:03:04.487
 The relay adds both.
 
-00:02:14.039 --> 00:02:15.853
+00:03:04.727 --> 00:03:06.541
 The load cancels completely.
 
-00:02:16.093 --> 00:02:19.847
+00:03:06.781 --> 00:03:10.535
 Thirteen hundred ninety-five amperes of fault current remain.
 
-00:02:20.427 --> 00:02:23.137
+00:03:10.775 --> 00:03:12.695
+That is the operating current.
+
+00:03:13.275 --> 00:03:14.363
+Step four.
+
+00:03:14.603 --> 00:03:17.313
 The restraint is the larger current, at A.
 
-00:02:23.377 --> 00:02:26.171
+00:03:17.553 --> 00:03:20.347
 The ratio is forty-eight and a half percent.
 
-00:02:26.411 --> 00:02:28.118
+00:03:20.587 --> 00:03:22.294
 The slope must be below that.
 
-00:02:28.698 --> 00:02:30.895
+00:03:22.874 --> 00:03:25.071
 Now compare with the last problem.
 
-00:02:31.135 --> 00:02:35.167
+00:03:25.311 --> 00:03:29.343
 With a slope of sixty-three percent, this fault is not detected.
 
-00:02:35.407 --> 00:02:37.541
+00:03:29.583 --> 00:03:31.717
 The bad channel has a real price.
 
-00:02:38.121 --> 00:02:42.963
+00:03:32.297 --> 00:03:37.139
 A good remedy is a separate differential for negative or zero sequence.
 
-00:02:43.203 --> 00:02:47.043
+00:03:37.379 --> 00:03:41.219
 The load does not appear there, so this fault would be seen easily.
 
-00:02:48.383 --> 00:02:49.642
+00:03:42.559 --> 00:03:43.818
 What should you keep?
 
-00:02:49.882 --> 00:02:53.402
+00:03:44.058 --> 00:03:47.578
 One millisecond of error is almost twenty-two degrees.
 
-00:02:53.642 --> 00:02:56.437
+00:03:47.818 --> 00:03:50.613
 That gives thirty-seven percent of false current.
 
-00:02:57.017 --> 00:03:01.945
+00:03:51.193 --> 00:03:56.121
 The slope has a lower limit from errors, and an upper limit from faults under load.
 
-00:03:02.525 --> 00:03:06.279
+00:03:56.701 --> 00:04:00.455
 And if the two limits cross, repair the channel, not the setting.
 
-00:03:06.519 --> 00:03:07.863
+00:04:00.695 --> 00:04:02.039
 Next: stability.

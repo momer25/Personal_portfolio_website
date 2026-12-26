@@ -12,77 +12,84 @@
   ]
  },
  {
-  "t": 97.49,
+  "t": 113.83,
   "title": "A three-winding bank: the question",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 145.26,
+  "t": 179.65,
   "title": "A three-winding bank: star equivalent and networks",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 199.01,
+  "t": 233.41,
   "title": "A three-winding bank: the faults",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 250.54,
+  "t": 284.93,
   "title": "A three-winding bank: high side, tertiary, and ampere-turns",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 313.15,
+  "t": 347.54,
   "title": "An open conductor on a feeder: the question",
   "sections": [
    "4.3"
   ]
  },
  {
-  "t": 354.01,
+  "t": 388.4,
   "title": "An open conductor on a feeder: load, fault, and open phase",
   "sections": [
    "4.3"
   ]
  },
  {
-  "t": 418.45,
+  "t": 465.19,
   "title": "An open conductor on a feeder: it falls to earth",
   "sections": [
    "4.3"
   ]
  },
  {
-  "t": 476.09,
+  "t": 522.83,
   "title": "An autotransformer: which way does the neutral current flow?",
   "sections": [
    "4.4"
   ]
  },
  {
-  "t": 505.57,
+  "t": 552.31,
+  "title": "An autotransformer: the fault at 115 kV, step by step",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 655.49,
   "title": "An autotransformer: the two faults side by side",
   "sections": [
    "4.4"
   ]
  },
  {
-  "t": 565.75,
+  "t": 728.27,
   "title": "Line constants from a reactance matrix",
   "sections": [
    "4.5"
   ]
  },
  {
-  "t": 646.83,
+  "t": 823.65,
   "title": "What to remember from these problems",
   "sections": []
  }

@@ -81,908 +81,1064 @@ Require more difference when more current is passing through.
 00:01:45.687 --> 00:01:50.018
 The through currents flow in restraint coils, which hold the relay back.
 
-00:01:50.598 --> 00:01:54.702
-The relay trips when operating current exceeds a percentage of
+00:01:50.598 --> 00:01:54.630
+The relay trips when the operating current exceeds a percentage
 
-00:01:54.702 --> 00:01:58.342
-the restraint current, and also a small minimum pickup.
+00:01:54.630 --> 00:01:58.342
+of the restraint current, and also a small minimum pickup.
 
-00:01:58.922 --> 00:02:03.058
-For example: an external fault gives forty amps from one CT,
+00:01:58.582 --> 00:02:02.763
+In our example, the restraint is the average of the two currents.
 
-00:02:03.058 --> 00:02:07.263
-and thirty-six from the other, which is starting to saturate.
+00:02:03.343 --> 00:02:05.861
+Let us test it with an external fault.
 
-00:02:07.503 --> 00:02:11.279
-The difference is four amps, against an average of thirty-eight.
+00:02:06.101 --> 00:02:09.981
+Forty amps enter from one CT, and only thirty-six leave
 
-00:02:11.519 --> 00:02:13.226
-That is about ten percent.
+00:02:09.981 --> 00:02:14.143
+through the other, because that CT is starting to saturate.
 
-00:02:13.466 --> 00:02:17.157
-With a twenty-five percent slope, the relay remains quiet.
+00:02:14.383 --> 00:02:18.287
+Step one: the operating current is the difference, four amps.
 
-00:02:17.397 --> 00:02:21.642
+00:02:18.527 --> 00:02:21.877
+Step two: the restraint is the average, thirty-eight amps.
+
+00:02:22.117 --> 00:02:23.759
+Step three: divide them.
+
+00:02:23.999 --> 00:02:30.165
+That is about ten percent, below our twenty-five percent slope, so the relay remains quiet.
+
+00:02:30.405 --> 00:02:34.650
 A simple overcurrent relay set at one amp would have tripped falsely.
 
-00:02:22.222 --> 00:02:27.107
-Now an internal fault, with forty amps from one side, and ten from the other.
+00:02:35.230 --> 00:02:40.862
+Now an internal fault, with forty amps coming in from one side, and ten from the other.
 
-00:02:27.347 --> 00:02:30.974
-The difference is fifty, against an average of twenty-five.
+00:02:41.102 --> 00:02:45.283
+Nothing leaves, so the two add in the operating coil: fifty amps.
 
-00:02:31.214 --> 00:02:33.902
-That is two hundred percent: a clear trip.
+00:02:45.523 --> 00:02:47.294
+The average is twenty-five.
 
-00:02:35.242 --> 00:02:41.365
+00:02:47.534 --> 00:02:51.566
+Fifty over twenty-five is two hundred percent: a clear trip.
+
+00:02:52.906 --> 00:02:59.029
 In a fixed percentage relay, the slope is constant, typically between ten and fifty percent.
 
-00:02:41.605 --> 00:02:47.173
+00:02:59.269 --> 00:03:04.837
 The lower the slope, the more sensitive the relay, and the better the CTs must match.
 
-00:02:47.753 --> 00:02:53.875
+00:03:05.417 --> 00:03:11.539
 In a variable design, the slope is low for small currents and becomes steep at high currents.
 
-00:02:54.115 --> 00:02:56.910
+00:03:11.779 --> 00:03:14.574
 This is precisely how CT errors behave.
 
-00:02:57.490 --> 00:03:01.556
-A twenty-five percent relay needs one point two five amps of
+00:03:15.154 --> 00:03:17.181
+What does a percentage mean in amps?
 
-00:03:01.556 --> 00:03:05.554
-difference at five amps through, and fifteen amps at sixty.
+00:03:17.421 --> 00:03:19.959
+Multiply the slope by the through current.
 
-00:03:06.134 --> 00:03:07.777
+00:03:20.199 --> 00:03:26.514
+At five amps through, a twenty-five percent relay needs one point two five amps of difference.
+
+00:03:26.754 --> 00:03:29.527
+At sixty amps through, it needs fifteen.
+
+00:03:30.107 --> 00:03:31.750
 One practical warning.
 
-00:03:08.017 --> 00:03:14.651
+00:03:31.990 --> 00:03:38.625
 Manufacturers define restraint differently: average, sum, or the larger or smaller current.
 
-00:03:14.891 --> 00:03:20.182
+00:03:38.865 --> 00:03:44.155
 The same percentage may mean different things, so always read the manual before setting.
 
-00:03:20.762 --> 00:03:27.759
+00:03:44.735 --> 00:03:51.733
 For generators, transformers, buses and motors, the CTs are close enough to connect to one relay.
 
-00:03:27.999 --> 00:03:31.221
+00:03:51.973 --> 00:03:55.194
 For a line that is fifty miles long, they are not.
 
-00:03:31.461 --> 00:03:33.978
+00:03:55.434 --> 00:03:57.951
 There we send information over a channel.
 
-00:03:34.218 --> 00:03:37.930
+00:03:58.191 --> 00:04:01.903
 It is the same principle, and we study it in chapter thirteen.
 
-00:03:39.270 --> 00:03:44.561
+00:04:03.243 --> 00:04:08.534
 When differential protection is not justified, we use overcurrent or distance.
 
-00:03:44.801 --> 00:03:50.902
+00:04:08.774 --> 00:04:14.875
 An overcurrent setting must fit in a window: above the highest load, and below the smallest fault.
 
-00:03:51.482 --> 00:03:56.239
+00:04:15.455 --> 00:04:20.213
 On the lower side, stay about one and a half times above the maximum load.
 
-00:03:56.479 --> 00:03:57.717
+00:04:20.453 --> 00:04:21.690
 But which load?
 
-00:03:57.957 --> 00:03:59.685
+00:04:21.930 --> 00:04:23.658
 Not just the normal one.
 
-00:03:59.925 --> 00:04:03.998
+00:04:23.898 --> 00:04:27.971
 Think of what can last for a time: another feeder transferred,
 
-00:04:03.998 --> 00:04:08.202
+00:04:27.971 --> 00:04:32.175
 motor starting, or all the heaters switching on after an outage.
 
-00:04:08.782 --> 00:04:15.438
+00:04:32.755 --> 00:04:39.411
 On the upper side, the minimum fault should be at least twice pickup, so that the relay operates definitely.
 
-00:04:15.678 --> 00:04:18.662
+00:04:39.651 --> 00:04:42.635
 The smallest phase fault is usually phase to
 
-00:04:18.662 --> 00:04:23.273
+00:04:42.635 --> 00:04:47.246
 phase: eighty-seven percent of three-phase, with minimum generation.
 
-00:04:23.853 --> 00:04:26.263
+00:04:47.826 --> 00:04:50.237
 Ground relays do not see balanced load.
 
-00:04:26.503 --> 00:04:33.031
+00:04:50.477 --> 00:04:57.005
 They only have to stay above the normal unbalance, so they can be five or ten times more sensitive.
 
-00:04:33.611 --> 00:04:39.414
-Example: short-time load five hundred sixty amps, so pickup is eight hundred forty.
+00:04:57.585 --> 00:04:58.907
+Let us set one.
 
-00:04:39.654 --> 00:04:45.862
-The minimum three-phase fault is twenty-four hundred amps, so phase to phase is two thousand eighty.
+00:04:59.147 --> 00:05:00.875
+Step one, the lower side.
 
-00:04:46.102 --> 00:04:48.193
-That is two and a half times pickup.
+00:05:01.115 --> 00:05:06.982
+Normal load is four hundred amps, but for a short time it can reach five hundred sixty.
 
-00:04:48.433 --> 00:04:49.926
-The window is open.
+00:05:07.222 --> 00:05:12.598
+One and a half times five hundred sixty gives a pickup of eight hundred forty amps.
 
-00:04:50.166 --> 00:04:54.219
+00:05:13.178 --> 00:05:14.799
+Step two, the upper side.
+
+00:05:15.039 --> 00:05:18.517
+The minimum three-phase fault is twenty-four hundred amps.
+
+00:05:18.757 --> 00:05:22.917
+Phase to phase is eighty-seven percent of that, two thousand eighty.
+
+00:05:23.497 --> 00:05:25.139
+Step three, compare them.
+
+00:05:25.379 --> 00:05:30.137
+Two thousand eighty over eight hundred forty is two and a half times pickup.
+
+00:05:30.377 --> 00:05:33.129
+We needed two, so the window is open.
+
+00:05:33.369 --> 00:05:37.422
 If it closes, you need distance relays or a voltage element.
 
-00:04:55.559 --> 00:04:57.522
+00:05:38.762 --> 00:05:40.725
 Now for the central problem.
 
-00:04:57.762 --> 00:05:01.239
+00:05:40.965 --> 00:05:44.442
 A relay at station G protects the line to H.
 
-00:05:01.479 --> 00:05:08.967
+00:05:44.682 --> 00:05:52.170
 Put one fault on the line a few meters before bus H, one on the bus, and one just after it on the next line.
 
-00:05:09.547 --> 00:05:12.555
+00:05:52.750 --> 00:05:55.758
 For the relay at G, these faults look the same.
 
-00:05:12.795 --> 00:05:13.990
+00:05:55.998 --> 00:05:57.193
 Same current.
 
-00:05:14.230 --> 00:05:15.467
+00:05:57.433 --> 00:05:58.670
 Same voltage.
 
-00:05:15.707 --> 00:05:17.713
+00:05:58.910 --> 00:06:00.915
 There is no impedance between them.
 
-00:05:17.953 --> 00:05:23.457
+00:06:01.155 --> 00:06:06.659
 No relay at G, however smart, can tell them apart by measuring at G alone.
 
-00:05:24.037 --> 00:05:25.914
+00:06:07.239 --> 00:06:09.117
 And yet we want different actions.
 
-00:05:26.154 --> 00:05:28.053
+00:06:09.357 --> 00:06:11.255
 For the first, G has to trip.
 
-00:05:28.293 --> 00:05:32.111
+00:06:11.495 --> 00:06:15.314
 For the other two, breakers at H should trip, and G should wait.
 
-00:05:32.691 --> 00:05:34.206
+00:06:15.894 --> 00:06:17.409
 There are two solutions.
 
-00:05:34.446 --> 00:05:37.625
+00:06:17.649 --> 00:06:20.827
 Either wait and see, or ask somebody at H.
 
-00:05:38.965 --> 00:05:40.735
+00:06:22.167 --> 00:06:23.938
 First solution: time.
 
-00:05:40.975 --> 00:05:46.778
+00:06:24.178 --> 00:06:29.981
 For faults near H, the relay at G waits long enough for the breakers at H to act first.
 
-00:05:47.018 --> 00:05:50.453
+00:06:30.221 --> 00:06:33.655
 This is coordination, sometimes called selectivity.
 
-00:05:51.033 --> 00:05:54.979
-For example, faults beyond H are cleared in a tenth of a second.
+00:06:34.235 --> 00:06:36.433
+Here is how the delay is found.
 
-00:05:55.219 --> 00:05:59.614
-We add a safe interval, and G trips after four tenths of a second.
+00:06:36.673 --> 00:06:39.766
+Faults beyond H are cleared in a tenth of a second.
 
-00:06:00.194 --> 00:06:05.207
+00:06:40.006 --> 00:06:42.331
+We add a safe interval of three tenths.
+
+00:06:42.571 --> 00:06:49.163
+So G trips after four tenths of a second, and that is also the time for a fault just inside H.
+
+00:06:49.743 --> 00:06:54.757
 The price is that faults at the far end of our own line are also cleared slowly.
 
-00:06:05.787 --> 00:06:09.707
+00:06:55.337 --> 00:06:59.256
 To reduce the damage, add an instantaneous element that covers
 
-00:06:09.707 --> 00:06:12.678
+00:06:59.256 --> 00:07:02.227
 only the part of the line where we are certain.
 
-00:06:12.918 --> 00:06:16.779
+00:07:02.467 --> 00:07:06.329
 For distance relays that is typically eighty to ninety percent.
 
-00:06:17.359 --> 00:06:22.479
+00:07:06.909 --> 00:07:12.029
 For distribution, and for many higher-voltage lines, this is quite sufficient.
 
-00:06:23.819 --> 00:06:25.995
+00:07:13.369 --> 00:07:15.545
 Second solution: communication.
 
-00:06:26.235 --> 00:06:31.462
+00:07:15.785 --> 00:07:21.011
 At station H, the relays know exactly on which side of the bus the fault is.
 
-00:06:31.702 --> 00:06:33.835
+00:07:21.251 --> 00:07:23.385
 They send this to G over a channel.
 
-00:06:34.415 --> 00:06:40.346
+00:07:23.965 --> 00:07:29.895
 If both ends see the fault toward the line, it is on the line, and both can trip immediately.
 
-00:06:40.926 --> 00:06:45.961
+00:07:30.475 --> 00:07:35.510
 If one end sees it behind, it is outside, and nobody trips on this line.
 
-00:06:46.541 --> 00:06:50.509
+00:07:36.090 --> 00:07:40.058
 So one hundred percent of the line is protected at high speed.
 
-00:06:50.749 --> 00:06:54.098
+00:07:40.298 --> 00:07:43.647
 In effect it is a differential scheme with a long wire.
 
-00:06:54.338 --> 00:06:56.599
+00:07:43.887 --> 00:07:46.149
 The cost is a channel at each line.
 
-00:06:57.179 --> 00:07:02.918
+00:07:46.729 --> 00:07:52.467
 The time solution is usually kept as backup, in case the channel or the relay fails.
 
-00:07:04.258 --> 00:07:08.013
+00:07:53.807 --> 00:07:57.562
 Everything can fail: relay, wiring, battery, breaker.
 
-00:07:08.253 --> 00:07:13.970
+00:07:57.802 --> 00:08:03.519
 So there has to be backup, and it should have as little as possible in common with the primary system.
 
-00:07:14.550 --> 00:07:17.878
+00:08:04.099 --> 00:08:07.427
 Remote backup: relays at the neighboring stations.
 
-00:07:18.118 --> 00:07:22.470
+00:08:07.667 --> 00:08:12.019
 They have nothing in common with the failed equipment, not even the building.
 
-00:07:22.710 --> 00:07:28.641
+00:08:12.259 --> 00:08:18.190
 But they are slow, they may not see the fault because of infeed, and they disconnect more load.
 
-00:07:29.221 --> 00:07:36.687
+00:08:18.770 --> 00:08:26.237
 Local backup: a second, independent protection in the same station, on separate CT cores and trip coils.
 
-00:07:36.927 --> 00:07:43.178
+00:08:26.477 --> 00:08:32.727
 And if the breaker itself does not open, breaker failure protection trips all adjacent breakers.
 
-00:07:43.758 --> 00:07:45.849
+00:08:33.307 --> 00:08:35.398
 Compare the two for a stuck breaker.
 
-00:07:46.089 --> 00:07:49.779
+00:08:35.638 --> 00:08:39.329
 Breaker failure clears the bus in about a quarter of a second.
 
-00:07:50.019 --> 00:07:53.241
+00:08:39.569 --> 00:08:42.790
 Remote relays may need from half a second to a second.
 
-00:07:53.821 --> 00:07:56.445
+00:08:43.370 --> 00:08:45.994
 In high voltage systems, both are used.
 
-00:07:56.685 --> 00:08:04.045
+00:08:46.234 --> 00:08:53.594
 In low voltage systems, the battery and CTs are often shared, so that remote backup may be the only one.
 
-00:08:04.285 --> 00:08:06.631
+00:08:53.834 --> 00:08:56.181
 Then check that it really can see the fault.
 
-00:08:07.971 --> 00:08:12.281
+00:08:57.521 --> 00:09:01.830
 The ideas have not changed, but the hardware has, several times.
 
-00:08:12.861 --> 00:08:16.722
+00:09:02.410 --> 00:09:06.271
 Electromechanical relays measure through magnetic force.
 
-00:08:16.962 --> 00:08:18.690
+00:09:06.511 --> 00:09:08.239
 Many are still in service.
 
-00:08:19.270 --> 00:08:22.555
+00:09:08.819 --> 00:09:12.105
 Solid-state relays use analog electronics.
 
-00:08:23.135 --> 00:08:28.255
+00:09:12.685 --> 00:09:17.805
 Hybrid relays combine analog measurement with digital timers and logic.
 
-00:08:28.835 --> 00:08:34.467
+00:09:18.385 --> 00:09:24.017
 Numerical relays convert the signals into numbers and do everything else in software.
 
-00:08:34.707 --> 00:08:41.555
+00:09:24.257 --> 00:09:31.105
 New installations use these, but their characteristics imitate the old ones, to coordinate with them.
 
-00:08:41.795 --> 00:08:44.334
+00:09:31.345 --> 00:09:33.883
 That is why we study the old ones first.
 
-00:08:45.674 --> 00:08:49.450
+00:09:35.223 --> 00:09:38.999
 The induction disk unit has been in use for about a century.
 
-00:08:49.690 --> 00:08:52.719
+00:09:39.239 --> 00:09:42.269
 Current in the coil produces flux through a metal disk.
 
-00:08:52.959 --> 00:08:56.540
+00:09:42.509 --> 00:09:46.089
 Part of the flux is delayed by a shorted lag coil, and
 
-00:08:56.540 --> 00:09:00.319
+00:09:46.089 --> 00:09:49.869
 the two shifted fluxes drive the disk like a small motor.
 
-00:09:00.899 --> 00:09:04.867
+00:09:50.449 --> 00:09:54.417
 A spring holds the disk back, which defines minimum pickup.
 
-00:09:05.107 --> 00:09:09.161
+00:09:54.657 --> 00:09:58.710
 A permanent magnet brakes it, so that speed depends on current.
 
-00:09:09.401 --> 00:09:11.641
+00:09:58.950 --> 00:10:01.190
 More current, more speed, less time.
 
-00:09:12.221 --> 00:09:13.586
+00:10:01.770 --> 00:10:03.135
 There are two settings.
 
-00:09:13.826 --> 00:09:16.770
+00:10:03.375 --> 00:10:06.319
 The tap decides at which current the disk starts.
 
-00:09:17.010 --> 00:09:22.962
+00:10:06.559 --> 00:10:12.511
 The time dial decides how far the contact has to travel, and therefore how long it takes.
 
-00:09:23.542 --> 00:09:24.886
+00:10:13.091 --> 00:10:14.435
 Two side effects.
 
-00:09:25.126 --> 00:09:28.582
+00:10:14.675 --> 00:10:18.131
 After the current stops, the disk coasts on for a moment.
 
-00:09:28.822 --> 00:09:30.379
+00:10:18.371 --> 00:10:19.929
 That is overtravel.
 
-00:09:30.619 --> 00:09:36.294
+00:10:20.169 --> 00:10:25.843
 And it needs time to turn back, perhaps half a minute, which matters with fast reclosing.
 
-00:09:36.874 --> 00:09:39.797
+00:10:26.423 --> 00:10:29.346
 If the lag coil is open, there is no torque.
 
-00:09:40.037 --> 00:09:46.159
+00:10:29.586 --> 00:10:35.709
 So a directional relay contact in that circuit prevents the disk from starting for faults behind.
 
-00:09:46.399 --> 00:09:50.986
+00:10:35.949 --> 00:10:40.535
 This is torque control, and it is better than putting two contacts in series.
 
-00:09:52.326 --> 00:09:55.377
-All curves are drawn against multiples of pickup.
+00:10:41.875 --> 00:10:47.401
+The idea of an inverse curve is simple: the larger the current, the shorter the time.
 
-00:09:55.957 --> 00:10:01.141
-Digital relays calculate them with a standard equation, where T D is
+00:10:47.641 --> 00:10:51.645
+So that one curve serves every setting, current is counted in
 
-00:10:01.141 --> 00:10:04.725
-the time dial, and A, B and p define the shape.
+00:10:51.645 --> 00:10:56.174
+multiples of pickup: the relay current divided by the pickup current.
 
-00:10:05.305 --> 00:10:08.227
-Compare three standard shapes at time dial one.
+00:10:56.754 --> 00:11:00.594
+Digital relays calculate the time with a standard equation.
 
-00:10:08.807 --> 00:10:15.463
+00:11:00.834 --> 00:11:05.997
+T D is the time dial, and the constants A, B and p define the shape.
+
+00:11:06.237 --> 00:11:11.058
+As M grows, the fraction becomes small and the time falls toward B.
+
+00:11:11.638 --> 00:11:13.579
+Let us calculate one point.
+
+00:11:13.819 --> 00:11:21.222
+For the very inverse curve, A is nineteen point six one, B is zero point four nine one, and p is two.
+
+00:11:21.462 --> 00:11:25.771
+At five times pickup, five squared minus one is twenty-four.
+
+00:11:26.011 --> 00:11:33.649
+Nineteen point six one over twenty-four, plus zero point four nine one, is one point three one seconds.
+
+00:11:34.229 --> 00:11:40.565
+Repeat this for the three standard shapes, at two, five and ten times pickup, and you get this table.
+
+00:11:41.145 --> 00:11:47.801
 Moderately inverse: three point eight seconds at twice pickup, and still one point two at ten times.
 
-00:10:15.703 --> 00:10:19.117
+00:11:48.041 --> 00:11:51.454
 Good where fault current varies mostly with generation.
 
-00:10:19.697 --> 00:10:24.155
+00:11:52.034 --> 00:11:56.493
 Very inverse is slower at low currents, but faster at high currents.
 
-00:10:24.395 --> 00:10:27.979
+00:11:56.733 --> 00:12:00.317
 A good choice where fault current falls strongly along the line.
 
-00:10:28.559 --> 00:10:30.970
+00:12:00.897 --> 00:12:03.307
 Extremely inverse is steeper still.
 
-00:10:31.210 --> 00:10:37.525
+00:12:03.547 --> 00:12:09.862
 It fits well with fuses and with motor or transformer heating, and it rides through cold load pickup.
 
-00:10:38.105 --> 00:10:40.963
+00:12:10.442 --> 00:12:13.301
 Avoid relying on timing just above pickup.
 
-00:10:41.203 --> 00:10:46.857
+00:12:13.541 --> 00:12:19.194
 Below about one and a half multiples, small errors in current give large errors in time.
 
-00:10:48.197 --> 00:10:51.546
+00:12:20.534 --> 00:12:23.883
 Instantaneous units have no intentional delay.
 
-00:10:51.786 --> 00:10:55.434
+00:12:24.123 --> 00:12:27.771
 In the clapper unit, a magnet attracts a hinged armature.
 
-00:10:55.674 --> 00:10:57.295
+00:12:28.011 --> 00:12:29.633
 It is simple and cheap.
 
-00:10:57.875 --> 00:11:01.459
+00:12:30.213 --> 00:12:33.797
 In the plunger unit, a rod is pulled into a solenoid.
 
-00:11:01.699 --> 00:11:07.438
+00:12:34.037 --> 00:12:39.775
 Many AC units will only reset when the current falls to about sixty percent of pickup.
 
-00:11:08.018 --> 00:11:11.636
+00:12:40.355 --> 00:12:43.973
 For a fault detector that has to reset quickly, use a
 
-00:11:11.636 --> 00:11:15.869
+00:12:43.973 --> 00:12:48.206
 high dropout design, which resets at ninety percent or higher.
 
-00:11:16.449 --> 00:11:21.611
+00:12:48.786 --> 00:12:53.949
 The induction cup is a small two-phase motor with a light aluminum cylinder.
 
-00:11:21.851 --> 00:11:26.263
+00:12:54.189 --> 00:12:58.600
 It is fast, responds little to DC offset, and accepts several
 
-00:11:26.263 --> 00:11:30.385
+00:12:58.600 --> 00:13:02.722
 inputs, so that it can sense direction and even distance.
 
-00:11:30.965 --> 00:11:34.591
-Example: pickup of twenty amps with a sixty percent reset.
+00:13:03.302 --> 00:13:08.507
+Example: a unit picks up at twenty amps, and resets at sixty percent of pickup.
 
-00:11:34.831 --> 00:11:40.165
-After the fault, if load is still fourteen amps secondary, that unit stays closed.
+00:13:08.747 --> 00:13:11.478
+Sixty percent of twenty is twelve amps.
 
-00:11:40.405 --> 00:11:42.090
+00:13:11.718 --> 00:13:18.950
+If load after the fault is still fourteen amps secondary, that is above twelve, so the unit stays closed.
+
+00:13:19.190 --> 00:13:20.875
 An easy thing to miss.
 
-00:11:43.430 --> 00:11:47.568
+00:13:22.215 --> 00:13:26.353
 A cup with two different windings senses direction: one carries
 
-00:11:47.568 --> 00:11:51.771
+00:13:26.353 --> 00:13:30.557
 the operating current, the other a reference voltage or current.
 
-00:11:52.011 --> 00:11:54.614
+00:13:30.797 --> 00:13:33.399
 We met its characteristic in chapter three.
 
-00:11:55.194 --> 00:12:00.409
+00:13:33.979 --> 00:13:39.194
 These units are very sensitive, and normal load also has a direction, so they are
 
-00:12:00.409 --> 00:12:06.010
+00:13:39.194 --> 00:13:44.795
 combined with an overcurrent or distance unit that determines whether there is a fault.
 
-00:12:06.590 --> 00:12:10.820
+00:13:45.375 --> 00:13:49.606
 Set at another angle, the same unit becomes a power relay, for
 
-00:12:10.820 --> 00:12:14.846
+00:13:49.606 --> 00:13:53.631
 example to detect a generator that has turned into a motor.
 
-00:12:15.426 --> 00:12:21.506
+00:13:54.211 --> 00:14:00.291
 The polar unit is a DC relay with a permanent magnet that gives it a preferred direction.
 
-00:12:21.746 --> 00:12:26.738
+00:14:00.531 --> 00:14:05.523
 It is fed from AC quantities through a rectifier, and needs very little energy.
 
-00:12:27.318 --> 00:12:33.803
+00:14:06.103 --> 00:14:12.589
 With one operating coil and one restraint coil, it makes a very nice percentage differential unit.
 
-00:12:35.143 --> 00:12:36.765
+00:14:13.929 --> 00:14:15.550
 Now the distance relay.
 
-00:12:37.005 --> 00:12:40.932
+00:14:15.790 --> 00:14:19.718
 For a solid fault on a line, voltage at the relay divided
 
-00:12:40.932 --> 00:12:44.791
+00:14:19.718 --> 00:14:23.577
 by current is the impedance of the line up to the fault.
 
-00:12:45.031 --> 00:12:47.271
+00:14:23.817 --> 00:14:26.057
 And that is proportional to distance.
 
-00:12:47.851 --> 00:12:50.134
+00:14:26.637 --> 00:14:28.919
 The first design was a balanced beam.
 
-00:12:50.374 --> 00:12:53.702
+00:14:29.159 --> 00:14:32.487
 Current pulls one end down, voltage the other end.
 
-00:12:54.282 --> 00:12:57.482
-At a certain point on the line, the two are in balance.
+00:14:33.067 --> 00:14:38.593
+At a certain point on the line, a fraction n of its length away, the two are in balance.
 
-00:12:57.722 --> 00:13:03.333
+00:14:38.833 --> 00:14:44.443
 If the fault is closer, current is higher and voltage is lower, so it tips toward trip.
 
-00:13:03.573 --> 00:13:05.962
+00:14:44.683 --> 00:14:47.073
 If it is farther, it tips the other way.
 
-00:13:06.542 --> 00:13:10.851
-Example: a twenty-four ohm line with reach set to ninety percent.
+00:14:47.653 --> 00:14:48.677
+Example.
 
-00:13:11.091 --> 00:13:14.611
-A fault gives thirty kilovolts and twenty-five hundred amps.
+00:14:48.917 --> 00:14:50.111
+First the reach.
 
-00:13:14.851 --> 00:13:19.609
-That is twelve ohms: exactly half way down the line, inside our reach.
+00:14:50.351 --> 00:14:54.263
+The line is twenty-four ohms, and the balance point is set
 
-00:13:20.189 --> 00:13:25.189
+00:14:54.263 --> 00:14:58.714
+at ninety percent, so the relay reaches twenty-one point six ohms.
+
+00:14:59.294 --> 00:15:00.766
+Then a fault occurs.
+
+00:15:01.006 --> 00:15:04.953
+The relay measures thirty kilovolts and twenty-five hundred amps.
+
+00:15:05.193 --> 00:15:07.753
+Voltage over current is twelve ohms.
+
+00:15:07.993 --> 00:15:10.361
+That is less than the reach, so it trips.
+
+00:15:10.601 --> 00:15:15.955
+And twelve of twenty-four ohms means that the fault is exactly half way down the line.
+
+00:15:16.535 --> 00:15:21.536
 If phase to phase voltages and differences of phase currents are used, the
 
-00:13:25.189 --> 00:13:31.879
+00:15:21.536 --> 00:15:28.226
 relay measures the same distance for three-phase, phase to phase, and double-line-to-ground faults.
 
-00:13:32.119 --> 00:13:36.685
+00:15:28.466 --> 00:15:33.031
 And whether the source is strong or weak, V over I remains the same.
 
-00:13:36.925 --> 00:13:40.509
+00:15:33.271 --> 00:15:36.855
 This is the great advantage over an overcurrent relay.
 
-00:13:41.849 --> 00:13:45.582
+00:15:38.195 --> 00:15:41.929
 We draw what a distance relay does in the R X diagram.
 
-00:13:45.822 --> 00:13:47.934
+00:15:42.169 --> 00:15:44.281
 The relay sits at the origin.
 
-00:13:48.174 --> 00:13:52.334
+00:15:44.521 --> 00:15:48.681
 If measured impedance falls into the shape, the unit operates.
 
-00:13:52.574 --> 00:13:55.625
+00:15:48.921 --> 00:15:51.971
 The first shape is a circle around the origin.
 
-00:13:55.865 --> 00:14:01.091
+00:15:52.211 --> 00:15:57.438
 It sees equally far in all directions, so it needs a separate directional unit.
 
-00:14:01.671 --> 00:14:06.365
+00:15:58.018 --> 00:16:02.711
 The mho circle passes through the origin, so it is directional by itself.
 
-00:14:06.945 --> 00:14:11.681
-If we shift it so that the origin is included, we get the offset mho.
+00:16:03.291 --> 00:16:05.169
+Now to a practical limit.
 
-00:14:11.921 --> 00:14:15.846
-It works for faults right at the relay, where voltage is zero.
+00:16:05.409 --> 00:16:10.721
+The relay divides voltage by current all the time, also when there is no fault.
 
-00:14:16.426 --> 00:14:19.071
-The lens and the blinders are narrow shapes.
+00:16:10.961 --> 00:16:15.633
+So load looks like an impedance too, and the circle has to stay clear of it.
 
-00:14:19.311 --> 00:14:22.625
-They keep load out on long lines, and are used to
+00:16:16.213 --> 00:16:19.733
+The load impedance is phase voltage over load current.
 
-00:14:22.625 --> 00:14:26.885
-detect loss of synchronism, as we will see in chapter fourteen.
+00:16:19.973 --> 00:16:22.981
+The higher the load, the closer to the origin.
 
-00:14:27.465 --> 00:14:30.345
-The reactance unit is a horizontal line.
-
-00:14:30.585 --> 00:14:34.574
-It measures only X, so arc resistance does not matter.
-
-00:14:34.814 --> 00:14:39.339
-But it also operates for load and for faults behind the relay, so it
-
-00:14:39.339 --> 00:14:43.731
-is very trigger happy and must always be supervised by a mho unit.
-
-00:14:45.071 --> 00:14:50.618
-Load also appears as an impedance: the higher the load, the closer to the origin.
-
-00:14:50.858 --> 00:14:58.474
+00:16:23.221 --> 00:16:30.837
 And load lies near the R axis, while faults lie near the line angle, some seventy-five or eighty degrees up.
 
-00:14:59.054 --> 00:15:05.091
+00:16:31.417 --> 00:16:34.062
+The lens and the blinders are narrow shapes.
+
+00:16:34.302 --> 00:16:37.615
+They keep load out on long lines, and are used to
+
+00:16:37.615 --> 00:16:41.875
+detect loss of synchronism, as we will see in chapter fourteen.
+
+00:16:42.455 --> 00:16:45.335
+The reactance unit is a horizontal line.
+
+00:16:45.575 --> 00:16:49.565
+It measures only X, so arc resistance does not matter.
+
+00:16:49.805 --> 00:16:54.330
+But it also operates for load and for faults behind the relay, so it
+
+00:16:54.330 --> 00:16:58.722
+is very trigger happy and must always be supervised by a mho unit.
+
+00:17:00.062 --> 00:17:04.499
+The relay divides voltage by current, whether there is a fault or not.
+
+00:17:04.739 --> 00:17:10.542
+So load also appears as an impedance: the higher the load, the closer to the origin.
+
+00:17:10.782 --> 00:17:18.099
+Load lies near the R axis, while faults lie near the line angle, some seventy-five or eighty degrees up.
+
+00:17:18.679 --> 00:17:24.717
 The reach of a mho circle at any angle is the set reach times the cosine of the angle difference.
 
-00:15:05.671 --> 00:15:08.594
+00:17:25.297 --> 00:17:28.219
 How far can we set it before load gets in?
 
-00:15:08.834 --> 00:15:15.575
+00:17:28.459 --> 00:17:31.083
+Step one: turn the load into an impedance.
+
+00:17:31.323 --> 00:17:38.065
 Suppose the maximum load is four amps secondary at one hundred twenty volts, thirty degrees lagging.
 
-00:15:15.815 --> 00:15:18.930
+00:17:38.305 --> 00:17:41.419
 The load impedance is seventeen point three ohms.
 
-00:15:19.510 --> 00:15:25.450
-The largest reach along a seventy-five degree line is seventeen point three divided
+00:17:41.999 --> 00:17:47.994
+Step two: let the circle just touch that load point, and solve the cosine rule for the reach.
 
-00:15:25.450 --> 00:15:30.817
-by the cosine of forty-five degrees: twenty-four and a half ohms secondary.
+00:17:48.234 --> 00:17:52.920
+Seventeen point three divided by the cosine of forty-five degrees
 
-00:15:31.397 --> 00:15:36.278
-Converted to primary with the VT ratio over the CT ratio, that
+00:17:52.920 --> 00:17:57.173
+gives twenty-four and a half ohms secondary along the line.
 
-00:15:36.278 --> 00:15:41.317
-is two hundred four ohms, or about two hundred fifty-five miles.
+00:17:57.753 --> 00:18:00.227
+Step three: convert to primary ohms.
 
-00:15:41.557 --> 00:15:48.341
+00:18:00.467 --> 00:18:07.657
+Multiply by the VT ratio, two thousand, and divide by the CT ratio, two hundred forty.
+
+00:18:07.897 --> 00:18:09.945
+That is two hundred four ohms.
+
+00:18:10.185 --> 00:18:15.497
+At zero point eight ohms per mile, it is about two hundred fifty-five miles.
+
+00:18:15.737 --> 00:18:22.521
 So on short lines, load is no issue, while a remote zone three on a long line may be in danger.
 
-00:15:48.921 --> 00:15:52.057
-That load is three hundred eighty-two megavolt-amps.
+00:18:23.101 --> 00:18:24.850
+And how much load is that?
 
-00:15:52.297 --> 00:15:55.510
+00:18:25.090 --> 00:18:29.079
+Four amps secondary is nine hundred sixty amps primary.
+
+00:18:29.319 --> 00:18:33.350
+Root three times two hundred thirty kilovolts, times zero
+
+00:18:33.350 --> 00:18:38.087
+point nine six kiloamps, is three hundred eighty-two megavolt-amps.
+
+00:18:38.327 --> 00:18:41.540
 Notice the beauty of it: the relay can trip for fault
 
-00:15:55.510 --> 00:15:59.571
+00:18:41.540 --> 00:18:45.602
 currents smaller than load current, because the angle is different.
 
-00:16:00.911 --> 00:16:03.429
+00:18:46.942 --> 00:18:49.459
 Protecting a line takes at least two zones.
 
-00:16:03.669 --> 00:16:08.213
+00:18:49.699 --> 00:18:54.243
 Zone one has no delay, and is set to about ninety percent of the line.
 
-00:16:08.453 --> 00:16:14.789
+00:18:54.483 --> 00:19:00.819
 The last ten percent is a safety margin for CT, VT, line data and relay errors.
 
-00:16:15.369 --> 00:16:20.806
+00:19:01.399 --> 00:19:06.837
 Zone two extends beyond the end: usually one hundred twenty to one hundred
 
-00:16:20.806 --> 00:16:25.289
+00:19:06.837 --> 00:19:11.319
 fifty percent, with a delay so that relays at H can go first.
 
-00:16:25.529 --> 00:16:27.747
+00:19:11.559 --> 00:19:13.778
 It covers the rest of the line for sure.
 
-00:16:28.327 --> 00:16:32.573
+00:19:14.358 --> 00:19:18.603
 Zone three may provide backup for the next line, with a longer delay.
 
-00:16:32.813 --> 00:16:37.634
+00:19:18.843 --> 00:19:23.665
 In pilot schemes it is often turned around, to see faults behind the relay.
 
-00:16:38.214 --> 00:16:39.409
+00:19:24.245 --> 00:19:25.439
 An example.
 
-00:16:39.649 --> 00:16:42.827
+00:19:25.679 --> 00:19:28.858
 Our line is ten ohms, and the next is thirty.
 
-00:16:43.067 --> 00:16:44.753
-Zone one is nine ohms.
+00:19:29.098 --> 00:19:32.447
+Zone one is ninety percent of ten: nine ohms.
 
-00:16:44.993 --> 00:16:51.200
-Zone two is fifteen ohms, reaching seventeen percent into the next line, far short of the
+00:19:32.687 --> 00:19:36.805
+Zone two is one hundred fifty percent of ten: fifteen ohms.
 
-00:16:51.200 --> 00:16:56.641
-end of the next line's zone one, so that equal zone two times do not conflict.
+00:19:37.385 --> 00:19:40.457
+How far does zone two reach into the next line?
 
-00:16:57.981 --> 00:16:59.837
+00:19:40.697 --> 00:19:46.606
+Fifteen minus our own ten leaves five ohms, and five of thirty is seventeen percent.
+
+00:19:46.846 --> 00:19:53.267
+That is far short of the end of the next line's zone one, so equal zone two times do not conflict.
+
+00:19:54.607 --> 00:19:56.463
 How is a mho circle made?
 
-00:17:00.077 --> 00:17:04.279
+00:19:56.703 --> 00:20:00.906
 In the single-phase type, there are three units in each zone, each
 
-00:17:04.279 --> 00:17:08.482
+00:20:00.906 --> 00:20:05.109
 with a phase to phase voltage and the matching current difference.
 
-00:17:09.062 --> 00:17:14.630
+00:20:05.689 --> 00:20:11.257
 The current passes through an air-gap transformer, known as a compensator or transactor.
 
-00:17:14.870 --> 00:17:22.358
+00:20:11.497 --> 00:20:18.985
 It produces a voltage I times Z c, a small model of the voltage drop over the line up to the reach point.
 
-00:17:22.938 --> 00:17:27.695
+00:20:19.565 --> 00:20:24.322
 Subtract the actual voltage and compare the angle with a reference voltage.
 
-00:17:27.935 --> 00:17:30.922
+00:20:24.562 --> 00:20:27.549
 If the angle is less than ninety degrees, trip.
 
-00:17:31.162 --> 00:17:36.687
+00:20:27.789 --> 00:20:33.314
 Drawn in the R X diagram, this rule gives exactly a circle through the origin.
 
-00:17:37.267 --> 00:17:42.281
+00:20:33.894 --> 00:20:38.907
 In a fault between a and b, only the a b unit measures the right distance.
 
-00:17:42.521 --> 00:17:45.294
+00:20:39.147 --> 00:20:41.921
 In a three-phase fault, all three operate.
 
-00:17:45.874 --> 00:17:50.887
+00:20:42.501 --> 00:20:47.514
 For a fault right in front of the relay, voltage is zero and there is no reference.
 
-00:17:51.127 --> 00:17:56.631
+00:20:47.754 --> 00:20:53.258
 So use memory of the voltage before the fault, or the voltage of a healthy phase.
 
-00:17:56.871 --> 00:18:00.093
+00:20:53.498 --> 00:20:56.719
 This also widens the circle for arc resistance.
 
-00:18:01.433 --> 00:18:04.505
+00:20:58.059 --> 00:21:01.131
 The polyphase type is different, and quite clever.
 
-00:18:04.745 --> 00:18:09.742
+00:21:01.371 --> 00:21:06.369
 Rather than three circles, it uses one unit that looks at the phase
 
-00:18:09.742 --> 00:18:14.665
+00:21:06.369 --> 00:21:11.291
 order of three compensated voltages, which I will call x, y and z.
 
-00:18:15.245 --> 00:18:18.338
+00:21:11.871 --> 00:21:14.965
 Again, a model of the line drop is subtracted.
 
-00:18:18.578 --> 00:18:24.765
+00:21:15.205 --> 00:21:21.391
 If the fault is beyond the reach, the three voltages keep their normal order: x, y, z.
 
-00:18:25.005 --> 00:18:27.287
+00:21:21.631 --> 00:21:23.914
 A small motor turns toward open.
 
-00:18:27.867 --> 00:18:32.390
+00:21:24.494 --> 00:21:29.017
 If the fault is right at the reach, the triangle has no area: no torque.
 
-00:18:32.630 --> 00:18:34.209
+00:21:29.257 --> 00:21:30.835
 That is the balance point.
 
-00:18:34.789 --> 00:18:38.693
+00:21:31.415 --> 00:21:35.319
 If the fault is nearer, we subtract more than the real voltage.
 
-00:18:38.933 --> 00:18:42.879
+00:21:35.559 --> 00:21:39.506
 The phasor flips over, and the order reverses: x, z, y.
 
-00:18:43.119 --> 00:18:44.975
+00:21:39.746 --> 00:21:41.602
 This is negative sequence.
 
-00:18:45.215 --> 00:18:47.413
+00:21:41.842 --> 00:21:44.039
 The motor turns the other way and trips.
 
-00:18:47.993 --> 00:18:53.539
+00:21:44.619 --> 00:21:50.166
 For three-phase faults, modifying all phases equally would only shrink the triangle.
 
-00:18:53.779 --> 00:19:00.051
+00:21:50.406 --> 00:21:56.678
 So one phase alone is compensated, with a factor of one and a half to allow for zero sequence.
 
-00:19:00.631 --> 00:19:04.761
+00:21:57.258 --> 00:22:01.388
 The phase to phase unit responds only to unbalance, so that
 
-00:19:04.761 --> 00:19:09.101
+00:22:01.388 --> 00:22:05.727
 balanced load, however heavy, and power swings do not trip it.
 
-00:19:09.341 --> 00:19:12.562
+00:22:05.967 --> 00:22:09.189
 It keeps its reach through wye delta transformers too.
 
-00:19:13.902 --> 00:19:18.945
-Ground faults cause difficulty, because zero-sequence current flows through
+00:22:10.529 --> 00:22:12.534
+Ground faults cause difficulty.
 
-00:19:18.945 --> 00:19:22.307
-a different impedance, about three times as large.
+00:22:12.774 --> 00:22:16.934
+The relay would like to divide the phase voltage by the phase current.
 
-00:19:22.547 --> 00:19:27.219
-Simply dividing phase voltage by phase current gives the wrong answer.
+00:22:17.174 --> 00:22:22.419
+But zero-sequence current flows through a different impedance, about three times
 
-00:19:27.799 --> 00:19:29.335
+00:22:22.419 --> 00:22:26.091
+as large, so the simple division gives the wrong answer.
+
+00:22:26.331 --> 00:22:27.846
+Let us see how wrong.
+
+00:22:28.426 --> 00:22:29.962
 Here is an example.
 
-00:19:29.575 --> 00:19:36.381
-A fault sixty percent down a line with twenty ohms of positive sequence, and sixty of zero sequence.
+00:22:30.202 --> 00:22:33.803
+A fault sixty percent down a line, with twenty ohms
 
-00:19:36.621 --> 00:19:39.522
+00:22:33.803 --> 00:22:38.181
+of positive and negative sequence, and sixty of zero sequence.
+
+00:22:38.421 --> 00:22:41.322
 Each sequence current is one thousand amps.
 
-00:19:40.102 --> 00:19:45.670
-The phase voltage at the relay is sixty percent of the three drops: sixty kilovolts.
+00:22:41.902 --> 00:22:47.470
+Step one: the voltage at the relay is the sum of the three sequence drops up to the fault.
 
-00:19:45.910 --> 00:19:48.321
-The phase current is three thousand amps.
+00:22:47.710 --> 00:22:54.643
+Sixty percent of twenty, plus twenty, plus sixty ohms, times one thousand amps: sixty kilovolts.
 
-00:19:48.901 --> 00:19:52.314
-Dividing them gives twenty ohms: the end of the line.
+00:22:55.223 --> 00:23:00.919
+Step two: the phase current is the sum of the three sequence currents, three thousand amps.
 
-00:19:52.554 --> 00:19:54.538
-But the fault is at sixty percent.
+00:23:01.499 --> 00:23:02.971
+Step three: divide.
 
-00:19:54.778 --> 00:19:56.975
+00:23:03.211 --> 00:23:08.011
+Sixty thousand over three thousand gives twenty ohms, the end of the line.
+
+00:23:08.251 --> 00:23:11.217
+But the fault is at sixty percent, twelve ohms.
+
+00:23:11.457 --> 00:23:13.654
 The relay would underreach badly.
 
-00:19:58.315 --> 00:20:00.363
+00:23:14.994 --> 00:23:17.042
 There are two traditional corrections.
 
-00:20:00.603 --> 00:20:05.019
-The more common one adds a certain amount of zero-sequence current.
+00:23:17.282 --> 00:23:22.030
+The more common one adds a certain amount of zero-sequence current to the
 
-00:20:05.599 --> 00:20:09.737
+00:23:22.030 --> 00:23:26.583
+phase current, so that the larger drop is matched by a larger current.
+
+00:23:27.163 --> 00:23:31.301
 Divide by phase current plus m times I zero, where m is
 
-00:20:09.737 --> 00:20:15.455
+00:23:31.301 --> 00:23:37.019
 the difference between zero and positive impedance, divided by the positive.
 
-00:20:16.035 --> 00:20:17.785
-In our case m is two.
+00:23:37.599 --> 00:23:39.029
+Take the same fault.
 
-00:20:18.025 --> 00:20:22.099
+00:23:39.269 --> 00:23:42.639
+First m: sixty minus twenty, over twenty, is two.
+
+00:23:42.879 --> 00:23:47.914
+Then the current: three thousand, plus two times one thousand, is five thousand.
+
+00:23:48.154 --> 00:23:52.229
 Sixty thousand divided by five thousand is twelve ohms.
 
-00:20:22.339 --> 00:20:24.174
+00:23:52.469 --> 00:23:54.303
 Exactly the right distance.
 
-00:20:24.754 --> 00:20:29.164
+00:23:54.883 --> 00:23:59.293
 The other correction subtracts the positive and negative sequence
 
-00:20:29.164 --> 00:20:32.285
+00:23:59.293 --> 00:24:02.414
 drops from the voltage, and divides by I zero.
 
-00:20:32.865 --> 00:20:34.315
+00:24:02.994 --> 00:24:04.445
 Two errors remain.
 
-00:20:34.555 --> 00:20:41.126
+00:24:04.685 --> 00:24:11.255
 First, resistance in the fault, which appears larger because the other end also feeds current through it.
 
-00:20:41.706 --> 00:20:46.399
+00:24:11.835 --> 00:24:16.529
 Second, a parallel line induces zero-sequence voltage in ours.
 
-00:20:46.639 --> 00:20:52.271
+00:24:16.769 --> 00:24:22.401
 The relay may be given that current as a correction, or we simply allow for it in the settings.
 
-00:20:52.851 --> 00:20:59.123
+00:24:22.981 --> 00:24:29.253
 One more design uses the fact that at the fault, the sum of the three sequence voltages is zero.
 
-00:20:59.363 --> 00:21:04.846
+00:24:29.493 --> 00:24:34.975
 It compares modified V zero with the sum of the modified V one and V two.
 
-00:21:05.086 --> 00:21:08.734
+00:24:35.215 --> 00:24:38.863
 Inside the reach, V zero is larger, and it trips.
 
-00:21:08.974 --> 00:21:11.406
+00:24:39.103 --> 00:24:41.535
 One unit serves all three phases.
 
-00:21:12.746 --> 00:21:14.922
+00:24:42.875 --> 00:24:45.051
 Now let us open a modern relay.
 
-00:21:15.162 --> 00:21:18.426
+00:24:45.291 --> 00:24:48.555
 Small transformers isolate and scale the signals.
 
-00:21:18.666 --> 00:21:21.631
+00:24:48.795 --> 00:24:51.761
 A low-pass filter removes high frequencies.
 
-00:21:21.871 --> 00:21:25.967
+00:24:52.001 --> 00:24:56.097
 Sample-and-hold circuits freeze all signals at the same instant.
 
-00:21:26.207 --> 00:21:29.341
+00:24:56.337 --> 00:24:59.470
 A multiplexer hands them over one at a time to
 
-00:21:29.341 --> 00:21:33.973
+00:24:59.470 --> 00:25:04.102
 the converter, with adjustable gain, and the processor gets numbers.
 
-00:21:34.553 --> 00:21:39.566
-With thirty-two samples per cycle, there is one sample every half millisecond.
+00:25:04.682 --> 00:25:06.410
+How many numbers is that?
 
-00:21:39.806 --> 00:21:43.539
-The filter has to block everything above half the sampling rate.
+00:25:06.650 --> 00:25:11.726
+With thirty-two samples in each cycle, and sixty cycles in a second, there
 
-00:21:43.779 --> 00:21:47.982
+00:25:11.726 --> 00:25:17.146
+are nineteen hundred twenty samples a second, one about every half millisecond.
+
+00:25:17.386 --> 00:25:22.933
+The filter has to block everything above half the sampling rate, nine hundred sixty hertz.
+
+00:25:23.173 --> 00:25:27.375
 Otherwise, high frequencies would appear disguised as low ones.
 
-00:21:48.222 --> 00:21:49.801
+00:25:27.615 --> 00:25:29.194
 This is called aliasing.
 
-00:21:50.381 --> 00:21:54.643
+00:25:29.774 --> 00:25:34.036
 The program then calculates phasors from one cycle of samples,
 
-00:21:54.643 --> 00:21:58.423
+00:25:34.036 --> 00:25:37.817
 which filters out harmonics, and most of the DC offset.
 
-00:21:59.003 --> 00:22:01.499
+00:25:38.397 --> 00:25:40.893
 After that, everything is arithmetic.
 
-00:22:01.739 --> 00:22:06.305
+00:25:41.133 --> 00:25:45.698
 Curves, slopes, circles and sequence components are just formulas.
 
-00:22:06.545 --> 00:22:09.681
+00:25:45.938 --> 00:25:49.074
 This is why one box can contain thirty functions.
 
-00:22:10.261 --> 00:22:13.674
+00:25:49.654 --> 00:25:53.067
 It also makes shapes possible that were difficult before.
 
-00:22:13.914 --> 00:22:17.680
+00:25:53.307 --> 00:25:57.073
 The quadrilateral has a separate setting for X and R, so on
 
-00:22:17.680 --> 00:22:21.573
+00:25:57.073 --> 00:26:00.966
 a short line you can allow plenty of room for arc resistance.
 
-00:22:22.913 --> 00:22:25.707
+00:26:02.306 --> 00:26:05.101
 To close, what did the digital relay change?
 
-00:22:25.947 --> 00:22:31.888
+00:26:05.341 --> 00:26:11.281
 A lot: many functions, event reports, fault location, communication, programmable
 
-00:22:31.888 --> 00:22:35.995
+00:26:11.281 --> 00:26:15.389
 logic, self testing and very low burden, for less money.
 
-00:22:36.575 --> 00:22:38.325
+00:26:15.969 --> 00:26:17.718
 It also brought new risks.
 
-00:22:38.565 --> 00:22:40.570
+00:26:17.958 --> 00:26:19.963
 There can be a thousand settings.
 
-00:22:40.810 --> 00:22:42.133
+00:26:20.203 --> 00:26:21.526
 Firmware changes.
 
-00:22:42.373 --> 00:22:43.738
+00:26:21.766 --> 00:26:23.131
 Security matters.
 
-00:22:43.978 --> 00:22:48.586
+00:26:23.371 --> 00:26:27.979
 And one failure can remove many functions at once, so use two relays.
 
-00:22:49.166 --> 00:22:51.107
+00:26:28.559 --> 00:26:30.501
 But the principles did not change.
 
-00:22:51.347 --> 00:22:58.067
+00:26:30.741 --> 00:26:37.461
 The same differential, overcurrent and distance ideas, the same CTs and the same zone problem.
 
-00:22:58.307 --> 00:23:04.473
+00:26:37.701 --> 00:26:43.866
 Our example calculations are valid for a relay from nineteen forty and for one from today.
 
-00:23:05.813 --> 00:23:07.029
+00:26:45.206 --> 00:26:46.422
 Let us sum up.
 
-00:23:07.269 --> 00:23:13.093
+00:26:46.662 --> 00:26:52.486
 Use differential protection wherever you can compare the ends, with restraint for security.
 
-00:23:13.673 --> 00:23:18.814
+00:26:53.066 --> 00:26:58.207
 At the edge of a zone without communication, only time provides selectivity.
 
-00:23:19.394 --> 00:23:25.303
+00:26:58.787 --> 00:27:04.697
 Overcurrent settings go above load and below the smallest fault, with margin on both sides.
 
-00:23:25.883 --> 00:23:30.107
+00:27:05.277 --> 00:27:09.501
 Distance relays measure impedance, independent of source strength.
 
-00:23:30.347 --> 00:23:33.355
+00:27:09.741 --> 00:27:12.749
 Ground units need zero-sequence compensation.
 
-00:23:33.935 --> 00:23:38.202
+00:27:13.329 --> 00:27:17.595
 For practice: a mho unit is set at twelve ohms and eighty degrees.
 
-00:23:38.442 --> 00:23:41.770
+00:27:17.835 --> 00:27:21.163
 How far does it reach for a load at thirty-five degrees?
 
-00:23:42.010 --> 00:23:46.127
+00:27:21.403 --> 00:27:25.521
 Twelve times the cosine of forty-five: eight and a half ohms.
 
-00:23:46.367 --> 00:23:50.608
+00:27:25.761 --> 00:27:30.001
 In chapter seven, we ask how the neutral should be grounded, because
 
-00:23:50.608 --> 00:23:54.474
+00:27:30.001 --> 00:27:33.867
 that decides how much ground fault current there is to detect.

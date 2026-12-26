@@ -19,28 +19,42 @@
   ]
  },
  {
-  "t": 131.55,
+  "t": 121.07,
+  "title": "Three-terminal line: the loadability check",
+  "sections": [
+   "16.1"
+  ]
+ },
+ {
+  "t": 166.18,
   "title": "A strong and a weak terminal at 345 kV: the question",
   "sections": [
    "16.2"
   ]
  },
  {
-  "t": 166.99,
+  "t": 201.62,
   "title": "A strong and a weak terminal at 345 kV: the solution",
   "sections": [
    "16.2"
   ]
  },
  {
-  "t": 227.25,
+  "t": 241.37,
+  "title": "A strong and a weak terminal: settings and load limits",
+  "sections": [
+   "16.2"
+  ]
+ },
+ {
+  "t": 291.75,
   "title": "What to do at the weak terminal",
   "sections": [
    "16.2"
   ]
  },
  {
-  "t": 277.27,
+  "t": 341.78,
   "title": "What to remember from these problems",
   "sections": []
  }

@@ -40,7 +40,7 @@
   ]
  },
  {
-  "t": 277.63,
+  "t": 285.21,
   "title": "Directional comparison unblocking (DCUB)",
   "sections": [
    "13.5",
@@ -48,7 +48,7 @@
   ]
  },
  {
-  "t": 325.88,
+  "t": 333.46,
   "title": "DCUB: channel failure and faults",
   "sections": [
    "13.5.2",
@@ -57,7 +57,7 @@
   ]
  },
  {
-  "t": 372.17,
+  "t": 379.74,
   "title": "Overreaching transfer trip (POTT)",
   "sections": [
    "13.6",
@@ -66,7 +66,7 @@
   ]
  },
  {
-  "t": 429.59,
+  "t": 437.17,
   "title": "Underreaching transfer trip (PUTT) and zone acceleration",
   "sections": [
    "13.7",
@@ -74,7 +74,7 @@
   ]
  },
  {
-  "t": 486.8,
+  "t": 494.38,
   "title": "Four schemes compared",
   "sections": [
    "13.4",
@@ -84,21 +84,21 @@
   ]
  },
  {
-  "t": 522.46,
+  "t": 530.04,
   "title": "Pilot wire relaying",
   "sections": [
    "13.8"
   ]
  },
  {
-  "t": 597.81,
+  "t": 605.39,
   "title": "Phase comparison over tones or fiber",
   "sections": [
    "13.9"
   ]
  },
  {
-  "t": 643.67,
+  "t": 651.25,
   "title": "Phase comparison: external and internal",
   "sections": [
    "13.9.1",
@@ -106,35 +106,35 @@
   ]
  },
  {
-  "t": 705.54,
+  "t": 720.01,
   "title": "Segregated phase comparison",
   "sections": [
    "13.10"
   ]
  },
  {
-  "t": 747.23,
+  "t": 761.71,
   "title": "Single-pole tripping",
   "sections": [
    "13.11"
   ]
  },
  {
-  "t": 807.07,
+  "t": 821.54,
   "title": "Directional wave comparison",
   "sections": [
    "13.12"
   ]
  },
  {
-  "t": 864.2,
+  "t": 881.47,
   "title": "Digital current differential: the idea",
   "sections": [
    "13.13"
   ]
  },
  {
-  "t": 903.78,
+  "t": 921.05,
   "title": "Enhancement 1: current reversal and transient blocking",
   "sections": [
    "13.14",
@@ -142,7 +142,7 @@
   ]
  },
  {
-  "t": 959.61,
+  "t": 976.88,
   "title": "Enhancement 2: weak infeed, and an open breaker",
   "sections": [
    "13.14.2",
@@ -150,14 +150,14 @@
   ]
  },
  {
-  "t": 1009.5,
+  "t": 1026.77,
   "title": "Transfer trip of remote breakers",
   "sections": [
    "13.15"
   ]
  },
  {
-  "t": 1052.47,
+  "t": 1069.74,
   "title": "Power-line carrier in detail",
   "sections": [
    "13.16",
@@ -165,7 +165,7 @@
   ]
  },
  {
-  "t": 1106.45,
+  "t": 1126.8,
   "title": "Wires: audio tones and 60 Hz",
   "sections": [
    "13.16.2",
@@ -173,14 +173,14 @@
   ]
  },
  {
-  "t": 1134.98,
+  "t": 1155.33,
   "title": "Digital channels",
   "sections": [
    "13.16.4"
   ]
  },
  {
-  "t": 1194.43,
+  "t": 1218.99,
   "title": "Line current differential: how it works",
   "sections": [
    "13.17",
@@ -188,7 +188,7 @@
   ]
  },
  {
-  "t": 1243.5,
+  "t": 1269.93,
   "title": "Problem 1: time alignment",
   "sections": [
    "13.17.2",
@@ -196,28 +196,28 @@
   ]
  },
  {
-  "t": 1301.99,
+  "t": 1345.64,
   "title": "Problem 2: CT saturation and breaker-and-a-half",
   "sections": [
    "13.17.2.2"
   ]
  },
  {
-  "t": 1344.6,
+  "t": 1388.25,
   "title": "Problem 3: high-resistance faults under heavy load",
   "sections": [
    "13.17.2.3"
   ]
  },
  {
-  "t": 1387.43,
+  "t": 1437.92,
   "title": "Problem 4: charging current",
   "sections": [
    "13.17.2.4"
   ]
  },
  {
-  "t": 1423.59,
+  "t": 1479.64,
   "title": "Remedy 1: sequence elements for sensitivity",
   "sections": [
    "13.17.3",
@@ -225,7 +225,7 @@
   ]
  },
  {
-  "t": 1471.53,
+  "t": 1527.59,
   "title": "Remedy 2 and 3: time and saturation",
   "sections": [
    "13.17.3.2",
@@ -233,56 +233,56 @@
   ]
  },
  {
-  "t": 1508.87,
+  "t": 1564.92,
   "title": "Remedy 4: charging current compensation",
   "sections": [
    "13.17.3.4"
   ]
  },
  {
-  "t": 1550.01,
+  "t": 1606.06,
   "title": "Current ratio: the alpha plane",
   "sections": [
    "13.17.3.5"
   ]
  },
  {
-  "t": 1624.87,
+  "t": 1680.92,
   "title": "Applying line differential",
   "sections": [
    "13.17.4"
   ]
  },
  {
-  "t": 1674.18,
+  "t": 1730.23,
   "title": "Experience: the channel is the weak point",
   "sections": [
    "13.18"
   ]
  },
  {
-  "t": 1727.66,
+  "t": 1783.71,
   "title": "Summary: which one?",
   "sections": [
    "13.19"
   ]
  },
  {
-  "t": 1773.85,
+  "t": 1829.9,
   "title": "Appendix: dangers for pilot wires, 1: induction",
   "sections": [
    "A13.1"
   ]
  },
  {
-  "t": 1834.01,
+  "t": 1890.07,
   "title": "Appendix: dangers for pilot wires, 2: station ground rise",
   "sections": [
    "A13.1"
   ]
  },
  {
-  "t": 1898.62,
+  "t": 1954.68,
   "title": "What to remember from chapter 13",
   "sections": []
  }

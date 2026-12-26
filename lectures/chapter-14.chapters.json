@@ -19,112 +19,112 @@
   ]
  },
  {
-  "t": 140.27,
+  "t": 152.01,
   "title": "Steady-state stability",
   "sections": [
    "14.3"
   ]
  },
  {
-  "t": 170.92,
+  "t": 182.67,
   "title": "Transient stability: the equal-area picture",
   "sections": [
    "14.4"
   ]
  },
  {
-  "t": 235.81,
+  "t": 247.55,
   "title": "When machines fall out of step",
   "sections": [
    "14.4"
   ]
  },
  {
-  "t": 295.38,
+  "t": 312.76,
   "title": "The swing on the impedance diagram",
   "sections": [
    "14.5"
   ]
  },
  {
-  "t": 351.93,
+  "t": 374.33,
   "title": "Which relays are in danger?",
   "sections": [
    "14.5"
   ]
  },
  {
-  "t": 395.6,
+  "t": 418.0,
   "title": "A swing in real time",
   "sections": [
    "14.5"
   ]
  },
  {
-  "t": 453.49,
+  "t": 475.89,
   "title": "Detecting a swing: it is slow",
   "sections": [
    "14.6"
   ]
  },
  {
-  "t": 514.46,
+  "t": 545.49,
   "title": "Block or trip?",
   "sections": [
    "14.6"
   ]
  },
  {
-  "t": 565.46,
+  "t": 596.49,
   "title": "Automatic reclosing: why it works",
   "sections": [
    "14.7"
   ]
  },
  {
-  "t": 626.76,
+  "t": 659.41,
   "title": "Reclosing on distribution feeders",
   "sections": [
    "14.8"
   ]
  },
  {
-  "t": 689.66,
+  "t": 722.31,
   "title": "Reclosing on transmission lines",
   "sections": [
    "14.9"
   ]
  },
  {
-  "t": 745.34,
+  "t": 777.99,
   "title": "Who closes first? Voltage and synchronism check",
   "sections": [
    "14.9"
   ]
  },
  {
-  "t": 803.87,
+  "t": 840.23,
   "title": "Lines with transformers and reactors",
   "sections": [
    "14.10"
   ]
  },
  {
-  "t": 851.88,
+  "t": 888.24,
   "title": "Automatic synchronizing",
   "sections": [
    "14.11"
   ]
  },
  {
-  "t": 905.58,
+  "t": 948.77,
   "title": "Too much load: the frequency falls",
   "sections": [
    "14.12"
   ]
  },
  {
-  "t": 973.12,
+  "t": 1017.04,
   "title": "Designing the shedding: how much, when",
   "sections": [
    "14.13",
@@ -132,21 +132,21 @@
   ]
  },
  {
-  "t": 1037.93,
+  "t": 1085.76,
   "title": "Load shedding step by step",
   "sections": [
    "14.13.1"
   ]
  },
  {
-  "t": 1082.7,
+  "t": 1135.83,
   "title": "Where is the decision made?",
   "sections": [
    "14.13.2"
   ]
  },
  {
-  "t": 1131.13,
+  "t": 1184.26,
   "title": "The control circuit, and its traps",
   "sections": [
    "14.13.3",
@@ -154,42 +154,42 @@
   ]
  },
  {
-  "t": 1202.12,
+  "t": 1255.25,
   "title": "Industrial plants with their own generators",
   "sections": [
    "14.15"
   ]
  },
  {
-  "t": 1249.66,
+  "t": 1302.79,
   "title": "Voltage collapse",
   "sections": [
    "14.16"
   ]
  },
  {
-  "t": 1322.24,
+  "t": 1382.87,
   "title": "Stopping a voltage collapse",
   "sections": [
    "14.17"
   ]
  },
  {
-  "t": 1377.2,
+  "t": 1442.57,
   "title": "The trip circuit: last link of the chain",
   "sections": [
    "14.18"
   ]
  },
  {
-  "t": 1429.64,
+  "t": 1495.01,
   "title": "The station battery",
   "sections": [
    "14.19"
   ]
  },
  {
-  "t": 1489.86,
+  "t": 1557.83,
   "title": "Auxiliary and lockout relays",
   "sections": [
    "14.20",
@@ -197,14 +197,14 @@
   ]
  },
  {
-  "t": 1547.22,
+  "t": 1615.19,
   "title": "Targets and seal-in",
   "sections": [
    "14.20.2"
   ]
  },
  {
-  "t": 1603.43,
+  "t": 1671.4,
   "title": "Switches, diodes, trip coils",
   "sections": [
    "14.20.3",
@@ -212,35 +212,35 @@
   ]
  },
  {
-  "t": 1651.15,
+  "t": 1719.12,
   "title": "Trip circuit designs",
   "sections": [
    "14.21"
   ]
  },
  {
-  "t": 1714.32,
+  "t": 1786.15,
   "title": "Watching the trip circuit",
   "sections": [
    "14.22"
   ]
  },
  {
-  "t": 1773.31,
+  "t": 1850.21,
   "title": "Special protection schemes",
   "sections": [
    "14.23"
   ]
  },
  {
-  "t": 1828.01,
+  "t": 1904.92,
   "title": "Special schemes in practice",
   "sections": [
    "14.24"
   ]
  },
  {
-  "t": 1877.7,
+  "t": 1954.61,
   "title": "What to remember from chapter 14",
   "sections": []
  }

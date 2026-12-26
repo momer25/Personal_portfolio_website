@@ -15,1532 +15,1682 @@ magnetizing branch that sometimes takes ten times full load current without any 
 00:00:21.499 --> 00:00:24.358
 This lecture shows how to deal with each of these.
 
-00:00:25.698 --> 00:00:33.207
+00:00:25.698 --> 00:00:29.303
+A transformer changes voltage from one level to another.
+
+00:00:29.543 --> 00:00:33.939
+Two or more windings share a magnetic core, and energy passes from
+
+00:00:33.939 --> 00:00:37.735
+one to the other through the flux, at the same frequency.
+
+00:00:38.315 --> 00:00:45.825
 Transformers are found at every level, from five kV A on a pole to a thousand MVA in a station.
 
-00:00:33.447 --> 00:00:36.327
+00:00:46.065 --> 00:00:48.945
 We match the protection to size and importance.
 
-00:00:36.907 --> 00:00:42.945
+00:00:49.525 --> 00:00:55.562
 The most common type is delta-wye, since the delta blocks zero sequence and third harmonics.
 
-00:00:43.185 --> 00:00:48.539
+00:00:55.802 --> 00:01:01.157
 At high voltage we find autotransformers, usually with a delta tertiary.
 
-00:00:49.119 --> 00:00:50.186
+00:01:01.737 --> 00:01:02.803
 What fails?
 
-00:00:50.426 --> 00:00:54.351
+00:01:03.043 --> 00:01:06.969
 Mostly winding insulation, often beginning between turns.
 
-00:00:54.591 --> 00:00:56.511
+00:01:07.209 --> 00:01:09.129
 Then tap changers and bushings.
 
-00:00:57.091 --> 00:01:02.979
+00:01:09.709 --> 00:01:15.597
 And from outside: heavy through faults that shake the windings, overload, and overvoltage.
 
-00:01:03.559 --> 00:01:07.717
+00:01:16.177 --> 00:01:20.335
 As a rule of thumb, small transformers are protected by
 
-00:01:07.717 --> 00:01:12.178
+00:01:20.335 --> 00:01:24.795
 fuses, and those from about ten MVA by differential relays.
 
-00:01:13.518 --> 00:01:19.086
+00:01:26.135 --> 00:01:31.703
 Four things make transformer differential protection harder than generator differential.
 
-00:01:19.326 --> 00:01:24.745
+00:01:31.943 --> 00:01:37.362
 First: magnetizing inrush, a large current that enters on one side only.
 
-00:01:25.325 --> 00:01:30.423
+00:01:37.942 --> 00:01:43.041
 Second: different voltages, therefore different currents and different CT ratios.
 
-00:01:31.003 --> 00:01:38.107
+00:01:43.621 --> 00:01:50.725
 Third: the phase shift of thirty degrees in a delta-wye bank, and zero-sequence current on one side only.
 
-00:01:38.687 --> 00:01:40.330
+00:01:51.305 --> 00:01:52.947
 Fourth: tap changers.
 
-00:01:40.570 --> 00:01:44.197
+00:01:53.187 --> 00:01:56.814
 The ratio itself moves while the relay is in service.
 
-00:01:44.777 --> 00:01:50.579
+00:01:57.394 --> 00:02:03.197
 So slopes are higher, fifteen to sixty percent, and the relay must recognize inrush.
 
-00:01:50.819 --> 00:01:52.163
+00:02:03.437 --> 00:02:04.781
 Let us begin there.
 
-00:01:53.503 --> 00:01:55.402
+00:02:06.121 --> 00:02:08.019
 Flux in the core cannot jump.
 
-00:01:55.642 --> 00:02:00.591
+00:02:08.259 --> 00:02:13.209
 In steady state, flux is at its negative peak when voltage passes zero.
 
-00:02:00.831 --> 00:02:04.356
+00:02:13.449 --> 00:02:16.973
 If we switch on at exactly that moment, and the core
 
-00:02:04.356 --> 00:02:08.490
+00:02:16.973 --> 00:02:21.107
 starts from zero flux, the whole flux wave is shifted upward.
 
-00:02:09.070 --> 00:02:11.353
+00:02:21.687 --> 00:02:23.970
 So flux reaches twice normal peak.
 
-00:02:11.593 --> 00:02:16.393
+00:02:24.210 --> 00:02:29.010
 If there is residual flux of the same sign, up to two point eight times.
 
-00:02:16.633 --> 00:02:18.809
+00:02:29.250 --> 00:02:31.426
 The core is saturated completely.
 
-00:02:19.389 --> 00:02:23.335
+00:02:32.006 --> 00:02:35.953
 Normal exciting current is one or two percent of rated.
 
-00:02:23.575 --> 00:02:30.295
+00:02:36.193 --> 00:02:42.913
 Now we get sharp peaks of many times rated current, all in the same direction, with gaps between them.
 
-00:02:30.875 --> 00:02:34.267
+00:02:43.493 --> 00:02:46.885
 Resistance slowly brings the flux wave back to center.
 
-00:02:34.507 --> 00:02:37.089
+00:02:47.125 --> 00:02:49.706
 In small units this takes a few cycles.
 
-00:02:37.329 --> 00:02:39.846
+00:02:49.946 --> 00:02:52.463
 In large ones it can last many seconds.
 
-00:02:40.426 --> 00:02:47.082
+00:02:53.043 --> 00:02:59.699
 And for the differential relay, this is current going in and none coming out: just like an internal fault.
 
-00:02:48.422 --> 00:02:50.982
+00:03:01.039 --> 00:03:03.599
 Inrush occurs in three situations.
 
-00:02:51.222 --> 00:02:53.249
+00:03:03.839 --> 00:03:05.866
 The first, energizing the bank.
 
-00:02:53.489 --> 00:02:57.819
+00:03:06.106 --> 00:03:10.437
 The three phases differ, because they are at different points on the wave.
 
-00:02:58.399 --> 00:03:00.362
+00:03:11.017 --> 00:03:12.979
 The second is recovery inrush.
 
-00:03:00.602 --> 00:03:03.098
+00:03:13.219 --> 00:03:15.715
 A nearby fault pulls the voltage down.
 
-00:03:03.338 --> 00:03:07.626
+00:03:15.955 --> 00:03:20.243
 When it is cleared, voltage jumps back, and the flux must readjust.
 
-00:03:08.206 --> 00:03:10.169
+00:03:20.823 --> 00:03:22.786
 The third is the most surprising.
 
-00:03:10.409 --> 00:03:12.499
+00:03:23.026 --> 00:03:25.117
 Bank one is already in service.
 
-00:03:12.739 --> 00:03:15.022
+00:03:25.357 --> 00:03:27.639
 Bank two next to it is energized.
 
-00:03:15.262 --> 00:03:20.128
+00:03:27.879 --> 00:03:32.745
 The DC part of its inrush flows through the common source resistance and
 
-00:03:20.128 --> 00:03:24.521
+00:03:32.745 --> 00:03:37.138
 shifts the flux in bank one, which begins to draw inrush as well.
 
-00:03:25.101 --> 00:03:30.562
+00:03:37.718 --> 00:03:43.179
 The sum of both can then look almost like a sine wave, with little harmonic content.
 
-00:03:30.802 --> 00:03:36.178
+00:03:43.419 --> 00:03:48.795
 So if two parallel banks share a single differential, harmonic restraint may fail.
 
-00:03:36.418 --> 00:03:38.317
+00:03:49.035 --> 00:03:50.934
 Give each bank its own relay.
 
-00:03:38.897 --> 00:03:41.542
+00:03:51.514 --> 00:03:54.159
 The size depends on the strength of the source.
 
-00:03:41.782 --> 00:03:47.627
+00:03:54.399 --> 00:04:00.245
 And the waveform always has a characteristic that we can use: a large second harmonic.
 
-00:03:48.967 --> 00:03:53.959
+00:04:01.585 --> 00:04:06.577
 The second disturbance is overexcitation: too much voltage for the frequency.
 
-00:03:54.199 --> 00:03:58.957
+00:04:06.817 --> 00:04:11.574
 The core saturates at both peaks, and the exciting current rises quickly.
 
-00:03:59.537 --> 00:04:02.289
+00:04:12.154 --> 00:04:14.906
 The differential relay could trip on this current.
 
-00:04:02.529 --> 00:04:06.497
+00:04:15.146 --> 00:04:19.114
 We don't want that, because there is no fault, and heating takes time.
 
-00:04:07.077 --> 00:04:10.810
+00:04:19.694 --> 00:04:23.427
 Because saturation is symmetrical, we get odd harmonics.
 
-00:04:11.050 --> 00:04:15.893
+00:04:23.667 --> 00:04:28.510
 The third is trapped in the delta, so relays use the fifth to recognize this.
 
-00:04:16.473 --> 00:04:23.193
+00:04:29.090 --> 00:04:35.810
 For real protection against overexcitation, use a volts per hertz relay with the curve of the transformer.
 
-00:04:24.533 --> 00:04:27.647
+00:04:37.150 --> 00:04:40.265
 The third disturbance: CT saturation.
 
-00:04:27.887 --> 00:04:33.242
+00:04:40.505 --> 00:04:45.859
 In an external fault, one CT may saturate, so that a false difference appears.
 
-00:04:33.482 --> 00:04:34.975
+00:04:46.099 --> 00:04:47.593
 The slope must cover that.
 
-00:04:35.555 --> 00:04:38.542
+00:04:48.173 --> 00:04:51.159
 For internal faults there is an opposite problem.
 
-00:04:38.782 --> 00:04:46.718
+00:04:51.399 --> 00:04:59.335
 A saturated CT produces harmonics, and harmonic restraint may mistake a heavy internal fault for inrush.
 
-00:04:47.298 --> 00:04:50.477
+00:04:59.915 --> 00:05:03.094
 The solution is a second, unrestrained element.
 
-00:04:50.717 --> 00:04:54.962
+00:05:03.334 --> 00:05:07.579
 It ignores harmonics, and is set above the highest possible inrush.
 
-00:04:55.542 --> 00:04:58.698
+00:05:08.159 --> 00:05:11.316
 And choose CTs so that they don't saturate for
 
-00:04:58.698 --> 00:05:03.158
+00:05:11.316 --> 00:05:15.775
 symmetrical through-fault current, as we learned in chapter five.
 
-00:05:04.498 --> 00:05:07.037
+00:05:17.115 --> 00:05:19.654
 How does the relay tell inrush from a fault?
 
-00:05:07.277 --> 00:05:08.578
+00:05:19.894 --> 00:05:21.195
 By harmonics.
 
-00:05:08.818 --> 00:05:13.319
+00:05:21.435 --> 00:05:25.937
 Inrush has at least twenty percent of second harmonic, often much more.
 
-00:05:13.559 --> 00:05:15.415
+00:05:26.177 --> 00:05:28.033
 Fault current has almost none.
 
-00:05:15.655 --> 00:05:18.087
+00:05:28.273 --> 00:05:30.705
 The usual limit is fifteen percent.
 
-00:05:18.667 --> 00:05:20.417
+00:05:31.285 --> 00:05:33.034
 There are two ways to use this.
 
-00:05:20.657 --> 00:05:24.603
+00:05:33.274 --> 00:05:37.221
 Harmonic restraint adds the harmonics to the restraint quantity.
 
-00:05:24.843 --> 00:05:29.707
+00:05:37.461 --> 00:05:42.325
 Harmonic blocking switches the element off when the ratio is above the limit.
 
-00:05:30.287 --> 00:05:35.109
+00:05:42.905 --> 00:05:47.726
 Others look at the shape: inrush has a flat gap near zero in every cycle.
 
-00:05:35.689 --> 00:05:40.702
+00:05:48.306 --> 00:05:53.319
 Modern core steel sometimes gives less second harmonic in one of the phases.
 
-00:05:40.942 --> 00:05:43.779
+00:05:53.559 --> 00:05:56.397
 So many relays let one phase block all three.
 
-00:05:44.019 --> 00:05:48.969
+00:05:56.637 --> 00:06:01.586
 That is more secure, but slower if there is a real fault during energizing.
 
-00:05:49.549 --> 00:05:55.010
+00:06:02.166 --> 00:06:07.627
 Old induction relays simply had a high slope and a delay of about a tenth of a second.
 
-00:05:56.350 --> 00:05:57.843
+00:06:08.967 --> 00:06:10.461
 Now to the connection.
 
-00:05:58.083 --> 00:06:04.547
+00:06:10.701 --> 00:06:17.165
 The first rule: include every circuit that enters the zone, and give each its own restraint input.
 
-00:06:05.127 --> 00:06:08.733
+00:06:17.745 --> 00:06:21.350
 The second: the currents from both sides must arrive in phase.
 
-00:06:09.313 --> 00:06:15.115
+00:06:21.930 --> 00:06:27.733
 The third: they must be equal in magnitude, using CT ratio, taps or software.
 
-00:06:15.695 --> 00:06:21.797
+00:06:28.313 --> 00:06:34.414
 The fourth: no zero-sequence current from a grounded wye winding may appear as a difference.
 
-00:06:22.377 --> 00:06:26.878
+00:06:34.994 --> 00:06:39.495
 And do not parallel the CTs of two circuits if one can be a source.
 
-00:06:27.118 --> 00:06:33.262
+00:06:39.735 --> 00:06:45.879
 In a fault on the feeder, large currents go in and out through the same restraint input and cancel.
 
-00:06:33.502 --> 00:06:38.195
+00:06:46.119 --> 00:06:50.813
 The small CT error passes to the operating coil, without any restraint.
 
-00:06:38.435 --> 00:06:42.467
+00:06:51.053 --> 00:06:55.085
 Paralleling is acceptable only for feeders without sources.
 
-00:06:43.807 --> 00:06:50.399
+00:06:56.425 --> 00:07:03.017
 The classic recipe with electromechanical relays is simple to remember: the opposite connection.
 
-00:06:50.639 --> 00:06:54.437
+00:07:03.257 --> 00:07:07.054
 Where the transformer is wye, connect the CTs in delta.
 
-00:06:54.677 --> 00:06:57.791
+00:07:07.294 --> 00:07:10.409
 Where it is delta, connect the CTs in wye.
 
-00:06:58.371 --> 00:06:59.822
+00:07:10.989 --> 00:07:12.439
 Follow the currents.
 
-00:07:00.062 --> 00:07:03.539
+00:07:12.679 --> 00:07:16.157
 Start in the wye winding with I a, I b and I c.
 
-00:07:03.779 --> 00:07:10.841
+00:07:16.397 --> 00:07:23.458
 In the delta side lines you get the differences: I a minus I b, and so on, with a thirty degree shift.
 
-00:07:11.081 --> 00:07:16.158
+00:07:23.698 --> 00:07:28.775
 The delta-connected CTs on the wye side make exactly the same differences.
 
-00:07:16.398 --> 00:07:18.531
+00:07:29.015 --> 00:07:31.149
 So at the relay both are in phase.
 
-00:07:19.111 --> 00:07:23.197
+00:07:31.729 --> 00:07:35.814
 And in a ground fault on the wye side, zero-sequence current
 
-00:07:23.197 --> 00:07:27.282
+00:07:35.814 --> 00:07:39.899
 circulates within the CT delta and does not reach the relay.
 
-00:07:27.522 --> 00:07:30.573
+00:07:40.139 --> 00:07:43.190
 On the delta side of the transformer there is none.
 
-00:07:30.813 --> 00:07:33.842
+00:07:43.430 --> 00:07:46.459
 So one connection solves two problems at once.
 
-00:07:35.182 --> 00:07:36.697
+00:07:47.799 --> 00:07:49.314
 A complete example.
 
-00:07:36.937 --> 00:07:44.446
+00:07:49.554 --> 00:07:57.063
 A forty MVA bank, one hundred fifteen kV delta, thirteen point eight kV grounded wye.
 
-00:07:44.686 --> 00:07:49.443
-Rated currents are two hundred one and sixteen hundred seventy-three amps.
+00:07:57.303 --> 00:08:03.255
+The idea is simple: at any load, both sides must give the relay the same size of signal.
 
-00:07:50.023 --> 00:07:56.231
-On the high side, three hundred to five CTs in wye give three point three five amps.
+00:08:03.495 --> 00:08:10.130
+So we find rated current on each side, take it through the CTs, and choose taps that make them equal.
 
-00:07:56.811 --> 00:08:02.166
+00:08:10.710 --> 00:08:12.438
+Step one: rated currents.
+
+00:08:12.678 --> 00:08:17.748
+Forty thousand kV A over root three times voltage gives two hundred one
+
+00:08:17.748 --> 00:08:22.961
+amps on the high side, and sixteen hundred seventy-three on the low side.
+
+00:08:23.541 --> 00:08:25.354
+Step two: through the CTs.
+
+00:08:25.594 --> 00:08:32.698
+On the high side, three hundred to five CTs in wye give three point three five amps to the relay.
+
+00:08:33.278 --> 00:08:38.633
 On the low side, two thousand to five CTs give four point one eight amps.
 
-00:08:02.406 --> 00:08:09.041
+00:08:38.873 --> 00:08:45.507
 The delta connection multiplies by the square root of three: seven point two five amps to the relay.
 
-00:08:09.621 --> 00:08:11.178
-Now match with taps.
+00:08:46.847 --> 00:08:48.661
+Step three: match with taps.
 
-00:08:11.418 --> 00:08:15.316
+00:08:48.901 --> 00:08:52.798
 The mismatch is the difference between the ratio of currents and
 
-00:08:15.316 --> 00:08:18.543
+00:08:52.798 --> 00:08:56.026
 the ratio of taps, divided by the smaller of the two.
 
-00:08:19.123 --> 00:08:22.345
+00:08:56.606 --> 00:08:59.827
 The current ratio is zero point four six two.
 
-00:08:22.585 --> 00:08:26.723
+00:09:00.067 --> 00:09:04.206
 With taps of four and nine we have zero point four four four.
 
-00:08:26.963 --> 00:08:29.438
+00:09:04.446 --> 00:09:06.921
 The mismatch is three point nine percent.
 
-00:08:29.678 --> 00:08:33.326
+00:09:07.161 --> 00:09:10.809
 Fine for a relay with a slope of twenty percent or more.
 
-00:08:33.906 --> 00:08:38.847
+00:09:11.389 --> 00:09:16.330
 With a digital relay, both CTs are in wye, and the relay divides by
 
-00:08:38.847 --> 00:08:44.231
+00:09:16.330 --> 00:09:21.714
 its own calculated taps, three point three five and four point one eight.
 
-00:08:44.471 --> 00:08:46.327
+00:09:21.954 --> 00:09:23.810
 There is no mismatch at all.
 
-00:08:47.667 --> 00:08:53.747
+00:09:25.150 --> 00:09:31.230
 Many transformers change their ratio under load, usually plus or minus ten percent.
 
-00:08:53.987 --> 00:08:56.462
+00:09:31.470 --> 00:09:33.945
 The CTs and taps cannot follow.
 
-00:08:57.042 --> 00:08:59.090
+00:09:34.525 --> 00:09:36.573
 So match at the center position.
 
-00:08:59.330 --> 00:09:02.402
+00:09:36.813 --> 00:09:39.885
 The error is then at most ten percent at both ends.
 
-00:09:02.982 --> 00:09:08.934
-Now add everything: tap mismatch of four, tap changer ten, and CT errors of five.
+00:09:40.465 --> 00:09:48.273
+Now add everything that can point the same way: tap mismatch of four, tap changer ten, and CT errors of five.
 
-00:09:09.174 --> 00:09:10.817
+00:09:48.513 --> 00:09:50.155
 That is nineteen percent.
 
-00:09:11.057 --> 00:09:13.894
+00:09:50.395 --> 00:09:53.233
 A thirty percent slope leaves a good margin.
 
-00:09:14.474 --> 00:09:21.365
+00:09:53.813 --> 00:10:00.703
 For heavy through faults, when CTs begin to saturate, use a second slope of fifty to sixty percent.
 
-00:09:21.945 --> 00:09:24.633
+00:10:01.283 --> 00:10:03.971
 Some digital relays read the tap position.
 
-00:09:24.873 --> 00:09:26.814
+00:10:04.211 --> 00:10:06.153
 Do not depend on it completely.
 
-00:09:28.154 --> 00:09:31.162
+00:10:07.493 --> 00:10:10.501
 With three windings it is a bit more complex.
 
-00:09:31.402 --> 00:09:36.824
+00:10:10.741 --> 00:10:16.163
 Take a bank with two hundred thirty kV wye, sixty-nine kV wye,
 
-00:09:36.824 --> 00:09:42.858
+00:10:16.163 --> 00:10:22.197
 and thirteen point eight kV delta, rated sixty, sixty and twenty MVA.
 
-00:09:43.438 --> 00:09:47.427
+00:10:22.777 --> 00:10:26.766
 Choose CT ratios from the rated current of each winding.
 
-00:09:48.007 --> 00:09:51.527
+00:10:27.346 --> 00:10:30.866
 But match using the same MVA for all windings.
 
-00:09:51.767 --> 00:09:53.581
+00:10:31.106 --> 00:10:32.919
 This is where mistakes occur.
 
-00:09:53.821 --> 00:09:57.469
+00:10:33.159 --> 00:10:36.807
 The relay compares currents for a certain power passing from
 
-00:09:57.469 --> 00:10:01.117
+00:10:36.807 --> 00:10:40.455
 one winding to another, whatever the rating of the windings.
 
-00:10:01.697 --> 00:10:03.297
-Pass forty MVA.
+00:10:41.035 --> 00:10:43.126
+Step one: pass forty MVA.
 
-00:10:03.537 --> 00:10:10.257
-The two wye sides, with delta CTs, give four point three five and four point eight three amps.
+00:10:43.366 --> 00:10:47.654
+That is one hundred amps at two hundred thirty kV, three hundred
 
-00:10:10.497 --> 00:10:14.635
+00:10:47.654 --> 00:10:53.350
+thirty-five at sixty-nine, and sixteen hundred seventy-three at thirteen point eight.
+
+00:10:53.590 --> 00:11:00.971
+The two wye sides, with delta CTs, give the relay four point three five and four point eight three amps.
+
+00:11:01.211 --> 00:11:05.350
 The delta side, with wye CTs, gives six point nine seven.
 
-00:10:14.875 --> 00:10:18.523
+00:11:05.590 --> 00:11:09.238
 It doesn't matter that this winding cannot carry forty MVA.
 
-00:10:19.103 --> 00:10:25.226
-Taps of four and a half, five and seven give zero, three point one and three point one percent.
+00:11:09.818 --> 00:11:13.719
+Step two: choose taps near these currents, four and a half,
 
-00:10:25.466 --> 00:10:26.895
+00:11:13.719 --> 00:11:17.157
+five and seven, and compare the ratios pair by pair.
+
+00:11:17.397 --> 00:11:19.615
+High to medium matches exactly.
+
+00:11:19.855 --> 00:11:22.906
+The other two pairs are three point one percent off.
+
+00:11:23.146 --> 00:11:24.575
 All pairs are good.
 
-00:10:27.135 --> 00:10:32.831
+00:11:24.815 --> 00:11:30.511
 Finally check that full load does not exceed the continuous rating of the relay inputs.
 
-00:10:34.171 --> 00:10:38.740
+00:11:31.851 --> 00:11:36.420
 If the tertiary is not brought out to external circuits, a two-winding
 
-00:10:38.740 --> 00:10:42.982
+00:11:36.420 --> 00:11:40.662
 relay is enough, and faults in the tertiary are seen as internal.
 
-00:10:43.562 --> 00:10:49.599
+00:11:41.242 --> 00:11:47.279
 If it feeds something, include it, or decide that the connected equipment belongs to the zone.
 
-00:10:50.179 --> 00:10:53.294
+00:11:47.859 --> 00:11:50.974
 Auxiliary CTs may correct what taps cannot.
 
-00:10:53.874 --> 00:11:00.423
+00:11:51.554 --> 00:11:58.103
 If you must use them, step current down toward the relay, so that the main CTs see less burden.
 
-00:11:01.003 --> 00:11:04.630
+00:11:58.683 --> 00:12:02.310
 Digital relays have made them almost unnecessary.
 
-00:11:04.870 --> 00:11:08.859
+00:12:02.550 --> 00:12:06.539
 But there are thousands in service, so you need to recognize them.
 
-00:11:10.199 --> 00:11:17.261
+00:12:07.879 --> 00:12:14.941
 A common case is a transformer connected between two breakers, with two sets of CTs on the same side.
 
-00:11:17.841 --> 00:11:21.297
+00:12:15.521 --> 00:12:18.977
 A fault on the bus side sends eight thousand amps from
 
-00:11:21.297 --> 00:11:25.521
+00:12:18.977 --> 00:12:23.201
 breaker one to breaker two, without going through the transformer.
 
-00:11:25.761 --> 00:11:29.323
-Each CT gives thirty-three amps, and they should cancel.
+00:12:23.441 --> 00:12:29.606
+Over a ratio of two hundred forty, each CT gives thirty-three amps, and they should cancel.
 
-00:11:29.903 --> 00:11:34.789
+00:12:30.186 --> 00:12:35.071
 If one CT has an error of ten percent, three point three amps are left.
 
-00:11:35.029 --> 00:11:41.535
-With the CTs paralleled, the relay sees them as a single-sided current: one hundred percent.
+00:12:35.311 --> 00:12:40.154
+With the CTs paralleled, the relay sees them as a single-sided current.
 
-00:11:41.775 --> 00:11:42.735
+00:12:40.394 --> 00:12:46.197
+The operating and the restraint current are the same three point three amps: one hundred percent.
+
+00:12:46.437 --> 00:12:47.397
 It trips.
 
-00:11:43.315 --> 00:11:47.262
-With separate restraint inputs, it sees the large through current.
+00:12:47.977 --> 00:12:54.441
+With separate restraint inputs, it sees the large through current, almost thirty-two amps on average.
 
-00:11:47.502 --> 00:11:50.915
-The difference is only ten percent, and it is restrained.
+00:12:54.681 --> 00:12:58.457
+The difference is only ten percent of that, and it is restrained.
 
-00:11:51.155 --> 00:11:53.502
+00:12:58.697 --> 00:13:01.043
 The rule is worth the additional input.
 
-00:11:54.842 --> 00:12:01.989
+00:13:02.383 --> 00:13:09.530
 Sometimes the CTs on the grounded wye side have to be connected in wye, because other relays share them.
 
-00:12:02.569 --> 00:12:06.901
+00:13:10.110 --> 00:13:14.442
 Then zero-sequence current enters the relay from one side only in
 
-00:12:06.901 --> 00:12:11.166
+00:13:14.442 --> 00:13:18.707
 an external ground fault, and the relay sees a false difference.
 
-00:12:11.746 --> 00:12:19.853
+00:13:19.287 --> 00:13:27.394
 The old solution is a zero-sequence trap: three auxiliary CTs with wye primary and closed delta secondary.
 
-00:12:20.093 --> 00:12:25.362
+00:13:27.634 --> 00:13:32.903
 They offer a low-impedance path for zero sequence, so that it goes past the relay.
 
-00:12:25.942 --> 00:12:32.150
+00:13:33.483 --> 00:13:39.691
 A detail that matters: do not connect the neutral of the operating coils to the CT neutral.
 
-00:12:32.390 --> 00:12:36.230
+00:13:39.931 --> 00:13:43.771
 Otherwise part of the zero sequence would still flow through them.
 
-00:12:36.810 --> 00:12:41.333
+00:13:44.351 --> 00:13:48.874
 In a digital relay, zero sequence is subtracted by calculation.
 
-00:12:41.573 --> 00:12:48.783
+00:13:49.114 --> 00:13:56.325
 It must be done for each grounded winding, and also if a grounding transformer is located inside the zone.
 
-00:12:50.123 --> 00:12:53.515
+00:13:57.665 --> 00:14:01.057
 Large banks may consist of three single-phase units.
 
-00:12:53.755 --> 00:12:57.507
+00:14:01.297 --> 00:14:05.048
 If you use CTs in the transformer bushings, they measure
 
-00:12:57.507 --> 00:13:01.393
+00:14:05.048 --> 00:14:08.934
 winding current inside the delta rather than line current.
 
-00:13:01.973 --> 00:13:05.749
+00:14:09.514 --> 00:14:13.290
 In that case, compare the two windings of each unit directly.
 
-00:13:05.989 --> 00:13:09.615
+00:14:13.530 --> 00:14:17.157
 There is no phase shift and no zero-sequence difference.
 
-00:13:10.195 --> 00:13:17.150
+00:14:17.737 --> 00:14:24.691
 Be careful with the ratio: if both bushings of a delta winding contribute, the current is counted twice.
 
-00:13:17.730 --> 00:13:23.639
+00:14:25.271 --> 00:14:31.181
 The advantage is that the relay tells which unit has failed, so that the spare can be put in place.
 
-00:13:24.219 --> 00:13:28.187
+00:14:31.761 --> 00:14:35.729
 The disadvantage: the connections between tanks are not covered.
 
-00:13:29.527 --> 00:13:33.175
+00:14:37.069 --> 00:14:40.717
 The phase differential has a weak point: ground faults near
 
-00:13:33.175 --> 00:13:36.823
+00:14:40.717 --> 00:14:44.365
 the neutral, especially when a resistor limits the current.
 
-00:13:37.403 --> 00:13:43.547
+00:14:44.945 --> 00:14:51.089
 In our forty MVA bank, a resistor limits ground fault current to four hundred amps.
 
-00:13:43.787 --> 00:13:48.907
-With a fault thirty percent up the winding, the neutral carries one hundred twenty amps.
+00:14:51.329 --> 00:14:55.501
+With a fault thirty percent up the winding, only thirty percent of
 
-00:13:49.487 --> 00:13:55.333
-On the primary, this appears as two and a half amps: four hundredths of an amp in the relay.
+00:14:55.501 --> 00:14:59.926
+the voltage drives it, so the neutral carries one hundred twenty amps.
 
-00:13:55.573 --> 00:13:56.789
+00:15:00.506 --> 00:15:04.599
+On the primary, this is reduced by the turns ratio: thirty
+
+00:15:04.599 --> 00:15:10.810
+percent of seventy-nine hundred sixty-seven volts, against one hundred fifteen thousand.
+
+00:15:11.050 --> 00:15:15.530
+Two and a half amps remain, or four hundredths of an amp in the relay.
+
+00:15:15.770 --> 00:15:16.986
 Quite invisible.
 
-00:13:57.369 --> 00:14:02.681
+00:15:17.566 --> 00:15:22.878
 A ground differential compares neutral current with the residual current at the terminals.
 
-00:14:02.921 --> 00:14:05.971
+00:15:23.118 --> 00:15:26.169
 Here it sees one hundred twenty amps against zero.
 
-00:14:06.551 --> 00:14:10.605
+00:15:26.749 --> 00:15:30.802
 For external ground faults, both currents are equal and cancel.
 
-00:14:10.845 --> 00:14:17.181
+00:15:31.042 --> 00:15:37.378
 And as it measures at both ends of the same winding, inrush flows through both CTs and cancels.
 
-00:14:17.761 --> 00:14:20.257
+00:15:37.958 --> 00:15:40.454
 It protects only the grounded winding.
 
-00:14:20.497 --> 00:14:24.507
+00:15:40.694 --> 00:15:44.705
 It is especially useful when there are no CTs on the high side.
 
-00:14:25.847 --> 00:14:30.477
+00:15:46.045 --> 00:15:50.674
 Many transformers are connected to a line without a high-side breaker.
 
-00:14:30.717 --> 00:14:32.743
+00:15:50.914 --> 00:15:52.941
 The relay has detected a fault.
 
-00:14:32.983 --> 00:14:35.031
+00:15:53.181 --> 00:15:55.229
 How do we disconnect the supply?
 
-00:14:35.611 --> 00:14:37.339
+00:15:55.809 --> 00:15:57.537
 The first method is brutal.
 
-00:14:37.579 --> 00:14:40.289
+00:15:57.777 --> 00:16:00.486
 A fault switch puts a solid ground on the line.
 
-00:14:40.529 --> 00:14:43.259
+00:16:00.726 --> 00:16:03.457
 The remote relays see a clear fault, and trip.
 
-00:14:43.839 --> 00:14:48.319
+00:16:04.037 --> 00:16:08.517
 The second method sends a trip signal over a channel to the remote breakers.
 
-00:14:48.559 --> 00:14:50.650
+00:16:08.757 --> 00:16:10.847
 Clean and quick, but you need a channel.
 
-00:14:51.230 --> 00:14:55.475
+00:16:11.427 --> 00:16:15.673
 The third uses a circuit switcher with limited interrupting rating.
 
-00:14:55.715 --> 00:15:01.689
+00:16:15.913 --> 00:16:21.886
 It clears light faults inside the transformer, which are the ones that remote relays can't see.
 
-00:15:01.929 --> 00:15:05.683
+00:16:22.126 --> 00:16:25.881
 Heavy faults are seen by the remote relays, which are faster.
 
-00:15:06.263 --> 00:15:10.037
+00:16:26.461 --> 00:16:30.235
 If the fault may be higher than the switcher's rating, delay it
 
-00:15:10.037 --> 00:15:13.751
+00:16:30.235 --> 00:16:33.949
 with a current check, so that the remote breaker clears first.
 
-00:15:15.091 --> 00:15:21.299
+00:16:35.289 --> 00:16:41.497
 Turn-to-turn faults involve enormous current in the shorted turns, but little change at the terminals.
 
-00:15:21.539 --> 00:15:23.971
+00:16:41.737 --> 00:16:44.169
 The best detector is not electrical.
 
-00:15:24.551 --> 00:15:29.445
-If one turn out of five hundred is shorted, the current in that turn may be
+00:16:44.749 --> 00:16:51.063
+Suppose one turn out of five hundred is shorted, and the current in that turn is fifty times rated.
 
-00:15:29.445 --> 00:15:34.599
-tens of times rated, but seen from the terminals it is divided by five hundred.
+00:16:51.303 --> 00:16:55.546
+Ampere-turns must balance, so seen from the terminals it is
 
-00:15:35.179 --> 00:15:39.595
+00:16:55.546 --> 00:16:59.645
+divided by five hundred: only one tenth of rated current.
+
+00:16:59.885 --> 00:17:03.405
+Enormous heat inside, and almost nothing outside.
+
+00:17:03.985 --> 00:17:08.401
 In transformers with a conservator, a gas relay sits in the pipe.
 
-00:15:39.835 --> 00:15:44.123
+00:17:08.641 --> 00:17:12.929
 Small arcs develop gas slowly, which collects and gives an alarm.
 
-00:15:44.363 --> 00:15:47.585
+00:17:13.169 --> 00:17:16.390
 A heavy fault pushes oil through the pipe, and trips.
 
-00:15:48.165 --> 00:15:51.258
+00:17:16.970 --> 00:17:20.063
 Sealed transformers use a sudden pressure relay.
 
-00:15:51.498 --> 00:15:56.319
+00:17:20.303 --> 00:17:25.125
 It reacts to the rate of rise, not to slow changes caused by temperature.
 
-00:15:56.899 --> 00:16:01.102
+00:17:25.705 --> 00:17:29.907
 Heavy through faults can shake the unit enough to operate these relays.
 
-00:16:01.342 --> 00:16:03.987
+00:17:30.147 --> 00:17:32.793
 So some supervise them with a current check.
 
-00:16:04.227 --> 00:16:09.795
+00:17:33.033 --> 00:17:38.601
 They do not see faults at the bushings, so they supplement the differential, but don't replace it.
 
-00:16:10.035 --> 00:16:13.790
+00:17:38.841 --> 00:17:42.595
 Gas analysis of the oil gives an even earlier warning.
 
-00:16:15.130 --> 00:16:19.845
+00:17:43.935 --> 00:17:48.650
 Grounding transformers, which we met in chapter seven, need protection too.
 
-00:16:20.425 --> 00:16:24.155
+00:17:49.230 --> 00:17:52.960
 With a wye-delta bank, a CT inside the delta measures
 
-00:16:24.155 --> 00:16:28.659
+00:17:52.960 --> 00:17:57.465
 zero-sequence current and gives backup for system ground faults.
 
-00:16:29.239 --> 00:16:34.765
+00:17:58.045 --> 00:18:03.570
 For faults in the bank itself, use overcurrent relays with delta-connected CTs.
 
-00:16:35.005 --> 00:16:41.191
+00:18:03.810 --> 00:18:09.997
 They do not see zero sequence, so they stay quiet for external ground faults and can be set low.
 
-00:16:41.771 --> 00:16:43.755
+00:18:10.577 --> 00:18:12.561
 For the zigzag, the same applies.
 
-00:16:43.995 --> 00:16:48.582
+00:18:12.801 --> 00:18:17.387
 Shorted turns are hard to detect, so a pressure relay is recommended.
 
-00:16:49.162 --> 00:16:54.282
+00:18:17.967 --> 00:18:23.087
 And remember to trip the source with it, otherwise the system remains without ground.
 
-00:16:55.622 --> 00:17:01.574
+00:18:24.427 --> 00:18:30.379
 If the CT ratios are very different, a directional relay does the ground differential well.
 
-00:17:01.814 --> 00:17:05.121
+00:18:30.619 --> 00:18:33.926
 Its operating torque is the product of two currents.
 
-00:17:05.701 --> 00:17:09.114
+00:18:34.506 --> 00:18:37.919
 One winding gets the neutral current, as the reference.
 
-00:17:09.354 --> 00:17:15.306
+00:18:38.159 --> 00:18:44.111
 The other gets the difference of neutral and residual current, matched through an auxiliary CT.
 
-00:17:15.886 --> 00:17:20.601
-With a neutral CT of two hundred to five, and line CTs of two
+00:18:44.691 --> 00:18:46.718
+Step one: match the ratios.
 
-00:17:20.601 --> 00:17:25.315
-thousand to five, the auxiliary CT has a ratio of ten to one.
+00:18:46.958 --> 00:18:50.265
+A neutral CT of two hundred to five is forty.
 
-00:17:25.895 --> 00:17:30.355
-External fault of four hundred amps: the neutral gives ten amps,
+00:18:50.505 --> 00:18:54.281
+Line CTs of two thousand to five are four hundred.
 
-00:17:30.355 --> 00:17:33.490
-and the line side one amp, stepped up to ten.
+00:18:54.521 --> 00:18:58.190
+So the auxiliary CT has a ratio of ten to one.
 
-00:17:33.730 --> 00:17:35.159
-The difference is zero.
+00:18:58.770 --> 00:19:01.991
+Step two: an external fault of four hundred amps.
 
-00:17:35.739 --> 00:17:39.561
-Internal fault with one hundred twenty amps in the neutral:
+00:19:02.231 --> 00:19:04.450
+The neutral CT gives ten amps.
 
-00:17:39.561 --> 00:17:42.865
-three amps in both windings of the relay, in phase.
+00:19:04.690 --> 00:19:07.826
+The line side gives one amp, stepped up to ten.
 
-00:17:43.105 --> 00:17:44.065
+00:19:08.066 --> 00:19:10.711
+The difference is zero, so there is no torque.
+
+00:19:11.291 --> 00:19:15.537
+Step three: an internal fault with one hundred twenty amps in the neutral.
+
+00:19:15.777 --> 00:19:18.785
+That is three amps, and nothing from the line side.
+
+00:19:19.025 --> 00:19:23.035
+So three amps flow in both windings of the relay, in phase.
+
+00:19:23.275 --> 00:19:24.235
 It trips.
 
-00:17:44.305 --> 00:17:50.619
+00:19:24.475 --> 00:19:30.790
 If the system also feeds ground current from the other side, the residual reverses, and adds.
 
-00:17:51.199 --> 00:17:55.625
+00:19:31.370 --> 00:19:35.796
 In practice, choose the auxiliary ratio slightly off balance, in the
 
-00:17:55.625 --> 00:18:00.117
+00:19:35.796 --> 00:19:40.287
 direction which gives a small restraining torque for external faults.
 
-00:18:01.457 --> 00:18:08.731
+00:19:41.627 --> 00:19:48.902
 Regulating transformers change voltage magnitude, or phase angle, in order to control power flow.
 
-00:18:09.311 --> 00:18:12.381
+00:19:49.482 --> 00:19:52.552
 They have a series winding in the line, and an
 
-00:18:12.381 --> 00:18:16.586
+00:19:52.552 --> 00:19:56.757
 exciting winding connected in shunt, with tap changers between.
 
-00:18:17.166 --> 00:18:23.502
+00:19:57.337 --> 00:20:03.673
 The angle through the device changes with the tap, so that a normal overall differential doesn't work.
 
-00:18:24.082 --> 00:18:29.885
+00:20:04.253 --> 00:20:10.055
 So each part has its own differential, with CTs in the right places inside the tank.
 
-00:18:30.125 --> 00:18:33.239
+00:20:10.295 --> 00:20:13.410
 This must be specified before the unit is built.
 
-00:18:33.819 --> 00:18:37.233
+00:20:13.990 --> 00:20:17.403
 And pressure relays are particularly valuable here.
 
-00:18:38.573 --> 00:18:44.354
+00:20:18.743 --> 00:20:24.525
 Overcurrent is the main protection of small transformers, and backup for the large ones.
 
-00:18:44.594 --> 00:18:47.367
+00:20:24.765 --> 00:20:27.538
 It must satisfy several demands at once.
 
-00:18:47.947 --> 00:18:53.867
+00:20:28.118 --> 00:20:34.038
 It must not operate on load, on overload permitted for a short time, or on inrush:
 
-00:18:53.867 --> 00:18:59.787
+00:20:34.038 --> 00:20:39.958
 usually represented by eight to twelve times rated current at a tenth of a second.
 
-00:19:00.367 --> 00:19:04.634
+00:20:40.538 --> 00:20:44.805
 And it must operate before the transformer is damaged by a through fault.
 
-00:19:05.214 --> 00:19:09.673
+00:20:45.385 --> 00:20:49.843
 The time element is set to one and a half or two times maximum rating.
 
-00:19:09.913 --> 00:19:15.310
+00:20:50.083 --> 00:20:55.481
 The instantaneous element must not see secondary faults at all, including offset.
 
-00:19:15.550 --> 00:19:21.374
+00:20:55.721 --> 00:21:01.545
 So it is set at about one hundred seventy-five percent of the maximum through-fault current.
 
-00:19:21.954 --> 00:19:26.370
+00:21:02.125 --> 00:21:06.541
 Which means that it covers only the high-voltage end of the transformer.
 
-00:19:26.610 --> 00:19:28.509
+00:21:06.781 --> 00:21:08.679
 The rest needs the differential.
 
-00:19:29.849 --> 00:19:32.835
+00:21:10.019 --> 00:21:13.006
 How long can a transformer withstand a through fault?
 
-00:19:33.075 --> 00:19:39.305
+00:21:13.246 --> 00:21:19.475
 Two effects count: heat, and mechanical force that loosens the winding a little with every fault.
 
-00:19:39.885 --> 00:19:43.102
+00:21:20.055 --> 00:21:23.272
 The thermal limit in the standard is I squared t
 
-00:19:43.102 --> 00:19:47.458
+00:21:23.272 --> 00:21:27.629
 of twelve hundred fifty: twenty-five times rated for two seconds.
 
-00:19:48.038 --> 00:19:51.869
+00:21:28.209 --> 00:21:32.040
 The mechanical limit is given by the maximum current the
 
-00:19:51.869 --> 00:19:55.974
+00:21:32.040 --> 00:21:36.145
 transformer allows, one over its impedance, for two seconds.
 
-00:19:56.554 --> 00:20:01.375
-With ten percent impedance, the maximum is ten per unit, for two seconds.
+00:21:36.725 --> 00:21:42.655
+With ten percent impedance, the maximum is one over zero point one: ten per unit.
 
-00:20:01.615 --> 00:20:08.186
-At five per unit, the mechanical curve allows eight seconds, although heat alone would allow fifty.
+00:21:42.895 --> 00:21:46.522
+Ten squared times two seconds gives a K of two hundred.
 
-00:20:08.766 --> 00:20:11.347
+00:21:47.102 --> 00:21:49.235
+Now use it at five per unit.
+
+00:21:49.475 --> 00:21:54.105
+Two hundred over twenty-five: the mechanical curve allows eight seconds.
+
+00:21:54.345 --> 00:21:58.846
+Heat alone, twelve hundred fifty over twenty-five, would allow fifty.
+
+00:21:59.426 --> 00:22:02.007
 The standard has four categories by size.
 
-00:20:11.587 --> 00:20:17.390
+00:22:02.247 --> 00:22:08.050
 In categories two and three, the mechanical part applies to units that see frequent faults.
 
-00:20:17.970 --> 00:20:22.045
+00:22:08.630 --> 00:22:12.705
 Overhead feeders mean frequent faults, so use the lower curve.
 
-00:20:22.285 --> 00:20:28.237
+00:22:12.945 --> 00:22:18.897
 A transformer supplying metal-clad switchgear rarely sees any, so use the thermal curve.
 
-00:20:29.577 --> 00:20:32.627
+00:22:20.237 --> 00:22:23.287
 Before we do examples, one important subject.
 
-00:20:32.867 --> 00:20:37.795
+00:22:23.527 --> 00:22:28.455
 How does a secondary fault look on the primary of a delta-wye transformer?
 
-00:20:38.375 --> 00:20:42.770
+00:22:29.035 --> 00:22:33.430
 A three-phase fault: one per unit in all three primary lines.
 
-00:20:43.350 --> 00:20:49.005
+00:22:34.010 --> 00:22:39.665
 A phase to phase fault has zero point eight seven per unit on the secondary, but on
 
-00:20:49.005 --> 00:20:54.251
+00:22:39.665 --> 00:22:44.911
 the primary, one line carries a full one per unit and the other two one half.
 
-00:20:54.491 --> 00:21:00.614
+00:22:45.151 --> 00:22:51.274
 So a primary device operates as fast as for a three-phase fault, while a secondary one is slower.
 
-00:21:00.854 --> 00:21:02.731
+00:22:51.514 --> 00:22:53.391
 Keep extra margin there.
 
-00:21:03.311 --> 00:21:09.285
+00:22:53.971 --> 00:22:59.945
 A ground fault on the secondary appears with only fifty-eight percent on two primary lines.
 
-00:21:09.525 --> 00:21:14.005
+00:23:00.185 --> 00:23:04.665
 The primary fuse is much slower, and it doesn't see any zero sequence.
 
-00:21:14.585 --> 00:21:18.653
+00:23:05.245 --> 00:23:09.313
 So when you check whether a primary fuse protects the transformer
 
-00:21:18.653 --> 00:21:23.097
+00:23:09.313 --> 00:23:13.757
 against secondary ground faults, shift the damage curve by that factor.
 
-00:21:24.437 --> 00:21:31.733
+00:23:15.097 --> 00:23:22.393
 Example three: a five MVA transformer in an industrial plant, protected by primary fuses.
 
-00:21:31.973 --> 00:21:36.133
+00:23:22.633 --> 00:23:26.793
 The secondary feeds metal-clad switchgear, so faults are infrequent.
 
-00:21:36.713 --> 00:21:41.127
-The maximum through fault is fifteen point four per unit: over ten
+00:23:27.033 --> 00:23:33.881
+The plan: rated currents, largest through fault, and then a fuse that fits between inrush and damage.
 
-00:21:41.127 --> 00:21:45.609
-kiloamps on the secondary, or twelve hundred ninety on the primary.
+00:23:34.461 --> 00:23:36.189
+Step one: rated currents.
 
-00:21:46.189 --> 00:21:52.183
-The fuse is about one hundred fifty percent of rated current: one hundred twenty-five amps.
+00:23:36.429 --> 00:23:41.570
+Eighty-four amps on the high side, and six hundred ninety-four on the low side.
 
-00:21:52.423 --> 00:21:57.287
-It has to survive inrush of about one thousand amps for a tenth of a second.
+00:23:42.150 --> 00:23:44.326
+Step two: the maximum through fault.
 
-00:21:57.867 --> 00:22:01.739
-The transformer can stand the maximum current for five seconds,
+00:23:44.566 --> 00:23:48.728
+Rated current over an impedance of six and a half percent: over
 
-00:22:01.739 --> 00:22:04.566
-and the fuse clears in a fraction of a second.
+00:23:48.728 --> 00:23:53.419
+ten kiloamps on the secondary, or twelve hundred ninety on the primary.
 
-00:22:05.146 --> 00:22:09.925
-A secondary ground fault gives only seven hundred forty-three amps: slower.
+00:23:54.759 --> 00:23:56.231
+Step three: the fuse.
 
-00:22:10.165 --> 00:22:15.297
+00:23:56.471 --> 00:24:03.447
+One and a half times rated current is one hundred twenty-six, so take the one hundred twenty-five amp size.
+
+00:24:03.687 --> 00:24:10.386
+It has to survive inrush of about twelve times rated, one thousand amps, for a tenth of a second.
+
+00:24:10.966 --> 00:24:12.929
+Step four: compare with damage.
+
+00:24:13.169 --> 00:24:19.136
+Twelve hundred fifty over fifteen point four squared: the transformer can stand the maximum
+
+00:24:19.136 --> 00:24:23.857
+current for five seconds, and the fuse clears in a fraction of a second.
+
+00:24:24.437 --> 00:24:26.826
+Step five: a secondary ground fault.
+
+00:24:27.066 --> 00:24:33.829
+The delta reduces it to fifty-eight percent, only seven hundred forty-three amps in the fuse: slower.
+
+00:24:34.069 --> 00:24:39.201
 And if the secondary is resistance grounded, the fuse sees nothing at all, so
 
-00:22:15.297 --> 00:22:19.295
+00:24:39.201 --> 00:24:43.199
 add a ground relay in the neutral and a breaker it can trip.
 
-00:22:19.875 --> 00:22:24.179
+00:24:43.779 --> 00:24:48.083
 The secondary main breaker is set to about one hundred twenty-five
 
-00:22:24.179 --> 00:22:27.897
+00:24:48.083 --> 00:24:51.801
 percent, with a delay that lets feeder breakers go first.
 
-00:22:29.237 --> 00:22:32.437
+00:24:53.141 --> 00:24:56.341
 Example four: a distribution substation.
 
-00:22:32.677 --> 00:22:39.013
+00:24:56.581 --> 00:25:02.917
 High-side fuses, no main breaker on the secondary, and overhead feeders with reclosers.
 
-00:22:39.253 --> 00:22:42.773
+00:25:03.157 --> 00:25:06.677
 Here faults are frequent, so use the lower damage curve.
 
-00:22:43.353 --> 00:22:49.390
-A seven and a half MVA transformer with eight percent: maximum twelve and a half per unit.
+00:25:07.257 --> 00:25:10.883
+A seven and a half MVA transformer with eight percent.
 
-00:22:49.630 --> 00:22:54.579
-The frequent curve allows two seconds at that current, and eight seconds at half of it.
+00:25:11.123 --> 00:25:17.779
+The largest current is one over zero point zero eight, twelve and a half per unit, for two seconds.
 
-00:22:55.159 --> 00:22:58.167
+00:25:18.019 --> 00:25:20.430
+That gives a K of three hundred thirteen.
+
+00:25:20.670 --> 00:25:24.723
+At half of the current, K over I squared allows eight seconds.
+
+00:25:25.303 --> 00:25:28.311
 The recloser opens and closes several times.
 
-00:22:58.407 --> 00:23:02.002
+00:25:28.551 --> 00:25:32.146
 The fuse element does not cool down fully in between, so
 
-00:23:02.002 --> 00:23:05.789
+00:25:32.146 --> 00:25:35.933
 compare it with the accumulated time of the whole sequence.
 
-00:23:06.369 --> 00:23:10.457
+00:25:36.513 --> 00:25:40.601
 The order from left to right: recloser fast, recloser slow,
 
-00:23:10.457 --> 00:23:14.198
+00:25:40.601 --> 00:25:44.342
 fuse melting with a margin, and then the damage curve.
 
-00:23:14.438 --> 00:23:18.214
+00:25:44.582 --> 00:25:48.358
 If no curve crosses another, the design is coordinated.
 
-00:23:18.794 --> 00:23:24.042
+00:25:48.938 --> 00:25:54.186
 And again, use the zero point five seven seven shift for the ground fault check.
 
-00:23:25.382 --> 00:23:31.543
+00:25:55.526 --> 00:26:01.687
 Example five: a transformer with three cooling stages, twenty-four, thirty-two and
 
-00:23:31.543 --> 00:23:35.601
+00:26:01.687 --> 00:26:05.745
 forty MVA, and a breaker with relays on the high side.
 
-00:23:35.841 --> 00:23:38.806
+00:26:05.985 --> 00:26:08.950
 Impedance is ten percent on the lowest rating.
 
-00:23:39.386 --> 00:23:43.333
-The time overcurrent must allow for the forty MVA load.
+00:26:09.190 --> 00:26:12.642
+The plan: set the time element above load, check what
 
-00:23:43.573 --> 00:23:48.138
-One and a half times two hundred one is three hundred amps: tap five.
+00:26:12.642 --> 00:26:16.614
+it misses, and set the instantaneous above the through fault.
 
-00:23:48.718 --> 00:23:52.464
-Expressed on the low side, this is twenty-five hundred amps
+00:26:17.194 --> 00:26:21.759
+Step one: the time overcurrent must allow for the forty MVA load.
 
-00:23:52.464 --> 00:23:56.654
-for three-phase faults, but forty-three hundred for ground faults.
+00:26:21.999 --> 00:26:25.797
+One and a half times two hundred one is three hundred amps.
 
-00:23:56.894 --> 00:24:00.755
+00:26:26.037 --> 00:26:29.813
+Over the CT ratio of sixty, that is tap five.
+
+00:26:30.393 --> 00:26:32.867
+Step two: what does it see on the low side?
+
+00:26:33.107 --> 00:26:38.419
+Multiply by the voltage ratio: twenty-five hundred amps for three-phase faults.
+
+00:26:38.659 --> 00:26:44.185
+For ground faults only fifty-eight percent comes through, so forty-three hundred are needed.
+
+00:26:44.425 --> 00:26:48.286
 So for ground faults, add a relay in the transformer neutral.
 
-00:24:01.335 --> 00:24:05.602
-The maximum through fault is twelve hundred five amps on the high side.
+00:26:48.866 --> 00:26:51.042
+Step three: the maximum through fault.
 
-00:24:05.842 --> 00:24:09.438
-The instantaneous is set at one hundred seventy-five
+00:26:51.282 --> 00:26:56.829
+One hundred twenty amps over ten percent is twelve hundred five amps on the high side.
 
-00:24:09.438 --> 00:24:13.863
-percent: twenty-one hundred amps, or thirty-five amps secondary.
+00:26:57.069 --> 00:27:01.066
+The instantaneous is set at one hundred seventy-five percent
 
-00:24:14.443 --> 00:24:17.729
-The damage curve allows two seconds at ten per unit.
+00:27:01.066 --> 00:27:05.197
+of it: twenty-one hundred amps, or thirty-five amps secondary.
 
-00:24:17.969 --> 00:24:23.942
+00:27:05.777 --> 00:27:07.675
+Step four: the damage curve.
+
+00:27:07.915 --> 00:27:11.905
+K is two hundred, so two seconds are allowed at ten per unit.
+
+00:27:12.145 --> 00:27:18.118
 The time curve has to pass below it, and at least three tenths of a second above the feeder relays.
 
-00:24:25.282 --> 00:24:27.821
+00:27:19.458 --> 00:27:21.997
 Insulation ages with temperature.
 
-00:24:28.061 --> 00:24:31.666
+00:27:22.237 --> 00:27:25.842
 For each six to eight degrees more, its life is halved.
 
-00:24:32.246 --> 00:24:39.393
+00:27:26.422 --> 00:27:33.569
 Thermometers in the oil, and an indicator that simulates the winding temperature with a heater fed by a CT.
 
-00:24:39.633 --> 00:24:43.558
+00:27:33.809 --> 00:27:37.734
 They start fans and pumps, give alarms, and sometimes trip.
 
-00:24:44.138 --> 00:24:48.106
+00:27:38.314 --> 00:27:42.282
 Transformers can be overloaded for hours, if they start cool.
 
-00:24:48.346 --> 00:24:53.061
+00:27:42.522 --> 00:27:47.237
 In an emergency, this is valuable, so do not set relays too close.
 
-00:24:53.641 --> 00:25:00.382
+00:27:47.817 --> 00:27:54.558
 Overvoltage: the limits are one hundred ten percent at no load, and one hundred five at full load.
 
-00:25:00.622 --> 00:25:04.249
+00:27:54.798 --> 00:27:58.425
 A few percent more, and exciting current multiplies.
 
-00:25:04.829 --> 00:25:07.367
+00:27:59.005 --> 00:28:01.543
 Normally the system controls voltage.
 
-00:25:07.607 --> 00:25:12.192
+00:28:01.783 --> 00:28:06.368
 Relays are used for generator transformers, and near long high
 
-00:25:12.192 --> 00:25:16.333
+00:28:06.368 --> 00:28:10.509
 voltage lines, where voltage can rise when load is lost.
 
-00:25:17.673 --> 00:25:20.190
+00:28:11.849 --> 00:28:14.366
 Let us summarize typical protection.
 
-00:25:20.430 --> 00:25:26.126
+00:28:14.606 --> 00:28:20.302
 A small transformer: fuses, a ground relay in the neutral, and feeder protection.
 
-00:25:26.706 --> 00:25:31.109
+00:28:20.882 --> 00:28:25.285
 A larger one with a primary breaker: differential, pressure relay,
 
-00:25:31.109 --> 00:25:37.181
+00:28:25.285 --> 00:28:31.357
 primary overcurrent, neutral ground relay, temperature, and optionally ground differential.
 
-00:25:37.761 --> 00:25:41.582
+00:28:31.937 --> 00:28:35.758
 On the delta side, a residual or ring CT ground relay
 
-00:25:41.582 --> 00:25:46.123
+00:28:35.758 --> 00:28:40.299
 sees no secondary ground faults, because the delta blocks them.
 
-00:25:46.363 --> 00:25:48.945
+00:28:40.539 --> 00:28:43.121
 So it can be instantaneous and sensitive.
 
-00:25:49.525 --> 00:25:54.879
+00:28:43.701 --> 00:28:49.055
 The neutral relay is the last line of defense for all ground faults on the secondary.
 
-00:25:55.119 --> 00:25:58.511
+00:28:49.295 --> 00:28:52.687
 It is the slowest, but still below the damage curve.
 
-00:25:59.851 --> 00:26:05.910
+00:28:54.027 --> 00:29:00.086
 Critical plants often have two sources, two transformers, and two buses with a tie breaker.
 
-00:26:06.490 --> 00:26:13.167
+00:29:00.666 --> 00:29:07.343
 With the tie closed, a fault in one supply is also fed from the other, backward through its transformer.
 
-00:26:13.407 --> 00:26:19.295
+00:29:07.583 --> 00:29:13.471
 Directional relays on the secondary mains look into the transformer, and trip that main breaker.
 
-00:26:19.875 --> 00:26:22.691
+00:29:14.051 --> 00:29:16.867
 A nice scheme is the partial differential.
 
-00:26:22.931 --> 00:26:26.572
+00:29:17.107 --> 00:29:20.748
 The CTs of the main and the tie are combined, so that
 
-00:26:26.572 --> 00:26:30.419
+00:29:20.748 --> 00:29:24.595
 the relay sees only current that flows into its own bus.
 
-00:26:30.999 --> 00:26:35.885
+00:29:25.175 --> 00:29:30.061
 For example: a fault on bus two, with six kiloamps from each transformer.
 
-00:26:36.125 --> 00:26:39.815
+00:29:30.301 --> 00:29:33.991
 The relay of bus one sees six in and six out: zero.
 
-00:26:40.055 --> 00:26:42.338
+00:29:34.231 --> 00:29:36.514
 The relay of bus two sees twelve.
 
-00:26:42.578 --> 00:26:48.018
+00:29:36.754 --> 00:29:42.194
 So only the faulted bus is tripped, and no extra time step is needed for the tie.
 
-00:26:48.598 --> 00:26:53.078
+00:29:42.774 --> 00:29:47.254
 Ground backup from the neutral works in steps: first open the tie.
 
-00:26:53.318 --> 00:26:56.134
+00:29:47.494 --> 00:29:50.310
 If the fault remains, open the main breaker.
 
-00:26:56.374 --> 00:27:01.046
+00:29:50.550 --> 00:29:55.222
 If it still remains, it lies in the transformer, so trip the high side.
 
-00:27:02.386 --> 00:27:09.767
+00:29:56.562 --> 00:30:03.943
 A reverse phase voltage relay prevents energizing the bus with wrong phase rotation or a missing phase.
 
-00:27:10.347 --> 00:27:16.107
+00:30:04.523 --> 00:30:10.283
 For transformers in the bulk power system, no single failure may leave a fault uncleared.
 
-00:27:16.687 --> 00:27:19.077
+00:30:10.863 --> 00:30:13.253
 Use two independent differentials.
 
-00:27:19.317 --> 00:27:21.983
+00:30:13.493 --> 00:30:16.159
 Or one differential and a pressure relay.
 
-00:27:22.223 --> 00:27:27.514
+00:30:16.399 --> 00:30:21.690
 But that doesn't see faults at bushings and leads, so something else has to cover these.
 
-00:27:28.094 --> 00:27:33.854
+00:30:22.270 --> 00:30:28.030
 Separate CTs, DC circuits and trip coils, plus breaker failure protection.
 
-00:27:35.194 --> 00:27:36.517
+00:30:29.370 --> 00:30:30.693
 Next, reactors.
 
-00:27:36.757 --> 00:27:41.157
+00:30:30.933 --> 00:30:35.333
 We find them in neutrals, in series to limit fault current, and in
 
-00:27:41.157 --> 00:27:45.823
+00:30:35.333 --> 00:30:39.999
 shunt to absorb the reactive power that long lines and cables produce.
 
-00:27:46.403 --> 00:27:51.033
+00:30:40.579 --> 00:30:45.209
 A long five hundred kV line may produce hundreds of megavars.
 
-00:27:51.273 --> 00:27:57.075
+00:30:45.449 --> 00:30:51.251
 At light load, voltage at the far end would rise too much, so reactors hold it down.
 
-00:27:57.655 --> 00:27:59.831
+00:30:51.831 --> 00:30:54.007
 Dry type reactors have an air core.
 
-00:28:00.071 --> 00:28:03.805
+00:30:54.247 --> 00:30:57.981
 They stand outdoors, connected to transformer tertiaries.
 
-00:28:04.045 --> 00:28:08.589
+00:30:58.221 --> 00:31:02.765
 Usually faults are between turns, or to ground over insulators.
 
-00:28:09.169 --> 00:28:14.331
+00:31:03.345 --> 00:31:08.507
 Oil-immersed reactors look like transformers and are connected directly to the line.
 
-00:28:14.911 --> 00:28:16.959
+00:31:09.087 --> 00:31:11.135
 There is often no separate breaker.
 
-00:28:17.199 --> 00:28:22.405
+00:31:11.375 --> 00:31:16.581
 Then a reactor fault means tripping the line and sending a transfer trip to the other end.
 
-00:28:22.985 --> 00:28:27.578
+00:31:17.161 --> 00:31:21.754
 After the line is opened, the reactor and the line capacitance form a
 
-00:28:27.578 --> 00:28:32.371
+00:31:21.754 --> 00:31:26.547
 resonant circuit, and ring for several seconds at less than sixty hertz.
 
-00:28:32.611 --> 00:28:35.043
+00:31:26.787 --> 00:31:29.219
 Relays must not misoperate on this.
 
-00:28:36.383 --> 00:28:40.165
+00:31:30.559 --> 00:31:34.341
 The main protection is a differential, connected as in a
 
-00:28:40.165 --> 00:28:43.743
+00:31:34.341 --> 00:31:37.919
 generator, since the same current flows at both ends.
 
-00:28:44.323 --> 00:28:47.523
+00:31:38.499 --> 00:31:41.699
 Ground differential and overcurrent provide backup.
 
-00:28:48.103 --> 00:28:53.586
+00:31:42.279 --> 00:31:47.762
 A distance relay can look into the reactor, as shorted turns reduce its impedance.
 
-00:28:54.166 --> 00:28:57.942
+00:31:48.342 --> 00:31:52.118
 Shorted turns: in oil, use gas and pressure relays.
 
-00:28:58.182 --> 00:29:03.376
+00:31:52.358 --> 00:31:57.552
 For dry type reactors, a voltage unbalance scheme compares neutral voltage
 
-00:29:03.376 --> 00:29:07.377
+00:31:57.552 --> 00:32:01.553
 of the reactor with the zero-sequence voltage of the bus.
 
-00:29:07.617 --> 00:29:11.969
+00:32:01.793 --> 00:32:06.145
 System unbalance affects both, and a reactor fault only one.
 
-00:29:12.549 --> 00:29:19.525
+00:32:06.725 --> 00:32:13.701
 If the tertiary system is ungrounded, a ground fault is detected by voltage, as in chapter seven.
 
-00:29:20.865 --> 00:29:22.358
+00:32:15.041 --> 00:32:16.534
 Now to capacitors.
 
-00:29:22.598 --> 00:29:25.585
+00:32:16.774 --> 00:32:19.761
 Motors and transformers need reactive power.
 
-00:29:25.825 --> 00:29:31.905
+00:32:20.001 --> 00:32:26.081
 If it is brought from distant generators, it causes voltage drop and losses along the way.
 
-00:29:32.485 --> 00:29:35.109
+00:32:26.661 --> 00:32:29.285
 A capacitor supplies it right at the load.
 
-00:29:35.689 --> 00:29:40.318
+00:32:29.865 --> 00:32:34.494
 Take a load of twenty megawatts with a power factor of zero point eight.
 
-00:29:40.558 --> 00:29:44.590
-It needs fifteen megavars, twenty-five MVA in total.
+00:32:34.734 --> 00:32:41.369
+Twenty over zero point eight is twenty-five MVA in total, and it needs fifteen megavars.
 
-00:29:44.830 --> 00:29:52.702
-With ten megavars of capacitors, the line carries only twenty point six MVA: eighteen percent less current.
+00:32:41.949 --> 00:32:46.557
+With ten megavars of capacitors, only five have to come through the line.
 
-00:29:53.282 --> 00:29:57.442
+00:32:46.797 --> 00:32:51.661
+The line carries twenty point six MVA: eighteen percent less current.
+
+00:32:52.241 --> 00:32:56.401
 The voltage rises by megavars over short-circuit MVA.
 
-00:29:57.682 --> 00:30:00.818
+00:32:56.641 --> 00:32:59.777
 Ten over four hundred is two and a half percent.
 
-00:30:01.398 --> 00:30:05.345
+00:33:00.357 --> 00:33:04.303
 At light load this may be too much, so banks are switched in steps.
 
-00:30:06.685 --> 00:30:11.570
+00:33:05.643 --> 00:33:10.529
 On distribution lines, small banks are mounted on poles, near the load.
 
-00:30:12.150 --> 00:30:17.441
+00:33:11.109 --> 00:33:16.399
 In transmission substations, large banks support the voltage of whole regions.
 
-00:30:18.021 --> 00:30:22.245
+00:33:16.979 --> 00:33:21.203
 Note a weakness: reactive power depends on the square of voltage.
 
-00:30:22.485 --> 00:30:27.178
+00:33:21.443 --> 00:33:26.137
 At ninety percent voltage, you have only eighty-one percent of the output.
 
-00:30:27.758 --> 00:30:33.753
+00:33:26.717 --> 00:33:32.711
 By standard, capacitors withstand one hundred ten percent of rated voltage continuously.
 
-00:30:33.993 --> 00:30:36.702
+00:33:32.951 --> 00:33:35.661
 This figure governs the protection of the bank.
 
-00:30:38.042 --> 00:30:41.903
+00:33:37.001 --> 00:33:40.862
 A capacitor unit, or can, contains many small packs.
 
-00:30:42.143 --> 00:30:47.114
+00:33:41.102 --> 00:33:46.073
 Packs in parallel form a group, and groups in series give the rated voltage.
 
-00:30:47.694 --> 00:30:53.241
+00:33:46.653 --> 00:33:52.199
 The bank is made in the same way from units: units in parallel, and groups in series.
 
-00:30:53.821 --> 00:30:55.463
+00:33:52.779 --> 00:33:54.422
 There are several designs.
 
-00:30:55.703 --> 00:30:58.861
+00:33:54.662 --> 00:33:57.819
 Externally fused: every unit has its fuse.
 
-00:30:59.101 --> 00:31:01.063
+00:33:58.059 --> 00:34:00.022
 A failed can is disconnected.
 
-00:31:01.643 --> 00:31:05.569
+00:34:00.602 --> 00:34:04.527
 Internally fused: each element has its own small fuse.
 
-00:31:05.809 --> 00:31:09.847
+00:34:04.767 --> 00:34:08.806
 Fuseless: modern film capacitors fail to a solid short, so
 
-00:31:09.847 --> 00:31:13.467
+00:34:08.806 --> 00:34:12.426
 that a string simply continues with one group fewer.
 
-00:31:14.047 --> 00:31:19.743
+00:34:13.006 --> 00:34:18.702
 And the phases may be connected in grounded wye, ungrounded wye, or double wye.
 
-00:31:21.083 --> 00:31:24.625
+00:34:20.042 --> 00:34:23.583
 Pole-mounted banks are protected by a fuse in each phase.
 
-00:31:24.865 --> 00:31:31.755
+00:34:23.823 --> 00:34:30.714
 Its main task is to disconnect a failed unit before the case bursts and burning fluid falls to the street.
 
-00:31:32.335 --> 00:31:36.892
+00:34:31.294 --> 00:34:35.850
 The fuse must carry capacitor current with overvoltage, harmonics
 
-00:31:36.892 --> 00:31:41.167
+00:34:35.850 --> 00:34:40.126
 and tolerances: some one hundred thirty-five percent or more.
 
-00:31:41.747 --> 00:31:48.254
-For example, six hundred kilovars at twelve point four seven kV draw twenty-eight amps.
+00:34:40.706 --> 00:34:45.549
+For example, six hundred kilovars at twelve point four seven kV.
 
-00:31:48.494 --> 00:31:50.606
+00:34:45.789 --> 00:34:49.458
+Over root three times voltage, that is twenty-eight amps.
+
+00:34:49.698 --> 00:34:53.005
+Times one point three five, thirty-seven and a half.
+
+00:34:53.245 --> 00:34:55.357
 A forty amp fuse link fits.
 
-00:31:51.186 --> 00:31:56.562
+00:34:55.937 --> 00:35:01.313
 The clearing curve has to be faster than the case rupture curve at the local fault current.
 
-00:31:56.802 --> 00:32:02.349
+00:35:01.553 --> 00:35:07.099
 Where fault current is too high, use current-limiting fuses, or an ungrounded wye.
 
-00:32:02.929 --> 00:32:08.518
+00:35:07.679 --> 00:35:13.269
 Many utilities accept a compromise, in order to stock only a few types of fuses.
 
-00:32:09.858 --> 00:32:13.271
+00:35:14.609 --> 00:35:18.022
 In large banks, everything turns on one question.
 
-00:32:13.511 --> 00:32:16.605
+00:35:18.262 --> 00:35:21.355
 When one unit fails, what happens to its neighbors?
 
-00:32:16.845 --> 00:32:21.517
+00:35:21.595 --> 00:35:26.267
 The voltage divides differently, and the survivors in the same group get more.
 
-00:32:21.757 --> 00:32:26.493
+00:35:26.507 --> 00:35:31.243
 Rule: one lost unit must not raise it above one hundred ten percent.
 
-00:32:27.073 --> 00:32:33.308
+00:35:31.823 --> 00:35:38.059
 With S groups in series, P units in parallel, and n fuses blown in one group, voltage
 
-00:32:33.308 --> 00:32:39.617
+00:35:38.059 --> 00:35:44.367
 on the remaining units of that group is given by this formula for a grounded wye bank.
 
-00:32:40.197 --> 00:32:45.615
-With six groups of twelve units: one blown fuse gives seven and a half percent more.
+00:35:44.947 --> 00:35:48.660
+With six groups of twelve units: one blown fuse gives
 
-00:32:45.855 --> 00:32:47.583
+00:35:48.660 --> 00:35:52.862
+seventy-two over sixty-seven, seven and a half percent more.
+
+00:35:53.102 --> 00:35:54.830
 Acceptable, so alarm.
 
-00:32:47.823 --> 00:32:50.511
-Two in the same group: sixteen percent.
+00:35:55.070 --> 00:35:59.571
+Two in the same group: seventy-two over sixty-two, sixteen percent.
 
-00:32:50.751 --> 00:32:51.434
+00:35:59.811 --> 00:36:00.494
 Trip.
 
-00:32:52.014 --> 00:32:57.027
+00:36:01.074 --> 00:36:06.087
 With only eight in parallel, the first loss already gives almost twelve percent.
 
-00:32:57.267 --> 00:33:01.769
+00:36:06.327 --> 00:36:10.829
 So externally fused banks need at least about ten units in parallel.
 
-00:33:02.349 --> 00:33:10.135
+00:36:11.409 --> 00:36:19.195
 In a fuseless string with m groups in series, one shorted group raises the voltage by m over m minus one.
 
-00:33:10.375 --> 00:33:12.573
+00:36:19.435 --> 00:36:21.633
 With fifty groups, just two percent.
 
-00:33:13.913 --> 00:33:17.955
+00:36:22.973 --> 00:36:27.015
 The bank's relay must notice that a few cans out of hundreds have
 
-00:33:17.955 --> 00:33:22.681
+00:36:27.015 --> 00:36:31.741
 failed: alarm for the first, and trip before the survivors are overstressed.
 
-00:33:23.261 --> 00:33:25.735
+00:36:32.321 --> 00:36:34.795
 The simplest: measure neutral current.
 
-00:33:25.975 --> 00:33:28.087
+00:36:35.035 --> 00:36:37.147
 It is zero in a balanced bank.
 
-00:33:28.327 --> 00:33:31.933
+00:36:37.387 --> 00:36:40.993
 But system unbalance also produces neutral current.
 
-00:33:32.513 --> 00:33:35.158
+00:36:41.573 --> 00:36:44.218
 With a double wye, compare the two neutrals.
 
-00:33:35.398 --> 00:33:39.601
+00:36:44.458 --> 00:36:48.661
 System unbalance cancels out, which makes this scheme sensitive.
 
-00:33:40.181 --> 00:33:43.978
+00:36:49.241 --> 00:36:53.038
 Voltage differential compares bus voltage with the voltage at
 
-00:33:43.978 --> 00:33:47.029
+00:36:53.038 --> 00:36:56.089
 a tap within the bank, separately for each phase.
 
-00:33:47.609 --> 00:33:52.654
-In our bank with a tap in the middle, one blown fuse changes the tap voltage
+00:36:56.669 --> 00:37:03.623
+In our bank with a tap in the middle, one group loses a unit, and its impedance rises by one eleventh.
 
-00:33:52.654 --> 00:33:57.699
-by one and a half percent: one point seven volts out of one hundred fifteen.
+00:37:03.863 --> 00:37:08.471
+The lower half now counts as three point zero nine groups instead of three.
 
-00:33:57.939 --> 00:34:01.118
-Two fuses in a group: three point seven volts.
+00:37:08.711 --> 00:37:14.214
+Its share of the voltage rises from fifty to fifty point seven percent, a change
 
-00:34:01.698 --> 00:34:07.906
+00:37:14.214 --> 00:37:19.442
+of one and a half percent: one point seven volts out of one hundred fifteen.
+
+00:37:19.682 --> 00:37:25.719
+For two units, the same calculation gives three point two percent, three point seven volts.
+
+00:37:26.299 --> 00:37:32.507
 So set the alarm to about half the first step, and the trip halfway between one and two fuses.
 
-00:34:08.146 --> 00:34:09.746
+00:37:32.747 --> 00:37:34.347
 These are small signals.
 
-00:34:10.326 --> 00:34:14.742
+00:37:34.927 --> 00:37:39.343
 The blind spot: failures on both sides of the tap can compensate.
 
-00:34:14.982 --> 00:34:17.243
+00:37:39.583 --> 00:37:41.845
 So inspect after every alarm.
 
-00:34:18.583 --> 00:34:23.490
+00:37:43.185 --> 00:37:48.091
 Besides unbalance, the bank needs overcurrent protection for short circuits.
 
-00:34:23.730 --> 00:34:28.289
+00:37:48.331 --> 00:37:52.891
 The instantaneous element must ride over switching inrush, which is very
 
-00:34:28.289 --> 00:34:31.709
+00:37:52.891 --> 00:37:56.310
 large if another bank is already connected next to it.
 
-00:34:32.289 --> 00:34:37.494
+00:37:56.890 --> 00:38:02.095
 Overvoltage protection, so that the bank doesn't make a high voltage even higher.
 
-00:34:38.074 --> 00:34:42.959
+00:38:02.675 --> 00:38:07.561
 Undervoltage protection: if the bus loses voltage, disconnect the bank.
 
-00:34:43.199 --> 00:34:48.938
+00:38:07.801 --> 00:38:13.539
 Otherwise it would come back with the first line, without any load, and produce overvoltage.
 
-00:34:49.518 --> 00:34:52.185
+00:38:14.119 --> 00:38:16.786
 And do not reclose for about five minutes.
 
-00:34:52.425 --> 00:34:54.921
+00:38:17.026 --> 00:38:19.522
 The bank is still charged after opening.
 
-00:34:55.161 --> 00:34:58.702
+00:38:19.762 --> 00:38:23.303
 Closing in opposite phase would give twice the transient.
 
-00:34:58.942 --> 00:35:01.310
+00:38:23.543 --> 00:38:25.911
 Discharge resistors need the time.
 
-00:35:01.890 --> 00:35:06.413
+00:38:26.491 --> 00:38:31.014
 Finally breaker failure, with breakers suited for capacitive switching.
 
-00:35:07.753 --> 00:35:14.046
+00:38:32.354 --> 00:38:38.647
 Series capacitors stand in long high voltage lines, and cancel part of the line reactance.
 
-00:35:14.286 --> 00:35:16.654
+00:38:38.887 --> 00:38:41.255
 They increase the transfer capability.
 
-00:35:17.234 --> 00:35:21.852
-Forty percent compensation of a one hundred ohm line leaves sixty
+00:38:41.835 --> 00:38:44.033
+Take a line of one hundred ohms.
 
-00:35:21.852 --> 00:35:25.405
-ohms, so the line can carry two thirds more power.
+00:38:44.273 --> 00:38:48.433
+Forty percent compensation takes away forty and leaves sixty.
 
-00:35:25.985 --> 00:35:29.547
-In a fault, the voltage over the capacitor would be enormous.
+00:38:48.673 --> 00:38:55.414
+Power at the same angle is proportional to one over reactance, so the line can carry two thirds more.
 
-00:35:29.787 --> 00:35:37.126
+00:38:55.994 --> 00:38:59.465
+In a fault, the voltage over the capacitor would be
+
+00:38:59.465 --> 00:39:04.229
+enormous: twenty kiloamps times forty ohms is eight hundred kilovolts.
+
+00:39:04.469 --> 00:39:11.807
 Metal oxide varistors conduct at once and limit it, and a bypass switch closes before the varistors overheat.
 
-00:35:37.706 --> 00:35:43.871
+00:39:12.387 --> 00:39:18.553
 The protection measures the energy absorbed by the varistors, and bypasses the bank when needed.
 
-00:35:44.111 --> 00:35:48.463
+00:39:18.793 --> 00:39:23.145
 The bank is bypassed, not disconnected, so the line stays in service.
 
-00:35:49.043 --> 00:35:53.011
+00:39:23.725 --> 00:39:27.693
 For the line relays, series capacitors make life difficult.
 
-00:35:53.251 --> 00:35:55.513
+00:39:27.933 --> 00:39:30.194
 We come back to that in chapter twelve.
 
-00:35:56.853 --> 00:36:03.786
+00:39:31.534 --> 00:39:38.467
 Early capacitor banks had many false trips, because relays must detect a change of one percent or less.
 
-00:36:04.366 --> 00:36:09.486
+00:39:39.047 --> 00:39:44.167
 The sun heats one side of the bank more than the other, and capacitance changes slightly.
 
-00:36:09.726 --> 00:36:10.899
+00:39:44.407 --> 00:39:45.581
 That may be enough.
 
-00:36:11.479 --> 00:36:16.514
+00:39:46.161 --> 00:39:51.195
 A corroded terminal in the voltage circuit has the same effect as a failed can.
 
-00:36:17.094 --> 00:36:23.195
+00:39:51.775 --> 00:39:57.877
 Manufacturing tolerances are balanced out during commissioning, or compensated in the relay.
 
-00:36:23.775 --> 00:36:25.077
+00:39:58.457 --> 00:39:59.758
 And keep records.
 
-00:36:25.317 --> 00:36:27.386
+00:39:59.998 --> 00:40:02.067
 A slow trend is informative.
 
-00:36:27.626 --> 00:36:34.453
+00:40:02.307 --> 00:40:09.134
 Digital relays, with better accuracy and compensation, have improved the situation considerably.
 
-00:36:35.793 --> 00:36:40.337
+00:40:10.474 --> 00:40:15.018
 The appendix explains what happens within a digital transformer relay.
 
-00:36:40.577 --> 00:36:42.966
+00:40:15.258 --> 00:40:17.647
 All CTs are connected in wye.
 
-00:36:43.206 --> 00:36:44.763
+00:40:17.887 --> 00:40:19.445
 The relay does the rest.
 
-00:36:45.343 --> 00:36:51.999
+00:40:20.025 --> 00:40:26.681
 For every winding it calculates a tap: the relay current that corresponds to the chosen MVA.
 
-00:36:52.239 --> 00:36:59.279
+00:40:26.921 --> 00:40:33.961
 Each measured current is divided by its tap, so in all windings, one per unit means the same power.
 
-00:36:59.859 --> 00:37:05.257
+00:40:34.541 --> 00:40:39.938
 For our forty MVA example: three point three five and four point one eight.
 
-00:37:05.837 --> 00:37:13.623
+00:40:40.518 --> 00:40:48.305
 With thirty MVA of load, the two currents are different in amps, but both are zero point seven five per unit.
 
-00:37:14.203 --> 00:37:17.851
+00:40:48.885 --> 00:40:52.533
 Check the limits of the relay for the largest to smallest tap.
 
-00:37:18.091 --> 00:37:21.078
+00:40:52.773 --> 00:40:55.759
 If CT ratios are extreme, choose others.
 
-00:37:21.658 --> 00:37:27.205
+00:40:56.339 --> 00:41:01.886
 And check the definition of the restraint before you copy a slope setting from another relay.
 
-00:37:28.545 --> 00:37:33.814
+00:41:03.226 --> 00:41:08.495
 Phase shift is corrected by calculating what delta-connected CTs would have done.
 
-00:37:34.394 --> 00:37:40.773
+00:41:09.075 --> 00:41:15.454
 For example, the compensated a current is I a minus I b, divided by the square root of three.
 
-00:37:41.353 --> 00:37:46.430
-For balanced currents, the result has the same size, turned by thirty degrees.
+00:41:16.034 --> 00:41:20.898
+For balanced currents, the difference is one point seven three at thirty degrees.
 
-00:37:47.010 --> 00:37:50.509
+00:41:21.138 --> 00:41:26.450
+Divided by root three, the result has the same size, turned by thirty degrees.
+
+00:41:27.030 --> 00:41:30.529
 For zero-sequence currents, all differences are zero.
 
-00:37:50.749 --> 00:37:52.455
+00:41:30.769 --> 00:41:32.475
 So the filter is included.
 
-00:37:53.035 --> 00:37:58.561
+00:41:33.055 --> 00:41:38.581
 There are twelve such combinations in steps of thirty degrees, like the hours of a clock.
 
-00:37:58.801 --> 00:38:01.873
+00:41:38.821 --> 00:41:41.893
 They cover all transformer connections in the world.
 
-00:38:02.453 --> 00:38:04.095
+00:41:42.473 --> 00:41:44.115
 Zero means no change.
 
-00:38:04.335 --> 00:38:08.389
+00:41:44.355 --> 00:41:48.409
 Twelve means no rotation, but with zero sequence removed.
 
-00:38:08.629 --> 00:38:12.330
+00:41:48.649 --> 00:41:52.350
 If a grounded winding is set to zero instead of twelve,
 
-00:38:12.330 --> 00:38:16.031
+00:41:52.350 --> 00:41:56.051
 the relay will trip on the first external ground fault.
 
-00:38:16.271 --> 00:38:18.469
+00:41:56.291 --> 00:41:58.489
 This is a mistake seen in practice.
 
-00:38:19.809 --> 00:38:26.166
+00:41:59.829 --> 00:42:06.186
 In North America, standard connection means that the high side leads the low side by thirty degrees.
 
-00:38:26.746 --> 00:38:31.525
+00:42:06.766 --> 00:42:11.545
 Internationally, the connection is written as a code such as D y n one.
 
-00:38:31.765 --> 00:38:35.626
+00:42:11.785 --> 00:42:15.646
 The number gives the position of the low side on a clock face.
 
-00:38:35.866 --> 00:38:40.261
+00:42:15.886 --> 00:42:20.281
 One means thirty degrees behind, eleven means thirty degrees ahead.
 
-00:38:40.841 --> 00:38:46.921
+00:42:20.861 --> 00:42:26.941
 In real stations, the phases are not always connected to the bushings in the expected order.
 
-00:38:47.161 --> 00:38:50.915
+00:42:27.181 --> 00:42:30.935
 Swapping two phases on both sides reverses the shift.
 
-00:38:51.155 --> 00:38:55.465
+00:42:31.175 --> 00:42:35.485
 So determine the actual connection from the drawings, phase by phase.
 
-00:38:56.045 --> 00:38:59.117
+00:42:36.065 --> 00:42:39.137
 And always check with real load after commissioning.
 
-00:38:59.357 --> 00:39:02.343
+00:42:39.377 --> 00:42:42.363
 Look at the magnitude and angle of all currents.
 
-00:39:02.583 --> 00:39:05.357
+00:42:42.603 --> 00:42:45.377
 The operating current must be nearly zero.
 
-00:39:05.597 --> 00:39:11.805
+00:42:45.617 --> 00:42:51.825
 If it is not, something is connected or set incorrectly, and the next through fault will show it to you.
 
-00:39:13.145 --> 00:39:18.969
+00:42:53.165 --> 00:42:58.989
 In summary: inrush shows itself by second harmonic, overexcitation by fifth.
 
-00:39:19.549 --> 00:39:22.173
+00:42:59.569 --> 00:43:02.193
 Match ratio, angle, and zero sequence.
 
-00:39:22.413 --> 00:39:26.935
+00:43:02.433 --> 00:43:06.955
 In multiwinding units, use the same MVA for all windings.
 
-00:39:27.515 --> 00:39:32.486
+00:43:07.535 --> 00:43:12.506
 The slope must cover mismatch, tap changer and CT errors, with a margin.
 
-00:39:33.066 --> 00:39:37.887
+00:43:13.086 --> 00:43:17.907
 Primary devices see secondary ground faults at only fifty-eight percent.
 
-00:39:38.467 --> 00:39:43.907
+00:43:18.487 --> 00:43:23.927
 For capacitors: alarm on the first failure, and trip before one hundred ten percent.
 
-00:39:44.487 --> 00:39:51.703
+00:43:24.507 --> 00:43:31.723
 Practice: calculate the taps for a twenty-five MVA transformer, sixty-nine to twelve point four
 
-00:39:51.703 --> 00:39:57.095
+00:43:31.723 --> 00:43:37.115
 seven kV, with CTs of three hundred to five and twelve hundred to five.
 
-00:39:57.335 --> 00:40:01.666
+00:43:37.355 --> 00:43:41.686
 You should find three point four nine and four point eight two amps.
 
-00:40:01.906 --> 00:40:06.258
+00:43:41.926 --> 00:43:46.278
 In chapter ten, we protect the point where everything meets: the bus.

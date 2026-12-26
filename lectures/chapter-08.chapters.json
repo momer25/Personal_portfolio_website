@@ -50,77 +50,84 @@
   ]
  },
  {
-  "t": 257.09,
+  "t": 260.19,
   "title": "Differential with CTs at both ends",
   "sections": [
    "8.3.2"
   ]
  },
  {
-  "t": 306.52,
+  "t": 309.62,
   "title": "High-impedance voltage differential",
   "sections": [
    "8.3.3"
   ]
  },
  {
-  "t": 348.15,
+  "t": 351.25,
   "title": "Example: a 10 MVA direct-connected generator",
   "sections": [
    "8.3.4"
   ]
  },
  {
-  "t": 409.86,
+  "t": 422.3,
+  "title": "The same generator: a ground fault inside the winding",
+  "sections": [
+   "8.3.4"
+  ]
+ },
+ {
+  "t": 462.35,
   "title": "Small generators without differential",
   "sections": [
    "8.3.5"
   ]
  },
  {
-  "t": 453.34,
+  "t": 505.83,
   "title": "Example: a 200 MVA unit generator",
   "sections": [
    "8.3.6"
   ]
  },
  {
-  "t": 499.56,
+  "t": 581.22,
   "title": "Unit transformer differential, and the station service trap",
   "sections": [
    "8.4"
   ]
  },
  {
-  "t": 542.92,
+  "t": 647.74,
   "title": "Why generator backup needs special relays",
   "sections": [
    "8.5"
   ]
  },
  {
-  "t": 576.11,
+  "t": 680.94,
   "title": "51V: voltage-controlled or voltage-restrained",
   "sections": [
    "8.5.1"
   ]
  },
  {
-  "t": 622.64,
+  "t": 732.97,
   "title": "21: distance backup for large units",
   "sections": [
    "8.5.2"
   ]
  },
  {
-  "t": 661.15,
+  "t": 771.48,
   "title": "Negative sequence: the hidden heater",
   "sections": [
    "8.6"
   ]
  },
  {
-  "t": 717.21,
+  "t": 835.0,
   "title": "Stator ground faults: low-impedance grounding",
   "sections": [
    "8.7",
@@ -128,7 +135,7 @@
   ]
  },
  {
-  "t": 767.39,
+  "t": 885.18,
   "title": "Several generators on one bus; ungrounded and small ones",
   "sections": [
    "8.7.2",
@@ -137,28 +144,28 @@
   ]
  },
  {
-  "t": 817.66,
+  "t": 935.45,
   "title": "High-resistance grounded unit: 59G",
   "sections": [
    "8.7.5"
   ]
  },
  {
-  "t": 866.46,
+  "t": 993.6,
   "title": "100% stator ground protection",
   "sections": [
    "8.7.6"
   ]
  },
  {
-  "t": 927.44,
+  "t": 1054.57,
   "title": "A fault on the high side can fool 59G",
   "sections": [
    "8.7.7"
   ]
  },
  {
-  "t": 969.78,
+  "t": 1118.57,
   "title": "Multiple generators with one grounding or one transformer",
   "sections": [
    "8.7.8",
@@ -166,7 +173,7 @@
   ]
  },
  {
-  "t": 1008.8,
+  "t": 1157.6,
   "title": "Field ground (64F)",
   "sections": [
    "8.9",
@@ -174,14 +181,14 @@
   ]
  },
  {
-  "t": 1054.16,
+  "t": 1202.95,
   "title": "Off-line protection: starting up",
   "sections": [
    "8.10"
   ]
  },
  {
-  "t": 1095.1,
+  "t": 1243.89,
   "title": "Loss of excitation (40)",
   "sections": [
    "8.11",
@@ -189,21 +196,21 @@
   ]
  },
  {
-  "t": 1152.32,
+  "t": 1318.96,
   "title": "Capability curve, stability limit, and settings",
   "sections": [
    "8.11.1"
   ]
  },
  {
-  "t": 1210.95,
+  "t": 1380.84,
   "title": "Loss of excitation with a var relay",
   "sections": [
    "8.11.2"
   ]
  },
  {
-  "t": 1244.18,
+  "t": 1414.07,
   "title": "Loss of the prime mover: motoring (32)",
   "sections": [
    "8.12",
@@ -211,7 +218,7 @@
   ]
  },
  {
-  "t": 1302.05,
+  "t": 1471.94,
   "title": "Overexcitation (24) and overvoltage (59)",
   "sections": [
    "8.12.2",
@@ -219,14 +226,14 @@
   ]
  },
  {
-  "t": 1361.81,
+  "t": 1537.7,
   "title": "Inadvertent energization (50/27)",
   "sections": [
    "8.12.3"
   ]
  },
  {
-  "t": 1410.85,
+  "t": 1596.8,
   "title": "Pole flashover (61) and breaker failure (50BF)",
   "sections": [
    "8.12.4",
@@ -234,7 +241,7 @@
   ]
  },
  {
-  "t": 1462.71,
+  "t": 1648.65,
   "title": "Overload (49) and off-frequency (81)",
   "sections": [
    "8.12.5",
@@ -242,7 +249,7 @@
   ]
  },
  {
-  "t": 1517.1,
+  "t": 1703.05,
   "title": "Out of step (78) and subsynchronous oscillation",
   "sections": [
    "8.12.8",
@@ -250,14 +257,14 @@
   ]
  },
  {
-  "t": 1582.2,
+  "t": 1772.2,
   "title": "Loss of the voltage signal (60)",
   "sections": [
    "8.13"
   ]
  },
  {
-  "t": 1617.13,
+  "t": 1807.13,
   "title": "Excitation system: limiters and protection",
   "sections": [
    "8.15",
@@ -267,28 +274,28 @@
   ]
  },
  {
-  "t": 1674.73,
+  "t": 1864.74,
   "title": "Synchronous condensers",
   "sections": [
    "8.16"
   ]
  },
  {
-  "t": 1712.31,
+  "t": 1902.31,
   "title": "How to trip a generator",
   "sections": [
    "8.17"
   ]
  },
  {
-  "t": 1764.32,
+  "t": 1954.32,
   "title": "Station auxiliary supply",
   "sections": [
    "8.18"
   ]
  },
  {
-  "t": 1806.03,
+  "t": 1996.03,
   "title": "Distributed generation: protecting the tie",
   "sections": [
    "8.19",
@@ -296,35 +303,35 @@
   ]
  },
  {
-  "t": 1849.1,
+  "t": 2039.1,
   "title": "Power quality: voltage rise from a DG",
   "sections": [
    "8.19.1"
   ]
  },
  {
-  "t": 1904.8,
+  "t": 2112.67,
   "title": "The island and the recloser",
   "sections": [
    "8.19.1"
   ]
  },
  {
-  "t": 1964.55,
+  "t": 2183.21,
   "title": "Faults on the utility line: grounding decides",
   "sections": [
    "8.19.2"
   ]
  },
  {
-  "t": 2029.56,
+  "t": 2248.22,
   "title": "Faults on the DG owner's side",
   "sections": [
    "8.19.3"
   ]
  },
  {
-  "t": 2060.37,
+  "t": 2279.03,
   "title": "Induction generators, inverters and solar plants",
   "sections": [
    "8.19.5",
@@ -333,14 +340,14 @@
   ]
  },
  {
-  "t": 2125.77,
+  "t": 2352.5,
   "title": "Wind farms: four types",
   "sections": [
    "8.19.5.3"
   ]
  },
  {
-  "t": 2185.16,
+  "t": 2411.89,
   "title": "Putting an intertie together",
   "sections": [
    "8.19.5.2",
@@ -348,14 +355,14 @@
   ]
  },
  {
-  "t": 2230.95,
+  "t": 2457.67,
   "title": "Summary: which relays for which size?",
   "sections": [
    "8.20"
   ]
  },
  {
-  "t": 2259.13,
+  "t": 2485.85,
   "title": "What to remember from chapter 8",
   "sections": []
  }
