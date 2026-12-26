@@ -191,7 +191,7 @@
     "1.6 pu"
    ],
    "answer": 1,
-   "why": "Per-unit impedance rises in direct proportion to the MVA base: 0.10 × 100/25.",
+   "why": "Per-unit impedance rises in direct proportion to the MVA base: X₂ = X₁ × MVA₂/MVA₁ = 0.10 × 100/25 = 0.40 pu.",
    "section": "2.10"
   },
   {
@@ -509,7 +509,7 @@
     "800 V"
    ],
    "answer": 0,
-   "why": "Class ratings apply to the full winding and fall in proportion to the turns in use: 400 × 600/1200.",
+   "why": "Class ratings apply to the full winding and fall in proportion to the turns in use: V = 400 × 600/1200 = 200 V.",
    "section": "5.4.3"
   },
   {
@@ -715,7 +715,7 @@
     "80 A"
    ],
    "answer": 1,
-   "why": "5 A × 80 = 400 A.",
+   "why": "The CT ratio is 400/5 = 80, so the primary pickup is 5 × 80 = 400 A.",
    "section": "6.5.1"
   },
   {
