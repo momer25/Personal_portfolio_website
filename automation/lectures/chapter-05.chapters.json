@@ -6,97 +6,102 @@
  },
  {
   "t": 21.28,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 60.28,
   "title": "What must a SCADA protocol do?",
   "sections": [
    "5.1"
   ]
  },
  {
-  "t": 59.11,
+  "t": 103.12,
   "title": "Modbus: a table of numbers",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 91.71,
+  "t": 135.73,
   "title": "Example: reading a meter",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 137.07,
+  "t": 207.64,
   "title": "DNP3: static data and events",
   "sections": [
    "5.3"
   ]
  },
  {
-  "t": 176.88,
+  "t": 252.21,
   "title": "Groups: what kind of point?",
   "sections": [
    "5.3"
   ]
  },
  {
-  "t": 212.34,
+  "t": 292.57,
   "title": "The DNP3 frame",
   "sections": [
    "5.4"
   ]
  },
  {
-  "t": 246.63,
+  "t": 341.48,
   "title": "A day in the life of a DNP3 link",
   "sections": [
    "5.5"
   ]
  },
  {
-  "t": 280.33,
+  "t": 381.27,
   "title": "Example: why not ask for everything each second?",
   "sections": [
    "5.5"
   ]
  },
  {
-  "t": 314.04,
+  "t": 422.6,
   "title": "Commands in DNP3",
   "sections": [
    "5.6"
   ]
  },
  {
-  "t": 349.81,
+  "t": 466.3,
   "title": "IEC 60870-5: the cousin",
   "sections": [
    "5.7"
   ]
  },
  {
-  "t": 382.88,
+  "t": 499.37,
   "title": "ICCP: between control centers",
   "sections": [
    "5.8"
   ]
  },
  {
-  "t": 412.39,
+  "t": 533.97,
   "title": "When it does not work",
   "sections": [
    "5.9"
   ]
  },
  {
-  "t": 449.79,
+  "t": 575.0,
   "title": "Story: frozen for eleven days",
   "sections": [
    "5.9"
   ]
  },
  {
-  "t": 480.29,
+  "t": 605.5,
   "title": "Summary",
   "sections": [
    "5.1",

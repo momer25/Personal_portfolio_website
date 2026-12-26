@@ -6,97 +6,102 @@
  },
  {
   "t": 27.99,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 73.02,
   "title": "The building blocks of logic",
   "sections": [
    "7.1"
   ]
  },
  {
-  "t": 56.8,
+  "t": 101.83,
   "title": "Three rules for every scheme",
   "sections": [
    "7.1"
   ]
  },
  {
-  "t": 83.49,
+  "t": 134.07,
   "title": "Interlocking a line bay",
   "sections": [
    "7.2"
   ]
  },
  {
-  "t": 120.09,
+  "t": 179.58,
   "title": "The release as logic",
   "sections": [
    "7.2"
   ]
  },
  {
-  "t": 145.23,
+  "t": 211.05,
   "title": "Main-tie-main: the automatic transfer",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 169.98,
+  "t": 242.66,
   "title": "The sequence, with its questions",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 217.13,
+  "t": 295.8,
   "title": "Example: can one transformer carry it all?",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 256.62,
+  "t": 348.56,
   "title": "The tap changer control",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 310.05,
+  "t": 422.68,
   "title": "Example: a capacitor and a tap changer that fight",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 348.64,
+  "t": 474.47,
   "title": "Shedding load by frequency",
   "sections": [
    "7.5"
   ]
  },
  {
-  "t": 387.69,
+  "t": 523.33,
   "title": "The operator's screen",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 410.13,
+  "t": 552.85,
   "title": "Alarms: when everything is important, nothing is",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 455.48,
+  "t": 598.2,
   "title": "Test with \"what if\"",
   "sections": [
    "7.7"
   ]
  },
  {
-  "t": 488.73,
+  "t": 631.44,
   "title": "Summary",
   "sections": [
    "7.1",

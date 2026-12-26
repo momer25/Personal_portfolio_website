@@ -6,97 +6,109 @@
  },
  {
   "t": 22.09,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 55.93,
   "title": "Timeslots: everyone has a turn",
   "sections": [
    "10.1"
   ]
  },
  {
-  "t": 57.83,
+  "t": 98.15,
   "title": "SONET: rings that heal",
   "sections": [
    "10.1"
   ]
  },
  {
-  "t": 84.64,
+  "t": 129.9,
   "title": "Packets and labels",
   "sections": [
    "10.2"
   ]
  },
  {
-  "t": 119.59,
+  "t": 172.56,
   "title": "Example: the delay of an emulated circuit",
   "sections": [
    "10.2"
   ]
  },
  {
-  "t": 162.65,
+  "t": 226.04,
+  "title": "Two words: dependability and security",
+  "sections": [
+   "10.3"
+  ]
+ },
+ {
+  "t": 260.25,
   "title": "What protection demands",
   "sections": [
    "10.3"
   ]
  },
  {
-  "t": 191.28,
+  "t": 290.2,
   "title": "Why a direct trip must be safer",
   "sections": [
    "10.3"
   ]
  },
  {
-  "t": 217.29,
+  "t": 320.79,
   "title": "How two relays agree on time",
   "sections": [
    "10.4"
   ]
  },
  {
-  "t": 247.82,
+  "t": 359.57,
   "title": "Asymmetry looks like a fault",
   "sections": [
    "10.4"
   ]
  },
  {
-  "t": 279.17,
+  "t": 413.42,
   "title": "Example: one direction takes the long way",
   "sections": [
    "10.4"
   ]
  },
  {
-  "t": 322.21,
+  "t": 473.15,
   "title": "The interface C37.94",
   "sections": [
    "10.5"
   ]
  },
  {
-  "t": 363.27,
+  "t": 520.55,
   "title": "Bit errors",
   "sections": [
    "10.6"
   ]
  },
  {
-  "t": 400.44,
+  "t": 571.68,
   "title": "Building the network",
   "sections": [
    "10.7"
   ]
  },
  {
-  "t": 428.97,
+  "t": 605.14,
   "title": "Story: the improvement",
   "sections": [
    "10.7"
   ]
  },
  {
-  "t": 464.59,
+  "t": 640.76,
   "title": "Summary",
   "sections": [
    "10.1",

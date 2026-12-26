@@ -18,413 +18,587 @@ They work for an old modem as well as for a modern fiber network.
 00:00:20.613 --> 00:00:23.621
 These are sections three point one to three point eight.
 
-00:00:24.961 --> 00:00:28.715
+00:00:24.961 --> 00:00:27.158
+Here is the question of this chapter.
+
+00:00:27.398 --> 00:00:33.734
+How do two devices exchange data, and how do we know that it arrived intact, and in time?
+
+00:00:34.314 --> 00:00:36.383
+We build the answer step by step.
+
+00:00:36.623 --> 00:00:40.207
+We start with a single byte, and with the wire that carries it.
+
+00:00:40.787 --> 00:00:42.558
+Then we look at a whole message.
+
+00:00:42.798 --> 00:00:45.294
+How long does it take, and is it correct?
+
+00:00:45.874 --> 00:00:51.314
+Then many devices share one channel, and several protocols work together in layers.
+
+00:00:51.894 --> 00:00:55.286
+In each step, once the idea is clear, we calculate.
+
+00:00:55.526 --> 00:01:00.177
+The time of a message, the time of a scan, the delay, and the limit of a channel.
+
+00:01:01.517 --> 00:01:04.951
+A wire can show two states safely, high and low.
+
+00:01:05.191 --> 00:01:08.925
+So everything we send must first become zeros and ones.
+
+00:01:09.505 --> 00:01:13.259
 A device stores everything in bytes, groups of eight bits.
 
-00:00:28.955 --> 00:00:33.137
+00:01:13.499 --> 00:01:17.681
 One byte can hold the status of eight breakers, or a small number.
 
-00:00:33.717 --> 00:00:38.559
+00:01:18.261 --> 00:01:23.103
 For people, we write bytes in hexadecimal, one digit for each four bits.
 
-00:00:38.799 --> 00:00:42.895
+00:01:23.343 --> 00:01:27.439
 One zero one zero is A, zero one one zero is six.
 
-00:00:43.135 --> 00:00:44.757
+00:01:27.679 --> 00:01:29.301
 So this byte is A six.
 
-00:00:45.337 --> 00:00:48.003
+00:01:29.881 --> 00:01:32.547
 Two bytes together form a sixteen-bit number.
 
-00:00:48.243 --> 00:00:52.766
+00:01:32.787 --> 00:01:37.310
 With a sign, it goes up to thirty-two thousand seven hundred sixty-seven.
 
-00:00:53.346 --> 00:00:56.226
+00:01:37.890 --> 00:01:40.770
 And both ends must agree which byte comes first.
 
-00:00:56.466 --> 00:01:00.306
+00:01:41.010 --> 00:01:44.850
 If they do not, the number one becomes two hundred fifty-six.
 
-00:01:00.546 --> 00:01:05.645
+00:01:45.090 --> 00:01:50.189
 When a new point jumps in steps of two hundred fifty-six, suspect the byte order.
 
-00:01:06.985 --> 00:01:09.950
+00:01:51.529 --> 00:01:54.494
 The simplest link sends one bit after the other.
 
-00:01:10.190 --> 00:01:11.897
+00:01:54.734 --> 00:01:56.441
 There is no clock wire.
 
-00:01:12.137 --> 00:01:15.102
-So how does the receiver know where a byte begins?
+00:01:56.681 --> 00:02:00.094
+So the byte itself must tell the receiver where it begins.
 
-00:01:15.342 --> 00:01:16.963
-The line rests at one.
+00:02:00.674 --> 00:02:03.533
+When nothing is sent, the line rests at one.
 
-00:01:17.543 --> 00:01:20.146
+00:02:04.113 --> 00:02:06.715
 A start bit, a zero, wakes the receiver.
 
-00:01:20.726 --> 00:01:26.827
+00:02:07.295 --> 00:02:13.397
 Then come eight data bits, the lowest bit first, at a speed that both sides have agreed on.
 
-00:01:27.407 --> 00:01:29.562
+00:02:13.977 --> 00:02:16.131
 A stop bit, a one, ends the byte.
 
-00:01:29.802 --> 00:01:33.258
+00:02:16.371 --> 00:02:19.827
 So we need ten bits on the line for eight bits of data.
 
-00:01:34.598 --> 00:01:36.859
-This gives us the first calculation.
+00:02:21.167 --> 00:02:23.983
+Now we can calculate the time of a message.
 
-00:01:37.099 --> 00:01:41.345
-The time is ten times the number of bytes, divided by the bit rate.
+00:02:24.223 --> 00:02:26.506
+Each byte needs ten bits on the line.
 
-00:01:41.925 --> 00:01:46.213
+00:02:26.746 --> 00:02:32.357
+So we multiply the number of bytes, N, by ten, and divide by the bit rate, R.
+
+00:02:32.937 --> 00:02:34.217
+First example.
+
+00:02:34.457 --> 00:02:38.745
 The longest DNP3 frame has two hundred ninety-two bytes.
 
-00:01:46.453 --> 00:01:51.743
-At nine thousand six hundred bits per second it takes zero point three seconds.
+00:02:38.985 --> 00:02:42.419
+The rate is nine thousand six hundred bits per second.
 
-00:01:52.323 --> 00:01:56.227
-A short request of twenty bytes takes twenty-one milliseconds.
+00:02:42.659 --> 00:02:45.134
+The frame takes zero point three seconds.
 
-00:01:56.807 --> 00:02:00.242
-At twice the speed, the long frame takes half the time.
+00:02:45.714 --> 00:02:46.973
+Second example.
 
-00:02:01.582 --> 00:02:03.609
-How does the bit look on the wire?
+00:02:47.213 --> 00:02:49.346
+A short request has twenty bytes.
 
-00:02:03.849 --> 00:02:10.249
+00:02:49.586 --> 00:02:51.634
+It takes twenty-one milliseconds.
+
+00:02:52.214 --> 00:02:53.473
+Third example.
+
+00:02:53.713 --> 00:02:55.697
+The long frame at twice the speed.
+
+00:02:55.937 --> 00:02:59.307
+The rate is in the denominator, so the time is halved.
+
+00:03:00.647 --> 00:03:02.525
+We have the bits and their time.
+
+00:03:02.765 --> 00:03:04.770
+How does a bit look on the wire?
+
+00:03:05.010 --> 00:03:06.439
+It is a voltage.
+
+00:03:06.679 --> 00:03:10.178
+And the important question is, a voltage against what?
+
+00:03:10.758 --> 00:03:17.158
 RS-232 connects two devices over a short distance, about fifteen meters.
 
-00:02:10.489 --> 00:02:12.878
+00:03:17.398 --> 00:03:19.787
 It measures the voltage against ground.
 
-00:02:13.118 --> 00:02:16.851
+00:03:20.027 --> 00:03:23.761
 So any difference between the two grounds is added to the signal.
 
-00:02:17.431 --> 00:02:23.341
+00:03:24.341 --> 00:03:30.250
 RS-485 connects up to thirty-two devices over more than a kilometer.
 
-00:02:23.581 --> 00:02:25.330
+00:03:30.490 --> 00:03:32.239
 It uses a balanced pair.
 
-00:02:25.570 --> 00:02:29.773
+00:03:32.479 --> 00:03:36.682
 Noise hits both wires equally, and in the difference it disappears.
 
-00:02:30.353 --> 00:02:31.910
+00:03:37.262 --> 00:03:38.819
 But this bus has rules.
 
-00:02:32.150 --> 00:02:36.630
+00:03:39.059 --> 00:03:43.539
 It must be a line that goes from device to device, never a star.
 
-00:02:36.870 --> 00:02:41.883
+00:03:43.779 --> 00:03:48.793
 And it has a resistor of one hundred twenty ohms at both ends, and nowhere else.
 
-00:02:43.223 --> 00:02:45.954
-On a shared channel, there is one master.
+00:03:50.133 --> 00:03:52.202
+Several stations share one channel.
 
-00:02:46.194 --> 00:02:48.413
-It asks each device in turn.
+00:03:52.442 --> 00:03:55.685
+If all talked at once, nobody would be understood.
 
-00:02:48.993 --> 00:02:54.091
-For example, the request has twenty bytes and the response one hundred twenty.
+00:03:55.925 --> 00:03:58.869
+So one master asks each device in turn.
 
-00:02:54.331 --> 00:03:00.155
-At nine thousand six hundred bits per second, that is one hundred forty-six milliseconds.
+00:03:59.109 --> 00:04:01.135
+One full round is called a scan.
 
-00:03:00.735 --> 00:03:05.493
+00:04:01.375 --> 00:04:02.933
+How long does it take?
+
+00:04:03.513 --> 00:04:05.113
+Step one, the messages.
+
+00:04:05.353 --> 00:04:07.635
+The request has N one, twenty bytes.
+
+00:04:07.875 --> 00:04:11.075
+The response has N two, one hundred twenty bytes.
+
+00:04:11.315 --> 00:04:16.435
+With the formula we know, both together need one hundred forty-six milliseconds.
+
+00:04:17.015 --> 00:04:18.637
+Step two, one station.
+
+00:04:18.877 --> 00:04:23.634
 The device needs time to react, and the channel needs time to turn around.
 
-00:03:05.733 --> 00:03:07.269
-Sixty milliseconds.
+00:04:23.874 --> 00:04:26.541
+We call this t r, sixty milliseconds.
 
-00:03:07.509 --> 00:03:10.879
-Together, about two hundred milliseconds for each station.
+00:04:26.781 --> 00:04:29.490
+Together, that is two hundred six milliseconds.
 
-00:03:11.459 --> 00:03:15.150
-With twelve stations, one scan takes two and a half seconds.
+00:04:30.070 --> 00:04:31.755
+Step three, the whole scan.
 
-00:03:15.730 --> 00:03:17.351
+00:04:31.995 --> 00:04:34.918
+We multiply by the number of stations, n.
+
+00:04:35.158 --> 00:04:37.633
+Twelve stations need two and a half seconds.
+
+00:04:38.213 --> 00:04:39.834
 Do not fill the channel.
 
-00:03:17.591 --> 00:03:19.959
-Plan to use half to two thirds of it.
+00:04:40.074 --> 00:04:45.258
+Plan to use half to two thirds of it, because lost messages must be repeated.
 
-00:03:20.199 --> 00:03:22.375
-Lost messages must be repeated.
+00:04:46.598 --> 00:04:48.795
+Most of the time, nothing has changed.
 
-00:03:23.715 --> 00:03:26.937
+00:04:49.035 --> 00:04:51.702
+So why send everything again and again?
+
+00:04:52.282 --> 00:04:55.503
 A better idea is to send only what has changed.
 
-00:03:27.177 --> 00:03:29.033
+00:04:55.743 --> 00:04:57.599
 This is report by exception.
 
-00:03:29.273 --> 00:03:32.473
+00:04:57.839 --> 00:05:01.039
 On a quiet day, the channel is almost empty.
 
-00:03:33.053 --> 00:03:35.933
+00:05:01.619 --> 00:05:04.499
 But in a storm, everything changes at once.
 
-00:03:36.173 --> 00:03:39.650
+00:05:04.739 --> 00:05:08.217
 Dozens of breakers operate, and all measurements move.
 
-00:03:40.230 --> 00:03:44.219
+00:05:08.797 --> 00:05:12.786
 And this is exactly the moment when the operator needs the data.
 
-00:03:44.459 --> 00:03:48.534
+00:05:13.026 --> 00:05:17.101
 So calculate the channel for the storm, not for the average day.
 
-00:03:49.874 --> 00:03:51.346
-Noise changes bits.
+00:05:18.441 --> 00:05:19.678
+Next question.
 
-00:03:51.586 --> 00:03:53.634
-The receiver has to notice it.
+00:05:19.918 --> 00:05:21.731
+Did the message arrive intact?
 
-00:03:53.874 --> 00:03:56.199
+00:05:21.971 --> 00:05:23.507
+Noise can change a bit.
+
+00:05:23.747 --> 00:05:27.502
+So we send a few extra bits that depend on all the others.
+
+00:05:28.082 --> 00:05:30.407
 The simplest check is a parity bit.
 
-00:03:56.439 --> 00:04:00.087
+00:05:30.647 --> 00:05:34.295
 It finds one wrong bit, but two errors cancel each other.
 
-00:04:00.667 --> 00:04:04.017
+00:05:34.875 --> 00:05:38.225
 The usual method is the cyclic redundancy check.
 
-00:04:04.257 --> 00:04:10.870
+00:05:38.465 --> 00:05:45.078
 The sender treats the message as one long number, divides it by a fixed number, and attaches the remainder.
 
-00:04:11.450 --> 00:04:13.775
+00:05:45.658 --> 00:05:47.983
 The receiver repeats the division.
 
-00:04:14.015 --> 00:04:17.301
+00:05:48.223 --> 00:05:51.509
 If the remainder is zero, the message is intact.
 
-00:04:17.881 --> 00:04:24.963
+00:05:52.089 --> 00:05:59.171
 With sixteen bits, random garbage passes only once in sixty-five thousand five hundred thirty-six times.
 
-00:04:26.303 --> 00:04:27.925
-Let us do one by hand.
+00:06:00.511 --> 00:06:03.135
+Let us do one by hand, step by step.
 
-00:04:28.165 --> 00:04:30.554
+00:06:03.375 --> 00:06:07.130
+We divide the message, and we send the remainder along with it.
+
+00:06:07.710 --> 00:06:08.670
+Step one.
+
+00:06:08.910 --> 00:06:11.299
 The message is one one zero one.
 
-00:04:30.794 --> 00:04:33.141
+00:06:11.539 --> 00:06:13.886
 The divisor is one zero one one.
 
-00:04:33.381 --> 00:04:35.066
+00:06:14.126 --> 00:06:15.811
 We attach three zeros.
 
-00:04:35.646 --> 00:04:36.819
-Then we divide.
+00:06:16.391 --> 00:06:17.906
+Step two, we divide.
 
-00:04:37.059 --> 00:04:42.627
+00:06:18.146 --> 00:06:23.714
 Each subtraction is an exclusive or: equal bits give zero, different bits give one.
 
-00:04:42.867 --> 00:04:46.899
+00:06:23.954 --> 00:06:27.986
 We move the divisor under the first one that remains, and repeat.
 
-00:04:47.479 --> 00:04:51.085
-After four steps, the remainder is zero zero one.
+00:06:28.566 --> 00:06:29.633
+Step three.
 
-00:04:51.665 --> 00:04:55.099
-So we send one one zero one, zero zero one.
+00:06:29.873 --> 00:06:32.689
+At the end, the remainder is zero zero one.
 
-00:04:55.339 --> 00:05:00.097
+00:06:33.269 --> 00:06:34.357
+Step four.
+
+00:06:34.597 --> 00:06:38.010
+We send one one zero one, zero zero one.
+
+00:06:38.250 --> 00:06:43.007
 The receiver divides this by the same divisor and gets exactly zero.
 
-00:05:00.677 --> 00:05:04.282
+00:06:43.587 --> 00:06:47.193
 But remember, a CRC finds accidents, not attacks.
 
-00:05:04.522 --> 00:05:09.663
+00:06:47.433 --> 00:06:52.574
 Whoever changes a message on purpose can compute a new CRC as well.
 
-00:05:09.903 --> 00:05:13.893
+00:06:52.814 --> 00:06:56.803
 Against intention we need cryptography, in chapter thirteen.
 
-00:05:15.233 --> 00:05:18.219
-A communication system is built in layers.
+00:06:58.143 --> 00:07:01.962
+A letter needs a writer, an envelope, an address, and a truck.
 
-00:05:18.459 --> 00:05:20.614
-Each one does a single job.
+00:07:02.202 --> 00:07:03.951
+Each has its own job.
 
-00:05:20.854 --> 00:05:24.715
+00:07:04.191 --> 00:07:08.181
+A communication system is built in the same way, in layers.
+
+00:07:08.761 --> 00:07:12.622
 On top, the application layer gives the message its meaning.
 
-00:05:24.955 --> 00:05:27.601
+00:07:12.862 --> 00:07:15.507
 DNP3 and Modbus live here.
 
-00:05:28.181 --> 00:05:32.575
+00:07:16.087 --> 00:07:20.482
 The transport layer asks: did all parts arrive, and in the right order?
 
-00:05:32.815 --> 00:05:34.373
+00:07:20.722 --> 00:07:22.279
 TCP does this.
 
-00:05:34.613 --> 00:05:36.383
+00:07:22.519 --> 00:07:24.290
 UDP simply sends.
 
-00:05:36.963 --> 00:05:40.462
+00:07:24.870 --> 00:07:28.369
 The network layer finds the way from one network to another.
 
-00:05:40.702 --> 00:05:42.558
+00:07:28.609 --> 00:07:30.465
 This is the job of IP.
 
-00:05:43.138 --> 00:05:48.066
+00:07:31.045 --> 00:07:35.973
 The link layer deals with one cable and its devices, for example Ethernet.
 
-00:05:48.306 --> 00:05:53.063
+00:07:36.213 --> 00:07:40.970
 And the physical layer defines how a bit looks, in copper, glass, or air.
 
-00:05:53.643 --> 00:05:57.547
+00:07:41.550 --> 00:07:45.454
 The great advantage: you can change one layer and keep the others.
 
-00:05:57.787 --> 00:06:03.291
+00:07:45.694 --> 00:07:51.198
 The same DNP3 message goes by radio today and by fiber tomorrow.
 
-00:06:04.631 --> 00:06:06.189
+00:07:52.538 --> 00:07:54.095
 The layers have a price.
 
-00:06:06.429 --> 00:06:09.181
-Every layer wraps the data in its own header.
+00:07:54.335 --> 00:07:59.583
+Every layer wraps the data in its own header, like an envelope in another envelope.
 
-00:06:09.761 --> 00:06:11.659
-A measurement has four bytes.
+00:08:00.163 --> 00:08:02.382
+Take one measurement of four bytes.
 
-00:06:11.899 --> 00:06:14.587
+00:08:02.622 --> 00:08:05.310
 DNP3 adds about twenty.
 
-00:06:14.827 --> 00:06:19.798
+00:08:05.550 --> 00:08:10.521
 TCP adds twenty more, IP another twenty, and Ethernet eighteen.
 
-00:06:20.378 --> 00:06:23.770
-So about eighty bytes travel for four bytes of data.
+00:08:11.101 --> 00:08:12.445
+We add them all.
 
-00:06:24.010 --> 00:06:27.274
+00:08:12.685 --> 00:08:15.885
+Eighty-two bytes travel for four bytes of data.
+
+00:08:16.125 --> 00:08:19.389
 That is why we collect many values in one message.
 
-00:06:28.614 --> 00:06:30.961
+00:08:20.729 --> 00:08:23.075
 The third calculation is the delay.
 
-00:06:31.201 --> 00:06:33.035
-It always has four parts.
+00:08:23.315 --> 00:08:27.347
+We follow the message on its way, and ask where it loses time.
 
-00:06:33.275 --> 00:06:34.683
+00:08:27.587 --> 00:08:29.443
+There are always four places.
+
+00:08:30.023 --> 00:08:31.431
 First, processing.
 
-00:06:34.923 --> 00:06:37.185
+00:08:31.671 --> 00:08:33.933
 The devices build and check the message.
 
-00:06:37.765 --> 00:06:39.173
+00:08:34.513 --> 00:08:35.921
 Second, transmission.
 
-00:06:39.413 --> 00:06:42.826
+00:08:36.161 --> 00:08:39.574
 That is the length divided by the bit rate, as before.
 
-00:06:43.406 --> 00:06:44.985
+00:08:40.154 --> 00:08:41.733
 Third, propagation.
 
-00:06:45.225 --> 00:06:50.430
+00:08:41.973 --> 00:08:47.178
 Light in glass needs about four point nine microseconds for each kilometer.
 
-00:06:50.670 --> 00:06:52.739
+00:08:47.418 --> 00:08:49.487
 In air it is three point three.
 
-00:06:53.319 --> 00:06:54.706
+00:08:50.067 --> 00:08:51.454
 And fourth, queuing.
 
-00:06:54.946 --> 00:06:57.741
+00:08:51.694 --> 00:08:54.489
 The message waits while others use the channel.
 
-00:06:57.981 --> 00:07:03.165
+00:08:54.729 --> 00:08:59.913
 This is the only part that varies much, and so it is the enemy of protection.
 
-00:07:04.505 --> 00:07:08.515
-A message of two hundred bytes travels one hundred kilometers.
+00:09:01.253 --> 00:09:05.861
+A message of two hundred bytes travels one hundred kilometers through glass.
 
-00:07:08.755 --> 00:07:14.366
-At nine thousand six hundred bits per second, sending takes two hundred eight milliseconds.
+00:09:06.101 --> 00:09:08.639
+We compare a slow link with a fast one.
 
-00:07:14.606 --> 00:07:17.593
-The travel time, half a millisecond, is nothing.
+00:09:08.879 --> 00:09:13.530
+For each, we calculate the transmission time and the propagation time.
 
-00:07:18.173 --> 00:07:22.973
-At one hundred megabits per second, sending takes sixteen microseconds.
+00:09:14.110 --> 00:09:15.689
+First the propagation.
 
-00:07:23.213 --> 00:07:25.431
+00:09:15.929 --> 00:09:17.870
+It is the same for both links.
+
+00:09:18.110 --> 00:09:24.553
+Four point nine microseconds times one hundred kilometers gives about half a millisecond.
+
+00:09:25.133 --> 00:09:26.989
+Now the slow, serial link.
+
+00:09:27.229 --> 00:09:31.154
+Ten bits per byte, nine thousand six hundred bits per second.
+
+00:09:31.394 --> 00:09:33.954
+Sending takes two hundred eight milliseconds.
+
+00:09:34.194 --> 00:09:36.925
+The half millisecond of travel is nothing.
+
+00:09:37.505 --> 00:09:41.195
+Now a fast network with one hundred megabits per second.
+
+00:09:41.435 --> 00:09:45.617
+It has no start and stop bits, so we count eight bits per byte.
+
+00:09:45.857 --> 00:09:48.737
+Sending takes only sixteen microseconds.
+
+00:09:48.977 --> 00:09:51.195
 Now the travel time dominates.
 
-00:07:26.011 --> 00:07:29.062
-So on a slow link, more bits per second help.
+00:09:51.775 --> 00:09:53.055
+What does this mean?
 
-00:07:29.302 --> 00:07:31.883
+00:09:53.295 --> 00:09:55.962
+On a slow link, more bits per second help.
+
+00:09:56.202 --> 00:09:58.783
 On a fast link they do not help at all.
 
-00:07:32.123 --> 00:07:34.065
+00:09:59.023 --> 00:10:00.965
 You cannot make light faster.
 
-00:07:34.305 --> 00:07:37.185
+00:10:01.205 --> 00:10:04.085
 There you improve the processing and the waiting.
 
-00:07:38.525 --> 00:07:43.047
-The last calculation is the limit of a channel, found by Claude Shannon.
+00:10:05.425 --> 00:10:07.942
+Can we make a channel faster and faster?
 
-00:07:43.287 --> 00:07:50.562
-The capacity is the bandwidth times the logarithm, to base two, of one plus the signal-to-noise ratio.
+00:10:08.182 --> 00:10:08.865
+No.
 
-00:07:51.142 --> 00:07:52.529
-Take a voice channel.
+00:10:09.105 --> 00:10:13.094
+A wide channel carries more, and a noisy one carries less.
 
-00:07:52.769 --> 00:07:56.793
-Its bandwidth is thirty-one hundred hertz, and the signal is
+00:10:13.334 --> 00:10:15.531
+Claude Shannon found the exact limit.
 
-00:07:56.793 --> 00:08:00.683
-thirty decibels above the noise, a factor of one thousand.
+00:10:16.111 --> 00:10:18.650
+C is the capacity in bits per second.
 
-00:08:00.923 --> 00:08:04.294
+00:10:18.890 --> 00:10:20.810
+B is the bandwidth in hertz.
+
+00:10:21.050 --> 00:10:25.509
+S over N is the signal power divided by the noise power.
+
+00:10:25.749 --> 00:10:28.010
+We take the logarithm to base two.
+
+00:10:28.590 --> 00:10:33.155
+An example, a voice channel with a bandwidth of thirty-one hundred hertz.
+
+00:10:33.395 --> 00:10:36.403
+The signal is thirty decibels above the noise.
+
+00:10:36.643 --> 00:10:39.630
+Step one, we turn the decibels into a ratio.
+
+00:10:39.870 --> 00:10:42.985
+Thirty decibels are a factor of one thousand.
+
+00:10:43.565 --> 00:10:45.442
+Step two, we put the numbers in.
+
+00:10:45.682 --> 00:10:48.370
+The logarithm is nine point nine seven.
+
+00:10:48.610 --> 00:10:51.981
 The result is about thirty-one thousand bits per second.
 
-00:08:04.534 --> 00:08:07.286
+00:10:52.221 --> 00:10:54.973
 No clever modem on this line can do more.
 
-00:08:07.866 --> 00:08:09.167
+00:10:55.553 --> 00:10:56.854
 Look at the curve.
 
-00:08:09.407 --> 00:08:11.989
+00:10:57.094 --> 00:10:59.675
 Twice the bandwidth gives twice the capacity.
 
-00:08:12.229 --> 00:08:17.071
+00:10:59.915 --> 00:11:04.758
 But ten times the power adds only about three bits per second for each hertz.
 
-00:08:17.311 --> 00:08:21.194
+00:11:04.998 --> 00:11:08.881
 So bandwidth is valuable, and power is a poor substitute.
 
-00:08:22.534 --> 00:08:23.750
+00:11:10.221 --> 00:11:11.437
 Let us sum up.
 
-00:08:23.990 --> 00:08:26.913
+00:11:11.677 --> 00:11:14.599
 On a serial line, count ten bits per byte.
 
-00:08:27.153 --> 00:08:29.158
+00:11:14.839 --> 00:11:16.845
 Both ends need the same settings.
 
-00:08:29.738 --> 00:08:35.071
+00:11:17.425 --> 00:11:22.758
 An RS-485 bus is a line, terminated at both ends.
 
-00:08:35.651 --> 00:08:40.089
+00:11:23.338 --> 00:11:27.775
 The scan time is the number of devices times the full round trip.
 
-00:08:40.329 --> 00:08:43.251
+00:11:28.015 --> 00:11:30.938
 And calculate the storm, not the quiet day.
 
-00:08:43.831 --> 00:08:45.986
+00:11:31.518 --> 00:11:33.673
 A CRC finds accidents.
 
-00:08:46.226 --> 00:08:48.871
+00:11:33.913 --> 00:11:36.558
 Layers let you change one part at a time.
 
-00:08:49.451 --> 00:08:53.867
+00:11:37.138 --> 00:11:41.554
 And the delay has four parts, of which queuing is the dangerous one.
 
-00:08:54.107 --> 00:08:57.713
+00:11:41.794 --> 00:11:45.399
 In chapter four, we build a network inside the station.
 
-00:08:57.953 --> 00:08:59.446
+00:11:45.639 --> 00:11:47.133
 Thank you for watching.

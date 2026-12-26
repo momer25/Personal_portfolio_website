@@ -18,437 +18,638 @@ In this lecture we follow that chain from end to end, and we put numbers on it.
 00:00:23.701 --> 00:00:26.773
 These are sections one point one to one point six.
 
-00:00:28.113 --> 00:00:30.971
+00:00:28.113 --> 00:00:29.905
+We start with one question.
+
+00:00:30.145 --> 00:00:35.030
+How can an operator see and control a breaker that is a hundred miles away?
+
+00:00:35.610 --> 00:00:38.213
+The first part of the answer is automation.
+
+00:00:38.453 --> 00:00:43.189
+In the past, people stood in the station, read the meters, and turned the switches.
+
+00:00:43.429 --> 00:00:47.273
+With power system automation, devices with processors take
+
+00:00:47.273 --> 00:00:50.853
+over many of these decisions and switching operations.
+
+00:00:51.433 --> 00:00:53.097
+The second part is SCADA.
+
+00:00:53.337 --> 00:00:57.091
+The letters mean supervisory control and data acquisition.
+
+00:00:57.331 --> 00:01:01.206
+The readings are sent to the control center automatically, and the
+
+00:01:01.206 --> 00:01:04.670
+operator can control the devices in the station from there.
+
+00:01:05.250 --> 00:01:06.765
+We go step by step.
+
+00:01:07.005 --> 00:01:08.861
+First, what automation does.
+
+00:01:09.101 --> 00:01:11.063
+Then where each device stands.
+
+00:01:11.303 --> 00:01:13.906
+Then we follow one value along its path.
+
+00:01:14.486 --> 00:01:17.771
+And when the picture is clear, we calculate two things.
+
+00:01:18.011 --> 00:01:20.166
+How old is the value on the screen?
+
+00:01:20.406 --> 00:01:22.859
+And how often does the whole chain fail?
+
+00:01:24.199 --> 00:01:25.458
+First the idea.
+
+00:01:26.038 --> 00:01:28.897
 A substation without automation still works.
 
-00:00:31.211 --> 00:00:33.750
+00:01:29.137 --> 00:01:31.675
 Its relays trip and its breakers open.
 
-00:00:33.990 --> 00:00:36.806
+00:01:31.915 --> 00:01:34.731
 But nobody outside the fence knows about it.
 
-00:00:37.046 --> 00:00:40.609
+00:01:34.971 --> 00:01:38.534
 Automation closes this gap, and it does four jobs.
 
-00:00:40.849 --> 00:00:42.278
+00:01:38.774 --> 00:01:40.203
 First, it observes.
 
-00:00:42.518 --> 00:00:47.915
+00:01:40.443 --> 00:01:45.841
 It measures, it watches the position of every switch, and it records what changed.
 
-00:00:48.495 --> 00:00:49.903
+00:01:46.421 --> 00:01:47.829
 Second, it decides.
 
-00:00:50.143 --> 00:00:52.618
+00:01:48.069 --> 00:01:50.543
 It compares what is seen with what is wanted.
 
-00:00:52.858 --> 00:01:00.154
+00:01:50.783 --> 00:01:58.079
 The one who decides can be an operator, a piece of logic in the station, or a program in the control center.
 
-00:01:00.734 --> 00:01:02.078
+00:01:58.659 --> 00:02:00.003
 Third, it acts.
 
-00:01:02.318 --> 00:01:06.009
+00:02:00.243 --> 00:02:03.934
 Open, close, raise, lower, transfer a load, or shed it.
 
-00:01:06.589 --> 00:01:08.125
+00:02:04.514 --> 00:02:06.050
 And fourth, it remembers.
 
-00:01:08.365 --> 00:01:14.338
+00:02:06.290 --> 00:02:12.263
 The history is needed later by planners, by protection engineers, and by investigators.
 
-00:01:14.918 --> 00:01:19.569
+00:02:12.843 --> 00:02:17.494
 Telecommunications connects the places where these four jobs are done.
 
-00:01:19.809 --> 00:01:23.990
+00:02:17.734 --> 00:02:21.915
 Automation without communication ends at the wall of the building.
 
-00:01:24.230 --> 00:01:27.771
+00:02:22.155 --> 00:02:25.697
 Communication without automation has nothing to say.
 
-00:01:28.011 --> 00:01:29.953
+00:02:25.937 --> 00:02:27.878
 So we treat both in one course.
 
-00:01:31.293 --> 00:01:34.023
+00:02:29.218 --> 00:02:30.882
+Now an important limit.
+
+00:02:31.122 --> 00:02:33.789
+A message can be late, or it can be lost.
+
+00:02:34.029 --> 00:02:35.607
+But a fault does not wait.
+
+00:02:36.187 --> 00:02:38.918
 Before anything else, here is the first rule.
 
-00:01:34.263 --> 00:01:37.229
+00:02:39.158 --> 00:02:42.123
 Protection must work when the communication does not.
 
-00:01:37.809 --> 00:01:42.459
+00:02:42.703 --> 00:02:47.354
 The relay in the station sees the fault through its own current transformers.
 
-00:01:42.699 --> 00:01:45.686
+00:02:47.594 --> 00:02:50.581
 It trips its own breaker, from its own battery.
 
-00:01:45.926 --> 00:01:47.739
+00:02:50.821 --> 00:02:52.634
 No network is involved.
 
-00:01:48.319 --> 00:01:51.882
+00:02:53.214 --> 00:02:56.777
 Some schemes do use a channel, because it makes them faster.
 
-00:01:52.122 --> 00:01:58.458
+00:02:57.017 --> 00:03:03.353
 But then there is always a backup, such as zone two of a distance relay, that works without the channel.
 
-00:01:59.798 --> 00:02:03.126
+00:03:04.693 --> 00:03:06.442
+Where are all these devices?
+
+00:03:06.682 --> 00:03:10.671
+We put them in order by how much of the system each one can see.
+
+00:03:10.911 --> 00:03:14.239
+The higher the level, the more it sees, and the slower it is.
+
+00:03:14.819 --> 00:03:18.147
 Every automated system is arranged in levels.
 
-00:02:03.366 --> 00:02:05.755
+00:03:18.387 --> 00:03:20.777
 At the bottom is the process level.
 
-00:02:05.995 --> 00:02:12.907
+00:03:21.017 --> 00:03:27.929
 This is the real power equipment: breakers, current transformers, voltage transformers, and sensors.
 
-00:02:13.487 --> 00:02:15.237
+00:03:28.509 --> 00:03:30.258
 Above it is the bay level.
 
-00:02:15.477 --> 00:02:20.597
+00:03:30.498 --> 00:03:35.618
 Here are the relays, the meters, and the bay controllers, one set for each circuit.
 
-00:02:20.837 --> 00:02:25.381
+00:03:35.858 --> 00:03:40.402
 We call them intelligent electronic devices, or IEDs.
 
-00:02:25.621 --> 00:02:29.631
+00:03:40.642 --> 00:03:44.653
 That is any device with a processor and a communication port.
 
-00:02:30.211 --> 00:02:32.003
+00:03:45.233 --> 00:03:47.025
 Next is the station level.
 
-00:02:32.243 --> 00:02:37.897
+00:03:47.265 --> 00:03:52.918
 Here is the gateway, or remote terminal unit, which collects the data of all bays.
 
-00:02:38.137 --> 00:02:41.401
+00:03:53.158 --> 00:03:56.422
 Here too are the local screen and the station clock.
 
-00:02:41.981 --> 00:02:47.911
+00:03:57.002 --> 00:04:02.933
 On top is the control center, with its SCADA system and its energy management programs.
 
-00:02:48.151 --> 00:02:49.986
+00:04:03.173 --> 00:04:05.007
 It operates the whole grid.
 
-00:02:51.326 --> 00:02:53.289
+00:04:06.347 --> 00:04:09.611
+Now that we know the levels, who should make a decision?
+
+00:04:09.851 --> 00:04:12.219
+A device near the equipment is fast.
+
+00:04:12.459 --> 00:04:15.147
+A computer far away has the overview.
+
+00:04:15.387 --> 00:04:16.817
+We need a balance.
+
+00:04:17.397 --> 00:04:19.359
 Which level should make a decision?
 
-00:02:53.529 --> 00:02:55.107
+00:04:19.599 --> 00:04:21.178
 There is a simple rule.
 
-00:02:55.347 --> 00:03:00.489
+00:04:21.418 --> 00:04:26.559
 A decision belongs at the lowest level that has all the information it needs.
 
-00:03:01.069 --> 00:03:02.498
+00:04:27.139 --> 00:04:28.569
 Take a line fault.
 
-00:03:02.738 --> 00:03:06.023
+00:04:28.809 --> 00:04:32.094
 The relay in the bay sees all of it, so the bay trips.
 
-00:03:06.603 --> 00:03:09.718
+00:04:32.674 --> 00:04:35.789
 Take the transfer of a load from one bus to another.
 
-00:03:09.958 --> 00:03:14.907
+00:04:36.029 --> 00:04:40.978
 That needs information about both buses, so the station level decides.
 
-00:03:15.487 --> 00:03:20.458
+00:04:41.558 --> 00:04:46.529
 And sharing the generation among fifty power plants needs the whole grid.
 
-00:03:20.698 --> 00:03:22.981
+00:04:46.769 --> 00:04:49.051
 Only the control center can do that.
 
-00:03:24.321 --> 00:03:26.219
+00:04:50.391 --> 00:04:52.162
+Now we connect the levels.
+
+00:04:52.402 --> 00:04:56.498
+A value is passed on from one device to the next, like a letter.
+
+00:04:56.738 --> 00:04:58.786
+Every device takes some time.
+
+00:04:59.366 --> 00:05:01.265
 Let us follow one measurement.
 
-00:03:26.459 --> 00:03:29.723
+00:05:01.505 --> 00:05:04.769
 A current of some thousand amperes flows in the line.
 
-00:03:29.963 --> 00:03:34.422
+00:05:05.009 --> 00:05:09.467
 The current transformer makes it small, and the relay turns it into a number.
 
-00:03:35.002 --> 00:03:39.759
+00:05:10.047 --> 00:05:14.805
 The gateway asks each relay for its values, for example once per second.
 
-00:03:40.339 --> 00:03:46.761
+00:05:15.385 --> 00:05:21.806
 Then the value travels over a channel, by fiber, radio, or a leased circuit, to the control center.
 
-00:03:47.341 --> 00:03:51.266
+00:05:22.386 --> 00:05:26.311
 The SCADA front end asks each station every few seconds.
 
-00:03:51.506 --> 00:03:54.578
+00:05:26.551 --> 00:05:29.623
 Finally the value appears on the operator's screen.
 
-00:03:54.818 --> 00:03:56.845
+00:05:29.863 --> 00:05:31.890
 Every step adds a little delay.
 
-00:03:58.185 --> 00:04:00.489
-How old can the number on the screen be?
+00:05:33.230 --> 00:05:34.659
+We have seen the path.
 
-00:04:00.729 --> 00:04:02.094
-Take these delays.
+00:05:34.899 --> 00:05:37.694
+Now we can calculate the age of a value.
 
-00:04:02.334 --> 00:04:04.617
-The relay, zero point one second.
+00:05:37.934 --> 00:05:39.470
+The idea is simple.
 
-00:04:04.857 --> 00:04:06.841
-The gateway asks every second.
+00:05:39.710 --> 00:05:41.929
+We add all delays along the path.
 
-00:04:07.081 --> 00:04:10.003
-The control center asks every four seconds.
+00:05:42.169 --> 00:05:47.203
+A device that asks every four seconds makes the value wait up to four seconds.
 
-00:04:10.243 --> 00:04:15.449
-Transmission takes zero point four, and the screen is refreshed once per second.
+00:05:47.783 --> 00:05:49.191
+These are the delays.
 
-00:04:16.029 --> 00:04:19.229
-In the worst case all waiting times add up in full.
+00:05:49.431 --> 00:05:52.461
+T one, the relay, zero point one second.
 
-00:04:19.469 --> 00:04:22.050
-The value is six and a half seconds old.
+00:05:52.701 --> 00:05:55.090
+T two, the gateway asks every second.
 
-00:04:22.630 --> 00:04:26.043
-On average we wait only half of each polling interval.
+00:05:55.330 --> 00:05:58.743
+T three, the control center asks every four seconds.
 
-00:04:26.283 --> 00:04:29.334
-Then the typical age is three and a half seconds.
+00:05:58.983 --> 00:06:01.821
+T four, transmission, zero point four.
 
-00:04:29.914 --> 00:04:32.410
-For watching the load that is perfectly good.
+00:06:02.061 --> 00:06:05.069
+T five, the screen is refreshed once per second.
 
-00:04:32.650 --> 00:04:35.807
+00:06:05.649 --> 00:06:09.105
+In the worst case, the value has just missed every poll.
+
+00:06:09.345 --> 00:06:14.529
+Then all five times add up in full, and the value is six and a half seconds old.
+
+00:06:15.109 --> 00:06:19.226
+On average, the value waits only half of each polling interval.
+
+00:06:19.466 --> 00:06:22.794
+So we take half of t two, t three, and t five.
+
+00:06:23.034 --> 00:06:25.722
+The typical age is three and a half seconds.
+
+00:06:26.302 --> 00:06:27.582
+What does this mean?
+
+00:06:27.822 --> 00:06:30.297
+For watching the load it is perfectly good.
+
+00:06:30.537 --> 00:06:33.694
 But a fault is cleared in less than a tenth of a second.
 
-00:04:36.047 --> 00:04:38.074
+00:06:33.934 --> 00:06:35.961
 On this screen it was never there.
 
-00:04:38.654 --> 00:04:43.689
+00:06:36.541 --> 00:06:41.575
 For this reason, events get their time stamp at the source, in the relay itself.
 
-00:04:43.929 --> 00:04:47.555
+00:06:41.815 --> 00:06:45.442
 Then it does not matter if the message arrives a minute later.
 
-00:04:48.895 --> 00:04:51.669
+00:06:46.782 --> 00:06:49.214
+Six seconds are fine for a load value.
+
+00:06:49.454 --> 00:06:52.441
+For other functions they would be far too long.
+
+00:06:52.681 --> 00:06:56.755
+So ask for each function: what happens if the message is late?
+
+00:06:57.335 --> 00:07:00.109
 Different functions need very different speed.
 
-00:04:51.909 --> 00:04:53.167
+00:07:00.349 --> 00:07:01.607
 Look at this scale.
 
-00:04:53.407 --> 00:04:57.759
+00:07:01.847 --> 00:07:06.199
 It is logarithmic, so each step to the right is ten times slower.
 
-00:04:57.999 --> 00:05:01.434
+00:07:06.439 --> 00:07:09.874
 Protection messages need three to ten milliseconds.
 
-00:05:02.014 --> 00:05:06.814
+00:07:10.454 --> 00:07:15.254
 Interlocking and automatic transfer can take up to a hundred milliseconds.
 
-00:05:07.394 --> 00:05:10.893
+00:07:15.834 --> 00:07:19.333
 An operator command should be carried out in about a second.
 
-00:05:11.473 --> 00:05:14.971
+00:07:19.913 --> 00:07:23.411
 Measurements for SCADA arrive every two to ten seconds.
 
-00:05:15.551 --> 00:05:20.287
+00:07:23.991 --> 00:07:28.727
 Fault records can take minutes, and meter data for billing can take hours.
 
-00:05:20.527 --> 00:05:23.898
+00:07:28.967 --> 00:07:32.338
 From one end to the other this is a factor of a million.
 
-00:05:24.138 --> 00:05:27.146
+00:07:32.578 --> 00:07:35.586
 So no single network is right for all of it.
 
-00:05:28.486 --> 00:05:31.323
+00:07:36.926 --> 00:07:39.763
 For protection, there is a second requirement.
 
-00:05:31.563 --> 00:05:34.273
+00:07:40.003 --> 00:07:42.713
 The delay must be nearly the same every time.
 
-00:05:34.513 --> 00:05:36.241
+00:07:42.953 --> 00:07:44.681
 We call this determinism.
 
-00:05:36.821 --> 00:05:38.357
+00:07:45.261 --> 00:07:46.797
 Look at network A.
 
-00:05:38.597 --> 00:05:41.455
+00:07:47.037 --> 00:07:49.895
 Its messages always take six milliseconds.
 
-00:05:41.695 --> 00:05:43.573
+00:07:50.135 --> 00:07:52.013
 Not the fastest, but steady.
 
-00:05:44.153 --> 00:05:49.379
+00:07:52.593 --> 00:07:57.819
 Network B takes two milliseconds most of the time, but now and then two hundred.
 
-00:05:49.959 --> 00:05:53.330
+00:07:58.399 --> 00:08:01.770
 For electronic mail, network B is the better one.
 
-00:05:53.570 --> 00:05:57.623
+00:08:02.010 --> 00:08:06.063
 For a line differential relay, only network A is acceptable.
 
-00:05:57.863 --> 00:06:00.722
+00:08:06.303 --> 00:08:09.162
 The rare late message is the one that matters.
 
-00:06:02.062 --> 00:06:04.238
-How reliable is such a chain?
+00:08:10.502 --> 00:08:12.443
+We know how fast the chain is.
 
-00:06:04.478 --> 00:06:08.083
-Availability is the share of time in which something works.
+00:08:12.683 --> 00:08:14.518
+Now, how reliable is it?
 
-00:06:08.323 --> 00:06:14.211
-It is the mean time between failures, divided by that time plus the mean time to repair.
+00:08:14.758 --> 00:08:16.891
+The measure is called availability.
 
-00:06:14.791 --> 00:06:17.906
-When all devices are needed, they are in series.
+00:08:17.131 --> 00:08:19.883
+It is the share of time in which something works.
 
-00:06:18.146 --> 00:06:23.010
-Then the availabilities multiply, and the chain is worse than its worst link.
+00:08:20.123 --> 00:08:22.299
+A value of one would mean always.
 
-00:06:23.590 --> 00:06:26.043
+00:08:22.879 --> 00:08:24.415
+We need two times.
+
+00:08:24.655 --> 00:08:28.069
+MTBF is the mean time between failures.
+
+00:08:28.309 --> 00:08:31.231
+MTTR is the mean time to repair.
+
+00:08:31.471 --> 00:08:35.759
+Availability is the working time divided by the total time.
+
+00:08:35.999 --> 00:08:39.659
+For example, a device works eight thousand seven hundred
+
+00:08:39.659 --> 00:08:43.253
+fifty-two hours, and then the repair takes eight hours.
+
+00:08:43.493 --> 00:08:47.098
+Its availability is zero point nine nine nine one.
+
+00:08:47.678 --> 00:08:49.619
+Now we combine devices.
+
+00:08:49.859 --> 00:08:52.206
+When all are needed, they are in series.
+
+00:08:52.446 --> 00:08:56.030
+Each one must work, so the availabilities multiply.
+
+00:08:56.270 --> 00:08:58.638
+The chain is worse than its worst link.
+
+00:08:59.218 --> 00:09:01.671
 A is A one times A two, and so on.
 
-00:06:26.623 --> 00:06:30.165
+00:09:02.251 --> 00:09:05.793
 When one of two devices is enough, they are in parallel.
 
-00:06:30.405 --> 00:06:34.479
-Then we multiply the unavailabilities, which are small numbers.
+00:09:06.033 --> 00:09:08.678
+Both must fail before the function is lost.
 
-00:06:35.059 --> 00:06:40.329
+00:09:08.918 --> 00:09:12.587
+So we multiply the unavailabilities, one minus A.
+
+00:09:13.167 --> 00:09:18.437
 So A is one, minus the product of one minus A one and one minus A two.
 
-00:06:41.669 --> 00:06:43.333
-Here is a SCADA path.
+00:09:19.777 --> 00:09:22.273
+Let us use both rules in an example.
 
-00:06:43.573 --> 00:06:47.711
+00:09:22.513 --> 00:09:25.414
+A SCADA path has four devices in series.
+
+00:09:25.654 --> 00:09:29.793
 A gateway, a switch, a leased circuit, and a front-end processor.
 
-00:06:47.951 --> 00:06:52.218
-We multiply the four numbers and get zero point nine nine eight two.
+00:09:30.033 --> 00:09:32.209
+Each has its own availability.
 
-00:06:52.798 --> 00:06:56.147
-A year has eight thousand seven hundred sixty hours.
+00:09:32.449 --> 00:09:37.249
+We want to know how long the path is down in a year, and which link we should double.
 
-00:06:56.387 --> 00:06:59.651
-So this path is down almost sixteen hours each year.
+00:09:37.829 --> 00:09:38.789
+Step one.
 
-00:07:00.231 --> 00:07:02.407
+00:09:39.029 --> 00:09:41.759
+All four are needed, so we multiply.
+
+00:09:41.999 --> 00:09:46.223
+The path has an availability of zero point nine nine eight two.
+
+00:09:46.803 --> 00:09:47.806
+Step two.
+
+00:09:48.046 --> 00:09:52.590
+The rest, one minus A, is the share of time in which the path is down.
+
+00:09:52.830 --> 00:09:56.457
+Times the hours of a year, that is almost sixteen hours.
+
+00:09:57.037 --> 00:09:58.103
+Step three.
+
+00:09:58.343 --> 00:10:00.519
 The weakest link is the leased circuit.
 
-00:07:02.647 --> 00:07:05.207
+00:10:00.759 --> 00:10:03.319
 We add a second one on a different route.
 
-00:07:05.447 --> 00:07:10.503
-The pair now has an availability of zero point nine nine nine nine nine nine.
+00:10:03.559 --> 00:10:06.653
+They are in parallel, so we use the second rule.
 
-00:07:11.083 --> 00:07:15.137
-The whole path improves to seven hours per year, less than half.
+00:10:06.893 --> 00:10:11.565
+The pair has an availability of zero point nine nine nine nine nine nine.
 
-00:07:15.377 --> 00:07:17.766
-Always strengthen the weakest link first.
+00:10:12.145 --> 00:10:13.233
+Step four.
 
-00:07:19.106 --> 00:07:22.391
+00:10:13.473 --> 00:10:16.630
+We put the pair into the chain and calculate again.
+
+00:10:16.870 --> 00:10:21.137
+The path is now down for only seven hours a year, less than half.
+
+00:10:21.377 --> 00:10:23.915
+So always strengthen the weakest link first.
+
+00:10:25.255 --> 00:10:27.538
+The second circuit looks almost perfect.
+
+00:10:27.778 --> 00:10:29.058
+But is that true?
+
+00:10:29.298 --> 00:10:33.138
+Two devices help only if the same event cannot stop both.
+
+00:10:33.718 --> 00:10:37.003
 But the formula for parallel devices has a trap.
 
-00:07:22.631 --> 00:07:25.959
+00:10:37.243 --> 00:10:40.571
 It assumes that both devices fail independently.
 
-00:07:26.539 --> 00:07:28.758
+00:10:41.151 --> 00:10:43.370
 Here is a real kind of story.
 
-00:07:28.998 --> 00:07:34.267
+00:10:43.610 --> 00:10:48.879
 A utility ordered two circuits to an important station, from two different companies.
 
-00:07:34.847 --> 00:07:38.922
+00:10:49.459 --> 00:10:53.534
 Then a truck hit a bridge, and both circuits failed in the same second.
 
-00:07:39.162 --> 00:07:42.703
+00:10:53.774 --> 00:10:57.315
 The second company had rented its fiber from the first one.
 
-00:07:43.283 --> 00:07:47.721
+00:10:57.895 --> 00:11:02.333
 So ask for the route on a map, not only for the name of the supplier.
 
-00:07:47.961 --> 00:07:53.550
+00:11:02.573 --> 00:11:08.162
 The same holds for two switches on one battery, or two gateways with the same software.
 
-00:07:54.890 --> 00:07:57.365
+00:11:09.502 --> 00:11:11.977
 Few engineers start with an empty sheet.
 
-00:07:57.605 --> 00:08:02.319
+00:11:12.217 --> 00:11:16.931
 A typical utility has four generations of equipment at the same time.
 
-00:08:02.899 --> 00:08:08.382
+00:11:17.511 --> 00:11:22.994
 First, the hardwired remote terminal unit, with one pair of wires for every signal.
 
-00:08:08.622 --> 00:08:11.801
+00:11:23.234 --> 00:11:26.413
 It still works, and replacing it needs an outage.
 
-00:08:12.381 --> 00:08:17.565
+00:11:26.993 --> 00:11:32.177
 Second, relays on serial cables, connected to a communications processor.
 
-00:08:17.805 --> 00:08:21.794
+00:11:32.417 --> 00:11:36.406
 Relays last twenty years and more, so these will stay for a while.
 
-00:08:22.374 --> 00:08:24.251
+00:11:36.986 --> 00:11:38.863
 Third, the station network.
 
-00:08:24.491 --> 00:08:29.099
+00:11:39.103 --> 00:11:43.711
 Ethernet, with DNP3 or IEC 61850.
 
-00:08:29.339 --> 00:08:32.027
+00:11:43.951 --> 00:11:46.639
 This is the present standard for new stations.
 
-00:08:32.607 --> 00:08:34.506
+00:11:47.219 --> 00:11:49.118
 And fourth, the process bus.
 
-00:08:34.746 --> 00:08:40.719
+00:11:49.358 --> 00:11:55.331
 Here even the currents and voltages arrive as digital samples, over fiber from the yard.
 
-00:08:42.059 --> 00:08:43.958
+00:11:56.671 --> 00:11:59.679
+With this picture in mind, we can plan the way.
+
+00:12:00.259 --> 00:12:02.158
 This is the plan of the course.
 
-00:08:44.198 --> 00:08:46.033
+00:12:02.398 --> 00:12:04.233
 We begin inside the fence.
 
-00:08:46.273 --> 00:08:52.779
+00:12:04.473 --> 00:12:10.979
 Signals, digital messages, station networks, protocols, and then complete automation schemes.
 
-00:08:53.359 --> 00:08:54.831
+00:12:11.559 --> 00:12:13.031
 Then we go outside.
 
-00:08:55.071 --> 00:09:02.026
+00:12:13.271 --> 00:12:20.226
 Optical fiber, radio and power line carrier, utility networks, precise time, and the control center.
 
-00:09:02.606 --> 00:09:05.699
+00:12:20.806 --> 00:12:23.899
 At the end come the subjects that hold it all together.
 
-00:09:05.939 --> 00:09:08.947
+00:12:24.139 --> 00:12:27.147
 Security, power supply, design, and testing.
 
-00:09:10.287 --> 00:09:11.503
+00:12:28.487 --> 00:12:29.703
 Let us sum up.
 
-00:09:11.743 --> 00:09:15.242
+00:12:29.943 --> 00:12:33.442
 Automation observes, decides, acts, and remembers.
 
-00:09:15.482 --> 00:09:19.109
+00:12:33.682 --> 00:12:37.309
 Telecommunications connects the places where this is done.
 
-00:09:19.689 --> 00:09:21.203
+00:12:37.889 --> 00:12:39.403
 There are four levels.
 
-00:09:21.443 --> 00:09:25.838
+00:12:39.643 --> 00:12:44.038
 A decision belongs at the lowest level that has all the information.
 
-00:09:26.418 --> 00:09:30.087
+00:12:44.618 --> 00:12:48.287
 Telemetry tells you what the value is, more or less now.
 
-00:09:30.327 --> 00:09:33.165
+00:12:48.527 --> 00:12:51.365
 Events tell you exactly when something happened.
 
-00:09:33.745 --> 00:09:39.675
+00:12:51.945 --> 00:12:57.875
 The needs range from three milliseconds to hours, and protection also needs a steady delay.
 
-00:09:40.255 --> 00:09:43.925
+00:12:58.455 --> 00:13:02.125
 Devices in series multiply their availabilities.
 
-00:09:44.165 --> 00:09:49.306
+00:13:02.365 --> 00:13:07.506
 Devices in parallel help only if they do not share a common cause of failure.
 
-00:09:49.546 --> 00:09:52.703
+00:13:07.746 --> 00:13:10.903
 In the next chapter we look at the signals themselves.
 
-00:09:52.943 --> 00:09:54.437
+00:13:11.143 --> 00:13:12.637
 Thank you for watching.

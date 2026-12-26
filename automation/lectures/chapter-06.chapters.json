@@ -6,97 +6,102 @@
  },
  {
   "t": 27.56,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 68.07,
   "title": "One idea, three services",
   "sections": [
    "6.1"
   ]
  },
  {
-  "t": 70.81,
+  "t": 111.32,
   "title": "Names that explain themselves",
   "sections": [
    "6.2"
   ]
  },
  {
-  "t": 108.49,
+  "t": 155.73,
   "title": "Logical nodes: the vocabulary",
   "sections": [
    "6.2"
   ]
  },
  {
-  "t": 145.31,
+  "t": 192.55,
   "title": "Reports and commands",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 179.67,
+  "t": 236.82,
   "title": "GOOSE: a message instead of a wire",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 221.11,
+  "t": 287.42,
   "title": "Two counters",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 263.1,
+  "t": 329.4,
   "title": "Which is faster, wire or message?",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 291.78,
+  "t": 365.18,
   "title": "The time classes",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 318.34,
+  "t": 394.76,
   "title": "The process bus",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 350.25,
+  "t": 435.1,
   "title": "The new dependence: time",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 382.45,
+  "t": 487.97,
   "title": "The whole station in one file",
   "sections": [
    "6.7"
   ]
  },
  {
-  "t": 420.86,
+  "t": 532.75,
   "title": "Testing without test switches",
   "sections": [
    "6.8"
   ]
  },
  {
-  "t": 444.82,
+  "t": 560.54,
   "title": "Story: the test that tripped a bus",
   "sections": [
    "6.8"
   ]
  },
  {
-  "t": 483.58,
+  "t": 599.3,
   "title": "Summary",
   "sections": [
    "6.1",

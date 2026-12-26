@@ -18,419 +18,542 @@ And what happens when a cable is cut.
 00:00:19.626 --> 00:00:22.847
 These are sections four point one to four point eight.
 
-00:00:24.187 --> 00:00:29.201
+00:00:24.187 --> 00:00:25.873
+The question of this chapter.
+
+00:00:26.113 --> 00:00:32.470
+How can one network carry clicks, files, and trip signals, so that the trip signal is never late?
+
+00:00:33.050 --> 00:00:36.229
+First we look at how a switch forwards a single frame.
+
+00:00:36.809 --> 00:00:42.355
+Then we ask who goes first, and separate the traffic with virtual networks and priorities.
+
+00:00:42.935 --> 00:00:47.821
+Then we ask what happens if a cable is cut, and build networks that survive it.
+
+00:00:48.401 --> 00:00:52.582
+And then we find the way to other networks, with IP addresses.
+
+00:00:53.162 --> 00:00:58.090
+On the way we calculate the waiting time, the number of addresses, and the load.
+
+00:00:59.430 --> 00:01:01.542
+A switch connects many devices.
+
+00:01:01.782 --> 00:01:03.446
+It works like a mail room.
+
+00:01:03.686 --> 00:01:06.886
+It sends each message only where it needs to go.
+
+00:01:07.466 --> 00:01:12.479
 Every Ethernet port has its own address of six bytes, the MAC address.
 
-00:00:29.781 --> 00:00:32.917
+00:01:13.059 --> 00:01:16.195
 A switch reads the sender's address of each frame.
 
-00:00:33.157 --> 00:00:36.805
+00:01:16.435 --> 00:01:20.083
 So it learns which device is behind which of its ports.
 
-00:00:37.385 --> 00:00:40.691
+00:01:20.663 --> 00:01:23.970
 A frame to a known address leaves by one port only.
 
-00:00:40.931 --> 00:00:42.681
+00:01:24.210 --> 00:01:25.959
 The others are not disturbed.
 
-00:00:43.261 --> 00:00:45.650
+00:01:26.539 --> 00:01:28.929
 But a broadcast leaves by all ports.
 
-00:00:45.890 --> 00:00:49.773
+00:01:29.169 --> 00:01:33.051
 So does a multicast, unless the switch is told otherwise.
 
-00:00:50.013 --> 00:00:53.661
+00:01:33.291 --> 00:01:36.939
 GOOSE messages and sampled values are multicasts.
 
-00:00:53.901 --> 00:00:57.165
+00:01:37.179 --> 00:01:40.443
 Without a filter, every device gets all of them.
 
-00:00:58.505 --> 00:01:00.446
-This is an Ethernet frame.
+00:01:41.783 --> 00:01:43.767
+How does the switch know all this?
 
-00:01:00.686 --> 00:01:03.353
-It begins with two addresses, to and from.
+00:01:44.007 --> 00:01:46.013
+It reads the front of the frame.
 
-00:01:03.933 --> 00:01:09.415
+00:01:46.253 --> 00:01:48.066
+A frame is like a letter.
+
+00:01:48.306 --> 00:01:51.378
+To, from, what kind, the content, and a check at the end.
+
+00:01:51.958 --> 00:01:55.073
+The frame begins with two addresses, to and from.
+
+00:01:55.653 --> 00:02:01.135
 Then comes an optional tag of four bytes, with the VLAN number and the priority.
 
-00:01:09.995 --> 00:01:11.851
+00:02:01.715 --> 00:02:03.571
 The type tells what is inside.
 
-00:01:12.091 --> 00:01:15.334
+00:02:03.811 --> 00:02:07.054
 For example an IP packet, or a GOOSE message.
 
-00:01:15.914 --> 00:01:21.781
+00:02:07.634 --> 00:02:13.501
 Then the data, up to fifteen hundred bytes, and at the end the CRC of thirty-two bits.
 
-00:01:23.121 --> 00:01:26.157
-The longest frame, with its gap, takes one hundred
-
-00:01:26.157 --> 00:01:29.862
-twenty-three microseconds at one hundred megabits per second.
-
-00:01:30.442 --> 00:01:34.858
+00:02:14.841 --> 00:02:19.257
 An urgent message may arrive just after a long frame has started.
 
-00:01:35.098 --> 00:01:39.130
-Then it has to wait for the end, even with the highest priority.
+00:02:19.497 --> 00:02:21.993
+The switch finishes a started frame first.
 
-00:01:39.710 --> 00:01:41.587
-That can happen at each switch.
+00:02:22.233 --> 00:02:25.262
+So even the most urgent message has to wait.
 
-00:01:41.827 --> 00:01:46.435
-With five switches the wait is up to six hundred fifteen microseconds.
+00:02:25.502 --> 00:02:26.483
+How long?
 
-00:01:46.675 --> 00:01:51.113
-That is a fifth of the three milliseconds that we allow for a trip message.
+00:02:27.063 --> 00:02:29.325
+Ethernet has eight bits per byte.
 
-00:01:51.693 --> 00:01:57.517
-At one gigabit per second it is sixty-two microseconds, and we can forget about it.
+00:02:29.565 --> 00:02:34.450
+The longest frame, with its gap, has one thousand five hundred thirty-eight bytes.
 
-00:01:58.857 --> 00:02:03.891
+00:02:34.690 --> 00:02:40.130
+At one hundred megabits per second it lasts one hundred twenty-three microseconds.
+
+00:02:40.370 --> 00:02:42.717
+This is the longest wait in one switch.
+
+00:02:43.297 --> 00:02:45.729
+This can happen in each switch on the way.
+
+00:02:45.969 --> 00:02:50.662
+With five switches, the wait is up to six hundred fifteen microseconds.
+
+00:02:51.242 --> 00:02:54.165
+We allow three milliseconds for a trip message.
+
+00:02:54.405 --> 00:02:57.498
+So a fifth of it can be lost, only by waiting.
+
+00:02:58.078 --> 00:03:00.595
+Now the same at one gigabit per second.
+
+00:03:00.835 --> 00:03:04.782
+The rate is ten times higher, so the wait is ten times shorter.
+
+00:03:05.022 --> 00:03:08.329
+Sixty-two microseconds for all five switches.
+
+00:03:08.569 --> 00:03:10.169
+We can forget about it.
+
+00:03:11.509 --> 00:03:13.215
+A fast network helps.
+
+00:03:13.455 --> 00:03:16.079
+But we can also organize the traffic.
+
+00:03:16.319 --> 00:03:19.839
+We separate it, and we let urgent messages go first.
+
+00:03:20.419 --> 00:03:25.454
 A VLAN divides one physical network into several logical networks.
 
-00:02:04.131 --> 00:02:08.227
+00:03:25.694 --> 00:03:29.790
 The trip messages of a relay then go only where they are needed.
 
-00:02:08.807 --> 00:02:12.562
+00:03:30.370 --> 00:03:34.125
 The tag also contains a priority from zero to seven.
 
-00:02:12.802 --> 00:02:17.986
+00:03:34.365 --> 00:03:39.549
 At each output, the switch has several queues, and the higher ones are served first.
 
-00:02:18.566 --> 00:02:24.987
+00:03:40.129 --> 00:03:46.550
 So we give trip messages a high priority, SCADA a middle one, and file transfers a low one.
 
-00:02:25.227 --> 00:02:26.763
+00:03:46.790 --> 00:03:48.326
 A download can wait.
 
-00:02:27.003 --> 00:02:28.326
+00:03:48.566 --> 00:03:49.889
 A trip cannot.
 
-00:02:28.906 --> 00:02:31.381
+00:03:50.469 --> 00:03:52.943
 But a VLAN organizes traffic.
 
-00:02:31.621 --> 00:02:33.754
+00:03:53.183 --> 00:03:55.317
 It is not a security barrier.
 
-00:02:33.994 --> 00:02:37.002
+00:03:55.557 --> 00:03:58.565
 The border to the outside world needs a firewall.
 
-00:02:38.342 --> 00:02:42.481
+00:03:59.905 --> 00:04:02.401
+Now the question of a broken cable.
+
+00:04:02.641 --> 00:04:08.038
+The idea is to have two ways to every switch, and to use only one of them at a time.
+
+00:04:08.618 --> 00:04:12.757
 A single cable between switches is a single point of failure.
 
-00:02:42.721 --> 00:02:44.726
+00:04:12.997 --> 00:04:15.002
 So we close the network to a ring.
 
-00:02:44.966 --> 00:02:47.014
+00:04:15.242 --> 00:04:17.290
 Now there are always two ways.
 
-00:02:47.594 --> 00:02:50.175
+00:04:17.870 --> 00:04:20.451
 But Ethernet cannot live with a closed loop.
 
-00:02:50.415 --> 00:02:53.807
+00:04:20.691 --> 00:04:24.083
 A broadcast would circulate forever and multiply.
 
-00:02:54.047 --> 00:02:56.479
+00:04:24.323 --> 00:04:26.755
 In less than a second the network is full.
 
-00:02:56.719 --> 00:02:58.447
+00:04:26.995 --> 00:04:28.723
 This is a broadcast storm.
 
-00:02:59.027 --> 00:03:01.737
+00:04:29.303 --> 00:04:32.013
 The rapid spanning tree protocol solves this.
 
-00:03:01.977 --> 00:03:05.475
+00:04:32.253 --> 00:04:35.751
 The switches elect a root, and block one link of the ring.
 
-00:03:06.055 --> 00:03:09.106
+00:04:36.331 --> 00:04:39.382
 If another link fails, the blocked one is opened.
 
-00:03:09.346 --> 00:03:14.146
+00:04:39.622 --> 00:04:44.422
 That takes from a few milliseconds up to some hundred, if the root itself is lost.
 
-00:03:14.386 --> 00:03:16.157
+00:04:44.662 --> 00:04:46.433
 For SCADA this is nothing.
 
-00:03:16.397 --> 00:03:18.679
+00:04:46.673 --> 00:04:48.955
 For a trip message it can be too long.
 
-00:03:20.019 --> 00:03:21.363
+00:04:50.295 --> 00:04:51.639
 A short story.
 
-00:03:21.603 --> 00:03:24.782
+00:04:51.879 --> 00:04:55.058
 A technician saw two free ports and a loose cable.
 
-00:03:25.022 --> 00:03:28.265
+00:04:55.298 --> 00:04:58.541
 He connected them, so that the cable would not get lost.
 
-00:03:28.845 --> 00:03:31.362
+00:04:59.121 --> 00:05:01.638
 The two switches had no spanning tree.
 
-00:03:31.602 --> 00:03:33.287
+00:05:01.878 --> 00:05:03.563
 The cable closed a loop.
 
-00:03:33.867 --> 00:03:40.331
+00:05:04.143 --> 00:05:10.607
 Within a second, all operator screens froze, and all relays reported loss of communication.
 
-00:03:40.911 --> 00:03:43.258
+00:05:11.187 --> 00:05:13.534
 But not one relay stopped protecting.
 
-00:03:43.498 --> 00:03:47.423
+00:05:13.774 --> 00:05:17.699
 Because in this station, no trip depended on the network alone.
 
-00:03:47.663 --> 00:03:50.031
+00:05:17.939 --> 00:05:20.307
 That is the first rule from chapter one.
 
-00:03:50.611 --> 00:03:52.702
+00:05:20.887 --> 00:05:22.978
 Pulling the cable took ten seconds.
 
-00:03:52.942 --> 00:03:54.777
+00:05:23.218 --> 00:05:25.053
 Finding it took three hours.
 
-00:03:55.017 --> 00:03:59.838
+00:05:25.293 --> 00:05:30.114
 So close unused ports, use spanning tree, and keep the drawing up to date.
 
-00:04:01.178 --> 00:04:04.655
+00:05:31.454 --> 00:05:33.950
+A ring needs a moment to switch over.
+
+00:05:34.190 --> 00:05:37.667
 Where no message may be lost, we use another idea.
 
-00:04:04.895 --> 00:04:09.461
+00:05:37.907 --> 00:05:40.019
+We use both ways, all the time.
+
+00:05:40.599 --> 00:05:45.165
 The device sends every frame twice, on two separate networks, A and B.
 
-00:04:09.701 --> 00:04:13.327
+00:05:45.405 --> 00:05:49.031
 This is the parallel redundancy protocol, PRP.
 
-00:04:13.907 --> 00:04:18.153
+00:05:49.611 --> 00:05:53.857
 The receiver takes the first copy that arrives and discards the second.
 
-00:04:18.393 --> 00:04:20.505
+00:05:54.097 --> 00:05:56.209
 It knows them by a sequence number.
 
-00:04:21.085 --> 00:04:24.199
+00:05:56.789 --> 00:05:59.903
 If network A fails completely, nothing happens.
 
-00:04:24.439 --> 00:04:26.018
+00:06:00.143 --> 00:06:01.722
 No message is lost.
 
-00:04:26.258 --> 00:04:28.007
+00:06:01.962 --> 00:06:03.711
 The recovery time is zero.
 
-00:04:28.587 --> 00:04:30.273
+00:06:04.291 --> 00:06:05.977
 And here is the danger.
 
-00:04:30.513 --> 00:04:31.899
+00:06:06.217 --> 00:06:07.603
 Nobody notices.
 
-00:04:32.139 --> 00:04:36.043
+00:06:07.843 --> 00:06:11.747
 Network A can be dead for a year, until network B fails too.
 
-00:04:36.283 --> 00:04:38.950
+00:06:11.987 --> 00:06:14.654
 So supervise both and send an alarm.
 
-00:04:40.290 --> 00:04:42.359
+00:06:15.994 --> 00:06:18.063
 The second method is HSR.
 
-00:04:42.599 --> 00:04:46.802
+00:06:18.303 --> 00:06:22.506
 Here, the devices themselves form a ring, without separate switches.
 
-00:04:47.382 --> 00:04:49.707
+00:06:23.086 --> 00:06:25.411
 Each frame is sent both ways around.
 
-00:04:49.947 --> 00:04:53.489
+00:06:25.651 --> 00:06:29.193
 One break in the ring stops only one of the two copies.
 
-00:04:54.069 --> 00:04:56.245
+00:06:29.773 --> 00:06:31.949
 The recovery time is zero again.
 
-00:04:56.485 --> 00:05:02.479
+00:06:32.189 --> 00:06:38.183
 But every device has to forward the traffic of all others, and the ring carries everything twice.
 
-00:05:02.719 --> 00:05:05.130
+00:06:38.423 --> 00:06:40.834
 So HSR fits small rings.
 
-00:05:06.470 --> 00:05:08.070
+00:06:42.174 --> 00:06:43.774
 Let us compare the three.
 
-00:05:08.650 --> 00:05:12.767
+00:06:44.354 --> 00:06:48.471
 The spanning tree needs milliseconds to hundreds of milliseconds.
 
-00:05:13.007 --> 00:05:15.333
+00:06:48.711 --> 00:06:51.037
 PRP and HSR need none.
 
-00:05:15.913 --> 00:05:17.811
+00:06:51.617 --> 00:06:53.515
 The ring costs one more link.
 
-00:05:18.051 --> 00:05:20.355
+00:06:53.755 --> 00:06:56.059
 PRP costs a second network.
 
-00:05:20.595 --> 00:05:23.241
+00:06:56.299 --> 00:06:58.945
 HSR needs special devices.
 
-00:05:23.821 --> 00:05:26.381
+00:06:59.525 --> 00:07:02.085
 Ordinary devices can join a ring.
 
-00:05:26.621 --> 00:05:31.869
+00:07:02.325 --> 00:07:07.573
 In PRP they connect to one side, or through a small box called a RedBox.
 
-00:05:32.109 --> 00:05:35.138
+00:07:07.813 --> 00:07:10.842
 In HSR they always need the RedBox.
 
-00:05:35.718 --> 00:05:38.427
+00:07:11.422 --> 00:07:14.131
 Spanning tree is usual on the station bus.
 
-00:05:38.667 --> 00:05:41.931
+00:07:14.371 --> 00:07:17.635
 PRP is used on station and process bus.
 
-00:05:42.171 --> 00:05:45.627
+00:07:17.875 --> 00:07:21.331
 HSR is used for small process bus rings.
 
-00:05:46.967 --> 00:05:50.466
+00:07:22.671 --> 00:07:26.170
 To reach another network, we need IP addresses.
 
-00:05:50.706 --> 00:05:54.183
-They have two parts, a network part and a device part.
+00:07:26.410 --> 00:07:29.226
+An address is like a street and a house number.
 
-00:05:54.423 --> 00:05:56.663
+00:07:29.466 --> 00:07:32.303
+It has a network part and a device part.
+
+00:07:32.543 --> 00:07:34.783
 The mask tells us where the border is.
 
-00:05:57.243 --> 00:06:01.617
-With the notation slash twenty-six, twenty-six bits are the network.
+00:07:35.363 --> 00:07:37.369
+An address has thirty-two bits.
 
-00:06:01.857 --> 00:06:06.038
-Six bits remain for devices, which is sixty-four addresses.
+00:07:37.609 --> 00:07:42.409
+The notation slash twenty-six means that twenty-six bits are the network.
 
-00:06:06.618 --> 00:06:10.714
-The first address stands for the network, and the last for the broadcast.
+00:07:42.649 --> 00:07:45.081
+The remaining bits are for the devices.
 
-00:06:10.954 --> 00:06:13.557
-So sixty-two devices can be connected.
+00:07:45.661 --> 00:07:47.538
+How many devices fit in?
 
-00:06:14.137 --> 00:06:17.827
+00:07:47.778 --> 00:07:51.789
+Six bits remain, and two to the power of six is sixty-four.
+
+00:07:52.029 --> 00:07:56.637
+But the first address stands for the network, and the last one for the broadcast.
+
+00:07:56.877 --> 00:07:58.477
+So we subtract two.
+
+00:07:58.717 --> 00:08:00.338
+Sixty-two devices.
+
+00:08:00.918 --> 00:08:04.609
 Now look at the addresses ending in twenty and in seventy.
 
-00:06:18.067 --> 00:06:19.497
+00:08:04.849 --> 00:08:06.278
 They look like neighbors.
 
-00:06:19.737 --> 00:06:22.190
+00:08:06.518 --> 00:08:08.971
 But the first block ends at sixty-three.
 
-00:06:22.430 --> 00:06:26.121
+00:08:09.211 --> 00:08:12.902
 They are in different networks, and they need a router between them.
 
-00:06:27.461 --> 00:06:29.338
-How does a device decide?
+00:08:14.242 --> 00:08:16.290
+Now we can follow a message.
 
-00:06:29.578 --> 00:06:33.525
-If the other device is in the same subnet, it sends directly.
+00:08:16.530 --> 00:08:20.754
+Before a device sends, it uses the mask and asks one question.
 
-00:06:34.105 --> 00:06:38.755
+00:08:20.994 --> 00:08:22.807
+Is the other one in my network?
+
+00:08:23.387 --> 00:08:25.222
+If yes, it sends directly.
+
+00:08:25.802 --> 00:08:30.453
 Anything else goes to the default gateway, which is the address of the router.
 
-00:06:39.335 --> 00:06:41.277
+00:08:31.033 --> 00:08:32.974
 So here is a common fault.
 
-00:06:41.517 --> 00:06:46.317
+00:08:33.214 --> 00:08:38.014
 You can reach the relay from inside the station, but not from the control center.
 
-00:06:46.557 --> 00:06:49.223
+00:08:38.254 --> 00:08:40.921
 First, check the default gateway in the relay.
 
-00:06:49.803 --> 00:06:53.259
+00:08:41.501 --> 00:08:44.957
 And GOOSE messages have no IP address at all.
 
-00:06:53.499 --> 00:06:55.569
+00:08:45.197 --> 00:08:47.266
 They travel directly on Ethernet.
 
-00:06:55.809 --> 00:06:58.411
+00:08:47.506 --> 00:08:50.109
 So they normally do not leave the station.
 
-00:06:59.751 --> 00:07:02.354
-How much load does a process bus produce?
+00:08:51.449 --> 00:08:53.731
+The last calculation is the load.
 
-00:07:02.594 --> 00:07:06.903
-One merging unit sends four thousand eight hundred frames each second.
+00:08:53.971 --> 00:08:59.689
+A merging unit sends the measured currents and voltages as a constant stream of frames.
 
-00:07:07.143 --> 00:07:10.429
-With gap, a frame has one hundred forty-six bytes.
+00:08:59.929 --> 00:09:02.382
+How many of these streams fit on one link?
 
-00:07:10.669 --> 00:07:13.442
-That gives five point six megabits per second.
+00:09:02.962 --> 00:09:04.861
+Step one, a single stream.
 
-00:07:14.022 --> 00:07:19.355
-Ten units use fifty-six percent of a hundred megabit link, and that all the time.
+00:09:05.101 --> 00:09:09.303
+The unit sends f, four thousand eight hundred frames each second.
 
-00:07:19.935 --> 00:07:22.495
-In an HSR ring the load doubles.
+00:09:09.543 --> 00:09:13.319
+With gap, a frame has N, one hundred forty-six bytes.
 
-00:07:22.735 --> 00:07:25.551
+00:09:13.559 --> 00:09:17.591
+Times eight bits, that is five point six megabits per second.
+
+00:09:18.171 --> 00:09:19.942
+Step two, the share of the link.
+
+00:09:20.182 --> 00:09:26.262
+Ten units on a link of one hundred megabits use fifty-six percent, and that all the time.
+
+00:09:26.842 --> 00:09:27.909
+Step three.
+
+00:09:28.149 --> 00:09:30.197
+What about an HSR ring?
+
+00:09:30.437 --> 00:09:33.445
+It carries everything twice, so the load doubles.
+
+00:09:33.685 --> 00:09:36.501
 One hundred twelve percent is impossible.
 
-00:07:26.131 --> 00:07:29.715
+00:09:37.081 --> 00:09:40.665
 With a gigabit link, it is only five point six percent.
 
-00:07:30.295 --> 00:07:32.450
-GOOSE messages are harmless.
+00:09:41.245 --> 00:09:43.698
+The trip messages, GOOSE, are harmless.
 
-00:07:32.690 --> 00:07:38.023
+00:09:43.938 --> 00:09:49.271
 One hundred publishers at rest need about zero point two megabits per second.
 
-00:07:39.363 --> 00:07:41.027
+00:09:50.611 --> 00:09:52.275
 Some rules for practice.
 
-00:07:41.267 --> 00:07:44.190
+00:09:52.515 --> 00:09:55.438
 Use switches that are tested for substations.
 
-00:07:44.430 --> 00:07:48.953
+00:09:55.678 --> 00:10:00.201
 They have no fan, and two power supplies, fed from the station battery.
 
-00:07:49.533 --> 00:07:52.519
+00:10:00.781 --> 00:10:03.767
 Use fiber between panels and between buildings.
 
-00:07:52.759 --> 00:07:54.679
+00:10:04.007 --> 00:10:05.927
 Copper stays inside the panel.
 
-00:07:55.259 --> 00:07:59.377
+00:10:06.507 --> 00:10:10.625
 Connect the two protection systems, A and B, to different switches.
 
-00:07:59.957 --> 00:08:01.791
+00:10:11.205 --> 00:10:13.039
 Close all unused ports.
 
-00:08:02.031 --> 00:08:07.023
+00:10:13.279 --> 00:10:18.271
 And send alarms for each failed link, each failed supply, and an open ring.
 
-00:08:07.603 --> 00:08:14.067
+00:10:18.851 --> 00:10:25.315
 Finally, archive the configuration of the switches just like relay settings, with a version number.
 
-00:08:15.407 --> 00:08:16.623
+00:10:26.655 --> 00:10:27.871
 Let us sum up.
 
-00:08:16.863 --> 00:08:18.655
+00:10:28.111 --> 00:10:29.903
 Switches learn addresses.
 
-00:08:18.895 --> 00:08:23.055
+00:10:30.143 --> 00:10:34.303
 Multicast goes everywhere, unless it is filtered by a VLAN.
 
-00:08:23.635 --> 00:08:28.990
+00:10:34.883 --> 00:10:40.238
 Priority lets a message jump the queue, but it cannot stop a frame that has started.
 
-00:08:29.570 --> 00:08:31.575
+00:10:40.818 --> 00:10:42.823
 A ring needs one blocked link.
 
-00:08:31.815 --> 00:08:35.954
+00:10:43.063 --> 00:10:47.202
 PRP and HSR send everything twice and lose nothing.
 
-00:08:36.534 --> 00:08:38.774
+00:10:47.782 --> 00:10:50.022
 The mask decides who is a neighbor.
 
-00:08:39.354 --> 00:08:41.722
+00:10:50.602 --> 00:10:52.970
 Calculate the load of sample streams.
 
-00:08:41.962 --> 00:08:44.287
+00:10:53.210 --> 00:10:55.535
 And supervise every redundancy.
 
-00:08:44.527 --> 00:08:47.877
+00:10:55.775 --> 00:10:59.125
 In chapter five we look at the messages for SCADA.
 
-00:08:48.117 --> 00:08:49.610
+00:10:59.365 --> 00:11:00.858
 Thank you for watching.

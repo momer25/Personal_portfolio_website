@@ -6,97 +6,102 @@
  },
  {
   "t": 22.24,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 61.2,
   "title": "Who needs what?",
   "sections": [
    "11.1"
   ]
  },
  {
-  "t": 54.13,
+  "t": 106.38,
   "title": "Time comes from the sky",
   "sections": [
    "11.2"
   ]
  },
  {
-  "t": 81.51,
+  "t": 139.85,
   "title": "Holdover: living without the sky",
   "sections": [
    "11.2"
   ]
  },
  {
-  "t": 114.71,
+  "t": 183.61,
   "title": "Three ways to distribute time",
   "sections": [
    "11.3"
   ]
  },
  {
-  "t": 155.75,
+  "t": 224.65,
   "title": "PTP: four time stamps",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 197.13,
+  "t": 291.3,
   "title": "The time budget",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 226.37,
+  "t": 332.13,
   "title": "Global time or common time?",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 256.67,
+  "t": 369.06,
   "title": "Traps of the calendar",
   "sections": [
    "11.5"
   ]
  },
  {
-  "t": 295.63,
+  "t": 408.02,
   "title": "What is a synchrophasor?",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 326.63,
+  "t": 452.97,
   "title": "Total vector error",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 366.98,
+  "t": 505.36,
   "title": "From the PMU to the control center",
   "sections": [
    "11.7"
   ]
  },
  {
-  "t": 395.3,
+  "t": 547.88,
   "title": "Example: the angle tells the power",
   "sections": [
    "11.8"
   ]
  },
  {
-  "t": 426.73,
+  "t": 594.37,
   "title": "Seeing what SCADA cannot see",
   "sections": [
    "11.8"
   ]
  },
  {
-  "t": 451.28,
+  "t": 621.96,
   "title": "Summary",
   "sections": [
    "11.1",

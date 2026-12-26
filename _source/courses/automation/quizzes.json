@@ -33,7 +33,7 @@
     "3.5 s"
    ],
    "answer": 2,
-   "why": "In the worst case all waits add in full: 0.1 + 1.0 + 4.0 + 0.4 + 1.0 = 6.5 s.",
+   "why": "In the worst case all waits add in full: t = t₁ + t₂ + t₃ + t₄ + t₅ = 0.1 + 1.0 + 4.0 + 0.4 + 1.0 = 6.5 s.",
    "section": "1.3"
   },
   {
@@ -45,7 +45,7 @@
     "6.5 s"
    ],
    "answer": 1,
-   "why": "On average, half of each waiting time passes: 0.1 + 0.5 + 2.0 + 0.4 + 0.5 = 3.5 s.",
+   "why": "On average, half of each polling interval passes: t = t₁ + t₂/2 + t₃/2 + t₄ + t₅/2 = 0.1 + 0.5 + 2.0 + 0.4 + 0.5 = 3.5 s.",
    "section": "1.3"
   },
   {
@@ -93,7 +93,7 @@
     "0.980"
    ],
    "answer": 3,
-   "why": "In series, availabilities multiply: 0.99 × 0.99 = 0.9801.",
+   "why": "In series, availabilities multiply: A = A₁ × A₂ = 0.99 × 0.99 = 0.9801.",
    "section": "1.5"
   },
   {
@@ -105,7 +105,7 @@
     "0.9999"
    ],
    "answer": 3,
-   "why": "In parallel, unavailabilities multiply: 0.01 × 0.01 = 0.0001.",
+   "why": "In parallel, unavailabilities multiply: A = 1 − (1 − A₁)(1 − A₂) = 1 − 0.01 × 0.01 = 0.9999.",
    "section": "1.5"
   },
   {
@@ -117,7 +117,7 @@
     "53 minutes"
    ],
    "answer": 2,
-   "why": "The unavailability is about 8.76/8769 = 0.001, and 0.1% of a year is 8.8 hours.",
+   "why": "U = MTTR/(MTBF + MTTR) = 8.76/8768.76 = 0.001, and t = U × T = 0.001 × 8760 = 8.8 hours.",
    "section": "1.5"
   }
  ],
@@ -167,7 +167,7 @@
     "150 A"
    ],
    "answer": 1,
-   "why": "(12 − 4)/16 = 0.5, and half of 400 A is 200 A.",
+   "why": "x = (I − 4)/16 × x_max = (12 − 4)/16 × 400 = 200 A.",
    "section": "2.3"
   },
   {
@@ -191,7 +191,7 @@
     "1.8 MW"
    ],
    "answer": 2,
-   "why": "600/32,767 = 0.0183 MW.",
+   "why": "q = P_FS/32,767 = 600/32,767 = 0.0183 MW.",
    "section": "2.3"
   },
   {
@@ -265,7 +265,7 @@
     "1.04 ms"
    ],
    "answer": 3,
-   "why": "Ten bits at 9600 bit/s take 10/9600 = 1.04 ms.",
+   "why": "One character has ten bits: t = 10/R = 10/9600 = 1.04 ms.",
    "section": "3.2"
   },
   {
@@ -277,7 +277,7 @@
     "304 ms"
    ],
    "answer": 3,
-   "why": "292 × 10 / 9600 = 0.304 s.",
+   "why": "t = 10N/R = 10 × 292/9600 = 0.304 s.",
    "section": "3.2"
   },
   {
@@ -301,7 +301,7 @@
     "20 s"
    ],
    "answer": 1,
-   "why": "One round takes 20 × 0.25 = 5 s.",
+   "why": "One round takes T = n × t = 20 × 0.25 = 5 s.",
    "section": "3.4"
   },
   {
@@ -349,7 +349,7 @@
     "0.67 ms"
    ],
    "answer": 0,
-   "why": "200 × 4.9 µs = 980 µs.",
+   "why": "t = 4.9 × d = 4.9 × 200 = 980 µs = 0.98 ms.",
    "section": "3.7"
   },
   {
@@ -361,7 +361,7 @@
     "3 kbit/s"
    ],
    "answer": 2,
-   "why": "C = 3000 × log2(1 + 1023) = 3000 × 10 = 30,000 bit/s.",
+   "why": "C = B × log₂(1 + S/N) = 3000 × log₂(1024) = 3000 × 10 = 30,000 bit/s.",
    "section": "3.8"
   }
  ],
@@ -387,7 +387,7 @@
     "12.3 µs"
    ],
    "answer": 1,
-   "why": "1538 × 8 / 100,000,000 = 123 µs.",
+   "why": "t = 8N/R = 8 × 1538/100,000,000 = 123 µs.",
    "section": "4.2"
   },
   {
@@ -483,7 +483,7 @@
     "17"
    ],
    "answer": 0,
-   "why": "60/5.6 = 10.7, so ten streams fit.",
+   "why": "n = 0.6R/R₁ = 0.6 × 100/5.6 = 10.7, so ten streams fit.",
    "section": "4.7"
   }
  ],
@@ -703,7 +703,7 @@
     "60"
    ],
    "answer": 0,
-   "why": "80 × 60 = 4800.",
+   "why": "Samples per second = samples per cycle × f = 80 × 60 = 4800.",
    "section": "6.6"
   },
   {
@@ -813,7 +813,7 @@
     "2%"
    ],
    "answer": 3,
-   "why": "ΔV/V ≈ Q/S = 5/250 = 2%.",
+   "why": "ΔV/V ≈ Q_C/S_sc = 5/250 = 2%.",
    "section": "7.4"
   },
   {
@@ -923,7 +923,7 @@
     "18.5 dB"
    ],
    "answer": 2,
-   "why": "12.5 + 1.0 + 1.0 = 14.5 dB.",
+   "why": "L = αd + n_s L_s + n_c L_c = 0.25 × 50 + 10 × 0.1 + 2 × 0.5 = 14.5 dB.",
    "section": "8.4"
   },
   {
@@ -935,7 +935,7 @@
     "14 dB"
    ],
    "answer": 0,
-   "why": "The available budget is 31 dB, and 31 − 20 = 11 dB.",
+   "why": "M = P_T − P_R − L = −3 − (−34) − 20 = 11 dB.",
    "section": "8.4"
   },
   {
@@ -959,7 +959,7 @@
     "102 km"
    ],
    "answer": 0,
-   "why": "The light travels there and back: 100 × 0.204 / 2 = 10.2 km.",
+   "why": "The light travels there and back: d = v × t/2 = 0.204 × 100/2 = 10.2 km.",
    "section": "8.6"
   },
   {
@@ -997,7 +997,7 @@
     "It doubles in dB"
    ],
    "answer": 2,
-   "why": "20 log 2 = 6 dB.",
+   "why": "ΔL = 20 log(d₂/d₁) = 20 log 2 = 6 dB.",
    "section": "9.2"
   },
   {
@@ -1009,7 +1009,7 @@
     "−73 dBm"
    ],
    "answer": 0,
-   "why": "30 + 38 + 38 − 141 = −35 dBm.",
+   "why": "P_R = P_T + G₁ + G₂ − L = 30 + 38 + 38 − 141 = −35 dBm.",
    "section": "9.2"
   },
   {
@@ -1021,7 +1021,7 @@
     "8.8 hours"
    ],
    "answer": 2,
-   "why": "0.0001 × 525,600 min = 52.6 min.",
+   "why": "t = (1 − A) × T = 0.0001 × 525,600 = 52.6 min.",
    "section": "9.3"
   },
   {
@@ -1081,7 +1081,7 @@
     "50 dB"
    ],
    "answer": 1,
-   "why": "40 − 18 = 22 dBm at the receiver, and 22 − (−10) = 32 dB.",
+   "why": "SNR = P_T − L − P_N = 40 − 18 − (−10) = 32 dB.",
    "section": "9.6"
   },
   {
@@ -1119,7 +1119,7 @@
     "1.544 Mbit/s"
    ],
    "answer": 3,
-   "why": "(24 × 8 + 1) × 8000 = 1.544 Mbit/s.",
+   "why": "R = (8n + 1) × f = (8 × 24 + 1) × 8000 = 1.544 Mbit/s.",
    "section": "10.1"
   },
   {
@@ -1143,7 +1143,7 @@
     "1.8 ms"
    ],
    "answer": 2,
-   "why": "1.0 + 2.0 + 0.49 + 0.3 = 3.79 ms.",
+   "why": "t = t₁ + t₂ + t₃ + t₄ = 1.0 + 2.0 + 0.49 + 0.3 = 3.79 ms.",
    "section": "10.2"
   },
   {
@@ -1167,7 +1167,7 @@
     "7 ms"
    ],
    "answer": 2,
-   "why": "(11 − 3)/2 = 4 ms.",
+   "why": "t = (t₃ − t₀ − t_hold)/2 = (11 − 0 − 3)/2 = 4 ms.",
    "section": "10.4"
   },
   {
@@ -1253,7 +1253,7 @@
     "33 minutes"
    ],
    "answer": 3,
-   "why": "1 µs / 5 × 10⁻¹⁰ = 2000 s, about 33 minutes.",
+   "why": "t = Δt/δ = 10⁻⁶/(5 × 10⁻¹⁰) = 2000 s, about 33 minutes.",
    "section": "11.2"
   },
   {
@@ -1277,7 +1277,7 @@
     "+400 µs"
    ],
    "answer": 2,
-   "why": "((300 − 0) − (1000 − 900))/2 = 100 µs.",
+   "why": "θ = ((t₂ − t₁) − (t₄ − t₃))/2 = ((300 − 0) − (1000 − 900))/2 = 100 µs.",
    "section": "11.4"
   },
   {
@@ -1289,7 +1289,7 @@
     "350 ns"
    ],
    "answer": 0,
-   "why": "250 + 7 × 50 = 600 ns.",
+   "why": "Δt = Δt_ref + n × Δt_sw = 250 + 7 × 50 = 600 ns.",
    "section": "11.4"
   },
   {
@@ -1337,7 +1337,7 @@
     "153 MW"
    ],
    "answer": 3,
-   "why": "230² / 60 × sin 10° = 881.7 × 0.1736 = 153 MW.",
+   "why": "P = V₁V₂/X × sin δ = 230 × 230/60 × sin 10° = 153 MW.",
    "section": "11.8"
   }
  ],
@@ -1375,7 +1375,7 @@
     "150 MW, permitted"
    ],
    "answer": 1,
-   "why": "100 + 0.5 × 180 = 190 MW, below 200 MW.",
+   "why": "P_B′ = P_B + k × P_A = 100 + 0.5 × 180 = 190 MW, below 200 MW.",
    "section": "12.3"
   },
   {
@@ -1447,7 +1447,7 @@
     "12 minutes"
    ],
    "answer": 1,
-   "why": "800 × 60 / 40,000 = 1.2 minutes.",
+   "why": "SAIDI = n × t/N = 800 × 60/40,000 = 1.2 minutes.",
    "section": "12.7"
   },
   {
@@ -1459,7 +1459,7 @@
     "Close the tie"
    ],
    "answer": 0,
-   "why": "300 + 120 = 420 A exceeds the limit. The neighbor would trip as well.",
+   "why": "I = I₁ + I₂ = 300 + 120 = 420 A exceeds the limit of 400 A. The neighbor would trip as well.",
    "section": "12.7"
   }
  ],
@@ -1533,7 +1533,7 @@
     "29"
    ],
    "answer": 3,
-   "why": "2⁷ = 128, and 128 mod 33 = 29. Check: 29³ mod 33 = 2.",
+   "why": "s = mᵈ mod n = 2⁷ mod 33 = 128 mod 33 = 29. Check: sᵉ mod n = 29³ mod 33 = 2.",
    "section": "13.4"
   },
   {
@@ -1619,7 +1619,7 @@
     "480 Ah"
    ],
    "answer": 1,
-   "why": "480/48 = 10 A, times 10 h = 100 Ah.",
+   "why": "C = P/V × t = 480/48 × 10 = 100 Ah.",
    "section": "14.2"
   },
   {
@@ -1631,7 +1631,7 @@
     "The voltage falls by 25%"
    ],
    "answer": 2,
-   "why": "1/0.8 = 1.25.",
+   "why": "k = 1/0.8 = 1.25.",
    "section": "14.2"
   },
   {
@@ -1643,7 +1643,7 @@
     "0.53 V"
    ],
    "answer": 0,
-   "why": "R = 2 × 20 × 0.0175/10 = 0.07 Ω, times 15 A = 1.05 V.",
+   "why": "R = 2lρ/A = 2 × 20 × 0.0175/10 = 0.07 Ω, and ΔV = IR = 15 × 0.07 = 1.05 V.",
    "section": "14.2"
   },
   {
@@ -1655,7 +1655,7 @@
     "10⁻³"
    ],
    "answer": 1,
-   "why": "The common part is 0.1 × 10⁻³ = 10⁻⁴. The independent part of 10⁻⁶ hardly matters.",
+   "why": "The common part is U_c = β × U = 0.1 × 10⁻³ = 10⁻⁴. The independent part of 10⁻⁶ hardly matters.",
    "section": "14.4"
   },
   {
@@ -1703,7 +1703,7 @@
     "53 ms"
    ],
    "answer": 3,
-   "why": "10 + 6 + 4 + 33 = 53 ms.",
+   "why": "t = t₁ + t₂ + t₃ + t₄ = 10 + 6 + 4 + 33 = 53 ms.",
    "section": "14.8"
   }
  ]

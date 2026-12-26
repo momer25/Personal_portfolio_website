@@ -6,97 +6,102 @@
  },
  {
   "t": 21.57,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 59.39,
   "title": "Microwave: more than a line of sight",
   "sections": [
    "9.1"
   ]
  },
  {
-  "t": 53.71,
+  "t": 98.77,
   "title": "Example: how high must the towers be?",
   "sections": [
    "9.1"
   ]
  },
  {
-  "t": 82.85,
+  "t": 159.34,
   "title": "The radio budget",
   "sections": [
    "9.2"
   ]
  },
  {
-  "t": 129.75,
+  "t": 226.34,
   "title": "Fading: the summer night",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 158.4,
+  "t": 262.24,
   "title": "Example: minutes per year",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 190.03,
+  "t": 322.7,
   "title": "Radio for thousands of small devices",
   "sections": [
    "9.4"
   ]
  },
  {
-  "t": 240.75,
+  "t": 382.29,
   "title": "Power line carrier: the line as a cable",
   "sections": [
    "9.5"
   ]
  },
  {
-  "t": 278.87,
+  "t": 425.21,
   "title": "Example: one capacitor, two worlds",
   "sections": [
    "9.5"
   ]
  },
  {
-  "t": 304.87,
+  "t": 478.83,
   "title": "The carrier budget",
   "sections": [
    "9.6"
   ]
  },
  {
-  "t": 348.45,
+  "t": 530.8,
   "title": "Carrier for protection: blocking",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 391.8,
+  "t": 589.31,
   "title": "Carrier for protection: guard and trip",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 423.01,
+  "t": 629.43,
   "title": "Choosing a medium",
   "sections": [
    "9.8"
   ]
  },
  {
-  "t": 458.71,
+  "t": 665.14,
   "title": "Story: always in July, always at night",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 491.17,
+  "t": 697.6,
   "title": "Summary",
   "sections": [
    "9.1",

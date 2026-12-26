@@ -6,97 +6,102 @@
  },
  {
   "t": 24.51,
+  "title": "The idea of this chapter",
+  "sections": []
+ },
+ {
+  "t": 61.07,
   "title": "Numbers as bits",
   "sections": [
    "3.1"
   ]
  },
  {
-  "t": 66.53,
+  "t": 111.08,
   "title": "One byte on a serial line",
   "sections": [
    "3.2"
   ]
  },
  {
-  "t": 94.15,
+  "t": 140.72,
   "title": "Calculation 1: how long is a message?",
   "sections": [
    "3.2"
   ]
  },
  {
-  "t": 121.13,
+  "t": 180.2,
   "title": "The electrical interface",
   "sections": [
    "3.3"
   ]
  },
  {
-  "t": 162.77,
+  "t": 229.68,
   "title": "Calculation 2: how long is a scan?",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 203.27,
+  "t": 286.15,
   "title": "Report by exception",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 229.42,
+  "t": 317.99,
   "title": "Did the message arrive intact?",
   "sections": [
    "3.5"
   ]
  },
  {
-  "t": 265.85,
+  "t": 360.06,
   "title": "Example: a CRC by hand",
   "sections": [
    "3.5"
   ]
  },
  {
-  "t": 314.78,
+  "t": 417.69,
   "title": "Layers: each does one job",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 364.18,
+  "t": 472.09,
   "title": "The price of layers",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 388.16,
+  "t": 500.28,
   "title": "Calculation 3: the four parts of delay",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 424.05,
+  "t": 540.8,
   "title": "Example: which part dominates?",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 458.07,
+  "t": 604.97,
   "title": "Calculation 4: the limit of a channel",
   "sections": [
    "3.8"
   ]
  },
  {
-  "t": 502.08,
+  "t": 669.77,
   "title": "Summary",
   "sections": [
    "3.1",
