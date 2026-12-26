@@ -6,132 +6,258 @@
  },
  {
   "t": 26.7,
-  "title": "The problem",
+  "title": "The idea: from powers to voltages",
   "sections": [
    "11.1"
   ]
  },
  {
-  "t": 70.72,
+  "t": 50.04,
+  "title": "The power flow equations",
+  "sections": [
+   "11.1"
+  ]
+ },
+ {
+  "t": 103.79,
   "title": "Three types of buses",
   "sections": [
    "11.1"
   ]
  },
  {
-  "t": 121.52,
+  "t": 154.6,
   "title": "The example system",
   "sections": [
    "11.1"
   ]
  },
  {
-  "t": 159.1,
+  "t": 192.17,
   "title": "The admittance matrix of the system",
   "sections": [
    "11.1"
   ]
  },
  {
-  "t": 196.67,
+  "t": 231.07,
+  "title": "The idea: one bus after another",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 252.87,
   "title": "The Gauss-Seidel method",
   "sections": [
    "11.2"
   ]
  },
  {
-  "t": 235.6,
+  "t": 291.16,
   "title": "Example 11.1: the first sweep",
   "sections": [
    "11.2"
   ]
  },
  {
-  "t": 290.03,
+  "t": 309.35,
+  "title": "Example 11.1: bus 2, a PV bus",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 348.91,
+  "title": "Example 11.1: buses 3 and 4",
+  "sections": [
+   "11.2"
+  ]
+ },
+ {
+  "t": 390.07,
+  "title": "The idea: follow the slope to the goal",
+  "sections": [
+   "11.3"
+  ]
+ },
+ {
+  "t": 411.53,
   "title": "The Newton-Raphson method",
   "sections": [
    "11.3"
   ]
  },
  {
-  "t": 326.61,
+  "t": 452.64,
   "title": "Example 11.2: two buses by hand",
   "sections": [
    "11.3"
   ]
  },
  {
-  "t": 384.91,
+  "t": 491.6,
+  "title": "Example 11.2: the steps",
+  "sections": [
+   "11.3"
+  ]
+ },
+ {
+  "t": 532.32,
+  "title": "The idea: the slopes come for free",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 548.91,
   "title": "The Jacobian of the power flow",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 423.01,
+  "t": 583.59,
   "title": "Example 11.3: the first iteration",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 467.88,
+  "t": 626.34,
+  "title": "Example 11.3: how fast it converges",
+  "sections": [
+   "11.4"
+  ]
+ },
+ {
+  "t": 643.24,
   "title": "Example 11.3: the solution",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 502.5,
+  "t": 677.36,
   "title": "Scenario: reading a power flow like a planner",
   "sections": [
    "11.4"
   ]
  },
  {
-  "t": 541.45,
-  "title": "Reactive limits",
+  "t": 716.31,
+  "title": "The idea: a generator is not infinitely strong",
   "sections": [
    "11.5"
   ]
  },
  {
-  "t": 593.1,
+  "t": 730.87,
+  "title": "What the program does at a limit",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 754.56,
+  "title": "Example 11.4: generator 2 at its limit",
+  "sections": [
+   "11.5"
+  ]
+ },
+ {
+  "t": 799.34,
+  "title": "The idea: steer the flow with a transformer",
+  "sections": [
+   "11.6"
+  ]
+ },
+ {
+  "t": 809.42,
   "title": "Taps and phase shifters",
   "sections": [
    "11.6"
   ]
  },
  {
-  "t": 653.7,
+  "t": 870.02,
+  "title": "The idea: two half problems",
+  "sections": [
+   "11.7"
+  ]
+ },
+ {
+  "t": 888.67,
   "title": "Decoupled and fast decoupled power flow",
   "sections": [
    "11.7"
   ]
  },
  {
-  "t": 707.09,
+  "t": 940.01,
+  "title": "The idea: a straight line instead of a curve",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 958.56,
   "title": "The DC power flow",
   "sections": [
    "11.8"
   ]
  },
  {
-  "t": 761.54,
+  "t": 976.25,
+  "title": "Example 11.7: the DC solution",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 1000.91,
+  "title": "Example 11.7: how good is it?",
+  "sections": [
+   "11.8"
+  ]
+ },
+ {
+  "t": 1037.65,
+  "title": "The idea: ask \"what if?\"",
+  "sections": [
+   "11.9"
+  ]
+ },
+ {
+  "t": 1050.12,
   "title": "What an engineer does with a power flow",
   "sections": [
    "11.9"
   ]
  },
  {
-  "t": 820.7,
-  "title": "A complete program",
+  "t": 1109.27,
+  "title": "The idea: let the computer repeat the steps",
   "sections": [
    "11.10"
   ]
  },
  {
-  "t": 875.81,
+  "t": 1121.29,
+  "title": "The steps of the program",
+  "sections": [
+   "11.10"
+  ]
+ },
+ {
+  "t": 1145.95,
+  "title": "Test it with the four-bus system",
+  "sections": [
+   "11.10"
+  ]
+ },
+ {
+  "t": 1183.67,
   "title": "Summary",
   "sections": []
  }

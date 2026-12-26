@@ -5,126 +5,217 @@
   "sections": []
  },
  {
-  "t": 23.81,
+  "t": 30.81,
+  "title": "The idea: three easy problems instead of one hard one",
+  "sections": [
+   "13.1"
+  ]
+ },
+ {
+  "t": 57.36,
   "title": "The three balanced sets",
   "sections": [
    "13.1"
   ]
  },
  {
-  "t": 57.49,
+  "t": 88.52,
   "title": "Synthesis and analysis",
   "sections": [
    "13.1"
   ]
  },
  {
-  "t": 94.46,
+  "t": 125.5,
   "title": "Direct consequences",
   "sections": [
    "13.1"
   ]
  },
  {
-  "t": 130.32,
+  "t": 161.35,
   "title": "Example 13.1: analysis of three currents",
   "sections": [
    "13.1"
   ]
  },
  {
-  "t": 168.98,
+  "t": 217.11,
   "title": "Example 13.2: one line is open",
   "sections": [
    "13.1"
   ]
  },
  {
-  "t": 202.1,
+  "t": 259.5,
+  "title": "The idea: each set carries its own power",
+  "sections": [
+   "13.2"
+  ]
+ },
+ {
+  "t": 270.18,
   "title": "Power",
   "sections": [
    "13.2"
   ]
  },
  {
-  "t": 241.26,
+  "t": 287.09,
+  "title": "Example 13.3: a check with numbers",
+  "sections": [
+   "13.2"
+  ]
+ },
+ {
+  "t": 303.77,
+  "title": "Example 13.3: the same with components",
+  "sections": [
+   "13.2"
+  ]
+ },
+ {
+  "t": 323.6,
+  "title": "The idea: each set sees its own impedance",
+  "sections": [
+   "13.3"
+  ]
+ },
+ {
+  "t": 337.97,
   "title": "Loads in Y and \u0394",
   "sections": [
    "13.3"
   ]
  },
  {
-  "t": 288.73,
+  "t": 382.3,
+  "title": "The idea: the neighbors help or hinder",
+  "sections": [
+   "13.4"
+  ]
+ },
+ {
+  "t": 403.22,
   "title": "Series impedances and lines",
   "sections": [
    "13.4"
   ]
  },
  {
-  "t": 347.33,
+  "t": 427.23,
+  "title": "Example 13.4: from self and mutual impedance",
+  "sections": [
+   "13.4"
+  ]
+ },
+ {
+  "t": 461.04,
+  "title": "The idea: a machine meets three different fields",
+  "sections": [
+   "13.5"
+  ]
+ },
+ {
+  "t": 478.7,
   "title": "Synchronous machines",
   "sections": [
    "13.5"
   ]
  },
  {
-  "t": 386.07,
-  "title": "Machine values, and a neutral reactor",
+  "t": 517.44,
+  "title": "Typical machine values",
   "sections": [
    "13.5"
   ]
  },
  {
-  "t": 433.19,
+  "t": 535.52,
+  "title": "Example 13.5: why a reactor in the neutral",
+  "sections": [
+   "13.5"
+  ]
+ },
+ {
+  "t": 575.84,
+  "title": "The idea: can the zero sequence pass?",
+  "sections": [
+   "13.6"
+  ]
+ },
+ {
+  "t": 591.34,
   "title": "Transformers in zero sequence",
   "sections": [
    "13.6"
   ]
  },
  {
-  "t": 471.89,
+  "t": 629.46,
   "title": "The connections one by one",
   "sections": [
    "13.6"
   ]
  },
  {
-  "t": 519.94,
+  "t": 677.51,
   "title": "Two special cases",
   "sections": [
    "13.6"
   ]
  },
  {
-  "t": 561.03,
+  "t": 718.6,
+  "title": "The idea: one circuit for each set",
+  "sections": [
+   "13.7"
+  ]
+ },
+ {
+  "t": 730.23,
   "title": "Building the sequence networks",
   "sections": [
    "13.7"
   ]
  },
  {
-  "t": 589.35,
+  "t": 755.39,
   "title": "Example 13.6: data of the three-bus system",
   "sections": [
    "13.7"
   ]
  },
  {
-  "t": 629.71,
+  "t": 795.75,
   "title": "Example 13.6: the zero-sequence network",
   "sections": [
    "13.7"
   ]
  },
  {
-  "t": 663.54,
+  "t": 829.57,
+  "title": "The idea: turn each set by itself",
+  "sections": [
+   "13.8"
+  ]
+ },
+ {
+  "t": 845.76,
   "title": "Currents through a Y\u2013\u0394 transformer",
   "sections": [
    "13.8"
   ]
  },
  {
-  "t": 720.02,
+  "t": 865.26,
+  "title": "Example 13.7: a ground fault seen from the generator",
+  "sections": [
+   "13.8"
+  ]
+ },
+ {
+  "t": 911.03,
   "title": "Summary",
   "sections": []
  }

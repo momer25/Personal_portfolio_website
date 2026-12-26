@@ -5,154 +5,259 @@
   "sections": []
  },
  {
-  "t": 25.97,
-  "title": "What voltage stability means",
+  "t": 26.31,
+  "title": "The idea: a garden hose with too many taps",
   "sections": [
    "19.1"
   ]
  },
  {
-  "t": 77.78,
+  "t": 45.35,
+  "title": "Stable, unstable, collapse",
+  "sections": [
+   "19.1"
+  ]
+ },
+ {
+  "t": 97.17,
   "title": "Voltage or angle?",
   "sections": [
    "19.1"
   ]
  },
  {
-  "t": 119.99,
+  "t": 139.37,
+  "title": "The idea: more load, until the nose",
+  "sections": [
+   "19.2"
+  ]
+ },
+ {
+  "t": 157.67,
   "title": "The P\u2013V curve",
   "sections": [
    "19.2"
   ]
  },
  {
-  "t": 152.21,
+  "t": 193.49,
+  "title": "Example 19.1: one power factor by hand",
+  "sections": [
+   "19.2"
+  ]
+ },
+ {
+  "t": 216.04,
   "title": "Example 19.1: the power factor decides",
   "sections": [
    "19.2"
   ]
  },
  {
-  "t": 189.86,
+  "t": 254.69,
   "title": "Example 19.2: losing a line",
   "sections": [
    "19.2"
   ]
  },
  {
-  "t": 237.71,
+  "t": 275.34,
+  "title": "Example 19.2: after the outage",
+  "sections": [
+   "19.2"
+  ]
+ },
+ {
+  "t": 309.65,
+  "title": "The idea: how many vars are missing?",
+  "sections": [
+   "19.3"
+  ]
+ },
+ {
+  "t": 327.35,
   "title": "The V\u2013Q curve",
   "sections": [
    "19.3"
   ]
  },
  {
-  "t": 273.89,
+  "t": 358.46,
+  "title": "Example 19.3: one point of the curve",
+  "sections": [
+   "19.3"
+  ]
+ },
+ {
+  "t": 374.61,
   "title": "Example 19.3: how much reactive reserve?",
   "sections": [
    "19.3"
   ]
  },
  {
-  "t": 321.07,
+  "t": 400.87,
+  "title": "Capacitors in this picture",
+  "sections": [
+   "19.3"
+  ]
+ },
+ {
+  "t": 415.12,
+  "title": "The idea: fast and slow helpers",
+  "sections": [
+   "19.4"
+  ]
+ },
+ {
+  "t": 427.3,
   "title": "Three kinds of voltage instability",
   "sections": [
    "19.4"
   ]
  },
  {
-  "t": 361.39,
+  "t": 467.62,
+  "title": "The idea: the load comes back",
+  "sections": [
+   "19.5"
+  ]
+ },
+ {
+  "t": 478.49,
   "title": "Loads and tap changers",
   "sections": [
    "19.5"
   ]
  },
  {
-  "t": 401.53,
+  "t": 518.63,
   "title": "Example 19.4: the tap changer that makes things worse",
   "sections": [
    "19.5"
   ]
  },
  {
-  "t": 454.12,
+  "t": 546.38,
+  "title": "Example 19.4: what the tap changer does",
+  "sections": [
+   "19.5"
+  ]
+ },
+ {
+  "t": 593.38,
+  "title": "The idea: a pillar that breaks away",
+  "sections": [
+   "19.6"
+  ]
+ },
+ {
+  "t": 604.18,
   "title": "Reactive reserves and generator limits",
   "sections": [
    "19.6"
   ]
  },
  {
-  "t": 483.82,
+  "t": 633.87,
   "title": "Example 19.5: the four-bus system under growing load",
   "sections": [
    "19.6"
   ]
  },
  {
-  "t": 520.68,
+  "t": 673.49,
   "title": "Example 19.5: the nose",
   "sections": [
    "19.6"
   ]
  },
  {
-  "t": 552.94,
+  "t": 705.75,
+  "title": "The idea: how far is the edge?",
+  "sections": [
+   "19.7"
+  ]
+ },
+ {
+  "t": 714.09,
   "title": "Finding the limit by calculation",
   "sections": [
    "19.7"
   ]
  },
  {
-  "t": 604.98,
+  "t": 765.83,
   "title": "Example 19.6: the warning in the eigenvalue",
   "sections": [
    "19.7"
   ]
  },
  {
-  "t": 649.02,
+  "t": 809.87,
+  "title": "The idea: many small helps, one large harm",
+  "sections": [
+   "19.8"
+  ]
+ },
+ {
+  "t": 819.37,
   "title": "Anatomy of a collapse",
   "sections": [
    "19.8"
   ]
  },
  {
-  "t": 718.92,
+  "t": 889.27,
+  "title": "The idea: motors that cannot start again",
+  "sections": [
+   "19.9"
+  ]
+ },
+ {
+  "t": 902.78,
   "title": "Fast voltage collapse with motors",
   "sections": [
    "19.9"
   ]
  },
  {
-  "t": 762.08,
+  "t": 945.95,
   "title": "Scenario: a city on a hot afternoon",
   "sections": [
    "19.9"
   ]
  },
  {
-  "t": 809.93,
+  "t": 993.8,
+  "title": "The idea: vars at the right place, in time",
+  "sections": [
+   "19.10"
+  ]
+ },
+ {
+  "t": 1006.01,
   "title": "Preventing voltage collapse",
   "sections": [
    "19.10"
   ]
  },
  {
-  "t": 850.58,
+  "t": 1045.74,
   "title": "Example 19.7: compensation at the load",
   "sections": [
    "19.10"
   ]
  },
  {
-  "t": 892.01,
+  "t": 1098.28,
   "title": "Scenario: load shedding is cheaper than it sounds",
   "sections": [
    "19.10"
   ]
  },
  {
-  "t": 928.09,
+  "t": 1134.36,
   "title": "Summary",
   "sections": []
  }

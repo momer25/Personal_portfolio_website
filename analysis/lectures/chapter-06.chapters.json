@@ -5,98 +5,168 @@
   "sections": []
  },
  {
-  "t": 22.24,
-  "title": "The nature of line capacitance",
+  "t": 26.71,
+  "title": "The idea: two metals, a voltage, a capacitor",
   "sections": [
    "6.1"
   ]
  },
  {
-  "t": 67.41,
-  "title": "Field and potential of a charged wire",
+  "t": 46.97,
+  "title": "How much, and when it matters",
+  "sections": [
+   "6.1"
+  ]
+ },
+ {
+  "t": 86.81,
+  "title": "The idea: from charge to voltage",
   "sections": [
    "6.2"
   ]
  },
  {
-  "t": 112.01,
+  "t": 105.3,
+  "title": "Field and voltage of a charged wire",
+  "sections": [
+   "6.2"
+  ]
+ },
+ {
+  "t": 159.91,
+  "title": "The idea: add the voltages of both charges",
+  "sections": [
+   "6.3"
+  ]
+ },
+ {
+  "t": 190.53,
   "title": "The two-wire line",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 145.19,
+  "t": 221.25,
   "title": "Example 6.1: a railway feeder",
   "sections": [
    "6.3"
   ]
  },
  {
-  "t": 188.3,
+  "t": 268.81,
+  "title": "The idea: three phases, one capacitor to neutral",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 284.56,
   "title": "Three-phase lines",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 227.32,
+  "t": 327.15,
   "title": "Example 6.2: the 230 kV line",
   "sections": [
    "6.4"
   ]
  },
  {
-  "t": 278.81,
+  "t": 366.8,
+  "title": "Example 6.2: the whole line, 160 km",
+  "sections": [
+   "6.4"
+  ]
+ },
+ {
+  "t": 389.23,
+  "title": "The idea: the earth is a mirror",
+  "sections": [
+   "6.5"
+  ]
+ },
+ {
+  "t": 410.83,
   "title": "The effect of the earth",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 322.8,
+  "t": 449.91,
   "title": "Example 6.3: does the earth matter?",
   "sections": [
    "6.5"
   ]
  },
  {
-  "t": 369.07,
-  "title": "Bundles and parallel circuits",
+  "t": 497.48,
+  "title": "The idea: a bundle holds more charge",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 412.89,
+  "t": 518.04,
+  "title": "Example 6.4: bundles at 500 kV",
+  "sections": [
+   "6.6"
+  ]
+ },
+ {
+  "t": 576.44,
   "title": "Inductance and capacitance side by side",
   "sections": [
    "6.6"
   ]
  },
  {
-  "t": 454.91,
+  "t": 618.46,
+  "title": "The idea: when the air cannot hold",
+  "sections": [
+   "6.7"
+  ]
+ },
+ {
+  "t": 644.32,
   "title": "Surface field and corona",
   "sections": [
    "6.7"
   ]
  },
  {
-  "t": 496.96,
+  "t": 686.97,
   "title": "Example 6.5: why 500 kV lines have bundles",
   "sections": [
    "6.7"
   ]
  },
  {
-  "t": 533.46,
+  "t": 735.54,
+  "title": "The idea: a line that makes reactive power",
+  "sections": [
+   "6.8"
+  ]
+ },
+ {
+  "t": 760.65,
   "title": "What charging power means in operation",
   "sections": [
    "6.8"
   ]
  },
  {
-  "t": 581.54,
+  "t": 778.07,
+  "title": "Example 6.6: how long can a cable be?",
+  "sections": [
+   "6.8"
+  ]
+ },
+ {
+  "t": 811.16,
   "title": "Summary",
   "sections": []
  }

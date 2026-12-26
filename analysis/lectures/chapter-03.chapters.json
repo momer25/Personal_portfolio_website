@@ -5,119 +5,224 @@
   "sections": []
  },
  {
-  "t": 24.69,
-  "title": "Construction",
+  "t": 30.53,
+  "title": "The idea: a magnet that turns inside coils",
   "sections": [
    "3.1"
   ]
  },
  {
-  "t": 82.04,
+  "t": 66.69,
+  "title": "The parts of the machine",
+  "sections": [
+   "3.1"
+  ]
+ },
+ {
+  "t": 123.69,
   "title": "Where the field current comes from",
   "sections": [
    "3.1"
   ]
  },
  {
-  "t": 125.0,
-  "title": "Speed, frequency and induced voltage",
+  "t": 172.58,
+  "title": "The idea: count the poles that pass",
   "sections": [
    "3.2"
   ]
  },
  {
-  "t": 198.31,
+  "t": 199.33,
+  "title": "Speed and frequency",
+  "sections": [
+   "3.2"
+  ]
+ },
+ {
+  "t": 248.63,
+  "title": "The induced voltage",
+  "sections": [
+   "3.2"
+  ]
+ },
+ {
+  "t": 294.55,
+  "title": "The idea: one circuit for the whole machine",
+  "sections": [
+   "3.3"
+  ]
+ },
+ {
+  "t": 324.53,
   "title": "Armature reaction and the synchronous reactance",
   "sections": [
    "3.3"
   ]
  },
  {
-  "t": 253.24,
+  "t": 385.42,
   "title": "Reading the phasor diagram",
   "sections": [
    "3.3"
   ]
  },
  {
-  "t": 299.41,
+  "t": 431.67,
+  "title": "The idea: measure the machine from outside",
+  "sections": [
+   "3.4"
+  ]
+ },
+ {
+  "t": 457.94,
   "title": "Tests: open circuit and short circuit",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 362.3,
+  "t": 518.63,
   "title": "Example 3.3: from test data to reactances",
   "sections": [
    "3.4"
   ]
  },
  {
-  "t": 417.2,
+  "t": 588.42,
+  "title": "The idea: the angle carries the power",
+  "sections": [
+   "3.5"
+  ]
+ },
+ {
+  "t": 619.79,
+  "title": "From the circuit to the power formula",
+  "sections": [
+   "3.5"
+  ]
+ },
+ {
+  "t": 643.41,
   "title": "Power and torque",
   "sections": [
    "3.5"
   ]
  },
  {
-  "t": 466.68,
-  "title": "Two handles on an infinite bus",
+  "t": 694.26,
+  "title": "The idea: two handles on an infinite bus",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 507.52,
-  "title": "Example 3.4: turning each handle",
+  "t": 737.06,
+  "title": "Example 3.4: the starting point",
   "sections": [
    "3.6"
   ]
  },
  {
-  "t": 581.31,
+  "t": 767.72,
+  "title": "Example 3.4: close the valve a little",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 789.83,
+  "title": "Example 3.4: all cases side by side",
+  "sections": [
+   "3.6"
+  ]
+ },
+ {
+  "t": 847.44,
+  "title": "The idea: how far may we go?",
+  "sections": [
+   "3.7"
+  ]
+ },
+ {
+  "t": 872.38,
   "title": "The capability diagram",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 631.45,
+  "t": 918.97,
   "title": "Example 3.5: the limits of a real rating",
   "sections": [
    "3.7"
   ]
  },
  {
-  "t": 697.12,
-  "title": "Synchronizing",
+  "t": 966.79,
+  "title": "Example 3.5: absorbing reactive power",
+  "sections": [
+   "3.7"
+  ]
+ },
+ {
+  "t": 1007.01,
+  "title": "The idea: close without a shock",
   "sections": [
    "3.8"
   ]
  },
  {
-  "t": 767.18,
-  "title": "Synchronous motors and condensers",
+  "t": 1030.24,
+  "title": "Four conditions for closing",
+  "sections": [
+   "3.8"
+  ]
+ },
+ {
+  "t": 1060.91,
+  "title": "Example 3.6: how bad is a small error?",
+  "sections": [
+   "3.8"
+  ]
+ },
+ {
+  "t": 1111.69,
+  "title": "The idea: the same machine in reverse",
   "sections": [
    "3.9"
   ]
  },
  {
-  "t": 819.18,
-  "title": "Example 3.7: one motor, three field currents",
+  "t": 1168.88,
+  "title": "Example 3.7: a motor with a weak field",
   "sections": [
    "3.9"
   ]
  },
  {
-  "t": 850.52,
+  "t": 1195.64,
+  "title": "Example 3.7: three field currents compared",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 1220.05,
   "title": "Example 3.8: a motor instead of a capacitor bank",
   "sections": [
    "3.9"
   ]
  },
  {
-  "t": 907.85,
+  "t": 1269.23,
+  "title": "Starting a synchronous motor",
+  "sections": [
+   "3.9"
+  ]
+ },
+ {
+  "t": 1297.68,
   "title": "Summary",
   "sections": []
  }

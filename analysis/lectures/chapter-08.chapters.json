@@ -5,126 +5,224 @@
   "sections": []
  },
  {
-  "t": 25.17,
-  "title": "Why lines have transients",
+  "t": 31.81,
+  "title": "The idea: news travels at a finite speed",
   "sections": [
    "8.1"
   ]
  },
  {
-  "t": 83.46,
+  "t": 57.84,
+  "title": "Where the waves come from",
+  "sections": [
+   "8.1"
+  ]
+ },
+ {
+  "t": 114.14,
+  "title": "The idea: each piece charges the next",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 135.84,
   "title": "The wave equations",
   "sections": [
    "8.2"
   ]
  },
  {
-  "t": 117.75,
-  "title": "The surge impedance",
+  "t": 170.13,
+  "title": "Voltage and current of a wave",
   "sections": [
    "8.2"
   ]
  },
  {
-  "t": 180.61,
+  "t": 206.91,
+  "title": "Example 8.1: a stroke to a conductor",
+  "sections": [
+   "8.2"
+  ]
+ },
+ {
+  "t": 239.73,
+  "title": "The idea: the end answers",
+  "sections": [
+   "8.3"
+  ]
+ },
+ {
+  "t": 262.09,
   "title": "Reflection",
   "sections": [
    "8.3"
   ]
  },
  {
-  "t": 217.57,
+  "t": 300.63,
   "title": "Junctions",
   "sections": [
    "8.3"
   ]
  },
  {
-  "t": 271.04,
+  "t": 355.91,
   "title": "Example 8.2: from line to cable and back",
   "sections": [
    "8.3"
   ]
  },
  {
-  "t": 319.65,
+  "t": 411.16,
+  "title": "The idea: keep a record of every wave",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 429.31,
   "title": "The lattice diagram",
   "sections": [
    "8.4"
   ]
  },
  {
-  "t": 354.09,
-  "title": "Example 8.3: a DC source is switched on",
+  "t": 461.45,
+  "title": "Example 8.3: the first two waves",
   "sections": [
    "8.4"
   ]
  },
  {
-  "t": 407.15,
-  "title": "Source resistance and end resistance",
+  "t": 504.01,
+  "title": "Example 8.3: the voltage settles",
   "sections": [
    "8.4"
   ]
  },
  {
-  "t": 471.21,
+  "t": 525.89,
+  "title": "Example 8.4: a resistance in the source",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 574.57,
+  "title": "Example 8.5: a small resistance at the end",
+  "sections": [
+   "8.4"
+  ]
+ },
+ {
+  "t": 618.47,
+  "title": "The idea: a valve for voltage",
+  "sections": [
+   "8.5"
+  ]
+ },
+ {
+  "t": 638.9,
   "title": "Surge arresters",
   "sections": [
    "8.5"
   ]
  },
  {
-  "t": 544.65,
+  "t": 664.93,
+  "title": "Example 8.6: how close must it be?",
+  "sections": [
+   "8.5"
+  ]
+ },
+ {
+  "t": 723.37,
+  "title": "The idea: leave out the reactance",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 754.82,
   "title": "Why direct current",
   "sections": [
    "8.6"
   ]
  },
  {
-  "t": 605.17,
+  "t": 811.61,
   "title": "Configurations",
   "sections": [
    "8.6"
   ]
  },
  {
-  "t": 669.64,
+  "t": 836.97,
+  "title": "Example 8.7: 3000 MW by DC and by AC",
+  "sections": [
+   "8.6"
+  ]
+ },
+ {
+  "t": 876.83,
+  "title": "The idea: switches that follow the AC voltage",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 906.9,
   "title": "Line-commutated converters",
   "sections": [
    "8.7"
   ]
  },
  {
-  "t": 742.41,
+  "t": 981.24,
   "title": "Example 8.8: one pole of a rectifier",
   "sections": [
    "8.7"
   ]
  },
  {
-  "t": 789.4,
-  "title": "Example 8.9: the whole link, and its control",
+  "t": 1012.77,
+  "title": "Example 8.8: overlap and reactive power",
   "sections": [
    "8.7"
   ]
  },
  {
-  "t": 840.73,
-  "title": "Voltage-source converters",
+  "t": 1031.26,
+  "title": "Example 8.9: the whole link",
+  "sections": [
+   "8.7"
+  ]
+ },
+ {
+  "t": 1084.91,
+  "title": "The idea: switches that we can also turn off",
   "sections": [
    "8.8"
   ]
  },
  {
-  "t": 895.33,
+  "t": 1106.81,
+  "title": "The two kinds of converter",
+  "sections": [
+   "8.8"
+  ]
+ },
+ {
+  "t": 1150.89,
   "title": "Scenario: a commutation failure",
   "sections": [
    "8.8"
   ]
  },
  {
-  "t": 936.69,
+  "t": 1192.25,
   "title": "Summary",
   "sections": []
  }

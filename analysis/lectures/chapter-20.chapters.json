@@ -6,174 +6,314 @@
  },
  {
   "t": 25.27,
-  "title": "The idea of FACTS",
+  "title": "The idea: valves in the grid",
   "sections": [
    "20.1"
   ]
  },
  {
-  "t": 66.32,
+  "t": 47.17,
+  "title": "What can be controlled?",
+  "sections": [
+   "20.1"
+  ]
+ },
+ {
+  "t": 88.22,
   "title": "Which limit restricts the line?",
   "sections": [
    "20.1"
   ]
  },
  {
-  "t": 96.76,
+  "t": 118.66,
+  "title": "The idea: a changing impedance, or a source",
+  "sections": [
+   "20.2"
+  ]
+ },
+ {
+  "t": 129.08,
   "title": "Two families",
   "sections": [
    "20.2"
   ]
  },
  {
-  "t": 140.73,
+  "t": 173.04,
+  "title": "The idea: coarse steps and a fine knob",
+  "sections": [
+   "20.3"
+  ]
+ },
+ {
+  "t": 186.11,
   "title": "Switched and controlled elements",
   "sections": [
    "20.3"
   ]
  },
  {
-  "t": 182.73,
+  "t": 228.11,
   "title": "The thyristor-controlled reactor",
   "sections": [
    "20.3"
   ]
  },
  {
-  "t": 228.33,
+  "t": 273.71,
+  "title": "The idea: a compensator that watches the voltage",
+  "sections": [
+   "20.4"
+  ]
+ },
+ {
+  "t": 285.5,
   "title": "The static var compensator",
   "sections": [
    "20.4"
   ]
  },
  {
-  "t": 277.35,
+  "t": 334.52,
   "title": "Example 20.1: how far does it hold the voltage?",
   "sections": [
    "20.4"
   ]
  },
  {
-  "t": 332.08,
+  "t": 381.68,
+  "title": "Example 20.1: high voltage, and the limit",
+  "sections": [
+   "20.4"
+  ]
+ },
+ {
+  "t": 407.27,
+  "title": "The idea: build AC from DC with switches",
+  "sections": [
+   "20.5"
+  ]
+ },
+ {
+  "t": 420.14,
   "title": "The voltage-source converter",
   "sections": [
    "20.5"
   ]
  },
  {
-  "t": 378.32,
+  "t": 466.38,
   "title": "Three phases, and better waves",
   "sections": [
    "20.5"
   ]
  },
  {
-  "t": 425.12,
+  "t": 513.18,
   "title": "Two technologies for HVDC",
   "sections": [
    "20.5"
   ]
  },
  {
-  "t": 466.01,
+  "t": 554.07,
+  "title": "The idea: a synchronous condenser without rotation",
+  "sections": [
+   "20.6"
+  ]
+ },
+ {
+  "t": 572.02,
   "title": "The STATCOM",
   "sections": [
    "20.6"
   ]
  },
  {
-  "t": 504.87,
+  "t": 613.14,
   "title": "Example 20.2: 12% moves everything",
   "sections": [
    "20.6"
   ]
  },
  {
-  "t": 548.68,
+  "t": 639.23,
+  "title": "Example 20.2: at low voltage",
+  "sections": [
+   "20.6"
+  ]
+ },
+ {
+  "t": 676.29,
   "title": "Control in d and q",
   "sections": [
    "20.6"
   ]
  },
  {
-  "t": 599.93,
+  "t": 727.54,
+  "title": "The idea: sprinters and long-distance runners",
+  "sections": [
+   "20.7"
+  ]
+ },
+ {
+  "t": 739.2,
   "title": "Hybrid solutions and coordination",
   "sections": [
    "20.7"
   ]
  },
  {
-  "t": 650.53,
+  "t": 789.8,
+  "title": "The idea: three phases, one limit each",
+  "sections": [
+   "20.8"
+  ]
+ },
+ {
+  "t": 798.32,
   "title": "Unbalanced voltages and the current limit",
   "sections": [
    "20.8"
   ]
  },
  {
-  "t": 700.88,
+  "t": 829.46,
+  "title": "Example 20.3: the angle decides",
+  "sections": [
+   "20.8"
+  ]
+ },
+ {
+  "t": 858.98,
+  "title": "The idea: make the line electrically shorter",
+  "sections": [
+   "20.9"
+  ]
+ },
+ {
+  "t": 870.57,
   "title": "Series compensation: the TCSC",
   "sections": [
    "20.9"
   ]
  },
  {
-  "t": 745.66,
-  "title": "Example 20.4: a module of 15 \u03a9",
+  "t": 920.35,
+  "title": "Example 20.4: where is the resonance?",
   "sections": [
    "20.9"
   ]
  },
  {
-  "t": 799.62,
+  "t": 954.46,
+  "title": "Example 20.4: the reactance over the angle",
+  "sections": [
+   "20.9"
+  ]
+ },
+ {
+  "t": 999.34,
+  "title": "The idea: add a voltage to the line",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 1012.88,
   "title": "The SSSC",
   "sections": [
    "20.10"
   ]
  },
  {
-  "t": 848.98,
+  "t": 1031.92,
+  "title": "Example 20.5: a small angle",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 1057.09,
+  "title": "Example 20.5: larger angles",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 1079.85,
   "title": "The dynamic voltage restorer",
   "sections": [
    "20.10"
   ]
  },
  {
-  "t": 913.66,
+  "t": 1120.05,
+  "title": "Example 20.6: how large must it be?",
+  "sections": [
+   "20.10"
+  ]
+ },
+ {
+  "t": 1161.04,
+  "title": "The idea: a steering wheel for a line",
+  "sections": [
+   "20.11"
+  ]
+ },
+ {
+  "t": 1169.31,
   "title": "The unified power flow controller",
   "sections": [
    "20.11"
   ]
  },
  {
-  "t": 946.44,
+  "t": 1202.1,
+  "title": "Example 20.7: before and after",
+  "sections": [
+   "20.11"
+  ]
+ },
+ {
+  "t": 1231.61,
   "title": "Example 20.7: a circle of operating points",
   "sections": [
    "20.11"
   ]
  },
  {
-  "t": 991.51,
+  "t": 1267.6,
   "title": "Related converters",
   "sections": [
    "20.11"
   ]
  },
  {
-  "t": 1022.42,
+  "t": 1298.51,
+  "title": "The idea: the problem chooses the device",
+  "sections": [
+   "20.12"
+  ]
+ },
+ {
+  "t": 1308.59,
   "title": "Choosing a device",
   "sections": [
    "20.12"
   ]
  },
  {
-  "t": 1064.89,
+  "t": 1351.06,
   "title": "Scenario: a wind farm behind a weak line",
   "sections": [
    "20.12"
   ]
  },
  {
-  "t": 1112.69,
+  "t": 1398.86,
   "title": "Summary",
   "sections": []
  }

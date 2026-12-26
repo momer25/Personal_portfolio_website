@@ -18,587 +18,776 @@ And we decide which units run at all.
 00:00:19.674 --> 00:00:25.285
 These are sections fifteen point one to fifteen point ten, with seven worked examples.
 
-00:00:26.625 --> 00:00:32.385
+00:00:26.625 --> 00:00:28.715
+Each power plant burns fuel.
+
+00:00:28.955 --> 00:00:30.854
+More power costs more fuel.
+
+00:00:31.094 --> 00:00:37.366
+And as a unit comes closer to its limit, each next megawatt costs a little more than the one before.
+
+00:00:37.946 --> 00:00:39.738
+So we ask two questions.
+
+00:00:39.978 --> 00:00:42.133
+What does the plant cost per hour?
+
+00:00:42.373 --> 00:00:44.549
+And what does one more megawatt cost?
+
+00:00:44.789 --> 00:00:47.711
+The second one decides everything in this chapter.
+
+00:00:49.051 --> 00:00:54.811
 The fuel cost of a thermal unit, in dollars per hour, is well described by a parabola.
 
-00:00:32.625 --> 00:00:36.529
+00:00:55.051 --> 00:00:58.955
 The constant c is the cost of merely keeping the unit running.
 
-00:00:37.109 --> 00:00:41.674
-The derivative is the incremental cost: the cost of the next megawatt.
+00:00:59.535 --> 00:01:04.826
+The derivative of this curve is the incremental cost: the cost of the next megawatt.
 
-00:00:41.914 --> 00:00:43.471
+00:01:05.066 --> 00:01:06.623
 It is a straight line.
 
-00:00:44.051 --> 00:00:48.873
+00:01:07.203 --> 00:01:12.025
 The average cost is high at low output, where the fixed cost weighs heavily.
 
-00:00:49.113 --> 00:00:52.099
+00:01:12.265 --> 00:01:15.251
 It is lowest where it equals the incremental cost.
 
-00:00:52.679 --> 00:00:56.562
+00:01:15.831 --> 00:01:19.714
 The curve comes from the heat rate, times the price of the fuel.
 
-00:00:56.802 --> 00:01:01.820
+00:01:19.954 --> 00:01:24.972
 A good combined cycle plant needs six to seven thousand British thermal units
 
-00:01:01.820 --> 00:01:06.317
+00:01:24.972 --> 00:01:29.469
 per kilowatt-hour, and a steam plant nine to ten and a half thousand.
 
-00:01:07.657 --> 00:01:09.897
+00:01:30.809 --> 00:01:33.049
 We use three units in this chapter.
 
-00:01:10.477 --> 00:01:15.533
+00:01:33.629 --> 00:01:38.685
 Unit one is the largest, with the flattest curve, but the highest starting value.
 
-00:01:16.113 --> 00:01:19.825
+00:01:39.265 --> 00:01:42.977
 Unit two begins cheapest, but its curve is the steepest.
 
-00:01:20.405 --> 00:01:22.239
+00:01:43.557 --> 00:01:45.391
 Unit three is in between.
 
-00:01:22.819 --> 00:01:28.643
-Unit one at three hundred megawatts has an incremental cost of ten dollars forty.
+00:01:46.731 --> 00:01:51.233
+Put numbers into the formulas for unit one at three hundred megawatts.
 
-00:01:29.223 --> 00:01:31.549
-Its average cost is ten dollars.
+00:01:51.473 --> 00:01:54.203
+The next megawatt costs ten dollars forty.
 
-00:01:32.129 --> 00:01:36.438
-Its most efficient point is at two hundred forty-five megawatts.
+00:01:54.783 --> 00:01:57.706
+The unit costs three thousand dollars per hour.
 
-00:01:37.778 --> 00:01:40.466
+00:01:58.286 --> 00:02:01.827
+So its average cost is ten dollars per megawatt-hour.
+
+00:02:02.407 --> 00:02:05.906
+Its most efficient point is where the average and the
+
+00:02:05.906 --> 00:02:10.130
+incremental cost are equal: at two hundred forty-five megawatts.
+
+00:02:11.470 --> 00:02:14.158
 Which outputs give the smallest total cost?
 
-00:01:40.706 --> 00:01:45.677
-Suppose unit one had an incremental cost of eleven, and unit two of ten.
+00:02:14.398 --> 00:02:20.009
+Suppose the next megawatt costs eleven dollars at unit one, and ten at unit two.
 
-00:01:45.917 --> 00:01:50.269
+00:02:20.249 --> 00:02:24.601
 Move one megawatt from one to two, and you save one dollar per hour.
 
-00:01:50.849 --> 00:01:52.961
+00:02:25.181 --> 00:02:27.293
 This works until both are equal.
 
-00:01:53.541 --> 00:01:55.034
+00:02:27.533 --> 00:02:29.389
+Then no move saves anything.
+
+00:02:30.729 --> 00:02:32.222
 So this is the rule.
 
-00:01:55.274 --> 00:02:00.287
+00:02:32.462 --> 00:02:37.475
 All units that are not at a limit run at the same incremental cost, lambda.
 
-00:02:00.867 --> 00:02:04.665
+00:02:38.055 --> 00:02:41.853
 For parabolas, the output of each unit follows from lambda.
 
-00:02:05.245 --> 00:02:07.399
+00:02:42.433 --> 00:02:44.587
 And lambda follows from the load.
 
-00:02:08.739 --> 00:02:10.681
+00:02:45.927 --> 00:02:47.869
 Example fifteen point one.
 
-00:02:10.921 --> 00:02:13.182
+00:02:48.109 --> 00:02:50.370
 The load is nine hundred megawatts.
 
-00:02:13.422 --> 00:02:16.601
-The sum of the reciprocal slopes is three hundred eight.
+00:02:50.610 --> 00:02:54.258
+The plan: two sums, then lambda, and then the three outputs.
 
-00:02:17.181 --> 00:02:20.210
+00:02:54.838 --> 00:02:58.977
+The first sum contains the reciprocal slopes: three hundred eight.
+
+00:02:59.557 --> 00:03:02.586
 The second sum is twenty-two hundred fifty-three.
 
-00:02:20.790 --> 00:02:23.542
+00:03:03.166 --> 00:03:05.918
 Lambda is ten dollars and twenty-three cents.
 
-00:02:24.122 --> 00:02:29.413
-The outputs are two hundred seventy-eight, three hundred nineteen, and three hundred three.
+00:03:06.498 --> 00:03:11.298
+With lambda, the output of unit one is two hundred seventy-eight megawatts.
 
-00:02:29.653 --> 00:02:31.381
-They add to nine hundred.
+00:03:12.638 --> 00:03:18.355
+In the same way, unit two gives three hundred nineteen, and unit three three hundred three.
 
-00:02:31.961 --> 00:02:36.121
-The cost is about eighty-four hundred twenty-six dollars per hour.
+00:03:18.595 --> 00:03:20.793
+The three add to nine hundred.
 
-00:02:37.461 --> 00:02:38.911
+00:03:21.033 --> 00:03:26.131
+The dashed line in the drawing shows lambda: all three units stand at the same height.
+
+00:03:26.711 --> 00:03:29.634
+The cost of each unit follows from its parabola.
+
+00:03:29.874 --> 00:03:33.778
+Together, about eighty-four hundred twenty-six dollars per hour.
+
+00:03:35.118 --> 00:03:36.569
 Units have limits.
 
-00:02:39.151 --> 00:02:45.210
+00:03:36.809 --> 00:03:42.867
 If a result violates one, fix that unit at the limit, and distribute the rest among the others.
 
-00:02:45.790 --> 00:02:49.502
+00:03:43.447 --> 00:03:47.159
 At three hundred megawatts, unit one is at its minimum.
 
-00:02:49.742 --> 00:02:54.094
+00:03:47.399 --> 00:03:51.751
 Its own cost is higher than lambda: we would like to have even less of it.
 
-00:02:54.674 --> 00:02:56.829
+00:03:52.331 --> 00:03:54.486
 At five hundred, all are free.
 
-00:02:57.409 --> 00:02:59.478
+00:03:55.066 --> 00:03:57.135
 Nine hundred is our example.
 
-00:03:00.058 --> 00:03:03.002
+00:03:57.715 --> 00:04:00.659
 At eleven hundred, the three are nearly equal.
 
-00:03:03.582 --> 00:03:07.038
+00:04:01.239 --> 00:04:04.695
 At thirteen hundred, unit three is at its maximum.
 
-00:03:07.278 --> 00:03:11.033
+00:04:04.935 --> 00:04:08.690
 Its own cost is lower than lambda: we would like more of it.
 
-00:03:11.613 --> 00:03:16.754
+00:04:09.270 --> 00:04:14.411
 And at fourteen hundred fifty, two units are full, and unit one sets the price.
 
-00:03:17.334 --> 00:03:19.233
+00:04:15.751 --> 00:04:17.650
 Example fifteen point two.
 
-00:03:19.473 --> 00:03:21.094
-How much does it save?
+00:04:17.890 --> 00:04:19.554
+How much does this save?
 
-00:03:21.334 --> 00:03:27.585
-Sharing nine hundred megawatts in proportion to the ratings costs forty-eight dollars more per hour.
+00:04:19.794 --> 00:04:24.189
+Compare with a simple rule: share the load in proportion to the ratings.
 
-00:03:27.825 --> 00:03:30.107
+00:04:24.769 --> 00:04:29.590
+The same parabolas give eighty-four hundred seventy-four dollars per hour.
+
+00:04:30.170 --> 00:04:33.029
+The optimum saves forty-eight dollars per hour.
+
+00:04:33.269 --> 00:04:35.551
 That is only zero point six percent.
 
-00:03:30.347 --> 00:03:35.638
+00:04:35.791 --> 00:04:41.082
 But in a year it is four hundred twenty-five thousand dollars, without any investment.
 
-00:03:36.978 --> 00:03:40.946
+00:04:42.422 --> 00:04:46.390
 Between two complete calculations, the load changes a little.
 
-00:03:41.186 --> 00:03:42.615
-Who takes the change?
+00:04:46.630 --> 00:04:49.361
+We do not want to start again each time.
 
-00:03:43.195 --> 00:03:46.246
+00:04:49.601 --> 00:04:54.251
+We share the change, so that all units stay at the same incremental cost.
+
+00:04:55.591 --> 00:05:00.882
+The incremental cost of a flat curve rises slowly, so that unit can take more.
+
+00:05:01.122 --> 00:05:04.173
 Each unit takes the share of its reciprocal slope.
 
-00:03:46.486 --> 00:03:48.769
+00:05:04.413 --> 00:05:06.695
 This is the participation factor.
 
-00:03:49.349 --> 00:03:54.106
+00:05:07.275 --> 00:05:12.033
 For our three units, this gives forty-one, twenty-seven, and thirty-two percent.
 
-00:03:54.686 --> 00:04:01.022
+00:05:12.613 --> 00:05:18.949
 If the load rises by fifty megawatts, they increase by twenty, thirteen and a half, and sixteen.
 
-00:04:01.602 --> 00:04:06.487
+00:05:19.529 --> 00:05:24.414
 Units with flat curves take a larger share, because their cost rises less.
 
-00:04:07.827 --> 00:04:11.923
+00:05:25.754 --> 00:05:27.994
+So far, we ignored the network.
+
+00:05:28.234 --> 00:05:31.498
+But what counts is not the megawatt that leaves the plant.
+
+00:05:31.738 --> 00:05:34.490
+It is the megawatt that arrives at the load.
+
+00:05:34.730 --> 00:05:38.826
 A cheap plant far away may lose its advantage on the road.
 
-00:04:12.503 --> 00:04:15.767
+00:05:40.166 --> 00:05:43.430
 Now the units must supply the load and the losses.
 
-00:04:16.347 --> 00:04:22.747
+00:05:44.010 --> 00:05:50.410
 The minimum lies where the incremental cost, times a penalty factor, is equal for all units.
 
-00:04:23.327 --> 00:04:27.772
+00:05:50.990 --> 00:05:55.435
 If one more megawatt at a plant causes zero point one megawatt
 
-00:04:27.772 --> 00:04:32.074
+00:05:55.435 --> 00:05:59.737
 of additional loss, its penalty factor is one point one one.
 
-00:04:32.654 --> 00:04:36.217
+00:06:00.317 --> 00:06:03.879
 It is as if its fuel were eleven percent more expensive.
 
-00:04:37.557 --> 00:04:44.127
-For dispatch, we write the loss as a function of the plant outputs, with the so-called B coefficients.
+00:06:05.219 --> 00:06:09.389
+To use penalty factors, we must know how the loss depends on the
 
-00:04:44.707 --> 00:04:48.163
-Example fifteen point three shows where they come from.
+00:06:09.389 --> 00:06:13.689
+output of each plant, quickly, without a new power flow each time.
 
-00:04:48.403 --> 00:04:51.283
+00:06:14.269 --> 00:06:17.021
+The loss is resistance times current squared.
+
+00:06:17.261 --> 00:06:19.202
+And the currents follow the powers.
+
+00:06:19.442 --> 00:06:22.663
+So the loss is a square function of the plant outputs.
+
+00:06:24.003 --> 00:06:27.950
+In general form, these are the so-called B coefficients.
+
+00:06:29.290 --> 00:06:31.210
+Example fifteen point three.
+
+00:06:31.450 --> 00:06:34.330
 Two plants feed a junction through their own lines.
 
-00:04:51.523 --> 00:04:54.318
+00:06:34.570 --> 00:06:37.365
 From there, one common line goes to the load.
 
-00:04:54.558 --> 00:04:57.886
-All currents are in phase, and the voltage is one.
+00:06:37.605 --> 00:06:44.239
+All currents are in phase, and the voltage is one, so in per unit each current is equal to the power.
 
-00:04:58.466 --> 00:05:02.669
+00:06:44.819 --> 00:06:49.022
 The loss is resistance times current squared, in all three lines.
 
-00:05:02.909 --> 00:05:05.149
+00:06:49.262 --> 00:06:51.502
 In the common line, both powers add.
 
-00:05:05.729 --> 00:05:08.011
+00:06:52.082 --> 00:06:54.365
 Multiply out, and collect the terms.
 
-00:05:08.591 --> 00:05:13.699
+00:06:54.945 --> 00:07:00.052
 So B one one is zero point zero three, B two two zero point zero
 
-00:05:13.699 --> 00:05:19.685
+00:07:00.052 --> 00:07:06.038
 four, and the mutual term, zero point zero one, comes from the shared line.
 
-00:05:20.265 --> 00:05:24.617
+00:07:06.618 --> 00:07:10.970
 For two and one and a half per unit, the loss is zero point two seven.
 
-00:05:25.957 --> 00:05:30.287
+00:07:12.310 --> 00:07:16.641
 In a general network, we start with the loss formula of chapter ten.
 
-00:05:30.867 --> 00:05:36.307
+00:07:17.221 --> 00:07:22.661
 Then assume that each load current is a constant fraction of the total load current.
 
-00:05:36.547 --> 00:05:39.043
+00:07:22.901 --> 00:07:25.397
 So one current replaces all loads.
 
-00:05:39.623 --> 00:05:42.802
+00:07:25.977 --> 00:07:29.155
 Express that one by the currents of the generators.
 
-00:05:43.382 --> 00:05:49.377
+00:07:29.735 --> 00:07:35.730
 And assume a constant ratio of Q to P, and a constant voltage, at each generator.
 
-00:05:49.617 --> 00:05:51.345
+00:07:35.970 --> 00:07:37.698
 Then currents become powers.
 
-00:05:51.925 --> 00:05:54.783
+00:07:38.278 --> 00:07:41.137
 Each step is a power-invariant transformation.
 
-00:05:55.023 --> 00:06:00.933
+00:07:41.377 --> 00:07:47.286
 The result is exact at the operating point for which it was computed, and useful in its neighborhood.
 
-00:06:01.513 --> 00:06:08.702
+00:07:47.866 --> 00:07:55.055
 Today, control centers update the penalty factors directly from the present power flow, through its Jacobian.
 
-00:06:10.042 --> 00:06:15.269
+00:07:56.395 --> 00:07:58.379
+Now we put the pieces together.
+
+00:07:58.619 --> 00:08:02.566
+The rule is the same as before: equal incremental cost.
+
+00:08:02.806 --> 00:08:06.518
+But each cost is first multiplied by the penalty factor.
+
+00:08:06.758 --> 00:08:10.683
+So we compare the costs of the megawatts that arrive at the load.
+
+00:08:12.023 --> 00:08:17.250
 With B coefficients, the condition for each unit is linear, if lambda is known.
 
-00:06:15.849 --> 00:06:21.801
+00:08:17.830 --> 00:08:23.782
 So guess lambda, solve for the outputs, compute the loss, compare with the load, and correct lambda.
 
-00:06:22.041 --> 00:06:23.726
+00:08:24.022 --> 00:08:25.707
 A few rounds are enough.
 
-00:06:24.306 --> 00:06:26.269
+00:08:27.047 --> 00:08:29.010
 Example fifteen point four.
 
-00:06:26.509 --> 00:06:29.133
+00:08:29.250 --> 00:08:31.874
 Two plants supply seven hundred megawatts.
 
-00:06:29.713 --> 00:06:33.809
+00:08:32.114 --> 00:08:36.103
+These are their cost data, and the B coefficients of the network.
+
+00:08:36.683 --> 00:08:42.870
+Guess lambda, solve the two equations, and correct lambda until the load and the loss are covered.
+
+00:08:43.110 --> 00:08:44.475
+These are the results.
+
+00:08:45.055 --> 00:08:48.170
+Compare them with the dispatch that ignores the losses.
+
+00:08:48.750 --> 00:08:52.846
 At the optimum, plant one gives four hundred two megawatts.
 
-00:06:34.049 --> 00:06:39.062
+00:08:53.086 --> 00:08:58.099
 If we ignore the losses in the distribution, only three hundred ninety-two.
 
-00:06:39.642 --> 00:06:43.141
+00:08:58.679 --> 00:09:02.178
 And plant two gives less, because its losses are higher.
 
-00:06:43.721 --> 00:06:46.067
+00:09:02.758 --> 00:09:05.105
 The loss is thirty-seven megawatts,
 
-00:06:46.647 --> 00:06:48.333
+00:09:05.685 --> 00:09:07.370
 and the cost is lowest.
 
-00:06:48.913 --> 00:06:52.411
-At the optimum, the incremental costs are not equal.
+00:09:08.710 --> 00:09:10.481
+Is this really the optimum?
 
-00:06:52.651 --> 00:06:57.281
+00:09:10.721 --> 00:09:13.238
+Look at the incremental costs at the plants.
+
+00:09:13.478 --> 00:09:14.907
+They are not equal.
+
+00:09:15.487 --> 00:09:18.005
+Now the penalty factor of plant one.
+
+00:09:18.245 --> 00:09:22.554
+One more megawatt there causes a loss of nine point four percent.
+
+00:09:23.134 --> 00:09:25.203
+At plant two, eleven percent.
+
+00:09:25.783 --> 00:09:30.413
 Multiplied by the penalty factors, both give twelve dollars thirty-eight.
 
-00:06:57.521 --> 00:07:00.827
+00:09:30.653 --> 00:09:33.959
 This is the cost of a megawatt delivered to the load.
 
-00:07:02.167 --> 00:07:07.086
+00:09:35.299 --> 00:09:40.218
 In today's markets, the same idea appears as the locational marginal
 
-00:07:07.086 --> 00:07:11.426
+00:09:40.218 --> 00:09:44.558
 price: the price of the next megawatt at one particular bus.
 
-00:07:12.006 --> 00:07:13.563
+00:09:45.138 --> 00:09:46.695
 It has three parts.
 
-00:07:13.803 --> 00:07:16.257
+00:09:46.935 --> 00:09:49.389
 The energy part is the same everywhere.
 
-00:07:16.837 --> 00:07:20.506
+00:09:49.969 --> 00:09:53.638
 The loss part is the penalty factor that we have just seen.
 
-00:07:21.086 --> 00:07:26.675
+00:09:54.218 --> 00:09:59.807
 The congestion part appears when a line limit forces the use of more expensive units.
 
-00:07:26.915 --> 00:07:31.225
+00:10:00.047 --> 00:10:04.357
 Then the prices on the two sides of the line differ, sometimes strongly.
 
-00:07:32.565 --> 00:07:34.229
+00:10:05.697 --> 00:10:07.361
 Dispatch sets the plan.
 
-00:07:34.469 --> 00:07:37.199
+00:10:07.601 --> 00:10:10.331
 But the load changes from one moment to the next.
 
-00:07:37.439 --> 00:07:42.389
-The difference is first taken from the rotating masses, so the frequency falls.
+00:10:10.571 --> 00:10:16.289
+If the load is higher than the generation, the difference is taken from the rotating masses.
 
-00:07:42.629 --> 00:07:44.335
-Three controls answer.
+00:10:16.529 --> 00:10:20.241
+The machines slow down, and the frequency falls everywhere.
 
-00:07:44.915 --> 00:07:48.115
+00:10:20.821 --> 00:10:25.770
+So every generator can see that power is missing, without any communication.
+
+00:10:26.010 --> 00:10:28.741
+That is the basis of frequency control.
+
+00:10:30.081 --> 00:10:32.875
+Three controls answer, one after another.
+
+00:10:33.455 --> 00:10:36.655
 The primary control is the governor of each unit.
 
-00:07:48.355 --> 00:07:50.062
+00:10:36.895 --> 00:10:38.602
 It acts within seconds.
 
-00:07:50.642 --> 00:07:55.463
+00:10:39.182 --> 00:10:44.003
 The secondary control, automatic generation control, acts within minutes.
 
-00:07:56.043 --> 00:07:59.414
+00:10:44.583 --> 00:10:47.954
 And the tertiary control is the economic dispatch.
 
-00:07:59.994 --> 00:08:03.493
+00:10:48.534 --> 00:10:52.033
 The governor has a droop of typically four to five percent.
 
-00:08:03.733 --> 00:08:08.021
+00:10:52.273 --> 00:10:56.561
 This change of frequency would move the output by one hundred percent.
 
-00:08:08.601 --> 00:08:13.081
+00:10:57.141 --> 00:11:01.621
 With the same droop, all units take a share in proportion to their size.
 
-00:08:14.421 --> 00:08:16.447
+00:11:02.961 --> 00:11:04.987
 Example fifteen point five.
 
-00:08:16.687 --> 00:08:23.023
-A unit of five hundred megawatts with four percent droop gives two hundred eight megawatts per hertz.
-
-00:08:23.603 --> 00:08:27.955
-A unit of three hundred megawatts with five percent gives one hundred.
-
-00:08:28.535 --> 00:08:31.074
+00:11:05.227 --> 00:11:07.766
 The load rises by sixty megawatts.
 
-00:08:31.314 --> 00:08:34.130
-The frequency falls by zero point two hertz.
+00:11:08.006 --> 00:11:09.414
+Two units answer.
 
-00:08:34.710 --> 00:08:38.251
+00:11:09.654 --> 00:11:11.958
+How far does the frequency fall?
+
+00:11:12.198 --> 00:11:14.203
+First, the strength of each unit.
+
+00:11:14.443 --> 00:11:19.521
+With four percent droop, unit one gives two hundred eight megawatts per hertz.
+
+00:11:20.101 --> 00:11:24.453
+A unit of three hundred megawatts with five percent gives one hundred.
+
+00:11:25.033 --> 00:11:27.763
+Together three hundred eight megawatts per hertz.
+
+00:11:28.003 --> 00:11:31.075
+So the frequency falls by zero point two hertz.
+
+00:11:31.655 --> 00:11:35.197
 The first unit adds forty megawatts, the second twenty.
 
-00:08:38.831 --> 00:08:42.842
+00:11:36.537 --> 00:11:40.547
 The droop stops the fall, but it does not bring the frequency back.
 
-00:08:43.082 --> 00:08:47.519
+00:11:40.787 --> 00:11:45.225
 It stays low until the secondary control raises the set points.
 
-00:08:48.859 --> 00:08:51.462
-An interconnection consists of areas.
+00:11:46.565 --> 00:11:52.325
+In a large interconnection, all areas feel the same frequency, and all help at once.
 
-00:08:51.702 --> 00:08:56.822
-Each should cover its own load, and the flows on the tie lines should stay as agreed.
+00:11:52.565 --> 00:11:55.594
+But the area that caused the imbalance must correct it.
 
-00:08:57.402 --> 00:09:00.410
+00:11:55.834 --> 00:11:59.866
+So each area needs a number that tells: is it my problem?
+
+00:12:01.206 --> 00:12:06.817
+Each area should cover its own load, and the flows on the tie lines should stay as agreed.
+
+00:12:07.397 --> 00:12:10.405
 Each area measures its area control error.
 
-00:09:00.650 --> 00:09:05.087
+00:12:10.645 --> 00:12:15.082
 The first part is the error of the tie flow, with export positive.
 
-00:09:05.327 --> 00:09:09.850
+00:12:15.322 --> 00:12:19.845
 The second part is the error of the frequency, times the bias beta.
 
-00:09:10.430 --> 00:09:14.099
+00:12:20.425 --> 00:12:24.094
 The bias should be near the true frequency response of the area.
 
-00:09:14.679 --> 00:09:18.605
+00:12:24.674 --> 00:12:28.599
 A negative value says: this area generates too little.
 
-00:09:19.185 --> 00:09:21.809
+00:12:29.179 --> 00:12:31.803
 The control also corrects the time error.
 
-00:09:22.049 --> 00:09:28.854
+00:12:32.043 --> 00:12:38.849
 One hour at fifty-nine point nine nine hertz puts synchronous clocks back by zero point six seconds.
 
-00:09:30.194 --> 00:09:32.135
+00:12:40.189 --> 00:12:42.130
 Example fifteen point six.
 
-00:09:32.375 --> 00:09:34.082
+00:12:42.370 --> 00:12:44.077
 Two areas are connected.
 
-00:09:34.322 --> 00:09:37.714
+00:12:44.317 --> 00:12:47.709
 Area B loses a unit of eight hundred megawatts.
 
-00:09:38.294 --> 00:09:41.771
+00:12:48.289 --> 00:12:51.766
 The frequency falls by zero point zero five hertz.
 
-00:09:42.351 --> 00:09:47.429
+00:12:52.346 --> 00:12:57.423
 The governors of area A give three hundred megawatts, those of B five hundred.
 
-00:09:47.669 --> 00:09:51.039
+00:12:57.663 --> 00:13:01.034
 So the tie flow from A to B rises by three hundred.
 
-00:09:51.619 --> 00:09:56.590
+00:13:01.614 --> 00:13:06.585
 The control error of area A is plus three hundred, minus three hundred: zero.
 
-00:09:56.830 --> 00:09:58.729
+00:13:06.825 --> 00:13:08.723
 Area A does nothing more.
 
-00:09:59.309 --> 00:10:06.413
+00:13:09.303 --> 00:13:16.407
 The error of area B is minus three hundred, minus five hundred: exactly its own lost generation.
 
-00:10:06.653 --> 00:10:08.445
+00:13:16.647 --> 00:13:18.439
 Area B replaces it.
 
-00:10:09.025 --> 00:10:14.913
+00:13:19.019 --> 00:13:24.907
 In the end, the frequency is again sixty hertz, and the governors of A go back by themselves.
 
-00:10:15.153 --> 00:10:19.931
+00:13:25.147 --> 00:13:29.926
 An area helps at once, but the correction belongs to the area with the trouble.
 
-00:10:21.271 --> 00:10:23.831
-Dispatch assumes that the units are running.
+00:13:31.266 --> 00:13:33.015
+At night, the load is small.
 
-00:10:24.071 --> 00:10:28.999
+00:13:33.255 --> 00:13:36.370
+Should we switch a unit off, and save its fixed cost?
+
+00:13:36.610 --> 00:13:40.813
+Then it must start again in the morning, and a start costs fuel and wear.
+
+00:13:41.053 --> 00:13:44.679
+So we must look at the whole day, not only at one hour.
+
+00:13:46.019 --> 00:13:48.579
+Dispatch assumed that the units are running.
+
+00:13:48.819 --> 00:13:53.747
 Unit commitment decides which units run in each hour of the next day or week.
 
-00:10:29.579 --> 00:10:36.171
+00:13:54.327 --> 00:14:00.919
 There must be enough capacity for the load, plus a spinning reserve, often the size of the largest unit.
 
-00:10:36.751 --> 00:10:43.045
+00:14:01.499 --> 00:14:07.793
 Units have minimum times to stay on or off, and start-up costs that depend on how long they were off.
 
-00:10:43.625 --> 00:10:47.571
+00:14:08.373 --> 00:14:12.319
 And there are limits of crews, fuel, emissions, and the network.
 
-00:10:48.151 --> 00:10:52.813
+00:14:12.899 --> 00:14:17.561
 With N units, there are two to the N, minus one, combinations in each
 
-00:10:52.813 --> 00:10:57.474
+00:14:17.561 --> 00:14:22.222
 hour, and that number to the twenty-fourth power of paths over a day.
 
-00:10:58.054 --> 00:11:01.830
+00:14:22.802 --> 00:14:26.578
 With ten units, that is a number with seventy-three digits.
 
-00:11:02.070 --> 00:11:03.862
+00:14:26.818 --> 00:14:28.610
 We cannot try them all.
 
-00:11:05.202 --> 00:11:07.954
-The key is the principle of optimality.
+00:14:29.950 --> 00:14:32.510
+Think of the cheapest road over the mountains.
 
-00:11:08.194 --> 00:11:12.887
+00:14:32.750 --> 00:14:35.054
+Many roads lead to the same village.
+
+00:14:35.294 --> 00:14:38.899
+For the rest of the trip, it does not matter which one you took.
+
+00:14:39.139 --> 00:14:43.662
+So remember only the best road to each village, and forget the others.
+
+00:14:45.002 --> 00:14:47.669
+This is the principle of optimality.
+
+00:14:47.909 --> 00:14:52.602
 Whatever led to a state, only the best path up to there matters for the future.
 
-00:11:13.127 --> 00:11:15.858
+00:14:52.842 --> 00:14:55.573
 So we keep only one path for each state.
 
-00:11:16.438 --> 00:11:21.025
+00:14:56.153 --> 00:15:00.739
 F is the lowest total cost to reach combination x in period k.
 
-00:11:21.265 --> 00:11:24.699
+00:15:00.979 --> 00:15:04.414
 Look at all combinations y in the period before.
 
-00:11:24.939 --> 00:11:29.355
+00:15:04.654 --> 00:15:09.070
 Add the start-up cost from y to x, and the production cost of x.
 
-00:11:29.595 --> 00:11:30.918
+00:15:09.310 --> 00:15:10.633
 Keep the smallest.
 
-00:11:31.498 --> 00:11:35.935
+00:15:11.213 --> 00:15:15.650
 The production cost comes from an economic dispatch with this combination.
 
-00:11:36.515 --> 00:11:38.563
+00:15:16.990 --> 00:15:19.038
 Example fifteen point seven.
 
-00:11:38.803 --> 00:11:40.233
+00:15:19.278 --> 00:15:20.707
 Again three units.
 
-00:11:40.813 --> 00:11:44.631
+00:15:21.287 --> 00:15:25.106
 Unit one is large and cheap, but expensive to start.
 
-00:11:45.211 --> 00:11:46.918
+00:15:25.686 --> 00:15:27.393
 Unit two is medium.
 
-00:11:47.498 --> 00:11:51.423
+00:15:27.973 --> 00:15:31.898
 Unit three is small, expensive to run, and cheap to start.
 
-00:11:52.763 --> 00:11:58.043
+00:15:32.478 --> 00:15:37.758
 There are four periods of six hours, with loads of seven hundred, one thousand,
 
-00:11:58.043 --> 00:12:03.323
+00:15:37.758 --> 00:15:43.038
 eight hundred fifty, and four hundred fifty megawatts, plus a reserve of fifty.
 
-00:12:03.563 --> 00:12:07.766
-The table shows the production cost of each combination in dollars.
+00:15:44.378 --> 00:15:48.602
+Before we can compare paths, we need the cost of each combination.
 
-00:12:08.346 --> 00:12:11.930
+00:15:48.842 --> 00:15:51.999
+Take units one and two at seven hundred megawatts.
+
+00:15:52.239 --> 00:15:56.890
+The economic dispatch gives five hundred twenty and one hundred eighty.
+
+00:15:57.470 --> 00:16:00.350
+Their costs per hour follow from the parabolas.
+
+00:16:00.930 --> 00:16:05.431
+For six hours, this makes fifty-one thousand seven hundred eight dollars.
+
+00:16:06.771 --> 00:16:09.971
+Do the same for each combination and each load.
+
+00:16:10.211 --> 00:16:13.262
+The table shows the cost of six hours in dollars.
+
+00:16:13.842 --> 00:16:17.426
 Unit one alone is enough only for the last period.
 
-00:12:12.510 --> 00:12:15.198
+00:16:18.006 --> 00:16:20.694
 One and two together can serve three periods.
 
-00:12:15.778 --> 00:12:18.423
+00:16:21.274 --> 00:16:23.919
 One and three are enough for the first and the last.
 
-00:12:19.003 --> 00:12:21.073
+00:16:24.499 --> 00:16:26.569
 Two and three only for the last.
 
-00:12:21.653 --> 00:12:25.386
+00:16:27.149 --> 00:16:30.882
 All three can always serve, but usually at a higher cost.
 
-00:12:25.626 --> 00:12:28.591
+00:16:31.122 --> 00:16:34.087
 Empty fields do not have enough capacity.
 
-00:12:29.931 --> 00:12:32.577
+00:16:35.427 --> 00:16:38.073
 At the beginning, units one and two are running.
 
-00:12:32.817 --> 00:12:37.339
+00:16:38.313 --> 00:16:42.835
 Period one with these two costs fifty-one thousand seven hundred eight.
 
-00:12:37.579 --> 00:12:39.713
-The others need a start of unit three.
+00:16:43.075 --> 00:16:47.726
+The other combinations need a start of unit three, for eight hundred dollars.
 
-00:12:40.293 --> 00:12:43.429
+00:16:48.306 --> 00:16:51.442
 In period two, only all three are possible.
 
-00:12:43.669 --> 00:12:46.442
+00:16:51.682 --> 00:16:54.455
 The cheapest way there comes from one and two.
 
-00:12:46.682 --> 00:12:48.325
+00:16:54.695 --> 00:16:56.338
 We keep only this path.
 
-00:12:48.905 --> 00:12:54.814
+00:16:57.678 --> 00:17:03.587
 Period three: with units one and two, one hundred ninety thousand six hundred seventy-nine.
 
-00:12:55.394 --> 00:13:02.242
+00:17:03.827 --> 00:17:05.513
+With all three, a little more.
+
+00:17:06.093 --> 00:17:12.941
 Period four: unit one alone gives the smallest total, two hundred twenty-three thousand one hundred nine.
 
-00:13:02.822 --> 00:13:04.657
+00:17:14.281 --> 00:17:16.115
 Now read the path backward.
 
-00:13:04.897 --> 00:13:07.542
+00:17:16.355 --> 00:17:19.001
 One and two, all three, one and two, and one.
 
-00:13:07.782 --> 00:13:13.286
+00:17:19.241 --> 00:17:24.745
 Leaving everything on for the entire day would cost almost six thousand dollars more.
 
-00:13:13.866 --> 00:13:19.050
+00:17:25.325 --> 00:17:30.509
 But if the next morning needs units one and two again, a new start costs two thousand.
 
-00:13:19.290 --> 00:13:21.487
+00:17:30.749 --> 00:17:32.946
 Then keeping unit two on is better.
 
-00:13:21.727 --> 00:13:25.055
+00:17:33.186 --> 00:17:36.514
 So the horizon must be longer than the time of interest.
 
-00:13:25.295 --> 00:13:31.013
-Large systems use mixed-integer programming today, with the same costs and conditions.
+00:17:36.754 --> 00:17:42.343
+Large systems today use mixed-integer programming, with the same costs and conditions.
 
-00:13:32.353 --> 00:13:33.483
+00:17:43.683 --> 00:17:44.814
 To summarize.
 
-00:13:33.723 --> 00:13:38.289
+00:17:45.054 --> 00:17:49.619
 All units that are not at a limit run at the same incremental cost.
 
-00:13:38.869 --> 00:13:42.026
+00:17:50.199 --> 00:17:53.357
 With losses, multiply by the penalty factor.
 
-00:13:42.606 --> 00:13:46.564
+00:17:53.937 --> 00:17:57.895
 The droop shares a disturbance, the automatic generation control
 
-00:13:46.564 --> 00:13:49.347
+00:17:57.895 --> 00:18:00.678
 corrects it, and the dispatch makes it cheap.
 
-00:13:49.927 --> 00:13:53.575
+00:18:01.258 --> 00:18:04.906
 The bias makes the control error of the healthy area zero.
 
-00:13:54.155 --> 00:13:57.803
+00:18:05.486 --> 00:18:09.134
 And unit commitment keeps only the best path to each state.
 
-00:13:58.043 --> 00:14:00.646
-The practice problems are on the chapter page.
-
-00:14:00.886 --> 00:14:04.961
+00:18:09.374 --> 00:18:13.449
 Next: what happens when a line or a generator is suddenly lost?

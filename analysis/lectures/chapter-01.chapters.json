@@ -5,182 +5,280 @@
   "sections": []
  },
  {
-  "t": 34.0,
+  "t": 38.92,
+  "title": "The idea: a model that answers questions",
+  "sections": [
+   "1.1"
+  ]
+ },
+ {
+  "t": 68.38,
   "title": "What power system analysis answers",
   "sections": [
    "1.1"
   ]
  },
  {
-  "t": 84.71,
+  "t": 119.08,
   "title": "Seven questions, seven studies",
   "sections": [
    "1.1"
   ]
  },
  {
-  "t": 145.14,
-  "title": "Phasors",
+  "t": 179.51,
+  "title": "The idea: a sine wave as one number",
   "sections": [
    "1.2"
   ]
  },
  {
-  "t": 205.35,
+  "t": 211.77,
+  "title": "From the wave to the phasor",
+  "sections": [
+   "1.2"
+  ]
+ },
+ {
+  "t": 279.91,
   "title": "The operator a",
   "sections": [
    "1.2"
   ]
  },
  {
-  "t": 244.06,
+  "t": 323.74,
+  "title": "The idea: power that works, power that swings",
+  "sections": [
+   "1.3"
+  ]
+ },
+ {
+  "t": 353.91,
   "title": "Power in a single-phase circuit",
   "sections": [
    "1.3"
   ]
  },
  {
-  "t": 300.46,
-  "title": "Complex power",
+  "t": 418.83,
+  "title": "The idea: P and Q in one number",
   "sections": [
    "1.4"
   ]
  },
  {
-  "t": 334.52,
+  "t": 443.1,
+  "title": "How to calculate complex power",
+  "sections": [
+   "1.4"
+  ]
+ },
+ {
+  "t": 483.24,
   "title": "Example 1.1: power in an impedance",
   "sections": [
    "1.4"
   ]
  },
  {
-  "t": 392.82,
+  "t": 569.05,
   "title": "The power triangle",
   "sections": [
    "1.4"
   ]
  },
  {
-  "t": 425.48,
+  "t": 601.72,
   "title": "Example 1.2: capacitor bank for a mill",
   "sections": [
    "1.4"
   ]
  },
  {
-  "t": 492.12,
-  "title": "Who is the generator?",
+  "t": 674.62,
+  "title": "Example 1.2: what the mill gains",
+  "sections": [
+   "1.4"
+  ]
+ },
+ {
+  "t": 705.78,
+  "title": "The idea: who gives, who takes?",
   "sections": [
    "1.5"
   ]
  },
  {
-  "t": 538.41,
+  "t": 772.36,
   "title": "Example 1.3: which machine is the generator?",
   "sections": [
    "1.5"
   ]
  },
  {
-  "t": 617.9,
+  "t": 869.36,
+  "title": "The idea: three circuits, solve only one",
+  "sections": [
+   "1.6"
+  ]
+ },
+ {
+  "t": 901.0,
   "title": "Balanced three-phase circuits",
   "sections": [
    "1.6"
   ]
  },
  {
-  "t": 674.06,
-  "title": "Example 1.4: a wye load and a delta load",
+  "t": 957.17,
+  "title": "Example 1.4: the plan and the impedances",
   "sections": [
    "1.6"
   ]
  },
  {
-  "t": 748.77,
+  "t": 999.91,
+  "title": "Example 1.4: solving phase a",
+  "sections": [
+   "1.6"
+  ]
+ },
+ {
+  "t": 1060.96,
+  "title": "The idea: measure outside, know the total",
+  "sections": [
+   "1.7"
+  ]
+ },
+ {
+  "t": 1093.93,
   "title": "Three-phase power",
   "sections": [
    "1.7"
   ]
  },
  {
-  "t": 801.23,
+  "t": 1147.67,
+  "title": "The idea: percent instead of volts and ohms",
+  "sections": [
+   "1.8"
+  ]
+ },
+ {
+  "t": 1183.77,
   "title": "Per-unit quantities",
   "sections": [
    "1.8"
   ]
  },
  {
-  "t": 842.2,
+  "t": 1213.9,
   "title": "Example 1.5: bases at different voltages",
   "sections": [
    "1.8"
   ]
  },
  {
-  "t": 895.04,
+  "t": 1285.87,
   "title": "What disappears in per unit",
   "sections": [
    "1.8"
   ]
  },
  {
-  "t": 947.35,
+  "t": 1338.19,
+  "title": "The idea: the same ohms, another ruler",
+  "sections": [
+   "1.9"
+  ]
+ },
+ {
+  "t": 1366.71,
   "title": "Changing the base",
   "sections": [
    "1.9"
   ]
  },
  {
-  "t": 1003.36,
+  "t": 1412.9,
+  "title": "The idea: write the network as equations",
+  "sections": [
+   "1.10"
+  ]
+ },
+ {
+  "t": 1441.54,
   "title": "From node equations to a network",
   "sections": [
    "1.10"
   ]
  },
  {
-  "t": 1051.06,
-  "title": "Example 1.7: two generators and a load",
+  "t": 1482.1,
+  "title": "Example 1.7: the network and its admittances",
   "sections": [
    "1.10"
   ]
  },
  {
-  "t": 1122.27,
+  "t": 1530.11,
+  "title": "Example 1.7: solving for voltage and power",
+  "sections": [
+   "1.10"
+  ]
+ },
+ {
+  "t": 1584.26,
+  "title": "The idea: from a drawing to a circuit",
+  "sections": [
+   "1.11"
+  ]
+ },
+ {
+  "t": 1609.74,
   "title": "From the one-line to the impedance diagram",
   "sections": [
    "1.11"
   ]
  },
  {
-  "t": 1168.69,
+  "t": 1656.17,
   "title": "Example 1.8: a complete system, step 1",
   "sections": [
    "1.11"
   ]
  },
  {
-  "t": 1230.7,
+  "t": 1717.74,
   "title": "Example 1.8: step 2, the impedances",
   "sections": [
    "1.11"
   ]
  },
  {
-  "t": 1271.18,
+  "t": 1761.32,
+  "title": "Example 1.8: the finished circuit",
+  "sections": [
+   "1.11"
+  ]
+ },
+ {
+  "t": 1783.13,
   "title": "Example 1.8: step 3, use it",
   "sections": [
    "1.11"
   ]
  },
  {
-  "t": 1330.32,
+  "t": 1852.99,
   "title": "Three errors to watch for",
   "sections": [
    "1.11"
   ]
  },
  {
-  "t": 1365.26,
+  "t": 1887.94,
   "title": "Summary",
   "sections": []
  }

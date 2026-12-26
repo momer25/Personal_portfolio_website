@@ -3,425 +3,599 @@ WEBVTT
 00:00:00.450 --> 00:00:03.458
 Welcome to chapter six, line capacitance.
 
-00:00:04.038 --> 00:00:07.067
-The conductors of a line form a long capacitor.
+00:00:04.038 --> 00:00:07.878
+Two conductors with a voltage between them form a capacitor.
 
-00:00:07.307 --> 00:00:11.950
-Its charging current flows even with no load, holds up the voltage
+00:00:08.118 --> 00:00:10.422
+So every line is a long capacitor.
 
-00:00:11.950 --> 00:00:15.819
-of long lines, and sets the need for reactors at night.
+00:00:10.662 --> 00:00:14.097
+A charging current flows in it even with no load.
 
-00:00:16.399 --> 00:00:21.349
+00:00:14.337 --> 00:00:20.289
+It holds up the voltage of long lines, and it is the reason why we need reactors at night.
+
+00:00:20.869 --> 00:00:25.818
 These are sections six point one to six point eight, with six worked examples.
 
-00:00:22.689 --> 00:00:25.633
-Capacitance is charge per unit of voltage.
+00:00:27.158 --> 00:00:28.587
+What is a capacitor?
 
-00:00:25.873 --> 00:00:32.977
-When an alternating voltage is applied to a line, the conductors are charged and discharged in every cycle.
+00:00:28.827 --> 00:00:31.729
+Two conductors with an insulator between them.
 
-00:00:33.557 --> 00:00:36.671
-The current that does this is the charging current.
+00:00:31.969 --> 00:00:35.467
+The wires of a line, with air between them, are exactly that.
 
-00:00:36.911 --> 00:00:41.754
+00:00:36.047 --> 00:00:38.522
+The voltage puts a charge on the wires.
+
+00:00:38.762 --> 00:00:43.477
+An alternating voltage charges and discharges them in every cycle.
+
+00:00:43.717 --> 00:00:46.085
+So a current flows, without any load.
+
+00:00:47.425 --> 00:00:51.883
+Capacitance is the charge per volt of voltage between the conductors.
+
+00:00:52.463 --> 00:00:56.069
+The current that moves this charge is the charging current.
+
+00:00:56.309 --> 00:01:01.151
 It flows along the entire line, whether or not there is any load at the end.
 
-00:00:42.334 --> 00:00:46.601
+00:01:01.731 --> 00:01:05.998
 For lines below about eighty kilometers, we usually neglect it.
 
-00:00:47.181 --> 00:00:53.943
+00:01:06.578 --> 00:01:13.341
 For longer lines at higher voltage, it influences voltage, losses, power factor, and stability.
 
-00:00:54.523 --> 00:00:56.998
+00:01:13.921 --> 00:01:16.395
 For underground cables it dominates.
 
-00:00:57.238 --> 00:01:01.845
+00:01:16.635 --> 00:01:21.242
 The conductor is only a few centimeters from its grounded sheath, so a
 
-00:01:01.845 --> 00:01:06.518
+00:01:21.242 --> 00:01:25.915
 cable has twenty to forty times as much charging current per kilometer.
 
-00:01:07.858 --> 00:01:12.381
-A long straight wire with charge q per meter has a radial field.
+00:01:27.255 --> 00:01:29.047
+We want the charge per volt.
 
-00:01:12.621 --> 00:01:16.013
-By Gauss's law, it falls with one over the distance.
+00:01:29.287 --> 00:01:33.319
+So we put a charge on the wire, and ask which voltage it makes.
 
-00:01:16.593 --> 00:01:20.219
-Integrate, and you get the potential difference between two points.
+00:01:33.559 --> 00:01:36.034
+The way is the same as in chapter five.
 
-00:01:20.459 --> 00:01:27.329
+00:01:36.614 --> 00:01:39.494
+From the charge, we find the electric field.
+
+00:01:39.734 --> 00:01:44.406
+From the field, by adding it up along a path, the voltage between two points.
+
+00:01:45.746 --> 00:01:51.165
+The drawing shows a long straight wire with charge q per meter, and its radial field.
+
+00:01:51.405 --> 00:01:55.223
+By Gauss's law, the field falls with one over the distance.
+
+00:01:55.463 --> 00:02:02.461
+Here k is the permittivity of air, eight point eight five times ten to the minus twelve farads per meter.
+
+00:02:03.041 --> 00:02:08.118
+Add up the field from point one to point two, and you get the voltage between them.
+
+00:02:08.358 --> 00:02:15.227
 Again it is the logarithm of a ratio of distances, exactly as for the flux in chapter five.
 
-00:01:27.909 --> 00:01:31.237
+00:02:15.807 --> 00:02:19.135
 All points on one circle have the same potential.
 
-00:01:31.477 --> 00:01:33.290
+00:02:19.375 --> 00:02:21.189
 Only the distances count.
 
-00:01:33.870 --> 00:01:35.534
+00:02:21.769 --> 00:02:23.433
 But there is one difference.
 
-00:01:35.774 --> 00:01:41.385
+00:02:23.673 --> 00:02:29.283
 Inside a conductor there is no electric field, because the charge sits on the surface.
 
-00:01:41.625 --> 00:01:47.534
+00:02:29.523 --> 00:02:35.433
 No correction appears, and we use the actual outside radius, not the G M R.
 
-00:01:47.774 --> 00:01:51.123
+00:02:35.673 --> 00:02:39.022
 This is the most common mistake in line calculations.
 
-00:01:52.463 --> 00:01:55.962
-Two wires carry the charges plus q and minus q.
+00:02:40.362 --> 00:02:43.541
+Now two wires, as in a single-phase line.
 
-00:01:56.202 --> 00:02:00.191
-Adding the potentials of both gives the capacitance between them.
+00:02:43.781 --> 00:02:47.962
+Wire a carries the charge plus q, and wire b minus q.
 
-00:02:00.771 --> 00:02:04.505
+00:02:48.202 --> 00:02:52.085
+Each of the two charges makes a voltage between a and b.
+
+00:02:52.665 --> 00:02:55.907
+Add the two, with the formula that we have just found.
+
+00:02:56.147 --> 00:03:00.350
+The charge of a acts from its surface, at r, to wire b, at D.
+
+00:03:00.590 --> 00:03:03.022
+For the charge of b it is the reverse.
+
+00:03:03.262 --> 00:03:09.641
+The two parts are equal, and we get q over pi k, times the logarithm of D over r.
+
+00:03:10.981 --> 00:03:13.242
+Divide the charge by this voltage.
+
+00:03:13.482 --> 00:03:16.255
+This is the capacitance between the two wires.
+
+00:03:16.835 --> 00:03:20.569
 Halfway between the wires is a plane at zero potential.
 
-00:02:04.745 --> 00:02:09.822
+00:03:20.809 --> 00:03:25.886
 Each wire has half the voltage to that plane, and thus twice the capacitance.
 
-00:02:10.062 --> 00:02:12.153
+00:03:26.126 --> 00:03:28.217
 This is the capacitance to neutral.
 
-00:02:12.733 --> 00:02:16.509
+00:03:28.797 --> 00:03:32.573
 We assumed that the charge is spread evenly around the wire.
 
-00:02:16.749 --> 00:02:20.621
+00:03:32.813 --> 00:03:36.685
 When conductors are close together this is not exact, but at
 
-00:02:20.621 --> 00:02:24.301
+00:03:36.685 --> 00:03:40.365
 the spacings of an overhead line the error is negligible.
 
-00:02:25.641 --> 00:02:27.518
+00:03:41.705 --> 00:03:43.582
 Example six point one.
 
-00:02:27.758 --> 00:02:30.467
+00:03:43.822 --> 00:03:46.531
 A railway feeder at twenty-five kilovolts.
 
-00:02:30.707 --> 00:02:37.278
+00:03:46.771 --> 00:03:53.342
 Two wires with a radius of five millimeters, one and a half meters apart, thirty kilometers long.
 
-00:02:37.858 --> 00:02:43.682
+00:03:53.582 --> 00:03:55.971
+How large is its charging current?
+
+00:03:56.551 --> 00:03:58.514
+First the capacitance per meter.
+
+00:03:58.754 --> 00:04:04.578
 The ratio of distance to radius is three hundred, and its logarithm is five point seven.
 
-00:02:43.922 --> 00:02:49.298
-The capacitance between the wires is four point eight eight nanofarads per kilometer.
+00:04:04.818 --> 00:04:08.402
+That gives four point eight eight nanofarads per kilometer.
 
-00:02:49.878 --> 00:02:54.678
-Over thirty kilometers, the susceptance is fifty-five microsiemens.
+00:04:08.982 --> 00:04:13.057
+Then the susceptance: omega C, times the thirty kilometers.
 
-00:02:55.258 --> 00:02:59.973
+00:04:13.297 --> 00:04:15.195
+Fifty-five microsiemens.
+
+00:04:15.775 --> 00:04:20.490
 Times twenty-five thousand volts, that is only one point four amperes.
 
-00:03:00.553 --> 00:03:04.670
+00:04:21.070 --> 00:04:25.187
 A short line at low voltage does not feel its capacitance.
 
-00:03:04.910 --> 00:03:07.406
+00:04:25.427 --> 00:04:27.923
 Now let us see what length and voltage do.
 
-00:03:08.746 --> 00:03:15.701
-For three phases with transposition, we get the same formula, with the equivalent spacing of chapter five.
+00:04:29.263 --> 00:04:33.001
+In a balanced three-phase line, the three charges add to
 
-00:03:16.281 --> 00:03:21.529
-The charging current per phase is omega C times the voltage to neutral.
+00:04:33.001 --> 00:04:36.538
+zero at every instant, just as the three currents do.
 
-00:03:22.109 --> 00:03:28.423
-And the charging power of all three phases is omega C times the line voltage squared.
+00:04:37.118 --> 00:04:39.081
+So again one phase is enough.
 
-00:03:28.663 --> 00:03:30.797
+00:04:39.321 --> 00:04:43.673
+We need only one capacitor per phase, from the phase to the neutral.
+
+00:04:45.013 --> 00:04:48.989
+With transposition, the steps of chapter five give the same
+
+00:04:48.989 --> 00:04:52.629
+formula as for two wires, with the equivalent spacing.
+
+00:04:53.209 --> 00:04:57.542
+The charging current per phase is omega C times the voltage
+
+00:04:57.542 --> 00:05:01.507
+to neutral, which is the line voltage over root three.
+
+00:05:02.087 --> 00:05:08.253
+The charging power of all three phases is root three, times line voltage, times current.
+
+00:05:08.493 --> 00:05:10.626
 The voltage enters with its square.
 
-00:03:31.377 --> 00:03:36.305
+00:05:11.206 --> 00:05:16.134
 Tables again split the reactance into a conductor part and a spacing part.
 
-00:03:36.545 --> 00:03:39.745
+00:05:16.374 --> 00:05:19.574
 But look at the unit: megohms times kilometers.
 
-00:03:39.985 --> 00:03:42.929
+00:05:19.814 --> 00:05:22.758
 The capacitances of the line are in parallel.
 
-00:03:43.169 --> 00:03:46.433
+00:05:22.998 --> 00:05:26.262
 So you divide by the length, and never multiply.
 
-00:03:47.773 --> 00:03:52.039
+00:05:27.602 --> 00:05:31.869
 Example six point two, our two hundred thirty kilovolt line.
 
-00:03:52.279 --> 00:03:54.967
+00:05:32.109 --> 00:05:34.797
 The spacing is ten point zero eight meters.
 
-00:03:55.207 --> 00:03:58.962
+00:05:35.037 --> 00:05:38.791
 The radius is the outside radius, fourteen millimeters.
 
-00:03:59.542 --> 00:04:03.510
+00:05:39.031 --> 00:05:42.274
+We want the charging current and the charging power.
+
+00:05:42.854 --> 00:05:46.822
 The capacitance is eight and a half nanofarads per kilometer.
 
-00:04:04.090 --> 00:04:08.271
+00:05:47.402 --> 00:05:51.583
 The susceptance is three point one nine microsiemens per kilometer.
 
-00:04:08.851 --> 00:04:13.467
-The charging current is zero point four two amperes per kilometer,
+00:05:52.163 --> 00:05:58.499
+Times the voltage to neutral, the charging current is zero point four two amperes per kilometer.
 
-00:04:13.467 --> 00:04:18.153
-and the charging power zero point one seven megavars per kilometer.
+00:05:59.079 --> 00:06:05.906
+Times the line voltage squared, the charging power is zero point one seven megavars per kilometer.
 
-00:04:18.733 --> 00:04:24.535
+00:06:07.246 --> 00:06:13.049
 For one hundred sixty kilometers that makes sixty-eight amperes and twenty-seven megavars.
 
-00:04:24.775 --> 00:04:28.189
+00:06:13.289 --> 00:06:16.702
 The line is a capacitor bank that you cannot switch off.
 
-00:04:28.769 --> 00:04:33.345
-By the table, zero point three one megohm kilometers, divided
+00:06:17.282 --> 00:06:24.535
+The capacitive reactance is one over the susceptance of the whole line: nineteen hundred fifty-nine ohms.
 
-00:04:33.345 --> 00:04:37.921
-by one hundred sixty, gives nineteen hundred fifty-nine ohms.
+00:06:24.775 --> 00:06:28.338
+A longer line has more susceptance, and less reactance.
 
-00:04:39.261 --> 00:04:42.077
-The earth is a conductor at zero potential.
+00:06:29.678 --> 00:06:34.435
+So far we forgot that there is one more conductor below the line: the earth.
 
-00:04:42.317 --> 00:04:45.239
-The field of the line ends on it at right angles.
+00:06:34.675 --> 00:06:36.425
+It is at zero potential.
 
-00:04:45.819 --> 00:04:49.283
-It looks just as if there were a mirror image of each
+00:06:36.665 --> 00:06:38.606
+Does it change the capacitance?
 
-00:04:49.283 --> 00:04:54.054
-conductor, with the opposite charge, at the same depth below the surface.
+00:06:39.186 --> 00:06:42.109
+The field lines end on the earth at right angles.
 
-00:04:54.294 --> 00:04:57.835
-So we remove the earth, and compute with six conductors.
+00:06:42.349 --> 00:06:45.849
+It looks just as if a mirror image of each wire, with
 
-00:04:58.075 --> 00:05:00.102
+00:06:45.849 --> 00:06:49.943
+the opposite charge, hung at the same depth below the surface.
+
+00:06:51.283 --> 00:06:57.619
+So we remove the earth, put in the image charges, and compute with six conductors instead of three.
+
+00:06:57.859 --> 00:07:01.657
+We already know how to add the voltages of many charges.
+
+00:07:01.897 --> 00:07:03.923
 This is the method of images.
 
-00:05:00.682 --> 00:05:05.162
+00:07:04.503 --> 00:07:08.983
 The formula gets one correction, made of the distances to the images.
 
-00:05:05.402 --> 00:05:07.791
-The denominator becomes slightly smaller.
+00:07:09.223 --> 00:07:13.319
+H one, H two, H three go straight down to the own image.
 
-00:05:08.031 --> 00:05:10.271
-So the earth raises the capacitance.
+00:07:13.559 --> 00:07:17.378
+H with two numbers goes across, to the image of a neighbor.
 
-00:05:10.851 --> 00:05:14.435
+00:07:17.958 --> 00:07:21.542
 The images are farther away crosswise than straight down.
 
-00:05:14.675 --> 00:05:19.625
+00:07:21.782 --> 00:07:26.731
 So the second logarithm is positive, and the denominator becomes smaller.
 
-00:05:19.865 --> 00:05:21.913
+00:07:26.971 --> 00:07:29.019
 The earth raises the capacitance.
 
-00:05:23.253 --> 00:05:25.130
+00:07:30.359 --> 00:07:32.237
 Example six point three.
 
-00:05:25.370 --> 00:05:28.399
+00:07:32.477 --> 00:07:35.506
 Our conductors hang eighteen meters above ground.
 
-00:05:28.639 --> 00:05:32.031
+00:07:35.746 --> 00:07:39.138
 So each one is thirty-six meters from its own image.
 
-00:05:32.611 --> 00:05:39.310
+00:07:39.718 --> 00:07:46.417
 The distance to the image of the neighbor is slightly longer, by Pythagoras: thirty-six point nine meters.
 
-00:05:39.890 --> 00:05:45.053
-And from conductor three to the image of conductor one, thirty-nine point four.
+00:07:46.657 --> 00:07:51.755
+From conductor three to the image of conductor one, it is thirty-nine point four.
 
-00:05:45.633 --> 00:05:51.862
-The correction is zero point zero four six, against a main term of six point five seven.
+00:07:52.335 --> 00:07:55.322
+The correction is zero point zero four six.
 
-00:05:52.442 --> 00:05:56.986
+00:07:55.902 --> 00:08:00.062
+The main term is six point five seven, so the correction is small.
+
+00:08:00.302 --> 00:08:04.846
 The capacitance grows from eight point four six to eight point five two.
 
-00:05:57.226 --> 00:05:58.762
-Less than one percent.
+00:08:05.086 --> 00:08:07.177
+That is zero point seven percent.
 
-00:05:59.342 --> 00:06:02.265
+00:08:07.757 --> 00:08:10.679
 In balanced operation we ignore the earth.
 
-00:06:02.505 --> 00:06:08.179
+00:08:10.919 --> 00:08:16.594
 But for zero sequence, where all three charges have the same sign, it is essential.
 
-00:06:09.519 --> 00:06:13.807
-In a bundle, the charge of a phase divides among its subconductors.
+00:08:17.934 --> 00:08:21.091
+In chapter five, a bundle lowered the inductance.
 
-00:06:14.047 --> 00:06:19.167
-We use the same formulas as in chapter five, but with the outside radius.
+00:08:21.331 --> 00:08:23.358
+What does it do to the capacitance?
 
-00:06:19.747 --> 00:06:21.603
+00:08:23.598 --> 00:08:27.054
+The charge of a phase divides among several wires.
+
+00:08:27.634 --> 00:08:32.221
+For the electric field too, the bundle acts like one very thick wire.
+
+00:08:32.461 --> 00:08:37.154
+The logarithm in the denominator is smaller, and the capacitance larger.
+
+00:08:38.494 --> 00:08:45.641
+We use the same formulas for the equivalent radius as in chapter five, but with the outside radius r.
+
+00:08:46.221 --> 00:08:48.077
 Example six point four.
 
-00:06:21.843 --> 00:06:26.558
-The five hundred kilovolt line with one to four conductors per phase.
+00:08:48.317 --> 00:08:53.991
+The five hundred kilovolt line of the last chapter, first with two conductors per phase.
 
-00:06:27.138 --> 00:06:31.682
+00:08:54.571 --> 00:09:01.761
+The equivalent radius is eight centimeters, and the capacitance almost eleven nanofarads per kilometer.
+
+00:09:02.341 --> 00:09:05.967
+The charging power is one megavar for every kilometer.
+
+00:09:06.547 --> 00:09:08.873
+The same for one to four conductors.
+
+00:09:09.453 --> 00:09:13.997
 With one conductor, zero point seven seven megavars per kilometer.
 
-00:06:32.262 --> 00:06:34.331
-With two, more than one megavar.
+00:09:14.577 --> 00:09:17.883
+With two, as calculated, more than one megavar.
 
-00:06:34.911 --> 00:06:37.109
+00:09:18.463 --> 00:09:20.661
 With three, one point one seven.
 
-00:06:37.689 --> 00:06:39.651
+00:09:21.241 --> 00:09:23.203
 With four, one point two eight.
 
-00:06:40.231 --> 00:06:45.970
+00:09:23.783 --> 00:09:29.522
 Bundling lowers the inductance and raises the capacitance, by nearly the same ratio.
 
-00:06:46.210 --> 00:06:48.215
+00:09:29.762 --> 00:09:31.767
 Their product hardly changes.
 
-00:06:48.455 --> 00:06:51.997
+00:09:32.007 --> 00:09:35.549
 Chapter eight explains why: it is the speed of light.
 
-00:06:53.337 --> 00:06:55.534
+00:09:36.889 --> 00:09:39.086
 Let us put the two side by side.
 
-00:06:56.114 --> 00:07:00.871
+00:09:39.666 --> 00:09:44.423
 The logarithm stands above for the inductance, and below for the capacitance.
 
-00:07:01.451 --> 00:07:04.097
+00:09:45.003 --> 00:09:47.649
 For the inductance, use the G M R.
 
-00:07:04.337 --> 00:07:06.982
+00:09:47.889 --> 00:09:50.534
 For the capacitance, the outside radius.
 
-00:07:07.562 --> 00:07:12.170
+00:09:51.114 --> 00:09:55.722
 For a longer line, the inductive reactance is multiplied by the length.
 
-00:07:12.410 --> 00:07:15.354
+00:09:55.962 --> 00:09:58.906
 The capacitive reactance is divided by it.
 
-00:07:15.934 --> 00:07:18.750
+00:09:59.486 --> 00:10:02.302
 A larger spacing raises L and lowers C.
 
-00:07:19.330 --> 00:07:20.845
+00:10:02.882 --> 00:10:04.397
 Bundling does the reverse.
 
-00:07:21.425 --> 00:07:26.886
+00:10:04.977 --> 00:10:10.438
 Parallel circuits follow the pattern of chapter five, again with the outside radius.
 
-00:07:27.126 --> 00:07:34.017
+00:10:10.678 --> 00:10:17.569
 The double-circuit line of example five point seven has eighteen point four nanofarads per kilometer.
 
-00:07:35.357 --> 00:07:38.663
-At the surface of the conductor, the field is strongest.
+00:10:18.909 --> 00:10:22.877
+The electric field is strongest at the surface of the conductor.
 
-00:07:38.903 --> 00:07:45.282
-If it exceeds the strength of air, about thirty kilovolts per centimeter, the air ionizes.
+00:10:23.117 --> 00:10:26.039
+The thinner the wire, the stronger the field there.
 
-00:07:45.862 --> 00:07:51.686
+00:10:26.619 --> 00:10:32.209
+Air is an insulator only up to a limit, about thirty kilovolts per centimeter.
+
+00:10:32.449 --> 00:10:35.137
+Above it, the air around the wire breaks down.
+
+00:10:35.377 --> 00:10:36.763
+This is corona.
+
+00:10:37.343 --> 00:10:39.007
+So the task is simple.
+
+00:10:39.247 --> 00:10:43.429
+Calculate the field at the surface, calculate the limit, and compare.
+
+00:10:44.769 --> 00:10:50.443
+Thirty kilovolts per centimeter is the peak value, for a smooth surface and normal air.
+
+00:10:51.023 --> 00:10:56.847
 The result is corona: a faint glow, hissing, radio noise, ozone, and power loss.
 
-00:07:51.926 --> 00:07:53.846
+00:10:57.087 --> 00:10:59.007
 In rain it is much stronger.
 
-00:07:54.426 --> 00:07:58.650
+00:10:59.587 --> 00:11:03.811
 The average field at the surface follows from the voltage to neutral.
 
-00:07:58.890 --> 00:08:02.965
-It falls with the number n of subconductors and with their radius.
+00:11:04.051 --> 00:11:08.467
+It falls with the number n of subconductors and with their radius r.
 
-00:08:03.545 --> 00:08:08.259
-And this is the field at which corona begins, with r in centimeters.
+00:11:08.707 --> 00:11:12.355
+The outer side of a bundle has a little more than the average.
 
-00:08:08.499 --> 00:08:16.073
+00:11:12.935 --> 00:11:18.269
+And this is the limit, the field at which corona begins, with r in centimeters.
+
+00:11:18.509 --> 00:11:26.082
 The factor m, about zero point seven to zero point nine, describes the rough surface of a stranded wire.
 
-00:08:17.413 --> 00:08:19.333
+00:11:27.422 --> 00:11:29.342
 Example six point five.
 
-00:08:19.573 --> 00:08:26.570
-For our conductor, corona begins at thirty kilovolts per centimeter peak, or twenty-one RMS.
+00:11:29.582 --> 00:11:32.185
+Our conductor at five hundred kilovolts.
 
-00:08:27.150 --> 00:08:30.222
-Now the largest field at five hundred kilovolts.
+00:11:32.425 --> 00:11:34.259
+First the limit, then the field.
 
-00:08:30.802 --> 00:08:33.853
+00:11:34.839 --> 00:11:40.365
+Corona begins at thirty kilovolts per centimeter peak, or twenty-one RMS.
+
+00:11:40.945 --> 00:11:46.363
+With one conductor, the surface field is thirty kilovolts per centimeter RMS.
+
+00:11:46.603 --> 00:11:48.438
+That is far above the limit.
+
+00:11:49.018 --> 00:11:52.303
+The same calculation for bundles gives this table.
+
+00:11:52.883 --> 00:11:55.934
 One conductor: thirty kilovolts per centimeter.
 
-00:08:34.093 --> 00:08:36.162
+00:11:56.174 --> 00:11:58.243
 Heavy corona at all times.
 
-00:08:36.742 --> 00:08:38.086
+00:11:58.823 --> 00:12:00.167
 Two: at the limit.
 
-00:08:38.666 --> 00:08:39.733
+00:12:00.747 --> 00:12:01.814
 Three: good.
 
-00:08:40.313 --> 00:08:41.806
+00:12:02.394 --> 00:12:03.887
 Four: very quiet.
 
-00:08:42.386 --> 00:08:47.101
+00:12:04.467 --> 00:12:09.182
 A single conductor would need a diameter of more than four centimeters.
 
-00:08:47.341 --> 00:08:50.626
+00:12:09.422 --> 00:12:12.707
 So it is not the current that makes bundles necessary.
 
-00:08:50.866 --> 00:08:52.573
+00:12:12.947 --> 00:12:14.654
 It is the electric field.
 
-00:08:53.913 --> 00:08:57.454
-A lightly loaded line is a source of reactive power.
+00:12:15.994 --> 00:12:18.191
+What does all this mean for the operator?
 
-00:08:57.694 --> 00:09:02.985
-At night, the capacitance of many lines can raise the voltage of the whole network.
+00:12:18.431 --> 00:12:24.383
+The capacitance of a line supplies reactive power, omega C V squared, day and night.
 
-00:09:03.565 --> 00:09:09.645
-The remedies are shunt reactors, underexcited generators, or taking lines out of service.
+00:12:24.963 --> 00:12:29.763
+The series reactance of the line absorbs reactive power, I squared X.
 
-00:09:10.225 --> 00:09:12.081
+00:12:30.003 --> 00:12:31.902
+But only when the line is loaded.
+
+00:12:32.482 --> 00:12:34.423
+So by day, the two may balance.
+
+00:12:34.663 --> 00:12:39.762
+At night, with little load, there is too much reactive power, and the voltage rises.
+
+00:12:41.102 --> 00:12:43.278
+The drawing compares typical circuits.
+
+00:12:43.518 --> 00:12:46.590
+The higher the voltage, the more charging power.
+
+00:12:46.830 --> 00:12:50.051
+And a cable has far more than any overhead line.
+
+00:12:50.631 --> 00:12:57.181
+The remedies at night are shunt reactors, underexcited generators, or taking lines out of service.
+
+00:12:58.521 --> 00:13:00.377
 Example six point six.
 
-00:09:12.321 --> 00:09:18.486
+00:13:00.617 --> 00:13:06.782
 A two hundred thirty kilovolt cable in a city has a quarter of a microfarad per kilometer.
 
-00:09:18.726 --> 00:09:24.849
+00:13:07.022 --> 00:13:09.305
+It can carry four hundred M V A.
+
+00:13:09.885 --> 00:13:16.007
 Its charging power is five megavars per kilometer, thirty times that of the overhead line.
 
-00:09:25.429 --> 00:09:29.323
-If the cable can carry four hundred M V A, then after
+00:13:16.587 --> 00:13:20.551
+After eighty kilometers, its whole capacity is used by its
 
-00:09:29.323 --> 00:09:34.687
-eighty kilometers its whole capacity is used by its own charging current.
+00:13:20.551 --> 00:13:24.310
+own charging current, and nothing is left for the load.
 
-00:09:34.927 --> 00:09:36.613
+00:13:24.550 --> 00:13:26.235
 This is the critical length.
 
-00:09:37.193 --> 00:09:40.649
+00:13:26.815 --> 00:13:30.271
 And this is why long submarine links use direct current.
 
-00:09:41.989 --> 00:09:43.119
+00:13:31.611 --> 00:13:32.742
 To summarize.
 
-00:09:43.359 --> 00:09:48.437
+00:13:32.982 --> 00:13:38.059
 The capacitance to neutral has the logarithm below, with the outside radius.
 
-00:09:48.677 --> 00:09:51.578
+00:13:38.299 --> 00:13:41.201
 The charging power grows with the voltage squared.
 
-00:09:52.158 --> 00:09:53.630
+00:13:41.781 --> 00:13:43.253
 Remember three numbers.
 
-00:09:53.870 --> 00:09:59.772
+00:13:43.493 --> 00:13:49.395
 A two hundred thirty kilovolt line has zero point one seven megavars per kilometer,
 
-00:09:59.772 --> 00:10:04.963
+00:13:49.395 --> 00:13:54.586
 a five hundred kilovolt line about one point two, and a cable about five.
 
-00:10:05.543 --> 00:10:10.983
+00:13:55.166 --> 00:14:00.606
 The earth is unimportant in balanced operation, and essential for zero sequence.
 
-00:10:11.563 --> 00:10:14.081
+00:14:01.186 --> 00:14:03.703
 And bundles exist because of corona.
 
-00:10:14.321 --> 00:10:16.923
-The practice problems are on the chapter page.
-
-00:10:17.163 --> 00:10:22.433
+00:14:03.943 --> 00:14:09.213
 In the next chapter, we put R, L and C together, and ask how a line performs.

@@ -5,119 +5,217 @@
   "sections": []
  },
  {
-  "t": 23.99,
+  "t": 25.23,
+  "title": "The idea: what a wire does to a current",
+  "sections": [
+   "5.1"
+  ]
+ },
+ {
+  "t": 53.61,
   "title": "Four parameters",
   "sections": [
    "5.1"
   ]
  },
  {
-  "t": 59.0,
+  "t": 89.08,
   "title": "The conductors",
   "sections": [
    "5.1"
   ]
  },
  {
-  "t": 125.81,
-  "title": "Resistance",
+  "t": 155.89,
+  "title": "The idea: resistance is what makes heat",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 172.96,
+  "t": 178.33,
+  "title": "Three corrections",
+  "sections": [
+   "5.2"
+  ]
+ },
+ {
+  "t": 223.38,
   "title": "Example 5.1: from winter to a hot summer load",
   "sections": [
    "5.2"
   ]
  },
  {
-  "t": 205.79,
+  "t": 261.96,
+  "title": "The idea: count the flux around the current",
+  "sections": [
+   "5.3"
+  ]
+ },
+ {
+  "t": 288.99,
   "title": "Inductance inside a conductor",
   "sections": [
    "5.3"
   ]
  },
  {
-  "t": 242.55,
+  "t": 329.32,
   "title": "Flux outside a conductor",
   "sections": [
    "5.4"
   ]
  },
  {
-  "t": 277.36,
+  "t": 366.71,
+  "title": "The idea: how far do we count?",
+  "sections": [
+   "5.5"
+  ]
+ },
+ {
+  "t": 387.79,
   "title": "The single-phase two-wire line",
   "sections": [
    "5.5"
   ]
  },
  {
-  "t": 337.12,
+  "t": 412.75,
+  "title": "Example 5.2: a single-phase tap line",
+  "sections": [
+   "5.5"
+  ]
+ },
+ {
+  "t": 445.54,
+  "title": "The idea: many wires, one rule",
+  "sections": [
+   "5.6"
+  ]
+ },
+ {
+  "t": 460.97,
   "title": "One conductor in a group",
   "sections": [
    "5.6"
   ]
  },
  {
-  "t": 377.31,
+  "t": 500.61,
+  "title": "The idea: replace many distances by two averages",
+  "sections": [
+   "5.7"
+  ]
+ },
+ {
+  "t": 531.67,
   "title": "GMD and GMR",
   "sections": [
    "5.7"
   ]
  },
  {
-  "t": 445.15,
+  "t": 564.26,
+  "title": "Example 5.3: three wires against two",
+  "sections": [
+   "5.7"
+  ]
+ },
+ {
+  "t": 624.72,
   "title": "Example 5.4: the GMR of a 7-strand cable",
   "sections": [
    "5.7"
   ]
  },
  {
-  "t": 494.2,
+  "t": 673.77,
+  "title": "The idea: one table for all lines",
+  "sections": [
+   "5.8"
+  ]
+ },
+ {
+  "t": 687.65,
   "title": "Using conductor tables",
   "sections": [
    "5.8"
   ]
  },
  {
-  "t": 523.65,
+  "t": 721.12,
+  "title": "The idea: make the three phases equal",
+  "sections": [
+   "5.9"
+  ]
+ },
+ {
+  "t": 747.3,
   "title": "Three-phase lines and transposition",
   "sections": [
    "5.9"
   ]
  },
  {
-  "t": 562.53,
+  "t": 785.19,
   "title": "Example 5.5: the 230 kV line",
   "sections": [
    "5.9"
   ]
  },
  {
-  "t": 613.39,
+  "t": 846.23,
+  "title": "The idea: make the conductor look thicker",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 866.33,
   "title": "Bundled conductors",
   "sections": [
    "5.10"
   ]
  },
  {
-  "t": 662.11,
-  "title": "Example 5.7: a double-circuit line",
+  "t": 889.84,
+  "title": "Example 5.6: one to four conductors at 500 kV",
   "sections": [
    "5.10"
   ]
  },
  {
-  "t": 717.29,
-  "title": "Return through the earth",
+  "t": 933.63,
+  "title": "Example 5.7: two circuits on one tower",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 989.34,
+  "title": "Example 5.7: the reactance of both circuits",
+  "sections": [
+   "5.10"
+  ]
+ },
+ {
+  "t": 1015.17,
+  "title": "The idea: when the earth carries current",
   "sections": [
    "5.11"
   ]
  },
  {
-  "t": 761.89,
+  "t": 1031.67,
+  "title": "One return conductor, far below",
+  "sections": [
+   "5.11"
+  ]
+ },
+ {
+  "t": 1075.18,
   "title": "Summary",
   "sections": []
  }

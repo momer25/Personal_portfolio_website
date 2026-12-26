@@ -5,112 +5,168 @@
   "sections": []
  },
  {
-  "t": 21.58,
+  "t": 29.76,
+  "title": "The idea: one current, all voltages",
+  "sections": [
+   "10.1"
+  ]
+ },
+ {
+  "t": 51.44,
   "title": "What the impedance matrix means",
   "sections": [
    "10.1"
   ]
  },
  {
-  "t": 65.44,
+  "t": 96.56,
   "title": "Two matrices compared",
   "sections": [
    "10.1"
   ]
  },
  {
-  "t": 98.62,
+  "t": 129.74,
   "title": "Example 10.1: matrix of the four-bus network",
   "sections": [
    "10.1"
   ]
  },
  {
-  "t": 129.66,
-  "title": "Th\u00e9venin's theorem",
+  "t": 160.78,
+  "title": "The idea: the whole grid behind one bus",
   "sections": [
    "10.2"
   ]
  },
  {
-  "t": 168.41,
+  "t": 181.42,
+  "title": "Th\u00e9venin's theorem with the matrix",
+  "sections": [
+   "10.2"
+  ]
+ },
+ {
+  "t": 222.58,
   "title": "Example 10.2: a capacitor is switched on",
   "sections": [
    "10.2"
   ]
  },
  {
-  "t": 214.8,
+  "t": 285.34,
   "title": "Example 10.3: closing a new line",
   "sections": [
    "10.2"
   ]
  },
  {
-  "t": 243.25,
-  "title": "Changing an impedance matrix: cases 1 and 2",
+  "t": 316.9,
+  "title": "The idea: repair the matrix, do not rebuild it",
   "sections": [
    "10.3"
   ]
  },
  {
-  "t": 281.35,
-  "title": "Changing an impedance matrix: cases 3 and 4",
+  "t": 338.37,
+  "title": "Cases 1 and 2: a new bus",
   "sections": [
    "10.3"
   ]
  },
  {
-  "t": 322.89,
+  "t": 373.67,
+  "title": "Cases 3 and 4: a branch between old buses",
+  "sections": [
+   "10.3"
+  ]
+ },
+ {
+  "t": 415.21,
   "title": "Example 10.4: line 1\u20134 is built",
   "sections": [
    "10.3"
   ]
  },
  {
-  "t": 361.1,
+  "t": 463.79,
+  "title": "The idea: build it like the real network",
+  "sections": [
+   "10.4"
+  ]
+ },
+ {
+  "t": 476.38,
   "title": "Building the matrix directly",
   "sections": [
    "10.4"
   ]
  },
  {
-  "t": 385.18,
-  "title": "Example 10.5: three buses, step by step",
+  "t": 500.55,
+  "title": "Example 10.5: the first three branches",
   "sections": [
    "10.4"
   ]
  },
  {
-  "t": 431.93,
+  "t": 526.38,
+  "title": "Example 10.5: the loop is closed",
+  "sections": [
+   "10.4"
+  ]
+ },
+ {
+  "t": 565.04,
+  "title": "The idea: take only the column you need",
+  "sections": [
+   "10.5"
+  ]
+ },
+ {
+  "t": 575.93,
   "title": "Single columns from the factors of Y",
   "sections": [
    "10.5"
   ]
  },
  {
-  "t": 471.67,
+  "t": 614.31,
+  "title": "The idea: a new branch that feels an old one",
+  "sections": [
+   "10.6"
+  ]
+ },
+ {
+  "t": 630.45,
   "title": "Mutual coupling in the building algorithm",
   "sections": [
    "10.6"
   ]
  },
  {
-  "t": 509.0,
+  "t": 668.04,
+  "title": "The idea: the losses hide in the resistances",
+  "sections": [
+   "10.7"
+  ]
+ },
+ {
+  "t": 689.89,
   "title": "Power losses and changes of variables",
   "sections": [
    "10.7"
   ]
  },
  {
-  "t": 545.7,
+  "t": 724.72,
   "title": "Example 10.6: loss from the resistance matrix",
   "sections": [
    "10.7"
   ]
  },
  {
-  "t": 575.25,
+  "t": 761.43,
   "title": "Summary",
   "sections": []
  }

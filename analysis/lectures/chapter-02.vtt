@@ -3,836 +3,1310 @@ WEBVTT
 00:00:00.450 --> 00:00:02.903
 Welcome to chapter two, transformers.
 
-00:00:03.483 --> 00:00:10.779
-Transformers join the voltage levels of the grid, shift the phase, and steer both real and reactive power.
+00:00:03.483 --> 00:00:08.155
+A transformer changes alternating voltage from one level to another.
 
-00:00:11.019 --> 00:00:16.715
-We go from two coils on a core to three-winding banks and regulating transformers.
+00:00:08.395 --> 00:00:12.782
+It is the reason why we can produce at low voltage, transmit
 
-00:00:17.295 --> 00:00:22.565
+00:00:12.782 --> 00:00:16.950
+at high voltage, and use the energy at low voltage again.
+
+00:00:17.530 --> 00:00:22.799
 These are sections two point one to two point eleven, with eleven worked examples.
 
-00:00:23.905 --> 00:00:27.553
-A transformer is two or more coils on one iron core.
+00:00:23.039 --> 00:00:27.285
+As always, the idea comes first, then the steps, then the numbers.
 
-00:00:27.793 --> 00:00:32.182
-An alternating voltage on the first winding forces a changing flux
+00:00:28.625 --> 00:00:30.097
+What is a transformer?
 
-00:00:32.182 --> 00:00:36.305
-through the core, and the same flux passes through the second.
+00:00:30.337 --> 00:00:36.182
+It is a device that changes alternating voltage from one level to another, up or down.
 
-00:00:36.545 --> 00:00:44.267
-The ideal transformer has no resistance, no leakage flux, no core loss, and a core that needs no current.
+00:00:36.422 --> 00:00:41.393
+The frequency stays the same, and so does the power, except for small losses.
 
-00:00:44.847 --> 00:00:47.770
-Each turn sees the same rate of change of flux.
+00:00:41.973 --> 00:00:46.008
+It is the link between the generators and the transmission lines,
 
-00:00:48.010 --> 00:00:51.018
-So the voltages are in the ratio of the turns.
+00:00:46.008 --> 00:00:50.229
+and between lines of different voltage levels, down to the customer.
 
-00:00:51.258 --> 00:00:53.093
-We call this ratio alpha.
+00:00:50.809 --> 00:00:52.323
+Why do we want this?
 
-00:00:53.673 --> 00:00:55.934
-The core needs no net ampere-turns.
+00:00:52.563 --> 00:00:56.105
+The same power at a higher voltage needs less current.
 
-00:00:56.174 --> 00:01:01.785
-So those of the two windings must balance, and the currents are in the inverse ratio.
+00:00:56.345 --> 00:00:59.097
+And less current means smaller losses in the line.
 
-00:01:02.365 --> 00:01:06.461
-The product of voltage and current is the same on both sides.
+00:00:59.677 --> 00:01:01.021
+How is it built?
 
-00:01:06.701 --> 00:01:10.434
+00:01:01.261 --> 00:01:06.615
+It has two or more coils, placed so that they are linked by the same magnetic flux.
+
+00:01:06.855 --> 00:01:09.074
+An iron core guides this flux.
+
+00:01:09.314 --> 00:01:14.541
+The coils are not connected to each other: the power crosses through the magnetic field.
+
+00:01:15.881 --> 00:01:17.950
+Follow the drawing step by step.
+
+00:01:18.190 --> 00:01:24.142
+An alternating voltage on the first winding produces an alternating flux in the core.
+
+00:01:24.382 --> 00:01:29.267
+The same flux passes through the second winding, and induces a voltage there.
+
+00:01:29.847 --> 00:01:32.173
+We begin with the ideal transformer.
+
+00:01:32.413 --> 00:01:38.365
+It has no resistance, no leakage flux, no core loss, and a core that needs no current.
+
+00:01:38.605 --> 00:01:40.034
+The losses come later.
+
+00:01:40.614 --> 00:01:45.585
+Each turn sees the same change of flux, so each turn has the same voltage.
+
+00:01:45.825 --> 00:01:47.574
+More turns, more voltage.
+
+00:01:47.814 --> 00:01:50.715
+The voltages are in the ratio of the turns.
+
+00:01:50.955 --> 00:01:53.110
+We call this turns ratio alpha.
+
+00:01:53.690 --> 00:01:59.045
+The core needs no net ampere-turns, so N one I one must equal N two I two.
+
+00:01:59.285 --> 00:02:02.122
+The currents are therefore in the inverse ratio.
+
+00:02:02.362 --> 00:02:05.733
+The side with the high voltage has the small current.
+
+00:02:06.313 --> 00:02:08.190
+Multiply the two results.
+
+00:02:08.430 --> 00:02:09.774
+Alpha cancels.
+
+00:02:10.014 --> 00:02:12.809
+What goes in on one side comes out on the other.
+
+00:02:13.049 --> 00:02:16.782
 An ideal transformer neither stores nor loses power.
 
-00:01:11.774 --> 00:01:15.102
-The dots tell which ends are positive at the same instant.
+00:02:18.122 --> 00:02:22.815
+When we connect transformers together, we must know which ends belong together.
 
-00:01:15.682 --> 00:01:22.381
+00:02:23.055 --> 00:02:24.399
+The dots tell this.
+
+00:02:24.639 --> 00:02:27.583
+Dotted ends are positive at the same instant.
+
+00:02:28.163 --> 00:02:34.862
 Current entering one dotted end produces flux in the same direction as current entering the other.
 
-00:01:22.621 --> 00:01:29.085
+00:02:35.102 --> 00:02:41.566
 So if the first current enters at its dot, and the second leaves at its dot, the two are in phase.
 
-00:01:29.665 --> 00:01:33.931
+00:02:42.146 --> 00:02:46.413
 Power transformers use the marks H and X with the same meaning.
 
-00:01:34.171 --> 00:01:37.307
+00:02:46.653 --> 00:02:49.789
 H one and X one are the dotted terminals.
 
-00:01:37.887 --> 00:01:41.727
+00:02:50.369 --> 00:02:54.209
 A simple test finds the polarity of an unmarked unit.
 
-00:01:41.967 --> 00:01:46.042
+00:02:54.449 --> 00:02:58.523
 Join one end of the high winding to one end of the low winding.
 
-00:01:46.282 --> 00:01:50.613
+00:02:58.763 --> 00:03:03.094
 Energize the high winding, and measure across the two free ends.
 
-00:01:51.193 --> 00:01:56.910
+00:03:03.674 --> 00:03:09.391
 If the meter reads the difference of the voltages, the joined ends have the same polarity.
 
-00:01:57.150 --> 00:01:58.878
+00:03:09.631 --> 00:03:11.359
 This is called subtractive.
 
-00:01:59.118 --> 00:02:03.555
+00:03:11.599 --> 00:03:16.037
 If it reads the sum, they are opposite, and the connection is additive.
 
-00:02:04.895 --> 00:02:07.221
-How does a load look from the other side?
+00:03:17.377 --> 00:03:20.129
+How does a load on side two look from side one?
 
-00:02:07.461 --> 00:02:11.258
-Voltage goes up by alpha, current goes down by alpha.
+00:03:20.369 --> 00:03:22.225
+Divide V one by I one.
 
-00:02:11.498 --> 00:02:17.983
+00:03:22.465 --> 00:03:26.710
+The voltage goes up by alpha, and the current goes down by alpha.
+
+00:03:26.950 --> 00:03:33.435
 So the impedance moves with the square of the turns ratio, and it is larger on the high-voltage side.
 
-00:02:18.563 --> 00:02:20.334
+00:03:33.675 --> 00:03:39.691
+Now we can move an impedance across a transformer, and the transformer disappears from the circuit.
+
+00:03:41.031 --> 00:03:42.802
 Example two point one.
 
-00:02:20.574 --> 00:02:25.217
-A twenty-four hundred to two hundred forty volt unit feeds twelve
+00:03:43.042 --> 00:03:47.855
+A twenty-four hundred to two hundred forty volt unit feeds twelve K
 
-00:02:25.217 --> 00:02:28.361
-K V A at a power factor of zero point eight.
+00:03:47.855 --> 00:03:51.447
+V A at a power factor of zero point eight lagging.
 
-00:02:28.941 --> 00:02:33.890
-The secondary current is fifty amperes, and the primary current five amperes.
+00:03:51.687 --> 00:03:54.141
+How does this load look from the high side?
 
-00:02:34.470 --> 00:02:39.494
-The load is two hundred forty volts over fifty amperes, four point eight
+00:03:54.381 --> 00:03:59.437
+The plan: the ratio, the current, the load impedance, and then move it across.
 
-00:02:39.494 --> 00:02:43.750
-ohms, or three point eight four plus j two point eight eight.
+00:04:00.017 --> 00:04:01.830
+The turns ratio is ten.
 
-00:02:44.330 --> 00:02:48.383
-Seen from the high side, it is one hundred times as large.
+00:04:02.410 --> 00:04:05.948
+The secondary current is the apparent power over the
 
-00:02:48.623 --> 00:02:53.850
-Check: twenty-four hundred volts over four hundred eighty ohms is five amperes.
+00:04:05.948 --> 00:04:10.303
+voltage: fifty amperes, thirty-seven degrees behind the voltage.
 
-00:02:54.090 --> 00:02:54.965
-Correct.
+00:04:10.543 --> 00:04:14.170
+The primary current is ten times smaller, five amperes.
 
-00:02:56.305 --> 00:02:58.459
-The equivalent circuit is not a guess.
+00:04:14.750 --> 00:04:20.339
+The load impedance is voltage over current: four point eight ohms at thirty-seven
 
-00:02:58.699 --> 00:03:02.155
-It follows from the inductances of two coupled coils.
+00:04:20.339 --> 00:04:24.755
+degrees, or three point eight four plus j two point eight eight.
 
-00:03:02.395 --> 00:03:09.286
-Each voltage has three parts: resistance, the coil's own inductance, and the mutual inductance M.
+00:04:25.335 --> 00:04:29.410
+Move it to the high side with alpha squared, which is one hundred.
 
-00:03:09.866 --> 00:03:14.474
+00:04:29.650 --> 00:04:33.703
+Three hundred eighty-four plus j two hundred eighty-eight ohms.
+
+00:04:34.283 --> 00:04:40.385
+Check: twenty-four hundred volts over four hundred eighty ohms is five amperes, as before.
+
+00:04:41.725 --> 00:04:45.885
+The ideal transformer assumed that all the flux links both coils.
+
+00:04:46.125 --> 00:04:49.090
+In a real one, a little of the flux escapes.
+
+00:04:49.670 --> 00:04:53.510
+The mutual flux stays in the core and links both windings.
+
+00:04:53.750 --> 00:04:58.315
+The leakage flux closes through the air, and links only its own winding.
+
+00:04:58.555 --> 00:05:00.347
+It transfers no power.
+
+00:05:00.927 --> 00:05:04.106
+Every flux linked with a current is an inductance.
+
+00:05:04.346 --> 00:05:09.103
+So we look for a circuit of inductances that describes both kinds of flux.
+
+00:05:10.443 --> 00:05:12.726
+Start with the voltage of each coil.
+
+00:05:12.966 --> 00:05:17.974
+It has three parts: the resistance drop, the voltage of its own inductance,
+
+00:05:17.974 --> 00:05:23.249
+and the voltage that the other current induces through the mutual inductance M.
+
+00:05:23.829 --> 00:05:28.437
 Multiply the secondary equation by the turns ratio and regroup.
 
-00:03:14.714 --> 00:03:17.679
+00:05:28.677 --> 00:05:31.642
 The result is a T circuit with three inductances.
 
-00:03:18.259 --> 00:03:19.838
-They have a physical meaning.
+00:05:32.222 --> 00:05:34.697
+And they have exactly the meaning we wanted.
 
-00:03:20.078 --> 00:03:24.921
-The two outer ones come from leakage flux, which links only its own winding.
+00:05:34.937 --> 00:05:38.670
+The two outer ones belong to the leakage flux of each winding.
 
-00:03:25.161 --> 00:03:28.105
-The middle one comes from the mutual flux in the core.
+00:05:38.910 --> 00:05:42.195
+The middle one belongs to the mutual flux in the core.
 
-00:03:28.685 --> 00:03:30.391
+00:05:43.535 --> 00:05:45.242
 Example two point two.
 
-00:03:30.631 --> 00:03:37.522
-Two coils with two hundred fifty and ten millihenries, and a mutual inductance of forty-nine point eight.
+00:05:45.482 --> 00:05:49.906
+Two coils have two hundred fifty and ten millihenries, a mutual
 
-00:03:37.762 --> 00:03:39.618
-The turns ratio is five.
+00:05:49.906 --> 00:05:54.399
+inductance of forty-nine point eight, and a turns ratio of five.
 
-00:03:40.198 --> 00:03:43.483
-The leakage on each side is only one millihenry.
+00:05:54.639 --> 00:05:58.458
+How large are the leakage and the magnetizing inductance?
 
-00:03:43.723 --> 00:03:47.371
-The magnetizing inductance is two hundred forty-nine.
+00:05:59.038 --> 00:06:05.374
+First the magnetizing inductance: alpha times M, two hundred forty-nine millihenries.
 
-00:03:47.951 --> 00:03:49.167
+00:06:05.954 --> 00:06:11.522
+The leakage of the first coil is its own inductance minus this: only one millihenry.
+
+00:06:12.102 --> 00:06:17.905
+The second coil, moved to the first side with alpha squared, also gives one millihenry.
+
+00:06:18.485 --> 00:06:19.701
 See the danger?
 
-00:03:49.407 --> 00:03:52.714
+00:06:19.941 --> 00:06:23.247
 Leakage is a small difference between large numbers.
 
-00:03:52.954 --> 00:03:56.389
+00:06:23.487 --> 00:06:26.922
 An error of one percent in M would ruin the result.
 
-00:03:56.629 --> 00:04:00.725
+00:06:27.162 --> 00:06:31.258
 This is why we measure leakage directly, by a short-circuit test.
 
-00:04:02.065 --> 00:04:06.026
-A real transformer adds winding resistances, and a core
+00:06:32.598 --> 00:06:35.734
+Now we build the model of the real transformer.
 
-00:04:06.026 --> 00:04:09.915
-that takes a small exciting current even without load.
+00:06:35.974 --> 00:06:39.409
+We add the four things that the ideal model left out.
 
-00:04:10.495 --> 00:04:12.757
+00:06:39.649 --> 00:06:41.462
+The windings have resistance.
+
+00:06:41.702 --> 00:06:43.046
+Some flux leaks.
+
+00:06:43.286 --> 00:06:44.737
+The core gets warm.
+
+00:06:44.977 --> 00:06:47.814
+And the core needs a current to be magnetized.
+
+00:06:48.394 --> 00:06:53.791
+Two of them, resistance and leakage, cause a voltage drop when load current flows.
+
+00:06:54.031 --> 00:06:55.802
+So they are drawn in series.
+
+00:06:56.382 --> 00:07:00.542
+The other two depend on the voltage, and are there even without load.
+
+00:07:00.782 --> 00:07:02.723
+So they are drawn in parallel.
+
+00:07:04.063 --> 00:07:07.839
+In the drawing, the parallel branch carries the exciting current.
+
+00:07:08.079 --> 00:07:10.042
+It flows even without load.
+
+00:07:10.622 --> 00:07:12.883
 The exciting current has two parts.
 
-00:04:12.997 --> 00:04:16.943
+00:07:13.123 --> 00:07:17.070
 One is in phase with the voltage and supplies the core loss.
 
-00:04:17.183 --> 00:04:19.231
+00:07:17.310 --> 00:07:19.358
 That is the resistance R c.
 
-00:04:19.471 --> 00:04:23.567
+00:07:19.598 --> 00:07:23.694
 The other is ninety degrees behind and magnetizes the core.
 
-00:04:23.807 --> 00:04:25.151
+00:07:23.934 --> 00:07:25.278
 That is X m.
 
-00:04:25.731 --> 00:04:31.534
+00:07:25.858 --> 00:07:31.661
 At normal load, the exciting current is only one half to three percent of rated current.
 
-00:04:31.774 --> 00:04:35.123
+00:07:31.901 --> 00:07:35.250
 So in system studies we leave the shunt branch out.
 
-00:04:35.703 --> 00:04:38.157
-What remains is one series impedance.
+00:07:35.830 --> 00:07:40.142
+What remains is one series impedance, with the resistance and
 
-00:04:38.397 --> 00:04:44.349
+00:07:40.142 --> 00:07:44.171
+leakage reactance of both windings, referred to one side.
+
+00:07:44.411 --> 00:07:50.363
 This simple circuit at the bottom represents a transformer in almost every study of this course.
 
-00:04:45.689 --> 00:04:47.822
-Two tests give all the parameters.
+00:07:51.703 --> 00:07:54.626
+How do we find these numbers for a real unit?
 
-00:04:48.062 --> 00:04:52.905
-In the open-circuit test, we apply rated voltage to one side, usually
+00:07:54.866 --> 00:07:56.146
+With two tests.
 
-00:04:52.905 --> 00:04:56.766
-the low side for safety, and leave the other side open.
+00:07:56.386 --> 00:07:59.245
+In the first, we want only the parallel branch.
 
-00:04:57.346 --> 00:05:02.103
+00:07:59.485 --> 00:08:06.781
+So we apply rated voltage to one side, usually the low side for safety, and leave the other side open.
+
+00:08:07.361 --> 00:08:12.118
 Only the exciting current flows, so the wattmeter reads the core loss.
 
-00:05:02.343 --> 00:05:04.199
+00:08:12.358 --> 00:08:14.214
 The result is the shunt branch.
 
-00:05:04.779 --> 00:05:08.438
-In the short-circuit test, we short one side, and raise
+00:08:14.794 --> 00:08:17.951
+In the second test, we want only the series branch.
 
-00:05:08.438 --> 00:05:12.097
-a small voltage on the other until rated current flows.
+00:08:18.191 --> 00:08:24.037
+We short one side, and raise a small voltage on the other until rated current flows.
 
-00:05:12.677 --> 00:05:16.005
+00:08:24.617 --> 00:08:27.945
 The voltage is so small that the core hardly matters.
 
-00:05:16.245 --> 00:05:18.399
+00:08:28.185 --> 00:08:30.339
 The wattmeter reads the copper loss.
 
-00:05:18.639 --> 00:05:20.879
+00:08:30.579 --> 00:08:32.819
 The result is the series impedance.
 
-00:05:22.219 --> 00:05:23.990
+00:08:34.159 --> 00:08:35.930
 Example two point three.
 
-00:05:24.230 --> 00:05:30.545
+00:08:36.170 --> 00:08:42.485
 A fifty K V A transformer, twenty-four hundred to two hundred forty volts, is tested.
 
-00:05:31.125 --> 00:05:36.863
+00:08:43.065 --> 00:08:48.803
 Open circuit, measured on the low side: five amperes and one hundred ninety watts.
 
-00:05:37.443 --> 00:05:44.547
+00:08:49.383 --> 00:08:56.487
 Short circuit, measured on the high side: only fifty volts drive the rated current, with six hundred watts.
 
-00:05:45.127 --> 00:05:49.949
-The core resistance is voltage squared over power, three hundred three ohms.
+00:08:57.067 --> 00:09:02.273
+The plan: from the first row we get the parallel branch, seen from the low side.
 
-00:05:50.189 --> 00:05:53.453
-The loss current is zero point seven nine amperes.
+00:09:02.513 --> 00:09:06.694
+From the second row we get the series branch, seen from the high side.
 
-00:05:53.693 --> 00:06:00.797
-What remains, at right angles, is the magnetizing current, and so X m is forty-eight point six ohms.
+00:09:08.034 --> 00:09:10.594
+The power is lost in the core resistance.
 
-00:06:01.377 --> 00:06:06.433
-For the series branch, Z is voltage over current, two point four ohms.
+00:09:10.834 --> 00:09:14.866
+So it is voltage squared over power, three hundred three ohms.
 
-00:06:06.673 --> 00:06:10.321
-R is power over current squared, one point three eight.
+00:09:15.446 --> 00:09:21.462
+The current that supplies this loss is power over voltage, zero point seven nine amperes.
 
-00:06:10.561 --> 00:06:14.849
-X follows from the right triangle, one point nine six ohms.
+00:09:22.042 --> 00:09:24.922
+The two parts of the current are at right angles.
 
-00:06:15.429 --> 00:06:18.693
-The base impedance is one hundred fifteen ohms.
+00:09:25.162 --> 00:09:31.562
+So the magnetizing part is the root of the difference of the squares, four point nine four amperes.
 
-00:06:18.933 --> 00:06:25.375
-So in per unit we have one point two percent resistance and one point seven percent reactance.
+00:09:32.142 --> 00:09:38.243
+And the magnetizing reactance is the voltage over this current, forty-eight point six ohms.
 
-00:06:25.955 --> 00:06:30.038
-And look: the magnitude, two point zero eight percent, is
+00:09:39.583 --> 00:09:41.439
+Now the short-circuit test.
 
-00:06:30.038 --> 00:06:33.977
-simply the test voltage as a fraction of rated voltage.
+00:09:41.679 --> 00:09:45.733
+The impedance is voltage over current, two point four ohms.
 
-00:06:34.217 --> 00:06:38.014
+00:09:46.313 --> 00:09:51.006
+The resistance is power over current squared, one point three eight ohms.
+
+00:09:51.586 --> 00:09:56.215
+The reactance follows from the right triangle, one point nine six ohms.
+
+00:09:56.795 --> 00:10:02.875
+In per unit, divide by the base impedance of the high side, one hundred fifteen ohms.
+
+00:10:03.115 --> 00:10:08.235
+We have one point two percent resistance and one point seven percent reactance.
+
+00:10:08.815 --> 00:10:13.276
+And look: the magnitude, two point zero eight percent, is simply
+
+00:10:13.276 --> 00:10:16.901
+the test voltage as a fraction of the rated voltage.
+
+00:10:17.141 --> 00:10:20.938
 For this reason, the nameplate calls it the impedance voltage.
 
-00:06:39.354 --> 00:06:44.559
-Regulation is the rise of the secondary voltage when full load is removed.
+00:10:22.278 --> 00:10:23.942
+How good is a transformer?
 
-00:06:44.799 --> 00:06:49.898
-In per unit it is approximately R cosine theta plus X sine theta.
+00:10:24.182 --> 00:10:25.718
+There are two questions.
 
-00:06:50.138 --> 00:06:55.215
-The approximation keeps only the part of the drop that lies along the voltage.
+00:10:25.958 --> 00:10:31.163
+First, how much does the voltage at the customer change when the load comes and goes?
 
-00:06:55.795 --> 00:06:57.545
+00:10:31.403 --> 00:10:33.046
+This is the regulation.
+
+00:10:33.626 --> 00:10:35.759
+The cause is the series impedance.
+
+00:10:35.999 --> 00:10:38.901
+The load current produces a voltage drop in it.
+
+00:10:39.141 --> 00:10:40.826
+No current, no drop.
+
+00:10:41.406 --> 00:10:44.649
+Second, how much of the energy arrives on the other side?
+
+00:10:44.889 --> 00:10:46.510
+This is the efficiency.
+
+00:10:47.090 --> 00:10:50.461
+The cause is the losses, in the copper and in the core.
+
+00:10:51.801 --> 00:10:55.718
+Regulation is the rise of the secondary voltage when full
+
+00:10:55.718 --> 00:10:59.566
+load is removed, as a fraction of the full-load voltage.
+
+00:10:59.806 --> 00:11:04.339
+At rated current, in per unit, it is approximately R cosine
+
+00:11:04.339 --> 00:11:08.873
+theta plus X sine theta, with theta the power-factor angle.
+
+00:11:09.113 --> 00:11:13.081
+This keeps only the part of the drop that lies along the voltage.
+
+00:11:13.661 --> 00:11:15.410
 Example two point four.
 
-00:06:57.785 --> 00:07:00.494
-The same transformer at three power factors.
+00:11:15.650 --> 00:11:21.367
+Take the transformer that we have just tested, at full load and zero point eight lagging.
 
-00:07:01.074 --> 00:07:05.554
-At zero point eight lagging, the regulation is almost two percent.
+00:11:21.607 --> 00:11:25.767
+The cosine is zero point eight, and the sine zero point six.
 
-00:07:06.134 --> 00:07:08.353
+00:11:26.347 --> 00:11:27.521
+Put in the numbers.
+
+00:11:27.761 --> 00:11:31.494
+The voltage rises by about two percent when the load goes off.
+
+00:11:32.074 --> 00:11:34.335
+Now compare with other power factors.
+
+00:11:34.915 --> 00:11:39.459
+At zero point eight lagging, the exact calculation gives the same.
+
+00:11:40.039 --> 00:11:42.258
 At unity, one point two percent.
 
-00:07:08.933 --> 00:07:12.431
+00:11:42.838 --> 00:11:46.337
 And at zero point eight leading, it is slightly negative.
 
-00:07:12.671 --> 00:07:15.274
+00:11:46.577 --> 00:11:49.179
 The voltage falls when the load is removed.
 
-00:07:15.514 --> 00:07:18.885
+00:11:49.419 --> 00:11:52.790
 In other words, a leading load can raise the voltage.
 
-00:07:19.465 --> 00:07:26.675
+00:11:53.370 --> 00:12:00.581
 The regulation is largest when the load angle equals the angle of the impedance, here fifty-five degrees.
 
-00:07:28.015 --> 00:07:30.426
-Efficiency is output over input.
+00:12:01.921 --> 00:12:07.147
+Efficiency is output over input, and the input is the output plus the losses.
 
-00:07:30.666 --> 00:07:33.781
-The core loss is there all day, whatever the load.
+00:12:07.387 --> 00:12:11.121
+Here k is the load as a fraction of the rating S r.
 
-00:07:34.021 --> 00:07:36.751
+00:12:11.361 --> 00:12:14.710
+The core loss is there all the time, whatever the load.
+
+00:12:14.950 --> 00:12:17.681
 The copper loss grows with the square of the load.
 
-00:07:36.991 --> 00:07:39.530
-The efficiency peaks where the two are equal.
-
-00:07:40.110 --> 00:07:41.923
+00:12:18.261 --> 00:12:20.074
 Example two point five.
 
-00:07:42.163 --> 00:07:49.545
-At full load and a power factor of zero point eight, the efficiency is ninety-eight point zero six percent.
+00:12:20.314 --> 00:12:24.392
+Our fifty K V A transformer, with the losses from the two
 
-00:07:49.785 --> 00:07:52.793
-The best point is at fifty-six percent of full load.
+00:12:24.392 --> 00:12:28.613
+tests, at full load and a power factor of zero point eight.
 
-00:07:53.373 --> 00:07:59.474
-Now a real day: eight hours at full load, ten hours at half load, and six hours idle.
+00:12:29.193 --> 00:12:32.691
+Forty kilowatts out, and forty point seven nine in.
 
-00:08:00.054 --> 00:08:03.574
+00:12:32.931 --> 00:12:36.430
+The efficiency is ninety-eight point zero six percent.
+
+00:12:37.010 --> 00:12:41.063
+The efficiency is best where copper loss and core loss are equal.
+
+00:12:41.303 --> 00:12:43.906
+That is at fifty-six percent of full load.
+
+00:12:44.486 --> 00:12:47.558
+There it reaches ninety-eight point three four percent.
+
+00:12:48.898 --> 00:12:53.314
+A transformer is energized all day, but not loaded all day.
+
+00:12:53.554 --> 00:12:58.769
+So look at the energy of a whole day: eight hours at full load and zero
+
+00:12:58.769 --> 00:13:04.498
+point nine, ten hours at half load and unity power factor, and six hours idle.
+
+00:13:05.078 --> 00:13:07.787
+The energy delivered is power times time.
+
+00:13:08.027 --> 00:13:12.209
+Forty-five kilowatts for eight hours, and twenty-five for ten.
+
+00:13:12.449 --> 00:13:15.969
 The transformer delivers six hundred ten kilowatt hours.
 
-00:08:04.154 --> 00:08:10.469
+00:13:16.549 --> 00:13:22.863
 The core loses four and a half kilowatt hours, because it is energized for all twenty-four hours.
 
-00:08:10.709 --> 00:08:12.714
+00:13:23.443 --> 00:13:25.449
 The copper loses six point three.
 
-00:08:12.954 --> 00:08:16.645
+00:13:25.689 --> 00:13:28.547
+At half load, the loss is only one quarter.
+
+00:13:29.127 --> 00:13:32.818
 The all-day efficiency is ninety-eight and a quarter percent.
 
-00:08:17.225 --> 00:08:21.278
+00:13:33.398 --> 00:13:37.451
 Distribution transformers are lightly loaded for most hours.
 
-00:08:21.518 --> 00:08:25.486
+00:13:37.691 --> 00:13:41.659
 For them, a low core loss is worth more than a low copper loss.
 
-00:08:26.826 --> 00:08:28.106
-Now per unit.
+00:13:42.999 --> 00:13:49.186
+In ohms, a transformer has two different impedances, depending on the side from which you look.
 
-00:08:28.346 --> 00:08:34.853
-Choose the same power base on both sides, and voltage bases in the ratio of the rated voltages.
+00:13:49.426 --> 00:13:52.349
+That is a source of errors in a large network.
 
-00:08:35.433 --> 00:08:39.315
-Then the series impedance is the same number from either side.
+00:13:52.929 --> 00:13:54.550
+The remedy is per unit.
 
-00:08:39.555 --> 00:08:45.934
-In ohms it differs by alpha squared, but the base impedances differ by the same alpha squared.
+00:13:54.790 --> 00:14:01.062
+Measure each side with its own base voltage, and choose the two bases in the ratio of the turns.
 
-00:08:46.514 --> 00:08:51.229
+00:14:01.642 --> 00:14:06.037
+Then both sides show the same number, and the turns ratio is gone.
+
+00:14:06.277 --> 00:14:07.599
+Let us see why.
+
+00:14:08.939 --> 00:14:15.574
+Choose the same power base on both sides, and the voltage bases in the ratio of the rated voltages.
+
+00:14:16.154 --> 00:14:19.226
+In ohms, the two sides differ by alpha squared.
+
+00:14:19.466 --> 00:14:24.138
+But the base impedances differ by the same alpha squared, and it cancels.
+
+00:14:24.378 --> 00:14:28.047
+The per-unit impedance is the same number from either side.
+
+00:14:28.627 --> 00:14:33.342
 And the ideal transformer has the ratio one to one, so we leave it out.
 
-00:08:51.809 --> 00:08:53.622
+00:14:33.922 --> 00:14:35.735
 Test it with our example.
 
-00:08:53.862 --> 00:09:01.435
+00:14:35.975 --> 00:14:43.549
 On the high side, one point three eight plus j one point nine six ohms, over one hundred fifteen ohms.
 
-00:09:02.015 --> 00:09:06.815
+00:14:44.129 --> 00:14:48.929
 On the low side, one hundredth of the ohms, over one hundredth of the base.
 
-00:09:07.055 --> 00:09:08.293
+00:14:49.169 --> 00:14:50.406
 The same number.
 
-00:09:08.873 --> 00:09:13.974
+00:14:50.986 --> 00:14:56.087
 For three single-phase units in a bank, the per-unit impedance of the bank on its
 
-00:09:13.974 --> 00:09:19.390
+00:14:56.087 --> 00:15:01.503
 three-phase rating equals that of one unit on its own rating, whatever the connection.
 
-00:09:20.730 --> 00:09:22.479
+00:15:02.843 --> 00:15:04.593
 Example two point six.
 
-00:09:22.719 --> 00:09:29.000
+00:15:04.833 --> 00:15:11.114
 Three single-phase units of twenty M V A, with eight percent reactance, are connected
 
-00:09:29.000 --> 00:09:32.917
+00:15:11.114 --> 00:15:15.030
 in wye on the high side and in delta on the low side.
 
-00:09:33.497 --> 00:09:39.171
-The bank is sixty M V A, one hundred thirty-eight to thirteen point eight kilovolts.
+00:15:15.270 --> 00:15:20.305
+We want the rating of the bank, and to check that its reactance is also eight percent.
 
-00:09:39.751 --> 00:09:46.045
-On the high side we get twenty-five point four ohms, from the unit rating and from the bank rating.
+00:15:20.885 --> 00:15:22.165
+First the rating.
 
-00:09:46.285 --> 00:09:47.202
-The same.
+00:15:22.405 --> 00:15:24.815
+Three units give sixty M V A.
 
-00:09:47.782 --> 00:09:52.326
+00:15:25.055 --> 00:15:30.986
+The wye side has root three times the winding voltage, one hundred thirty-eight kilovolts.
+
+00:15:31.226 --> 00:15:35.663
+The delta side has the winding voltage itself, thirteen point eight.
+
+00:15:36.243 --> 00:15:38.163
+Now the ohms on the high side.
+
+00:15:38.403 --> 00:15:42.627
+From the rating of one unit we get twenty-five point four ohms.
+
+00:15:42.867 --> 00:15:45.427
+From the rating of the bank we get the same.
+
+00:15:46.007 --> 00:15:50.551
 On the low side, the delta leg has zero point seven six two ohms.
 
-00:09:52.566 --> 00:09:55.254
+00:15:50.791 --> 00:15:53.479
 As an equivalent wye, one third of that.
 
-00:09:55.494 --> 00:09:57.969
+00:15:53.719 --> 00:15:56.194
 And the bank rating gives the same again.
 
-00:09:58.549 --> 00:10:04.447
+00:15:56.774 --> 00:16:02.673
 The rated currents are two hundred fifty-one amperes in the high-side lines, two thousand
 
-00:10:04.447 --> 00:10:10.346
+00:16:02.673 --> 00:16:08.571
 five hundred ten in the low-side lines, and fourteen hundred forty-nine inside the delta.
 
-00:10:11.686 --> 00:10:18.939
-Three-phase transformation uses three single-phase units, or one three-phase unit on a common core.
+00:16:09.911 --> 00:16:13.154
+Three-phase power needs three windings on each side.
 
-00:10:19.179 --> 00:10:21.526
+00:16:13.394 --> 00:16:18.557
+We can take three single-phase units, or one three-phase unit on a common core.
+
+00:16:18.797 --> 00:16:21.143
 The common core is smaller and cheaper.
 
-00:10:21.766 --> 00:10:26.289
+00:16:21.383 --> 00:16:25.906
 The bank is easier to transport, and one spare serves all three phases.
 
-00:10:26.529 --> 00:10:28.043
-These are the connections.
+00:16:26.486 --> 00:16:30.667
+The three windings of a side can be joined in wye or in delta.
 
-00:10:28.623 --> 00:10:30.586
+00:16:30.907 --> 00:16:33.510
+A wye gives a neutral that we can ground.
+
+00:16:33.750 --> 00:16:37.803
+Each winding sees only fifty-eight percent of the line voltage.
+
+00:16:38.043 --> 00:16:39.878
+That is good for high voltage.
+
+00:16:40.458 --> 00:16:42.143
+A delta has no neutral.
+
+00:16:42.383 --> 00:16:46.394
+Each winding carries only fifty-eight percent of the line current.
+
+00:16:46.634 --> 00:16:48.383
+That is good for high current.
+
+00:16:48.623 --> 00:16:51.503
+And it offers a closed path for third harmonics.
+
+00:16:52.843 --> 00:16:56.342
+These two choices, on two sides, give four connections.
+
+00:16:56.582 --> 00:16:58.715
+Here is where each one is used.
+
+00:16:59.295 --> 00:17:01.258
 Wye delta, for step-down.
 
-00:10:30.826 --> 00:10:33.953
-The neutral of the high side can be grounded, and
+00:17:01.498 --> 00:17:05.125
+The high voltage is on the wye, with a grounded neutral.
 
-00:10:33.953 --> 00:10:37.973
-each winding sees only fifty-eight percent of the line voltage.
-
-00:10:38.553 --> 00:10:42.670
+00:17:05.705 --> 00:17:09.822
 Delta wye: the standard for generators and for distribution.
 
-00:10:43.250 --> 00:10:45.938
+00:17:10.402 --> 00:17:13.090
 Delta delta: an industrial supply.
 
-00:10:46.178 --> 00:10:49.314
+00:17:13.330 --> 00:17:16.466
 One unit can be removed, but there is no neutral.
 
-00:10:49.894 --> 00:10:57.617
+00:17:17.046 --> 00:17:24.769
 Wye wye is rare without a third winding, because the neutral is unstable and third-harmonic voltages appear.
 
-00:10:58.197 --> 00:11:03.402
+00:17:25.349 --> 00:17:30.554
 Wye wye with a delta tertiary is the solution for large transmission ties.
 
-00:11:04.742 --> 00:11:06.427
+00:17:31.894 --> 00:17:33.579
 Why do we want a delta?
 
-00:11:06.667 --> 00:11:08.246
+00:17:33.819 --> 00:17:35.398
 The iron saturates.
 
-00:11:08.486 --> 00:11:13.926
+00:17:35.638 --> 00:17:41.078
 A sinusoidal flux needs an exciting current that contains a third harmonic.
 
-00:11:14.506 --> 00:11:18.623
+00:17:41.658 --> 00:17:45.775
 Third harmonics in the three phases are in phase with one another.
 
-00:11:18.863 --> 00:11:20.911
+00:17:46.015 --> 00:17:48.063
 They cannot flow in three wires.
 
-00:11:21.151 --> 00:11:25.418
+00:17:48.303 --> 00:17:52.570
 They need a neutral path, or a closed delta in which they circulate.
 
-00:11:25.998 --> 00:11:30.547
+00:17:53.150 --> 00:17:57.699
 Without either, the flux becomes flat-topped, and the phase voltages
 
-00:11:30.547 --> 00:11:33.891
+00:17:57.699 --> 00:18:01.043
 can carry a third harmonic of up to fifty percent.
 
-00:11:34.471 --> 00:11:39.078
+00:18:01.623 --> 00:18:06.230
 A delta also balances the ampere-turns when a single-phase load
 
-00:11:39.078 --> 00:11:42.514
+00:18:06.230 --> 00:18:09.666
 or a ground fault is connected on the wye side.
 
-00:11:42.754 --> 00:11:45.463
+00:18:09.906 --> 00:18:12.615
 We will meet this again in chapter thirteen.
 
-00:11:46.043 --> 00:11:47.515
+00:18:13.195 --> 00:18:14.667
 And the open delta.
 
-00:11:47.755 --> 00:11:53.985
+00:18:14.907 --> 00:18:21.137
 If one unit of a delta delta bank fails, the other two still deliver three-phase voltages.
 
-00:11:54.225 --> 00:11:56.806
+00:18:21.377 --> 00:18:23.958
 Each now carries the full line current.
 
-00:11:57.046 --> 00:12:02.422
+00:18:24.198 --> 00:18:29.574
 So the capacity falls to fifty-eight percent of the full bank, and not to sixty-seven.
 
-00:12:03.762 --> 00:12:07.261
+00:18:30.914 --> 00:18:34.413
 In a wye delta bank, the two sides are not in phase.
 
-00:12:07.501 --> 00:12:14.285
-In this drawing, windings drawn parallel sit on the same core leg, so their voltages are in phase.
+00:18:34.653 --> 00:18:36.210
+The reason is simple.
 
-00:12:14.525 --> 00:12:19.474
+00:18:36.450 --> 00:18:40.525
+On the wye side, a winding sees a line-to-neutral voltage.
+
+00:18:40.765 --> 00:18:44.157
+On the delta side, it sees a line-to-line voltage.
+
+00:18:44.397 --> 00:18:46.637
+These two are thirty degrees apart.
+
+00:18:47.217 --> 00:18:52.763
+So thirty degrees appear between the two sides, in the voltage and also in the current.
+
+00:18:54.103 --> 00:18:56.002
+Let us read it from the drawing.
+
+00:18:56.242 --> 00:19:01.703
+Windings drawn parallel sit on the same core leg, so their voltages are in phase.
+
+00:19:01.943 --> 00:19:06.893
 The high winding from A to N belongs to the low winding between a and b.
 
-00:12:20.054 --> 00:12:24.257
+00:19:07.473 --> 00:19:11.675
 So V A N is in phase with the line-to-line voltage V a b.
 
-00:12:24.497 --> 00:12:27.462
+00:19:11.915 --> 00:19:14.881
 But V a b is thirty degrees ahead of V a n.
 
-00:12:27.702 --> 00:12:32.374
+00:19:15.121 --> 00:19:19.793
 So there is a shift of thirty degrees between corresponding phase voltages.
 
-00:12:32.954 --> 00:12:35.877
+00:19:20.373 --> 00:19:23.295
 The North American standard fixes the direction.
 
-00:12:36.117 --> 00:12:40.753
+00:19:23.535 --> 00:19:28.171
 The high-voltage side leads the low-voltage side by thirty degrees
 
-00:12:40.753 --> 00:12:44.757
+00:19:28.171 --> 00:19:32.175
 in positive sequence, no matter which side has the delta.
 
-00:12:45.337 --> 00:12:48.153
+00:19:32.755 --> 00:19:35.571
 In negative sequence, the shift is reversed.
 
-00:12:48.393 --> 00:12:53.129
+00:19:35.811 --> 00:19:40.547
 Voltage and current turn by the same angle, so the power does not change.
 
-00:12:54.469 --> 00:12:56.282
+00:19:41.887 --> 00:19:43.701
 Example two point seven.
 
-00:12:56.522 --> 00:13:00.422
+00:19:43.941 --> 00:19:47.840
 The bank of the last example supplies fifty megawatts, at
 
-00:13:00.422 --> 00:13:04.458
+00:19:47.840 --> 00:19:51.877
 zero point nine lagging and thirteen point eight kilovolts.
 
-00:13:05.038 --> 00:13:10.115
-On sixty M V A, the current is zero point nine two six per unit.
+00:19:52.117 --> 00:19:54.869
+What are voltage and current on the high side?
 
-00:13:10.695 --> 00:13:13.405
+00:19:55.109 --> 00:19:59.546
+The plan: first per unit without the shift, then add the thirty degrees.
+
+00:20:00.126 --> 00:20:05.267
+Fifty megawatts on sixty M V A, over the voltage and the power factor.
+
+00:20:05.507 --> 00:20:10.713
+The current is zero point nine two six per unit, twenty-six degrees behind.
+
+00:20:11.293 --> 00:20:14.002
 Add the drop across eight percent reactance.
 
-00:13:13.645 --> 00:13:17.433
-The voltage behind it is one point zero three four, so
+00:20:14.242 --> 00:20:18.402
+The voltage behind it is one point zero three four per unit.
 
-00:13:17.433 --> 00:13:21.922
-the high side is at one hundred forty-two point seven kilovolts.
-
-00:13:22.502 --> 00:13:24.059
+00:20:18.982 --> 00:20:20.539
 Now include the shift.
 
-00:13:24.299 --> 00:13:28.353
-Both voltage and current move forward by thirty degrees.
+00:20:20.779 --> 00:20:23.574
+The voltage moves forward by thirty degrees.
 
-00:13:28.933 --> 00:13:31.941
-The angle between them is the same as before.
+00:20:24.154 --> 00:20:27.354
+The current moves forward by the same thirty degrees.
 
-00:13:32.181 --> 00:13:34.954
+00:20:28.694 --> 00:20:35.777
+In real units, that is one hundred forty-two point seven kilovolts, and two hundred thirty-two amperes.
+
+00:20:36.357 --> 00:20:42.373
+The angle between voltage and current is the same with and without the shift, so the power is too.
+
+00:20:42.613 --> 00:20:45.386
 That is why balanced studies leave the shift out.
 
-00:13:35.194 --> 00:13:40.634
+00:20:45.626 --> 00:20:51.066
 In unbalanced faults, it must be applied, with opposite signs for the two sequences.
 
-00:13:41.974 --> 00:13:48.438
-If the two windings are joined electrically, so that a part is shared, we have an autotransformer.
+00:20:52.406 --> 00:20:59.489
+Suppose the two voltages are close together, like three hundred forty-five and two hundred thirty kilovolts.
 
-00:13:48.678 --> 00:13:54.353
-Some of the power then passes by conduction, and only the rest through the magnetic field.
+00:20:59.729 --> 00:21:03.782
+Then two separate windings would largely do the same job twice.
 
-00:13:54.933 --> 00:13:56.703
+00:21:04.362 --> 00:21:09.695
+The autotransformer uses one winding, and a part of it is common to both sides.
+
+00:21:10.275 --> 00:21:15.289
+Only the difference of the voltages must be transformed through the magnetic field.
+
+00:21:15.529 --> 00:21:18.878
+The rest of the power passes directly, by conduction.
+
+00:21:19.118 --> 00:21:22.361
+So the same iron and copper can carry much more.
+
+00:21:23.701 --> 00:21:28.778
+In the drawing, the series winding is on top, and the common winding is below.
+
+00:21:29.018 --> 00:21:30.767
+They are joined electrically.
+
+00:21:31.347 --> 00:21:33.118
 Example two point eight.
 
-00:13:56.943 --> 00:14:03.301
-Take our fifty K V A transformer, and connect the two hundred forty volt winding in series.
+00:21:33.358 --> 00:21:40.569
+Take our fifty K V A transformer, and connect the two hundred forty volt winding in series with the other.
 
-00:14:03.541 --> 00:14:07.573
-We get twenty-six hundred forty volts to twenty-four hundred volts.
+00:21:40.809 --> 00:21:42.195
+What can it carry now?
 
-00:14:08.153 --> 00:14:11.950
-The series winding may still carry its two hundred eight amperes.
+00:21:42.775 --> 00:21:44.141
+The voltages add.
 
-00:14:12.190 --> 00:14:19.251
-The rating becomes five hundred fifty K V A, eleven times as much, with the same iron and copper.
+00:21:44.381 --> 00:21:49.629
+We get twenty-six hundred forty volts on one side, and twenty-four hundred on the other.
 
-00:14:19.831 --> 00:14:22.818
-The losses are still seven hundred ninety watts.
+00:21:50.209 --> 00:21:54.629
+The series winding may still carry its rated current, fifty thousand
 
-00:14:23.058 --> 00:14:26.791
-The per-unit impedance falls by the same factor of eleven.
+00:21:54.629 --> 00:21:58.465
+over two hundred forty, which is two hundred eight amperes.
 
-00:14:27.371 --> 00:14:32.705
+00:21:59.045 --> 00:22:06.490
+So the rating is twenty-six hundred forty volts times two hundred eight amperes: five hundred fifty K V A.
+
+00:22:06.730 --> 00:22:10.314
+Eleven times as much, with the same iron and copper.
+
+00:22:11.654 --> 00:22:16.987
 In general, the rating grows by the high voltage over the difference of the voltages.
 
-00:14:32.945 --> 00:14:37.439
-That is attractive between three hundred forty-five and two hundred thirty
+00:22:17.227 --> 00:22:18.657
+Here that is eleven.
 
-00:14:37.439 --> 00:14:42.481
-kilovolts, and pointless between three hundred forty-five and thirteen point eight.
+00:22:19.237 --> 00:22:22.223
+The losses are still seven hundred ninety watts.
 
-00:14:43.061 --> 00:14:49.536
+00:22:22.463 --> 00:22:27.754
+So at unity power factor, the efficiency is ninety-nine point eight six percent.
+
+00:22:27.994 --> 00:22:31.727
+The per-unit impedance falls by the same factor of eleven.
+
+00:22:32.307 --> 00:22:37.470
+That is attractive between three hundred forty-five and two hundred thirty kilovolts.
+
+00:22:37.710 --> 00:22:41.499
+It is pointless between three hundred forty-five and thirteen
+
+00:22:41.499 --> 00:22:44.729
+point eight, because there the factor is almost one.
+
+00:22:45.309 --> 00:22:51.784
 The price: no isolation between the sides, more fault current because of the low impedance,
 
-00:14:49.536 --> 00:14:54.730
+00:22:51.784 --> 00:22:56.978
 and if the common winding opens, the high voltage can reach the low side.
 
-00:14:56.070 --> 00:15:00.081
-Many large transformers have a third winding, the tertiary.
+00:22:58.318 --> 00:23:00.643
+Some places need three voltages.
 
-00:15:00.321 --> 00:15:05.163
-It feeds station service, or a reactor, or it is only a closed delta.
+00:23:00.883 --> 00:23:07.347
+Two transmission lines of different voltage, and in addition a supply for the station or a reactor.
 
-00:15:05.743 --> 00:15:10.464
+00:23:07.927 --> 00:23:10.423
+One core with a third winding does it all.
+
+00:23:10.663 --> 00:23:13.074
+The third winding is called the tertiary.
+
+00:23:13.654 --> 00:23:16.726
+With two windings, the model was one impedance.
+
+00:23:16.966 --> 00:23:21.275
+With three windings, it is three impedances that meet in one point.
+
+00:23:22.615 --> 00:23:24.258
+The drawing shows this star.
+
+00:23:24.498 --> 00:23:30.322
+The tertiary may feed station service, or a reactor, or it is only a closed delta.
+
+00:23:30.902 --> 00:23:35.623
 Three short-circuit tests give three impedances, each measured from one
 
-00:15:10.464 --> 00:15:13.722
+00:23:35.623 --> 00:23:38.881
 winding with a second shorted and the third open.
 
-00:15:13.962 --> 00:15:19.445
+00:23:39.121 --> 00:23:44.603
 The windings may have different ratings, so first convert all three to one power base.
 
-00:15:20.025 --> 00:15:21.731
+00:23:45.183 --> 00:23:46.890
 Then solve for the star.
 
-00:15:21.971 --> 00:15:28.222
+00:23:47.130 --> 00:23:53.381
 The primary branch is half of the two measurements that contain the primary, minus the one that does not.
 
-00:15:28.802 --> 00:15:31.021
+00:23:53.961 --> 00:23:56.179
 The other two follow the same pattern.
 
-00:15:31.601 --> 00:15:35.483
+00:23:56.759 --> 00:24:00.642
 The star point of this circuit is only a mathematical point.
 
-00:15:35.723 --> 00:15:37.387
+00:24:00.882 --> 00:24:02.546
 It is not the neutral.
 
-00:15:37.627 --> 00:15:41.254
+00:24:02.786 --> 00:24:06.413
 And one of the branches can be zero, or even negative.
 
-00:15:42.594 --> 00:15:44.343
+00:24:07.753 --> 00:24:09.502
 Example two point nine.
 
-00:15:44.583 --> 00:15:52.157
+00:24:09.742 --> 00:24:17.315
 A transmission transformer with one hundred fifty M V A on the two main windings, and fifty on the tertiary.
 
-00:15:52.737 --> 00:15:56.598
+00:24:17.895 --> 00:24:21.757
 The three measured reactances are given on different bases.
 
-00:15:57.178 --> 00:16:00.271
-First step: convert to one hundred M V A.
+00:24:21.997 --> 00:24:26.989
+The plan: first one common base of one hundred M V A, then the star.
 
-00:16:00.511 --> 00:16:02.901
-We get eight, twenty and twelve percent.
+00:24:27.569 --> 00:24:31.217
+The voltages stay, so only the power ratio matters.
 
-00:16:03.481 --> 00:16:05.721
+00:24:31.457 --> 00:24:33.825
+Primary to secondary: eight percent.
+
+00:24:34.405 --> 00:24:40.314
+The other two were given on fifty M V A, so they double: twenty percent, and twelve percent.
+
+00:24:41.654 --> 00:24:42.891
+Now the star.
+
+00:24:43.131 --> 00:24:45.371
 The primary branch: eight percent.
 
-00:16:06.301 --> 00:16:08.882
+00:24:45.951 --> 00:24:48.533
 The secondary branch: exactly zero.
 
-00:16:09.462 --> 00:16:11.702
+00:24:49.113 --> 00:24:51.353
 The tertiary branch: twelve percent.
 
-00:16:11.942 --> 00:16:14.950
+00:24:51.593 --> 00:24:54.601
 Zero does not mean a winding without leakage.
 
-00:16:15.190 --> 00:16:18.443
+00:24:54.841 --> 00:24:58.094
 It only means that the load on the secondary does not
 
-00:16:18.443 --> 00:16:22.678
+00:24:58.094 --> 00:25:02.329
 affect the voltage between the star point and the secondary terminal.
 
-00:16:24.018 --> 00:16:28.317
-Most power transformers have taps that change the turns ratio,
+00:25:03.669 --> 00:25:05.717
+So far the ratio was fixed.
 
-00:16:28.317 --> 00:16:32.338
-typically plus and minus ten percent, in thirty-two steps.
+00:25:05.957 --> 00:25:09.839
+But the load changes all day, and the voltage drop with it.
 
-00:16:32.918 --> 00:16:38.337
+00:25:10.079 --> 00:25:12.447
+The customer wants a constant voltage.
+
+00:25:13.027 --> 00:25:16.227
+The remedy is to change the turns ratio a little.
+
+00:25:16.467 --> 00:25:19.817
+The winding has taps, and a switch selects one of them.
+
+00:25:20.397 --> 00:25:24.450
+There are also special units, called regulating transformers.
+
+00:25:24.690 --> 00:25:27.997
+They do not change from one voltage level to another.
+
+00:25:28.237 --> 00:25:32.546
+They only add a small voltage to a line, to steer the power flow.
+
+00:25:32.786 --> 00:25:36.178
+That is a special use, and we come to it after the taps.
+
+00:25:37.518 --> 00:25:42.083
+The taps are usually in the high-voltage winding, where the current is small.
+
+00:25:42.323 --> 00:25:46.611
+Typically they give plus and minus ten percent, in thirty-two steps.
+
+00:25:47.191 --> 00:25:52.610
 A no-load tap changer may only be moved when the transformer is de-energized.
 
-00:16:38.577 --> 00:16:43.654
+00:25:52.850 --> 00:25:57.927
 A load tap changer moves under load, usually driven by a voltage relay.
 
-00:16:43.894 --> 00:16:47.414
+00:25:58.167 --> 00:26:01.687
 It is the everyday means of holding a constant voltage.
 
-00:16:47.994 --> 00:16:49.743
+00:26:03.027 --> 00:26:04.777
 Example two point ten.
 
-00:16:49.983 --> 00:16:51.157
-Find the tap.
-
-00:16:51.397 --> 00:16:55.379
+00:26:05.017 --> 00:26:08.999
 A sixty M V A transformer supplies forty megawatts and
 
-00:16:55.379 --> 00:16:59.951
+00:26:08.999 --> 00:26:13.571
 twenty megavars, and must hold thirteen point eight kilovolts.
 
-00:17:00.191 --> 00:17:04.010
+00:26:13.811 --> 00:26:17.630
 The high side has only one hundred thirty-four kilovolts.
 
-00:17:04.590 --> 00:17:08.729
+00:26:17.870 --> 00:26:19.385
+Which tap do we need?
+
+00:26:19.625 --> 00:26:25.811
+The plan: calculate the voltage that we need on the high side, and compare it with what we have.
+
+00:26:26.391 --> 00:26:31.085
+The current in per unit is the conjugate of the power over the voltage.
+
+00:26:31.665 --> 00:26:35.803
 Behind the reactance, we need one point zero two eight per unit.
 
-00:17:09.309 --> 00:17:13.959
+00:26:36.383 --> 00:26:41.034
 At nominal ratio, that would be one hundred forty-two kilovolts.
 
-00:17:14.199 --> 00:17:16.247
+00:26:41.274 --> 00:26:43.322
 We have one hundred thirty-four.
 
-00:17:16.487 --> 00:17:20.583
+00:26:43.562 --> 00:26:47.658
 So the high-side turns must be reduced by five and a half percent.
 
-00:17:21.163 --> 00:17:23.382
+00:26:48.238 --> 00:26:50.457
 Each step is five eighths of a percent.
 
-00:17:23.622 --> 00:17:25.158
-The ninth step does it.
+00:26:50.697 --> 00:26:54.217
+Five point five five over this is eight point nine.
 
-00:17:26.498 --> 00:17:31.298
-A regulating transformer adds a small voltage in series with the line.
+00:26:54.457 --> 00:26:56.227
+So we take the ninth step.
 
-00:17:31.538 --> 00:17:38.279
+00:26:57.567 --> 00:26:59.658
+Now the regulating transformer.
+
+00:26:59.898 --> 00:27:02.991
+It adds a small voltage in series with the line.
+
+00:27:03.231 --> 00:27:09.973
 If this voltage is in phase, the magnitude changes, and mainly reactive power is redirected.
 
-00:17:38.859 --> 00:17:46.049
+00:27:10.553 --> 00:27:17.742
 If the added voltage is at ninety degrees, the angle changes, and mainly real power is redirected.
 
-00:17:46.289 --> 00:17:47.910
+00:27:17.982 --> 00:27:19.603
 This is a phase shifter.
 
-00:17:48.150 --> 00:17:51.841
+00:27:19.843 --> 00:27:23.534
 The ninety degrees come for free, from the other two phases.
 
-00:17:53.181 --> 00:17:55.015
-Example two point eleven.
+00:27:24.874 --> 00:27:28.650
+Example two point eleven shows both effects with numbers.
 
-00:17:55.255 --> 00:17:57.687
-Two equal transformers share a load.
+00:27:28.890 --> 00:27:32.047
+Two equal transformers in parallel share a load.
 
-00:17:58.267 --> 00:18:01.638
-We raise the secondary voltage of transformer B.
-
-00:18:01.878 --> 00:18:04.950
-The difference drives a circulating current through both.
-
-00:18:05.190 --> 00:18:07.899
-It adds to B, and subtracts from A.
-
-00:18:08.479 --> 00:18:09.759
-Look at the powers.
-
-00:18:10.339 --> 00:18:13.454
+00:27:32.287 --> 00:27:35.402
 With equal ratios, each carries one half.
 
-00:18:14.034 --> 00:18:16.935
-Raise the magnitude of B by four percent.
+00:27:35.642 --> 00:27:37.690
+Now we change transformer B.
 
-00:18:17.175 --> 00:18:19.074
-The real powers do not move.
+00:27:38.270 --> 00:27:43.070
+The load current is the conjugate of the power, because the voltage is one.
 
-00:18:19.314 --> 00:18:22.706
-But twenty percent of reactive power moves from A to B.
+00:27:43.310 --> 00:27:45.507
+Each transformer has half of it.
 
-00:18:23.286 --> 00:18:25.761
-Now turn B by three degrees instead.
+00:27:46.087 --> 00:27:49.287
+First, raise the voltage of B by four percent.
 
-00:18:26.001 --> 00:18:31.249
-The reactive powers hardly move, but twenty-six percent of real power moves to B.
+00:27:49.527 --> 00:27:55.927
+This small difference sees the two reactances in series, and drives a circulating current through both.
 
-00:18:31.489 --> 00:18:33.793
+00:27:56.167 --> 00:28:00.455
+It is minus j zero point two, so it is purely reactive.
+
+00:28:01.035 --> 00:28:02.443
+It adds to B.
+
+00:28:02.683 --> 00:28:09.510
+The real power of B has not moved, but its reactive power goes from twenty-two to forty-two percent.
+
+00:28:10.090 --> 00:28:11.711
+It subtracts from A.
+
+00:28:11.951 --> 00:28:14.490
+Transformer A loses the same amount.
+
+00:28:15.830 --> 00:28:18.454
+Second, turn B by three degrees instead.
+
+00:28:18.694 --> 00:28:22.875
+The voltage difference is five percent, but now at ninety degrees.
+
+00:28:23.455 --> 00:28:26.229
+Divide by the same j zero point two.
+
+00:28:26.469 --> 00:28:29.882
+The circulating current is now almost purely real.
+
+00:28:30.462 --> 00:28:32.019
+Compare the three cases.
+
+00:28:32.599 --> 00:28:34.861
+Equal ratios: half and half.
+
+00:28:35.441 --> 00:28:42.481
+Magnitude raised: the real powers do not move, but twenty percent of reactive power moves from A to B.
+
+00:28:43.061 --> 00:28:49.653
+Angle advanced: the reactive powers hardly move, but twenty-six percent of real power moves to B.
+
+00:28:49.893 --> 00:28:52.197
 Small angles move large powers.
 
-00:18:34.373 --> 00:18:40.837
+00:28:52.777 --> 00:28:59.241
 When the tap does not match the voltage bases, a small ideal ratio remains in the per-unit circuit.
 
-00:18:41.077 --> 00:18:44.341
+00:28:59.481 --> 00:29:02.745
 In chapter nine we replace it by a pi circuit.
 
-00:18:45.681 --> 00:18:48.091
-Let us close with the value of per unit.
+00:29:04.085 --> 00:29:08.415
+The last idea of this chapter is a check that you can always do.
 
-00:18:48.331 --> 00:18:52.449
-Impedances of one kind of equipment lie in a narrow range.
+00:29:08.655 --> 00:29:12.111
+In ohms, you cannot say if an impedance is reasonable.
 
-00:18:53.029 --> 00:18:56.890
+00:29:12.351 --> 00:29:17.983
+In per unit on its own rating, one kind of equipment always lies in a narrow range.
+
+00:29:18.563 --> 00:29:22.425
 Distribution transformers: one and a half to five percent.
 
-00:18:57.470 --> 00:19:00.414
+00:29:23.005 --> 00:29:25.949
 Substation transformers: seven to ten.
 
-00:19:00.994 --> 00:19:04.109
+00:29:26.529 --> 00:29:29.643
 Transmission transformers: eight to sixteen.
 
-00:19:04.689 --> 00:19:07.782
+00:29:30.223 --> 00:29:33.317
 Generator step-up units: ten to sixteen.
 
-00:19:08.362 --> 00:19:10.879
+00:29:33.897 --> 00:29:36.414
 And autotransformers: three to ten.
 
-00:19:11.119 --> 00:19:13.978
+00:29:36.654 --> 00:29:39.513
 If somebody gives you eighty percent, ask again.
 
-00:19:14.558 --> 00:19:16.969
+00:29:40.093 --> 00:29:42.503
 But per unit does not show everything.
 
-00:19:17.209 --> 00:19:23.310
+00:29:42.743 --> 00:29:48.845
 It hides the phase shift of wye delta banks, and the physical isolation between the two sides.
 
-00:19:23.550 --> 00:19:24.851
+00:29:49.085 --> 00:29:50.386
 Keep both in mind.
 
-00:19:26.191 --> 00:19:27.322
+00:29:51.726 --> 00:29:52.857
 To summarize.
 
-00:19:27.562 --> 00:19:33.194
+00:29:53.097 --> 00:29:57.795
+A transformer changes alternating voltage from one level to another,
+
+00:29:57.795 --> 00:30:00.905
+by two or more coils linked by the same flux.
+
+00:30:01.145 --> 00:30:06.777
 Voltage goes with the turns ratio, current against it, and impedance with its square.
 
-00:19:33.774 --> 00:19:39.150
+00:30:07.357 --> 00:30:12.733
 The open-circuit test gives the core, and the short-circuit test gives copper and leakage.
 
-00:19:39.730 --> 00:19:43.165
+00:30:13.313 --> 00:30:16.747
 In per unit a transformer is one series impedance.
 
-00:19:43.745 --> 00:19:47.841
+00:30:17.327 --> 00:30:21.423
 In a wye delta bank, the high side leads by thirty degrees.
 
-00:19:48.421 --> 00:19:54.735
+00:30:22.003 --> 00:30:28.318
 And a regulating transformer moves reactive power with the magnitude, and real power with the angle.
 
-00:19:54.975 --> 00:19:58.538
-The chapter page has practice problems for every section.
-
-00:19:58.778 --> 00:20:02.618
+00:30:28.558 --> 00:30:32.398
 Next, the machine that feeds it all: the synchronous generator.

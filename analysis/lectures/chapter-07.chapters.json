@@ -5,154 +5,259 @@
   "sections": []
  },
  {
-  "t": 26.99,
+  "t": 26.59,
+  "title": "The idea: one phase, two ends",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 50.92,
   "title": "Three models by length",
   "sections": [
    "7.1"
   ]
  },
  {
-  "t": 65.05,
+  "t": 88.79,
+  "title": "The idea: four constants for any line",
+  "sections": [
+   "7.1"
+  ]
+ },
+ {
+  "t": 106.8,
   "title": "The ABCD constants",
   "sections": [
    "7.1"
   ]
  },
  {
-  "t": 112.56,
+  "t": 155.31,
+  "title": "The idea: load voltage plus drop",
+  "sections": [
+   "7.2"
+  ]
+ },
+ {
+  "t": 174.46,
   "title": "The short line",
   "sections": [
    "7.2"
   ]
  },
  {
-  "t": 159.05,
+  "t": 223.43,
   "title": "Example 7.1: 40 km of 230 kV line",
   "sections": [
    "7.2"
   ]
  },
  {
-  "t": 207.1,
+  "t": 282.49,
+  "title": "The idea: a longer line needs its capacitance",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 300.12,
   "title": "The medium line: nominal \u03c0",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 241.54,
+  "t": 341.96,
   "title": "Example 7.2: the same line, 160 km long",
   "sections": [
    "7.3"
   ]
  },
  {
-  "t": 291.15,
+  "t": 361.45,
+  "title": "Example 7.2: what must we send?",
+  "sections": [
+   "7.3"
+  ]
+ },
+ {
+  "t": 406.25,
+  "title": "The idea: walk along the line in small steps",
+  "sections": [
+   "7.4"
+  ]
+ },
+ {
+  "t": 428.03,
   "title": "The long line: exact solution",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 341.92,
+  "t": 476.17,
   "title": "What the two terms mean",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 379.55,
+  "t": 515.58,
   "title": "Example 7.3: constants of the 230 kV line",
   "sections": [
    "7.4"
   ]
  },
  {
-  "t": 427.5,
+  "t": 568.26,
+  "title": "The idea: back to four constants",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 584.33,
   "title": "Hyperbolic form and equivalent \u03c0",
   "sections": [
    "7.5"
   ]
  },
  {
-  "t": 464.33,
+  "t": 600.66,
+  "title": "The equivalent \u03c0 circuit",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 623.52,
   "title": "Computing with a complex argument",
   "sections": [
    "7.5"
   ]
  },
  {
-  "t": 499.21,
-  "title": "Example 7.4: 400 km by three methods",
+  "t": 660.47,
+  "title": "Example 7.4: 400 km, the exact calculation",
   "sections": [
    "7.5"
   ]
  },
  {
-  "t": 552.6,
+  "t": 692.05,
+  "title": "Example 7.4: the three models compared",
+  "sections": [
+   "7.5"
+  ]
+ },
+ {
+  "t": 736.91,
+  "title": "The idea: the load that suits the line",
+  "sections": [
+   "7.6"
+  ]
+ },
+ {
+  "t": 772.45,
   "title": "Surge impedance loading",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 595.83,
+  "t": 812.48,
   "title": "Typical values",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 635.61,
+  "t": 852.25,
   "title": "Example 7.5: the open line, the Ferranti effect",
   "sections": [
    "7.6"
   ]
  },
  {
-  "t": 680.21,
+  "t": 899.76,
+  "title": "The idea: power needs an angle",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 920.66,
   "title": "Power flow through a line",
   "sections": [
    "7.7"
   ]
  },
  {
-  "t": 721.91,
+  "t": 969.24,
   "title": "Example 7.6: how much can 400 km carry?",
   "sections": [
    "7.7"
   ]
  },
  {
-  "t": 771.65,
+  "t": 1000.2,
+  "title": "Example 7.6: other angles, and the maximum",
+  "sections": [
+   "7.7"
+  ]
+ },
+ {
+  "t": 1037.45,
   "title": "Three limits of a line",
   "sections": [
    "7.7"
   ]
  },
  {
-  "t": 816.81,
+  "t": 1084.62,
+  "title": "The idea: change the line without rebuilding it",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 1102.23,
   "title": "Reactive compensation",
   "sections": [
    "7.8"
   ]
  },
  {
-  "t": 867.31,
-  "title": "Example 7.7: both kinds on the 400 km line",
+  "t": 1151.06,
+  "title": "Example 7.7: reactors on the 400 km line",
   "sections": [
    "7.8"
   ]
  },
  {
-  "t": 916.59,
+  "t": 1177.48,
+  "title": "Example 7.7: what the reactors achieve",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 1193.59,
+  "title": "Example 7.7: series capacitors on the same line",
+  "sections": [
+   "7.8"
+  ]
+ },
+ {
+  "t": 1216.02,
   "title": "Scenario: the reactor switched out too early",
   "sections": [
    "7.8"
   ]
  },
  {
-  "t": 951.09,
+  "t": 1250.52,
   "title": "Summary",
   "sections": []
  }

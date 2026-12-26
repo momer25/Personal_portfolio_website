@@ -5,126 +5,252 @@
   "sections": []
  },
  {
-  "t": 31.99,
+  "t": 42.34,
+  "title": "The idea: one reactance is not enough",
+  "sections": [
+   "4.1"
+  ]
+ },
+ {
+  "t": 70.95,
   "title": "Why two axes",
   "sections": [
    "4.1"
   ]
  },
  {
-  "t": 93.73,
-  "title": "The rotor reference frame",
+  "t": 118.88,
+  "title": "The idea: ride along with the rotor",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 142.87,
+  "t": 153.37,
+  "title": "The transformation",
+  "sections": [
+   "4.2"
+  ]
+ },
+ {
+  "t": 205.45,
   "title": "Example 4.1: rotating currents become constants",
   "sections": [
    "4.2"
   ]
  },
  {
-  "t": 190.17,
-  "title": "Voltage equations",
+  "t": 267.5,
+  "title": "The idea: every winding obeys the same law",
   "sections": [
    "4.3"
   ]
  },
  {
-  "t": 239.45,
+  "t": 291.93,
+  "title": "The voltage equations",
+  "sections": [
+   "4.3"
+  ]
+ },
+ {
+  "t": 346.18,
+  "title": "The idea: draw each axis as a transformer",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 373.82,
   "title": "The equivalent circuits of the two axes",
   "sections": [
    "4.4"
   ]
  },
  {
-  "t": 286.6,
-  "title": "Example 4.2: reactances from the circuits",
+  "t": 421.15,
+  "title": "Example 4.2: the synchronous reactance",
   "sections": [
    "4.4"
   ]
  },
  {
-  "t": 328.54,
+  "t": 444.71,
+  "title": "Example 4.2: the smaller reactances",
+  "sections": [
+   "4.4"
+  ]
+ },
+ {
+  "t": 479.37,
+  "title": "The idea: split the current, then add the drops",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 508.21,
   "title": "The salient machine in steady state",
   "sections": [
    "4.5"
   ]
  },
  {
-  "t": 371.67,
+  "t": 553.26,
   "title": "Example 4.3: a hydro generator at rated load",
   "sections": [
    "4.5"
   ]
  },
  {
-  "t": 416.04,
-  "title": "Reluctance power",
+  "t": 614.21,
+  "title": "The power of a salient machine",
   "sections": [
    "4.5"
   ]
  },
  {
-  "t": 461.73,
-  "title": "What happens in a sudden change",
+  "t": 647.73,
+  "title": "Example 4.4: the two parts of the power",
+  "sections": [
+   "4.5"
+  ]
+ },
+ {
+  "t": 677.47,
+  "title": "The idea: flux cannot jump",
   "sections": [
    "4.6"
   ]
  },
  {
-  "t": 522.13,
-  "title": "Example 4.5: time constants",
+  "t": 713.49,
+  "title": "Three periods, three reactances",
   "sections": [
    "4.6"
   ]
  },
  {
-  "t": 566.07,
+  "t": 753.93,
+  "title": "How long does each period last?",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 785.93,
+  "title": "Example 4.5: the time constants of our machine",
+  "sections": [
+   "4.6"
+  ]
+ },
+ {
+  "t": 822.44,
   "title": "Typical values",
   "sections": [
    "4.6"
   ]
  },
  {
-  "t": 603.68,
+  "t": 861.91,
+  "title": "The idea: the whole history in one expression",
+  "sections": [
+   "4.7"
+  ]
+ },
+ {
+  "t": 882.44,
   "title": "Operational inductances",
   "sections": [
    "4.7"
   ]
  },
  {
-  "t": 666.07,
+  "t": 920.8,
+  "title": "Example 4.6: check with the q-axis",
+  "sections": [
+   "4.7"
+  ]
+ },
+ {
+  "t": 960.19,
+  "title": "The idea: a current in three stages, and an offset",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 987.93,
   "title": "The short-circuit current",
   "sections": [
    "4.8"
   ]
  },
  {
-  "t": 703.27,
+  "t": 1027.14,
   "title": "Example 4.7: a 100 MVA generator is shorted",
   "sections": [
    "4.8"
   ]
  },
  {
-  "t": 766.98,
+  "t": 1091.85,
+  "title": "Example 4.7: from the first cycle to steady state",
+  "sections": [
+   "4.8"
+  ]
+ },
+ {
+  "t": 1142.78,
+  "title": "The idea: read the formula backward",
+  "sections": [
+   "4.9"
+  ]
+ },
+ {
+  "t": 1165.52,
   "title": "Reading the reactances from an oscillogram",
   "sections": [
    "4.9"
   ]
  },
  {
-  "t": 821.3,
+  "t": 1202.44,
+  "title": "Example 4.8: three values from the plot",
+  "sections": [
+   "4.9"
+  ]
+ },
+ {
+  "t": 1233.42,
+  "title": "The idea: one machine, three simple models",
+  "sections": [
+   "4.10"
+  ]
+ },
+ {
+  "t": 1253.59,
   "title": "Machine models for system studies",
   "sections": [
    "4.10"
   ]
  },
  {
-  "t": 872.59,
+  "t": 1264.01,
+  "title": "Example 4.9: three voltages of one machine",
+  "sections": [
+   "4.10"
+  ]
+ },
+ {
+  "t": 1291.38,
+  "title": "Which model for which study",
+  "sections": [
+   "4.10"
+  ]
+ },
+ {
+  "t": 1317.4,
   "title": "Summary",
   "sections": []
  }

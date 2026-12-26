@@ -15,704 +15,866 @@ We calculate how far, how long the breakers may take, and what helps.
 00:00:15.167 --> 00:00:20.778
 These are sections eighteen point one to eighteen point eleven, with eight worked examples.
 
-00:00:21.018 --> 00:00:25.455
-For protection engineers, this is one of the most important chapters.
+00:00:21.018 --> 00:00:25.327
+This chapter tells how fast relays and breakers must be, and why.
 
-00:00:25.695 --> 00:00:28.618
-It tells how fast relays must be, and why.
+00:00:26.667 --> 00:00:30.081
+Imagine a group of runners, joined by rubber bands.
 
-00:00:29.958 --> 00:00:35.739
+00:00:30.321 --> 00:00:33.990
+As long as all run at the same speed, everything is fine.
+
+00:00:34.230 --> 00:00:37.217
+The generators of a grid are like these runners.
+
+00:00:37.797 --> 00:00:39.717
+A fault pushes one of them ahead.
+
+00:00:39.957 --> 00:00:43.221
+If the band is strong enough, it pulls the runner back.
+
+00:00:43.461 --> 00:00:44.890
+If not, it breaks.
+
+00:00:45.130 --> 00:00:48.245
+Whether it breaks, that is the question of stability.
+
+00:00:49.585 --> 00:00:55.366
 A power system is stable if it returns to an acceptable steady state after a disturbance.
 
-00:00:35.979 --> 00:00:38.049
+00:00:55.606 --> 00:00:57.675
 The subject has several branches.
 
-00:00:38.629 --> 00:00:42.447
+00:00:58.255 --> 00:01:02.074
 Small signal stability: are small oscillations damped?
 
-00:00:43.027 --> 00:00:47.571
+00:01:02.654 --> 00:01:07.198
 Transient stability: do the machines stay in step after a large fault?
 
-00:00:48.151 --> 00:00:51.266
+00:01:07.778 --> 00:01:10.893
 Voltage stability: can the voltages be held?
 
-00:00:51.506 --> 00:00:53.085
+00:01:11.133 --> 00:01:12.711
 That is the next chapter.
 
-00:00:53.665 --> 00:00:58.529
+00:01:13.291 --> 00:01:18.155
 And frequency stability: are generation and load balanced after a loss?
 
-00:00:59.109 --> 00:01:02.778
+00:01:18.735 --> 00:01:22.405
 For a first study of transient stability, we simplify.
 
-00:01:03.018 --> 00:01:06.794
+00:01:22.645 --> 00:01:26.421
 Only the positive sequence at sixty hertz is considered.
 
-00:01:07.034 --> 00:01:10.682
+00:01:26.661 --> 00:01:30.309
 Unbalanced faults enter through an impedance at the fault point.
 
-00:01:10.922 --> 00:01:16.170
+00:01:30.549 --> 00:01:35.797
 And each generator is a constant voltage behind its transient reactance.
 
-00:01:17.510 --> 00:01:19.558
-The rotor obeys Newton's law.
+00:01:37.137 --> 00:01:40.998
+The turbine drives the rotor, and the electrical load brakes it.
 
-00:01:19.798 --> 00:01:24.833
-If the turbine delivers more than the generator takes out, the rotor accelerates.
+00:01:41.238 --> 00:01:43.755
+If both are equal, the speed is constant.
 
-00:01:25.073 --> 00:01:29.446
+00:01:44.335 --> 00:01:49.455
+During a fault, the braking power falls, but the turbine cannot stop so quickly.
+
+00:01:49.695 --> 00:01:51.914
+The surplus accelerates the rotor.
+
+00:01:53.254 --> 00:01:55.302
+This is Newton's law for the rotor.
+
+00:01:55.542 --> 00:01:59.915
 Delta is the angle against a reference that turns at synchronous speed.
 
-00:01:29.686 --> 00:01:37.153
+00:02:00.155 --> 00:02:07.622
 P m is the mechanical power, P e the electrical power, and P a the difference, the accelerating power.
 
-00:01:37.733 --> 00:01:44.111
+00:02:08.202 --> 00:02:14.581
 The inertia constant H is the kinetic energy at synchronous speed, over the rating of the machine.
 
-00:01:44.691 --> 00:01:46.505
+00:02:15.161 --> 00:02:16.974
 H has a simple meaning.
 
-00:01:46.745 --> 00:01:51.203
+00:02:17.214 --> 00:02:21.673
 It is the time for which the stored energy could supply rated power.
 
-00:01:51.783 --> 00:01:58.674
+00:02:22.253 --> 00:02:29.143
 Steam units have two and a half to ten seconds, gas turbines four to eight, hydro units two to four.
 
-00:01:59.254 --> 00:02:05.974
+00:02:29.723 --> 00:02:36.443
 Solar plants, and most wind plants with converters, have no inertia at all, without special control.
 
-00:02:07.314 --> 00:02:09.319
+00:02:37.783 --> 00:02:39.789
 Example eighteen point one.
 
-00:02:09.559 --> 00:02:13.933
+00:02:40.029 --> 00:02:44.402
 A generator with five seconds of inertia delivers rated power.
 
-00:02:14.173 --> 00:02:15.901
+00:02:44.642 --> 00:02:46.370
 Then its breaker opens.
 
-00:02:16.141 --> 00:02:18.999
+00:02:46.610 --> 00:02:49.469
 The whole turbine power accelerates the rotor.
 
-00:02:19.579 --> 00:02:24.022
-The acceleration is one hundred eighty times the frequency, over
+00:02:50.049 --> 00:02:54.134
+Solve the swing equation for the acceleration, with the angle
 
-00:02:24.022 --> 00:02:28.603
-H: twenty-one hundred sixty electrical degrees per second squared.
+00:02:54.134 --> 00:02:59.158
+in degrees: twenty-one hundred sixty electrical degrees per second squared.
 
-00:02:29.183 --> 00:02:33.599
-After a tenth of a second, the angle has advanced by eleven degrees.
+00:02:59.738 --> 00:03:06.202
+With a constant acceleration, the angle is one half times the acceleration times the time squared.
 
-00:02:34.179 --> 00:02:37.635
+00:03:06.442 --> 00:03:10.495
+After a tenth of a second, it has advanced by eleven degrees.
+
+00:03:11.075 --> 00:03:14.531
 After half a second, by two hundred seventy degrees.
 
-00:02:38.215 --> 00:02:40.903
+00:03:15.111 --> 00:03:17.799
 The speed rises by ten percent per second.
 
-00:02:41.143 --> 00:02:44.642
+00:03:18.039 --> 00:03:21.538
 So overspeed protection must act within a second or two.
 
-00:02:45.222 --> 00:02:47.867
+00:03:22.118 --> 00:03:24.763
 And the angle grows with the square of the time.
 
-00:02:48.107 --> 00:02:51.094
+00:03:25.003 --> 00:03:27.990
 That is why every cycle of clearing time counts.
 
-00:02:52.434 --> 00:02:56.061
+00:03:29.330 --> 00:03:33.703
+Every maker states the inertia constant for the rating of that machine.
+
+00:03:33.943 --> 00:03:39.661
+Before we can compare or add machines, we need one common base, as in chapter one.
+
+00:03:41.001 --> 00:03:44.627
 Stability studies use one base for the entire system.
 
-00:02:56.301 --> 00:03:00.482
+00:03:44.867 --> 00:03:49.049
 The inertia constant is converted with the ratio of the powers.
 
-00:03:01.062 --> 00:03:06.651
+00:03:49.629 --> 00:03:55.218
 Machines that swing together, such as the units of one plant, are combined into one.
 
-00:03:06.891 --> 00:03:11.243
+00:03:55.458 --> 00:03:59.810
 Add their inertia constants on the common base, and add their powers.
 
-00:03:11.823 --> 00:03:15.590
+00:04:00.390 --> 00:04:04.157
 Two machines that swing against each other can be treated as
 
-00:03:15.590 --> 00:03:19.546
+00:04:04.157 --> 00:04:08.113
 one machine against a fixed system, with this combined inertia.
 
-00:03:20.126 --> 00:03:22.046
+00:04:09.453 --> 00:04:11.373
 Example eighteen point two.
 
-00:03:22.286 --> 00:03:23.950
-A plant has two units.
+00:04:11.613 --> 00:04:14.023
+A plant has two units that swing together.
 
-00:03:24.190 --> 00:03:29.459
-On a base of one hundred M V A, they have twenty-four, and twenty-nine seconds.
+00:04:14.263 --> 00:04:19.234
+Find their common inertia constant on a base of one hundred M V A.
 
-00:03:29.699 --> 00:03:31.129
-Together, fifty-three.
+00:04:19.814 --> 00:04:23.185
+First convert each one with the ratio of the powers.
 
-00:03:31.369 --> 00:03:34.654
+00:04:23.765 --> 00:04:26.111
+Then add them: fifty-three seconds.
+
+00:04:26.351 --> 00:04:29.637
 The number looks strange only because the base is small.
 
-00:03:35.994 --> 00:03:40.493
+00:04:30.977 --> 00:04:33.622
+In a shaft, more twist means more power.
+
+00:04:33.862 --> 00:04:37.489
+Between a generator and the grid, the angle does the same.
+
+00:04:37.729 --> 00:04:39.734
+But only up to ninety degrees.
+
+00:04:39.974 --> 00:04:42.513
+Beyond that, more angle means less power.
+
+00:04:43.853 --> 00:04:48.352
 For a generator behind a reactance, we know the power: voltage
 
-00:03:40.493 --> 00:03:44.122
+00:04:48.352 --> 00:04:51.981
 times voltage over X, times the sine of the angle.
 
-00:03:44.702 --> 00:03:49.886
+00:04:52.561 --> 00:04:57.745
 X is the transfer reactance between the internal voltage and the infinite bus.
 
-00:03:50.126 --> 00:03:52.899
+00:04:57.985 --> 00:05:00.758
 It changes with every switching operation.
 
-00:03:53.139 --> 00:03:56.851
+00:05:00.998 --> 00:05:04.710
 So there are three curves: before, during, and after the fault.
 
-00:03:57.431 --> 00:03:59.437
+00:05:06.050 --> 00:05:08.055
 Example eighteen point three.
 
-00:03:59.677 --> 00:04:02.813
+00:05:08.295 --> 00:05:11.431
 This generator will accompany us through the chapter.
 
-00:04:03.053 --> 00:04:09.367
+00:05:11.671 --> 00:05:17.986
 It feeds an infinite bus through a transformer and two parallel lines, and delivers ninety percent.
 
-00:04:09.947 --> 00:04:11.825
-The terminal voltage is one.
+00:05:18.226 --> 00:05:20.103
+Find its internal voltage.
 
-00:04:12.065 --> 00:04:17.270
-From the power, its angle is fifteen point seven degrees, and this gives the current.
+00:05:21.443 --> 00:05:25.262
+First the reactance between the terminals and the infinite bus.
 
-00:04:17.850 --> 00:04:20.559
+00:05:25.842 --> 00:05:32.263
+From the power equation, we get the angle of the terminal voltage: fifteen point seven degrees.
+
+00:05:32.843 --> 00:05:36.107
+The difference of the two voltages drives the current.
+
+00:05:36.687 --> 00:05:39.397
 Add the drop across the transient reactance.
 
-00:04:20.799 --> 00:04:25.450
+00:05:39.637 --> 00:05:44.287
 The internal voltage is one point zero six, at twenty-eight degrees.
 
-00:04:26.790 --> 00:04:29.542
+00:05:45.627 --> 00:05:48.379
 Before the fault, both lines are in parallel.
 
-00:04:29.782 --> 00:04:34.262
-X is zero point five five, and the maximum one point nine.
+00:05:48.619 --> 00:05:50.774
+X is zero point five five.
 
-00:04:34.842 --> 00:04:40.527
+00:05:51.014 --> 00:05:53.851
+The maximum of the curve is one point nine.
+
+00:05:54.431 --> 00:06:00.117
 During a three-phase fault in the middle of line two, we have a star: thirty-five percent
 
-00:04:40.527 --> 00:04:46.085
+00:06:00.117 --> 00:06:05.674
 on the generator side, forty percent through the healthy line, and twenty to the fault.
 
-00:04:46.665 --> 00:04:48.286
+00:06:06.254 --> 00:06:07.875
 Turn it into a delta.
 
-00:04:48.526 --> 00:04:52.281
+00:06:08.115 --> 00:06:11.870
 The transfer reactance rises to one point four five.
 
-00:04:52.521 --> 00:04:55.294
+00:06:12.110 --> 00:06:14.883
 The maximum falls to zero point seven three.
 
-00:04:55.874 --> 00:04:58.541
+00:06:15.463 --> 00:06:18.130
 After the fault, only one line is left.
 
-00:04:58.781 --> 00:05:03.282
+00:06:18.370 --> 00:06:22.871
 X is zero point seven five, and the maximum one point four.
 
-00:05:03.862 --> 00:05:10.561
+00:06:23.451 --> 00:06:30.150
 For a fault directly at the sending bus, no power can pass at all, because the voltage there is zero.
 
-00:05:11.901 --> 00:05:18.173
-Near an operating point, a small change of the angle changes the power by the slope of the curve.
+00:06:31.490 --> 00:06:33.218
+Push the rotor a little ahead.
 
-00:05:18.413 --> 00:05:21.101
+00:06:33.458 --> 00:06:36.765
+Then it delivers more power, is braked, and comes back.
+
+00:06:37.005 --> 00:06:39.394
+It swings, like a mass on a spring.
+
+00:06:39.634 --> 00:06:43.154
+How strong is this spring, and how fast is the swing?
+
+00:06:44.494 --> 00:06:48.542
+The strength of the spring is the slope of the power-angle curve:
+
+00:06:48.542 --> 00:06:52.217
+how much the power changes for a small change of the angle.
+
+00:06:52.457 --> 00:06:55.145
 This is the synchronizing power coefficient.
 
-00:05:21.681 --> 00:05:25.435
+00:06:55.725 --> 00:06:59.479
 If it is positive, the rotor swings like a mass on a spring.
 
-00:05:25.675 --> 00:05:29.686
+00:06:59.719 --> 00:07:03.730
 If it is negative, beyond ninety degrees, the rotor runs away.
 
-00:05:30.266 --> 00:05:33.637
+00:07:04.310 --> 00:07:07.681
 This is the natural frequency of the oscillation.
 
-00:05:34.217 --> 00:05:36.265
+00:07:09.021 --> 00:07:11.069
 Example eighteen point four.
 
-00:05:36.505 --> 00:05:42.457
-Our generator has a coefficient of one point seven, and swings with one and a quarter hertz.
+00:07:11.309 --> 00:07:13.975
+Our generator stands at twenty-eight degrees.
 
-00:05:43.037 --> 00:05:45.981
+00:07:14.215 --> 00:07:16.221
+First the slope of the curve there.
+
+00:07:16.801 --> 00:07:18.593
+Then the natural frequency.
+
+00:07:18.833 --> 00:07:21.265
+It swings with one and a quarter hertz.
+
+00:07:21.845 --> 00:07:24.789
 With only one line, it swings with one hertz.
 
-00:05:46.221 --> 00:05:48.674
+00:07:25.029 --> 00:07:27.482
 Weaker connections swing more slowly.
 
-00:05:49.254 --> 00:05:53.275
+00:07:28.062 --> 00:07:32.083
 Typical values are one to two hertz for one machine against the
 
-00:05:53.275 --> 00:05:57.297
+00:07:32.083 --> 00:07:36.105
 system, and below one hertz for large areas against each other.
 
-00:05:57.877 --> 00:06:04.490
+00:07:36.685 --> 00:07:43.298
 Damper windings, loads, and the power system stabilizer remove energy from the oscillation.
 
-00:06:04.730 --> 00:06:09.274
+00:07:43.538 --> 00:07:48.082
 A fast voltage regulator without a stabilizer can do the opposite.
 
-00:06:10.614 --> 00:06:14.518
-Multiply the swing equation by the speed, and integrate.
+00:07:49.422 --> 00:07:54.734
+A ball rolls down into a valley, gains speed, and rolls up the other side.
 
-00:06:14.758 --> 00:06:18.769
+00:07:54.974 --> 00:07:57.598
+It stops when all its energy is used up.
+
+00:07:57.838 --> 00:08:01.230
+If the other side is too low, it rolls over the edge.
+
+00:08:01.810 --> 00:08:03.303
+The rotor does the same.
+
+00:08:03.543 --> 00:08:08.535
+It gains energy during the fault, and must give it back after the fault is cleared.
+
+00:08:08.775 --> 00:08:12.146
+In the power-angle diagram, energy is an area.
+
+00:08:13.486 --> 00:08:18.307
+In formulas: multiply the swing equation by the speed, and integrate.
+
+00:08:18.547 --> 00:08:22.558
 On the left stands the kinetic energy that the rotor has gained.
 
-00:06:19.009 --> 00:06:22.571
-On the right stands an area in the power-angle diagram.
+00:08:22.798 --> 00:08:25.401
+On the right stands an area in the diagram.
 
-00:06:23.151 --> 00:06:26.629
+00:08:25.981 --> 00:08:29.458
 During the fault, the mechanical power is above the curve.
 
-00:06:26.869 --> 00:06:29.983
+00:08:29.698 --> 00:08:32.813
 The rotor gains energy: this is area A one.
 
-00:06:30.563 --> 00:06:34.083
+00:08:33.393 --> 00:08:36.913
 After clearing, the curve is above the mechanical power.
 
-00:06:34.323 --> 00:06:37.673
+00:08:37.153 --> 00:08:40.502
 The rotor gives the energy back: this is area A two.
 
-00:06:38.253 --> 00:06:41.239
+00:08:41.082 --> 00:08:44.069
 The rotor turns around where both areas are equal.
 
-00:06:41.819 --> 00:06:46.449
+00:08:44.649 --> 00:08:49.278
 If the available area A two is smaller than A one, synchronism is lost.
 
-00:06:47.789 --> 00:06:51.144
+00:08:50.618 --> 00:08:53.974
 The rotor may swing at most to delta max, the second
 
-00:06:51.144 --> 00:06:55.533
+00:08:53.974 --> 00:08:58.362
 intersection of the mechanical power with the curve after the fault.
 
-00:06:55.773 --> 00:06:59.186
+00:08:58.602 --> 00:09:02.015
 If it goes farther, the acceleration begins again.
 
-00:06:59.766 --> 00:07:04.139
+00:09:02.595 --> 00:09:06.969
 The critical clearing angle uses up exactly the entire area.
 
-00:07:04.719 --> 00:07:06.255
+00:09:07.549 --> 00:09:09.085
 This is its formula.
 
-00:07:06.495 --> 00:07:11.402
+00:09:09.325 --> 00:09:14.231
 P two is the maximum during the fault, and P three the maximum after it.
 
-00:07:11.642 --> 00:07:14.565
+00:09:14.471 --> 00:09:17.394
 Angles without a cosine must be in radians.
 
-00:07:15.145 --> 00:07:17.086
+00:09:17.974 --> 00:09:19.915
 The areas give only the angle.
 
-00:07:17.326 --> 00:07:20.505
+00:09:20.155 --> 00:09:23.334
 For the time, we must return to the swing equation.
 
-00:07:21.845 --> 00:07:23.935
+00:09:24.674 --> 00:09:26.765
 Example eighteen point five.
 
-00:07:24.175 --> 00:07:27.013
+00:09:27.005 --> 00:09:29.842
 A fault at the sending bus of our generator.
 
-00:07:27.253 --> 00:07:30.645
+00:09:30.082 --> 00:09:32.727
+How much time do relays and breakers have?
+
+00:09:32.967 --> 00:09:37.042
+The plan: the largest angle, then the critical angle, then the time.
+
+00:09:37.622 --> 00:09:41.014
 The rotor may swing to one hundred forty degrees at most.
 
-00:07:31.225 --> 00:07:32.398
-Put in the numbers.
+00:09:41.594 --> 00:09:43.706
+Put the numbers into the formula.
 
-00:07:32.978 --> 00:07:35.602
+00:09:43.946 --> 00:09:46.826
+P two is zero, so its term disappears.
+
+00:09:47.406 --> 00:09:50.030
 The critical angle is sixty-one degrees.
 
-00:07:36.182 --> 00:07:39.958
+00:09:51.370 --> 00:09:55.146
 With no electrical power, the acceleration is constant.
 
-00:07:40.198 --> 00:07:44.593
-So the time follows directly: one hundred eighty-four milliseconds.
+00:09:55.386 --> 00:10:00.101
+So the angle grows with the square of the time, and we can solve for the time.
 
-00:07:45.173 --> 00:07:46.901
-That is eleven cycles.
+00:10:00.681 --> 00:10:05.310
+The result is one hundred eighty-four milliseconds, or eleven cycles.
 
-00:07:47.141 --> 00:07:51.301
+00:10:05.890 --> 00:10:10.050
 A relay of one cycle and a breaker of three are fast enough.
 
-00:07:51.541 --> 00:07:56.725
+00:10:10.290 --> 00:10:15.474
 But a breaker failure, with a total of twelve to fifteen cycles, would be too slow.
 
-00:07:57.305 --> 00:08:00.910
+00:10:16.054 --> 00:10:19.659
 For the fault in the middle of the line, some power still flows.
 
-00:08:01.150 --> 00:08:08.339
+00:10:19.899 --> 00:10:27.089
 The critical angle is eighty-seven degrees, and the time, found by integration, is almost twice as long.
 
-00:08:09.679 --> 00:08:13.242
-An unsymmetrical fault lets a part of the power through.
+00:10:28.429 --> 00:10:32.823
+A three-phase fault close to the generator stops the power completely.
 
-00:08:13.482 --> 00:08:17.663
+00:10:33.063 --> 00:10:36.370
+With the other faults, the healthy phases still carry some.
+
+00:10:36.610 --> 00:10:38.551
+So the rotor accelerates less.
+
+00:10:39.891 --> 00:10:44.073
 In the positive sequence network, we place an impedance at the fault.
 
-00:08:17.903 --> 00:08:20.933
+00:10:44.313 --> 00:10:47.022
+The larger it is, the more power can pass.
+
+00:10:47.262 --> 00:10:50.291
 It follows from the connections of chapter fourteen.
 
-00:08:21.513 --> 00:08:23.326
+00:10:50.871 --> 00:10:52.685
 Zero for a three-phase fault.
 
-00:08:23.906 --> 00:08:29.986
+00:10:53.265 --> 00:10:59.345
 The negative and zero sequence impedances in parallel, for a double line-to-ground fault.
 
-00:08:30.566 --> 00:08:33.787
+00:10:59.925 --> 00:11:03.146
 Only the negative one, for a line-to-line fault.
 
-00:08:34.367 --> 00:08:37.397
+00:11:03.726 --> 00:11:06.755
 And both in series, for a line-to-ground fault.
 
-00:08:37.977 --> 00:08:42.391
+00:11:07.335 --> 00:11:11.750
 The criterion also answers other questions: a sudden step of the
 
-00:08:42.391 --> 00:08:46.254
+00:11:11.750 --> 00:11:15.613
 turbine power, or the opening of a line without a fault.
 
-00:08:46.834 --> 00:08:51.549
+00:11:16.193 --> 00:11:20.907
 And reclosing onto a permanent fault adds a second accelerating area.
 
-00:08:51.789 --> 00:08:56.162
+00:11:21.147 --> 00:11:25.521
 So three-phase high-speed reclosing is avoided near power plants.
 
-00:08:57.502 --> 00:08:59.486
+00:11:26.861 --> 00:11:28.845
 Example eighteen point six.
 
-00:08:59.726 --> 00:09:04.035
+00:11:29.085 --> 00:11:33.394
 How severe are the different faults at the sending bus of our generator?
 
-00:09:04.615 --> 00:09:08.455
+00:11:33.974 --> 00:11:37.814
 Three-phase: critical time zero point one eight seconds.
 
-00:09:09.035 --> 00:09:12.193
+00:11:38.394 --> 00:11:41.551
 Double line to ground: more than twice as long.
 
-00:09:12.773 --> 00:09:15.205
+00:11:42.131 --> 00:11:44.563
 Line to line: more than one second.
 
-00:09:15.785 --> 00:09:20.201
+00:11:45.143 --> 00:11:49.559
 Line to ground: the machine remains stable even if the fault stays.
 
-00:09:20.781 --> 00:09:27.479
+00:11:50.139 --> 00:11:56.838
 For stability, the three-phase fault is always the worst, even where the current of a ground fault is higher.
 
-00:09:27.719 --> 00:09:31.965
+00:11:57.078 --> 00:12:01.323
 Because what counts is not the current, but the power that can still pass.
 
-00:09:33.305 --> 00:09:38.745
+00:12:02.663 --> 00:12:08.103
 The equal-area criterion works for one machine against a fixed system, or for two.
 
-00:09:38.985 --> 00:09:41.801
-For more machines, we integrate numerically.
+00:12:08.343 --> 00:12:12.589
+With more machines, we follow each rotor step by step in time.
 
-00:09:42.041 --> 00:09:44.302
+00:12:13.929 --> 00:12:16.190
 The classical study has five steps.
 
-00:09:44.542 --> 00:09:48.937
+00:12:16.430 --> 00:12:20.825
 First, a power flow, and the internal voltage of each generator.
 
-00:09:49.517 --> 00:09:52.418
+00:12:21.405 --> 00:12:24.306
 Second, the loads become constant admittances.
 
-00:09:52.998 --> 00:09:58.545
+00:12:24.886 --> 00:12:30.433
 Third, reduce the network to the internal nodes, with the Kron reduction of chapter nine.
 
-00:09:58.785 --> 00:10:01.921
+00:12:30.673 --> 00:12:33.809
 Three times: before, during, and after the fault.
 
-00:10:02.501 --> 00:10:05.850
+00:12:34.389 --> 00:12:37.738
 Fourth, integrate the swing equation of each machine.
 
-00:10:06.430 --> 00:10:08.777
+00:12:38.318 --> 00:12:43.097
+In this equation, the electrical power depends on all the other angles.
+
+00:12:43.677 --> 00:12:46.023
 Fifth, plot the differences of the angles.
 
-00:10:09.017 --> 00:10:14.265
+00:12:46.263 --> 00:12:51.511
 The system is stable if they stay bounded, even if all angles together increase.
 
-00:10:15.605 --> 00:10:17.674
+00:12:52.851 --> 00:12:54.921
 Example eighteen point seven.
 
-00:10:17.914 --> 00:10:20.751
+00:12:55.161 --> 00:12:57.998
 We take the three-bus network of chapter twelve.
 
-00:10:20.991 --> 00:10:23.167
+00:12:58.238 --> 00:13:00.414
 Bus two is now an infinite bus.
 
-00:10:23.747 --> 00:10:28.035
+00:13:00.994 --> 00:13:05.282
 The internal voltages stand at thirty-seven and thirty-two degrees.
 
-00:10:28.275 --> 00:10:32.115
+00:13:05.522 --> 00:13:09.362
 A three-phase fault occurs at bus one, on line one three.
 
-00:10:32.355 --> 00:10:34.339
+00:13:09.602 --> 00:13:11.586
 Then this line is switched off.
 
-00:10:34.919 --> 00:10:38.311
+00:13:12.926 --> 00:13:16.318
 The three reductions give these transfer admittances.
 
-00:10:38.891 --> 00:10:41.323
+00:13:16.898 --> 00:13:19.330
 Before the fault, all three are connected.
 
-00:10:41.903 --> 00:10:45.573
+00:13:19.910 --> 00:13:23.579
 During the fault, generator one has no connection at all.
 
-00:10:46.153 --> 00:10:49.523
+00:13:24.159 --> 00:13:27.530
 Afterward, each is connected only to the infinite bus.
 
-00:10:50.103 --> 00:10:55.394
-So generator one accelerates more than four times as fast as generator two.
+00:13:28.110 --> 00:13:31.203
+During the fault, generator one delivers nothing.
 
-00:10:56.734 --> 00:11:02.131
+00:13:31.443 --> 00:13:34.750
+Its whole power of three point five accelerates it.
+
+00:13:35.330 --> 00:13:39.298
+Generator two still delivers one point four eight of its two.
+
+00:13:39.538 --> 00:13:43.762
+So generator one accelerates more than four times as fast.
+
+00:13:45.102 --> 00:13:50.499
 Integrate twice: with clearing after a tenth of a second, and after fifteen hundredths.
 
-00:11:02.711 --> 00:11:05.079
+00:13:51.079 --> 00:13:53.447
 Both cases begin at the same angles.
 
-00:11:05.659 --> 00:11:10.267
+00:13:54.027 --> 00:13:58.635
 After a tenth of a second, generator one stands at fifty-three degrees.
 
-00:11:10.847 --> 00:11:14.218
+00:13:59.215 --> 00:14:02.586
 After two tenths, at seventy-eight, or at ninety-four.
 
-00:11:14.798 --> 00:11:18.254
+00:14:03.166 --> 00:14:06.622
 In the first case it turns around at eighty-seven degrees.
 
-00:11:18.494 --> 00:11:20.009
+00:14:06.862 --> 00:14:08.377
 In the second it goes on,
 
-00:11:20.589 --> 00:11:21.527
+00:14:08.957 --> 00:14:09.895
 and on,
 
-00:11:22.107 --> 00:11:24.817
+00:14:10.475 --> 00:14:13.185
 and is lost at more than two hundred degrees.
 
-00:11:25.397 --> 00:11:27.381
+00:14:13.765 --> 00:14:15.749
 Three cycles make the difference.
 
-00:11:27.621 --> 00:11:31.631
+00:14:15.989 --> 00:14:19.999
 Generator one is lost, while generator two stays in step.
 
-00:11:31.871 --> 00:11:36.842
+00:14:20.239 --> 00:14:25.210
 Generator one is so sensitive because it is heavily loaded, on a weak path.
 
-00:11:38.182 --> 00:11:40.977
-The hand method shows what each program does.
+00:14:26.550 --> 00:14:28.129
+What does the computer do?
 
-00:11:41.217 --> 00:11:46.785
+00:14:28.369 --> 00:14:30.545
+It cuts the time into small steps.
+
+00:14:30.785 --> 00:14:34.538
+In each step, it treats the accelerating power as constant,
+
+00:14:34.538 --> 00:14:37.846
+computes the new angle, and from this the new power.
+
+00:14:39.186 --> 00:14:44.754
 In every step, the change of the angle grows by k times the accelerating power.
 
-00:11:47.365 --> 00:11:49.989
+00:14:45.334 --> 00:14:47.958
 Add the change, and you have the new angle.
 
-00:11:50.569 --> 00:11:54.397
+00:14:48.538 --> 00:14:52.366
 At a sudden change, such as the fault or its clearing, use
 
-00:11:54.397 --> 00:11:59.017
+00:14:52.366 --> 00:14:56.986
 the average of the accelerating power immediately before and after it.
 
-00:11:59.597 --> 00:12:01.538
+00:14:58.326 --> 00:15:00.267
 Example eighteen point eight.
 
-00:12:01.778 --> 00:12:06.621
+00:15:00.507 --> 00:15:05.350
 The fault in the middle of the line is cleared after one hundred fifty milliseconds.
 
-00:12:06.861 --> 00:12:10.551
+00:15:05.590 --> 00:15:09.281
 With steps of fifty milliseconds, k is five point four.
 
-00:12:11.131 --> 00:12:14.974
-The first step uses the average: before the fault there
+00:15:09.861 --> 00:15:13.210
+Just before the fault, there is no accelerating power.
 
-00:12:14.974 --> 00:12:18.747
-is no acceleration, just after it zero point five six.
+00:15:13.450 --> 00:15:16.053
+Just after it, zero point five six.
 
-00:12:18.987 --> 00:12:22.315
+00:15:16.633 --> 00:15:18.659
+The first step uses the average.
+
+00:15:18.899 --> 00:15:22.227
 Times k, the angle grows by one and a half degrees.
 
-00:12:23.655 --> 00:12:25.639
+00:15:22.807 --> 00:15:27.522
+The second step: a new power from the new angle, a new change, a new angle.
+
+00:15:27.762 --> 00:15:28.914
+And so on.
+
+00:15:30.254 --> 00:15:32.238
 This is the whole calculation.
 
-00:12:26.219 --> 00:12:28.139
+00:15:32.818 --> 00:15:34.738
 We start at twenty-eight degrees.
 
-00:12:28.719 --> 00:12:31.557
+00:15:34.978 --> 00:15:36.471
+This is the first step.
+
+00:15:37.051 --> 00:15:39.889
 The next step adds two point nine to the change.
 
-00:12:32.137 --> 00:12:33.758
+00:15:40.469 --> 00:15:42.090
 The rotor becomes faster.
 
-00:12:34.338 --> 00:12:37.090
+00:15:42.670 --> 00:15:45.422
 At forty-one degrees, the fault is cleared.
 
-00:12:37.330 --> 00:12:39.122
+00:15:45.662 --> 00:15:47.454
 Again we use the average.
 
-00:12:39.702 --> 00:12:42.177
+00:15:48.034 --> 00:15:50.509
 Now the accelerating power is negative.
 
-00:12:42.417 --> 00:12:43.782
+00:15:50.749 --> 00:15:52.114
 The rotor is braked,
 
-00:12:44.362 --> 00:12:45.877
+00:15:52.694 --> 00:15:54.209
 but it still moves ahead,
 
-00:12:46.457 --> 00:12:51.342
+00:15:54.789 --> 00:15:59.674
 until it turns around at sixty-eight degrees, after four tenths of a second.
 
-00:12:51.922 --> 00:12:53.671
+00:16:00.254 --> 00:16:02.003
 From here it swings back.
 
-00:12:54.251 --> 00:12:57.793
+00:16:02.583 --> 00:16:06.125
 An exact integration gives sixty-eight point zero.
 
-00:12:58.033 --> 00:13:01.489
+00:16:06.365 --> 00:16:09.821
 The error of such a coarse step is astonishingly small.
 
-00:13:02.829 --> 00:13:05.239
+00:16:11.161 --> 00:16:13.571
 These are the swing curves of our generator.
 
-00:13:05.479 --> 00:13:11.431
+00:16:13.811 --> 00:16:19.763
 If the fault is cleared in time, the angle turns around, and swings about the new operating point.
 
-00:13:12.011 --> 00:13:15.681
+00:16:20.343 --> 00:16:24.013
 If it is cleared too late, the angle never turns around.
 
-00:13:16.261 --> 00:13:22.021
+00:16:24.593 --> 00:16:30.353
 Near the critical time, the rotor hesitates at its largest angle, before it decides.
 
-00:13:22.601 --> 00:13:27.550
+00:16:30.933 --> 00:16:35.882
 And close to the limit, a few milliseconds decide between stable and unstable.
 
-00:13:27.790 --> 00:13:29.646
+00:16:36.122 --> 00:16:37.978
 So we always keep a margin.
 
-00:13:30.986 --> 00:13:34.954
+00:16:39.318 --> 00:16:42.305
+A computer program does the same small steps.
+
+00:16:42.545 --> 00:16:46.769
+Only its models of the machines, controls and loads are better.
+
+00:16:48.109 --> 00:16:52.077
 Programs for real systems go beyond the classical model.
 
-00:13:35.194 --> 00:13:38.607
+00:16:52.317 --> 00:16:55.730
 Machines have the two-axis models of chapter four.
 
-00:13:39.187 --> 00:13:44.819
+00:16:56.310 --> 00:17:01.942
 Controls are included: excitation systems, stabilizers, governors and turbines.
 
-00:13:45.399 --> 00:13:50.946
+00:17:02.522 --> 00:17:08.069
 Loads are mixtures of constant impedance, current and power, and induction motors.
 
-00:13:51.526 --> 00:13:56.518
+00:17:08.649 --> 00:17:13.641
 Converters of wind, solar and H V D C have no natural inertia.
 
-00:13:56.758 --> 00:14:01.665
+00:17:13.881 --> 00:17:18.787
 They limit their current, and follow the angle of the network with a phase-locked loop.
 
-00:14:01.905 --> 00:14:05.553
+00:17:19.027 --> 00:17:22.675
 In weak networks, this loop itself can become unstable.
 
-00:14:05.793 --> 00:14:11.041
+00:17:22.915 --> 00:17:28.163
 Grid-forming control imitates a voltage source, and can offer synthetic inertia.
 
-00:14:11.621 --> 00:14:16.271
+00:17:28.743 --> 00:17:33.394
 The classical model is usually good for the first swing, about one second.
 
-00:14:16.511 --> 00:14:19.029
+00:17:33.634 --> 00:17:36.151
 For later swings, the controls decide.
 
-00:14:20.369 --> 00:14:21.393
+00:17:37.491 --> 00:17:38.515
 What helps?
 
-00:14:21.633 --> 00:14:25.265
-Two things matter: the angle at which the fault is cleared,
+00:17:38.755 --> 00:17:40.206
+Look at the two areas.
 
-00:14:25.265 --> 00:14:28.651
-and how high the curves are above the mechanical power.
+00:17:40.446 --> 00:17:44.521
+Make the accelerating area smaller, or the braking area larger.
 
-00:14:29.231 --> 00:14:33.327
+00:17:44.761 --> 00:17:46.851
+Every measure does one of the two.
+
+00:17:48.191 --> 00:17:49.578
+Here are the measures.
+
+00:17:50.158 --> 00:17:54.254
 Faster relays and breakers make the accelerating area smaller.
 
-00:14:33.567 --> 00:14:36.917
+00:17:54.494 --> 00:17:57.843
 This is the most effective measure, and the cheapest one.
 
-00:14:37.497 --> 00:14:41.593
+00:17:58.423 --> 00:18:02.519
 With single-pole tripping, a part of the power continues to flow.
 
-00:14:41.833 --> 00:14:46.633
+00:18:02.759 --> 00:18:07.559
 With independent poles, a stuck breaker leaves only a single-phase fault.
 
-00:14:47.213 --> 00:14:51.266
+00:18:08.139 --> 00:18:12.193
 More lines, or series capacitors, raise all three curves.
 
-00:14:51.846 --> 00:14:56.049
+00:18:12.773 --> 00:18:16.975
 Fast excitation raises the internal voltage during the swing.
 
-00:14:56.629 --> 00:14:59.850
+00:18:17.555 --> 00:18:20.777
 Fast valving lowers the turbine power for a second.
 
-00:15:00.090 --> 00:15:02.629
+00:18:21.017 --> 00:18:23.555
 Braking resistors absorb energy.
 
-00:15:03.209 --> 00:15:06.835
+00:18:24.135 --> 00:18:27.762
 And tripping one unit of a large plant saves the others.
 
-00:15:08.175 --> 00:15:09.647
+00:18:29.102 --> 00:18:30.574
 A last scenario.
 
-00:15:09.887 --> 00:15:14.837
+00:18:30.814 --> 00:18:35.763
 A plant of nine hundred megawatts has a critical time of eleven cycles.
 
-00:15:15.417 --> 00:15:17.593
+00:18:36.343 --> 00:18:38.519
 Normal clearing takes four cycles.
 
-00:15:17.833 --> 00:15:18.857
+00:18:38.759 --> 00:18:39.783
 That is good.
 
-00:15:19.437 --> 00:15:23.109
+00:18:40.363 --> 00:18:44.035
 But with a stuck breaker, it takes one cycle for the relay,
 
-00:15:23.109 --> 00:15:26.967
+00:18:44.035 --> 00:18:47.894
 three for the breaker, and nine for the breaker failure timer.
 
-00:15:27.207 --> 00:15:29.127
+00:18:48.134 --> 00:18:50.054
 Thirteen is more than critical.
 
-00:15:29.707 --> 00:15:31.307
+00:18:50.634 --> 00:18:52.234
 There are three options.
 
-00:15:31.547 --> 00:15:35.473
+00:18:52.474 --> 00:18:56.399
 A faster breaker failure timer, with ten cycles in total.
 
-00:15:35.713 --> 00:15:38.870
+00:18:56.639 --> 00:18:59.797
 Tripping one unit through a special protection scheme.
 
-00:15:39.110 --> 00:15:44.059
+00:19:00.037 --> 00:19:04.986
 Or independent poles: then a stuck pole leaves only a line-to-ground fault.
 
-00:15:44.639 --> 00:15:47.967
+00:19:05.566 --> 00:19:08.894
 The planners choose the timer and the independent poles.
 
-00:15:48.207 --> 00:15:49.957
+00:19:09.134 --> 00:19:10.883
 Neither needs a new line.
 
-00:15:51.297 --> 00:15:52.427
+00:19:12.223 --> 00:19:13.354
 To summarize.
 
-00:15:52.667 --> 00:15:55.803
+00:19:13.594 --> 00:19:16.730
 The swing equation is Newton's law for the rotor.
 
-00:15:56.383 --> 00:16:01.631
+00:19:17.310 --> 00:19:22.558
 Three power-angle curves describe the case: before, during, and after the fault.
 
-00:16:02.211 --> 00:16:06.969
+00:19:23.138 --> 00:19:27.895
 Equal areas give the critical angle, and the swing equation gives the time.
 
-00:16:07.549 --> 00:16:11.005
+00:19:28.475 --> 00:19:31.931
 A three-phase fault close to the plant is the worst case.
 
-00:16:11.585 --> 00:16:14.699
+00:19:32.511 --> 00:19:35.626
 And the speed of the protection is the best remedy.
 
-00:16:14.939 --> 00:16:17.542
-The practice problems are on the chapter page.
-
-00:16:17.782 --> 00:16:21.963
+00:19:35.866 --> 00:19:40.047
 In the next chapter, the machines stay in step, but the voltage falls.

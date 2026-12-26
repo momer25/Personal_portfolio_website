@@ -5,112 +5,203 @@
   "sections": []
  },
  {
-  "t": 23.01,
+  "t": 24.72,
+  "title": "The idea: a short circuit is a new path",
+  "sections": [
+   "12.1"
+  ]
+ },
+ {
+  "t": 49.6,
   "title": "Why faults are calculated",
   "sections": [
    "12.1"
   ]
  },
  {
-  "t": 73.62,
+  "t": 100.21,
+  "title": "The idea: a current cannot jump",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 124.72,
   "title": "The transient in an RL circuit",
   "sections": [
    "12.2"
   ]
  },
  {
-  "t": 120.66,
+  "t": 178.33,
   "title": "Example 12.1: how high is the first peak?",
   "sections": [
    "12.2"
   ]
  },
  {
-  "t": 168.89,
+  "t": 214.79,
+  "title": "Example 12.1: other ratios",
+  "sections": [
+   "12.2"
+  ]
+ },
+ {
+  "t": 251.62,
+  "title": "The idea: everything that turns feeds the fault",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 272.89,
   "title": "Machines under load",
   "sections": [
    "12.3"
   ]
  },
  {
-  "t": 209.67,
+  "t": 315.06,
   "title": "Example 12.2: generator, line and motor",
   "sections": [
    "12.3"
   ]
  },
  {
-  "t": 280.65,
+  "t": 362.49,
+  "title": "Example 12.2: the same with Th\u00e9venin",
+  "sections": [
+   "12.3"
+  ]
+ },
+ {
+  "t": 400.64,
+  "title": "The idea: the fault as one new source",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 419.66,
   "title": "Faults with the impedance matrix",
   "sections": [
    "12.4"
   ]
  },
  {
-  "t": 331.17,
+  "t": 471.65,
   "title": "Example 12.3: the three-bus system",
   "sections": [
    "12.4"
   ]
  },
  {
-  "t": 373.17,
+  "t": 494.68,
+  "title": "Example 12.3: the fault current at bus 2",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 510.39,
+  "title": "Example 12.3: voltages during the fault",
+  "sections": [
+   "12.4"
+  ]
+ },
+ {
+  "t": 522.62,
   "title": "Example 12.3: line currents",
   "sections": [
    "12.4"
   ]
  },
  {
-  "t": 390.93,
+  "t": 546.16,
   "title": "Example 12.3: faults at all buses",
   "sections": [
    "12.4"
   ]
  },
  {
-  "t": 417.36,
+  "t": 573.34,
   "title": "Scenario: which current does the breaker see?",
   "sections": [
    "12.4"
   ]
  },
  {
-  "t": 451.48,
+  "t": 607.46,
+  "title": "The idea: one number for the strength of a grid",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 623.9,
   "title": "Equivalent circuits and fault level",
   "sections": [
    "12.5"
   ]
  },
  {
-  "t": 509.59,
+  "t": 647.18,
+  "title": "Example 12.4: an industrial plant",
+  "sections": [
+   "12.5"
+  ]
+ },
+ {
+  "t": 691.88,
+  "title": "The idea: strong enough at every moment",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 710.59,
   "title": "Selecting circuit breakers",
   "sections": [
    "12.6"
   ]
  },
  {
-  "t": 545.46,
+  "t": 746.45,
   "title": "The simple E/X method",
   "sections": [
    "12.6"
   ]
  },
  {
-  "t": 575.19,
+  "t": 776.18,
   "title": "Example 12.5: is a 40 kA breaker enough?",
   "sections": [
    "12.6"
   ]
  },
  {
-  "t": 628.34,
+  "t": 816.19,
+  "title": "Example 12.5: what the breaker can do",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 838.25,
   "title": "When the fault level becomes too high",
   "sections": [
    "12.6"
   ]
  },
  {
-  "t": 672.91,
+  "t": 858.09,
+  "title": "Example 12.6: a reactor for one feeder",
+  "sections": [
+   "12.6"
+  ]
+ },
+ {
+  "t": 894.08,
   "title": "Summary",
   "sections": []
  }

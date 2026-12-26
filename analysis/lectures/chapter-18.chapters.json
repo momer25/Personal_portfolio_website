@@ -5,154 +5,280 @@
   "sections": []
  },
  {
-  "t": 29.51,
+  "t": 26.22,
+  "title": "The idea: runners tied together with rubber bands",
+  "sections": [
+   "18.1"
+  ]
+ },
+ {
+  "t": 49.13,
   "title": "The stability problem",
   "sections": [
    "18.1"
   ]
  },
  {
-  "t": 77.06,
+  "t": 96.69,
+  "title": "The idea: power in minus power out",
+  "sections": [
+   "18.2"
+  ]
+ },
+ {
+  "t": 112.8,
   "title": "The swing equation",
   "sections": [
    "18.2"
   ]
  },
  {
-  "t": 126.86,
+  "t": 157.33,
   "title": "Example 18.1: a generator loses its load",
   "sections": [
    "18.2"
   ]
  },
  {
-  "t": 171.98,
+  "t": 208.88,
+  "title": "The idea: many machines, one scale",
+  "sections": [
+   "18.3"
+  ]
+ },
+ {
+  "t": 220.55,
   "title": "Machines on a common base",
   "sections": [
    "18.3"
   ]
  },
  {
-  "t": 215.54,
+  "t": 249.0,
+  "title": "Example 18.2: two units of one plant",
+  "sections": [
+   "18.3"
+  ]
+ },
+ {
+  "t": 270.53,
+  "title": "The idea: the angle carries the power",
+  "sections": [
+   "18.4"
+  ]
+ },
+ {
+  "t": 283.4,
   "title": "The power-angle equation",
   "sections": [
    "18.4"
   ]
  },
  {
-  "t": 266.34,
+  "t": 305.6,
+  "title": "Example 18.3: the generator of this chapter",
+  "sections": [
+   "18.4"
+  ]
+ },
+ {
+  "t": 320.99,
+  "title": "Example 18.3: the internal voltage",
+  "sections": [
+   "18.4"
+  ]
+ },
+ {
+  "t": 345.18,
   "title": "Example 18.3: the three curves",
   "sections": [
    "18.4"
   ]
  },
  {
-  "t": 311.45,
+  "t": 391.04,
+  "title": "The idea: a mass on a spring",
+  "sections": [
+   "18.5"
+  ]
+ },
+ {
+  "t": 404.04,
   "title": "Synchronizing power and small oscillations",
   "sections": [
    "18.5"
   ]
  },
  {
-  "t": 370.16,
+  "t": 428.57,
+  "title": "Example 18.4: how fast does it swing?",
+  "sections": [
+   "18.5"
+  ]
+ },
+ {
+  "t": 468.97,
+  "title": "The idea: energy gained must be given back",
+  "sections": [
+   "18.6"
+  ]
+ },
+ {
+  "t": 493.04,
   "title": "The equal-area criterion",
   "sections": [
    "18.6"
   ]
  },
  {
-  "t": 407.34,
+  "t": 530.17,
   "title": "The critical clearing angle",
   "sections": [
    "18.6"
   ]
  },
  {
-  "t": 441.39,
+  "t": 564.22,
   "title": "Example 18.5: critical clearing time",
   "sections": [
    "18.6"
   ]
  },
  {
-  "t": 489.23,
+  "t": 590.92,
+  "title": "Example 18.5: from the angle to the time",
+  "sections": [
+   "18.6"
+  ]
+ },
+ {
+  "t": 627.98,
+  "title": "The idea: how much power can still pass?",
+  "sections": [
+   "18.7"
+  ]
+ },
+ {
+  "t": 639.44,
   "title": "Other faults and disturbances",
   "sections": [
    "18.7"
   ]
  },
  {
-  "t": 537.05,
+  "t": 686.41,
   "title": "Example 18.6: severity by type of fault",
   "sections": [
    "18.7"
   ]
  },
  {
-  "t": 572.85,
+  "t": 722.21,
+  "title": "The idea: let the computer follow each rotor",
+  "sections": [
+   "18.8"
+  ]
+ },
+ {
+  "t": 733.48,
   "title": "The classical multimachine model",
   "sections": [
    "18.8"
   ]
  },
  {
-  "t": 615.15,
+  "t": 772.4,
   "title": "Example 18.7: two generators, one infinite bus",
   "sections": [
    "18.8"
   ]
  },
  {
-  "t": 656.28,
+  "t": 792.48,
+  "title": "Example 18.7: the three networks",
+  "sections": [
+   "18.8"
+  ]
+ },
+ {
+  "t": 824.65,
   "title": "Example 18.7: the swing curves",
   "sections": [
    "18.8"
   ]
  },
  {
-  "t": 697.73,
+  "t": 866.1,
+  "title": "The idea: small steps, constant power in each",
+  "sections": [
+   "18.9"
+  ]
+ },
+ {
+  "t": 878.74,
   "title": "Step-by-step solution",
   "sections": [
    "18.9"
   ]
  },
  {
-  "t": 743.21,
+  "t": 897.88,
+  "title": "Example 18.8: the first steps",
+  "sections": [
+   "18.9"
+  ]
+ },
+ {
+  "t": 929.8,
   "title": "Example 18.8: the table",
   "sections": [
    "18.9"
   ]
  },
  {
-  "t": 782.38,
+  "t": 970.71,
   "title": "The swing curves",
   "sections": [
    "18.9"
   ]
  },
  {
-  "t": 810.54,
+  "t": 998.87,
+  "title": "The idea: the same loop with better models",
+  "sections": [
+   "18.10"
+  ]
+ },
+ {
+  "t": 1007.66,
   "title": "Computer programs",
   "sections": [
    "18.10"
   ]
  },
  {
-  "t": 859.92,
+  "t": 1057.04,
+  "title": "The idea: less push, more pull",
+  "sections": [
+   "18.11"
+  ]
+ },
+ {
+  "t": 1067.74,
   "title": "What improves transient stability",
   "sections": [
    "18.11"
   ]
  },
  {
-  "t": 907.73,
+  "t": 1108.65,
   "title": "Scenario: a plant at the end of two lines",
   "sections": [
    "18.11"
   ]
  },
  {
-  "t": 950.85,
+  "t": 1151.77,
   "title": "Summary",
   "sections": []
  }

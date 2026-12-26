@@ -6,125 +6,230 @@
  },
  {
   "t": 25.08,
+  "title": "The idea: ask more meters than necessary",
+  "sections": [
+   "17.1"
+  ]
+ },
+ {
+  "t": 44.79,
   "title": "Why not simply use the measurements?",
   "sections": [
    "17.1"
   ]
  },
  {
-  "t": 70.4,
+  "t": 91.84,
+  "title": "The idea: a compromise, and good meters count more",
+  "sections": [
+   "17.2"
+  ]
+ },
+ {
+  "t": 109.63,
   "title": "Weighted least squares",
   "sections": [
    "17.2"
   ]
  },
  {
-  "t": 105.6,
+  "t": 145.46,
   "title": "Example 17.1: three meters, one voltage",
   "sections": [
    "17.2"
   ]
  },
  {
-  "t": 142.04,
+  "t": 185.35,
+  "title": "The idea: how large may an error be?",
+  "sections": [
+   "17.3"
+  ]
+ },
+ {
+  "t": 197.54,
   "title": "Measurement errors and statistics",
   "sections": [
    "17.3"
   ]
  },
  {
-  "t": 190.53,
+  "t": 246.03,
+  "title": "The idea: angles from flows",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 257.45,
   "title": "A network with the linear model",
   "sections": [
    "17.4"
   ]
  },
  {
-  "t": 229.68,
+  "t": 276.67,
+  "title": "The rows of H",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 296.08,
   "title": "Example 17.2: the measurements",
   "sections": [
    "17.4"
   ]
  },
  {
-  "t": 263.35,
+  "t": 317.15,
+  "title": "Example 17.2: the solution",
+  "sections": [
+   "17.4"
+  ]
+ },
+ {
+  "t": 354.13,
   "title": "Example 17.2: estimated values",
   "sections": [
    "17.4"
   ]
  },
  {
-  "t": 301.77,
+  "t": 393.16,
+  "title": "The idea: is the sum of errors too large?",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 404.26,
   "title": "The test for bad data",
   "sections": [
    "17.5"
   ]
  },
  {
-  "t": 336.34,
+  "t": 425.21,
+  "title": "The limits",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 439.15,
   "title": "Example 17.3: is it good?",
   "sections": [
    "17.5"
   ]
  },
  {
-  "t": 377.16,
+  "t": 466.22,
+  "title": "If the test fails",
+  "sections": [
+   "17.5"
+  ]
+ },
+ {
+  "t": 485.77,
   "title": "Example 17.4: a failed transducer",
   "sections": [
    "17.5"
   ]
  },
  {
-  "t": 424.09,
+  "t": 541.74,
   "title": "Limits of the method",
   "sections": [
    "17.5"
   ]
  },
  {
-  "t": 451.2,
+  "t": 568.85,
+  "title": "The idea: meters in the right places",
+  "sections": [
+   "17.6"
+  ]
+ },
+ {
+  "t": 580.27,
   "title": "Observability",
   "sections": [
    "17.6"
   ]
  },
  {
-  "t": 485.07,
+  "t": 614.14,
+  "title": "The idea: guess, compare, correct",
+  "sections": [
+   "17.7"
+  ]
+ },
+ {
+  "t": 625.72,
   "title": "The nonlinear problem",
   "sections": [
    "17.7"
   ]
  },
  {
-  "t": 518.15,
+  "t": 645.19,
   "title": "Example 17.5: a complete AC estimate",
   "sections": [
    "17.7"
   ]
  },
  {
-  "t": 554.37,
+  "t": 663.64,
+  "title": "Example 17.5: the iterations",
+  "sections": [
+   "17.7"
+  ]
+ },
+ {
+  "t": 682.56,
+  "title": "Example 17.5: meters and estimate",
+  "sections": [
+   "17.7"
+  ]
+ },
+ {
+  "t": 700.62,
+  "title": "The idea: each meter feels only its neighborhood",
+  "sections": [
+   "17.8"
+  ]
+ },
+ {
+  "t": 713.0,
   "title": "Structure and formation of H",
   "sections": [
    "17.8"
   ]
  },
  {
-  "t": 591.96,
+  "t": 750.44,
+  "title": "The idea: measure the angle itself",
+  "sections": [
+   "17.9"
+  ]
+ },
+ {
+  "t": 760.73,
   "title": "Phasor measurement units",
   "sections": [
    "17.9"
   ]
  },
  {
-  "t": 628.74,
+  "t": 797.51,
   "title": "Scenario: a wrong breaker status",
   "sections": [
    "17.9"
   ]
  },
  {
-  "t": 675.01,
+  "t": 843.79,
   "title": "Summary",
   "sections": []
  }

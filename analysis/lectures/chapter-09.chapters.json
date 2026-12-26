@@ -5,126 +5,231 @@
   "sections": []
  },
  {
-  "t": 25.92,
-  "title": "Branches, nodes and building blocks",
+  "t": 30.25,
+  "title": "The idea: build the network from small blocks",
   "sections": [
    "9.1"
   ]
  },
  {
-  "t": 71.54,
+  "t": 48.55,
+  "title": "One branch, one building block",
+  "sections": [
+   "9.1"
+  ]
+ },
+ {
+  "t": 98.53,
+  "title": "The idea: Kirchhoff at every bus",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 118.07,
   "title": "The bus admittance matrix",
   "sections": [
    "9.2"
   ]
  },
  {
-  "t": 125.1,
-  "title": "Example 9.1: a four-bus network",
+  "t": 173.99,
+  "title": "Example 9.1: the network",
   "sections": [
    "9.2"
   ]
  },
  {
-  "t": 161.53,
+  "t": 199.1,
+  "title": "Example 9.1: from reactances to admittances",
+  "sections": [
+   "9.2"
+  ]
+ },
+ {
+  "t": 234.97,
   "title": "Example 9.1: matrix and solution",
   "sections": [
    "9.2"
   ]
  },
  {
-  "t": 190.24,
+  "t": 261.38,
+  "title": "The idea: one line induces a voltage in the other",
+  "sections": [
+   "9.3"
+  ]
+ },
+ {
+  "t": 278.5,
   "title": "Mutually coupled branches",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 227.67,
+  "t": 322.2,
   "title": "Example 9.2: two coupled lines that meet",
   "sections": [
    "9.3"
   ]
  },
  {
-  "t": 281.75,
+  "t": 377.72,
+  "title": "The idea: a change is one more block",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 393.04,
   "title": "Changing the network",
   "sections": [
    "9.4"
   ]
  },
  {
-  "t": 325.86,
+  "t": 417.06,
+  "title": "Example 9.3: a line trips",
+  "sections": [
+   "9.4"
+  ]
+ },
+ {
+  "t": 445.56,
+  "title": "The idea: separate the map from the values",
+  "sections": [
+   "9.5"
+  ]
+ },
+ {
+  "t": 464.73,
   "title": "The incidence matrix",
   "sections": [
    "9.5"
   ]
  },
  {
-  "t": 378.05,
-  "title": "Successive elimination",
+  "t": 497.2,
+  "title": "Example 9.4: the coupled lines again",
+  "sections": [
+   "9.5"
+  ]
+ },
+ {
+  "t": 515.9,
+  "title": "The idea: remove the unknowns one by one",
   "sections": [
    "9.6"
   ]
  },
  {
-  "t": 408.16,
+  "t": 538.53,
+  "title": "The steps of the elimination",
+  "sections": [
+   "9.6"
+  ]
+ },
+ {
+  "t": 564.96,
   "title": "What elimination does to the network",
   "sections": [
    "9.6"
   ]
  },
  {
-  "t": 439.53,
-  "title": "Kron reduction",
+  "t": 596.33,
+  "title": "The idea: keep only the buses that interest us",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 466.99,
+  "t": 619.16,
+  "title": "The reduction formula",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 650.23,
   "title": "Example 9.5: reduction to the generator buses",
   "sections": [
    "9.7"
   ]
  },
  {
-  "t": 510.35,
-  "title": "Triangular factorization",
+  "t": 680.37,
+  "title": "Example 9.5: two buses are left",
+  "sections": [
+   "9.7"
+  ]
+ },
+ {
+  "t": 702.42,
+  "title": "The idea: do the work once, use it many times",
   "sections": [
    "9.8"
   ]
  },
  {
-  "t": 545.54,
+  "t": 719.01,
+  "title": "Two triangular factors",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 744.97,
   "title": "Example 9.6: factors of the four-bus network",
   "sections": [
    "9.8"
   ]
  },
  {
-  "t": 576.39,
+  "t": 762.12,
+  "title": "Example 9.6: forward and backward",
+  "sections": [
+   "9.8"
+  ]
+ },
+ {
+  "t": 789.54,
+  "title": "The idea: do not store the zeros",
+  "sections": [
+   "9.9"
+  ]
+ },
+ {
+  "t": 809.17,
   "title": "Sparsity and the order of elimination",
   "sections": [
    "9.9"
   ]
  },
  {
-  "t": 634.26,
-  "title": "Transformers with off-nominal taps",
+  "t": 867.31,
+  "title": "The idea: when the tap does not match the bases",
   "sections": [
    "9.10"
   ]
  },
  {
-  "t": 667.81,
+  "t": 886.54,
+  "title": "The building block of a transformer with a tap",
+  "sections": [
+   "9.10"
+  ]
+ },
+ {
+  "t": 925.31,
   "title": "Example 9.8: a tap at 1.05",
   "sections": [
    "9.10"
   ]
  },
  {
-  "t": 708.01,
+  "t": 965.92,
   "title": "Summary",
   "sections": []
  }

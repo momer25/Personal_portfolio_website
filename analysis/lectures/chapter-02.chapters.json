@@ -5,161 +5,301 @@
   "sections": []
  },
  {
-  "t": 23.45,
+  "t": 28.17,
+  "title": "The idea: what a transformer does",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 75.43,
   "title": "The ideal transformer",
   "sections": [
    "2.1"
   ]
  },
  {
-  "t": 71.32,
+  "t": 137.67,
   "title": "Dots and polarity",
   "sections": [
    "2.1"
   ]
  },
  {
-  "t": 124.45,
+  "t": 196.93,
+  "title": "The idea: a load seen from the other side",
+  "sections": [
+   "2.1"
+  ]
+ },
+ {
+  "t": 220.58,
   "title": "Example 2.1: referring an impedance",
   "sections": [
    "2.1"
   ]
  },
  {
-  "t": 175.85,
-  "title": "Magnetically coupled coils",
+  "t": 281.27,
+  "title": "The idea: what the flux really does",
   "sections": [
    "2.2"
   ]
  },
  {
-  "t": 241.61,
+  "t": 309.99,
+  "title": "From coupled coils to a circuit",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 343.09,
+  "title": "Example 2.2: leakage from the inductances",
+  "sections": [
+   "2.2"
+  ]
+ },
+ {
+  "t": 392.15,
+  "title": "The idea: add what the ideal model left out",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 423.61,
   "title": "The real transformer",
   "sections": [
    "2.3"
   ]
  },
  {
-  "t": 285.24,
+  "t": 471.25,
   "title": "Two tests give all the parameters",
   "sections": [
    "2.3"
   ]
  },
  {
-  "t": 321.77,
-  "title": "Example 2.3: tests on a 50 kVA transformer",
+  "t": 513.71,
+  "title": "Example 2.3: the test readings",
   "sections": [
    "2.3"
   ]
  },
  {
-  "t": 398.9,
+  "t": 547.58,
+  "title": "Example 2.3: the shunt branch",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 579.13,
+  "title": "Example 2.3: the series branch",
+  "sections": [
+   "2.3"
+  ]
+ },
+ {
+  "t": 621.83,
+  "title": "The idea: how good is a transformer?",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 651.35,
   "title": "Voltage regulation",
   "sections": [
    "2.4"
   ]
  },
  {
-  "t": 447.57,
-  "title": "Efficiency and the whole day",
+  "t": 721.47,
+  "title": "Efficiency",
   "sections": [
    "2.4"
   ]
  },
  {
-  "t": 506.38,
+  "t": 768.45,
+  "title": "Example 2.5: a whole day",
+  "sections": [
+   "2.4"
+  ]
+ },
+ {
+  "t": 822.55,
+  "title": "The idea: make the ratio disappear",
+  "sections": [
+   "2.5"
+  ]
+ },
+ {
+  "t": 848.49,
   "title": "Per unit in transformer circuits",
   "sections": [
    "2.5"
   ]
  },
  {
-  "t": 560.28,
+  "t": 902.39,
   "title": "Example 2.6: three units in a bank",
   "sections": [
    "2.5"
   ]
  },
  {
-  "t": 611.24,
+  "t": 969.46,
+  "title": "The idea: three windings, two ways to join them",
+  "sections": [
+   "2.6"
+  ]
+ },
+ {
+  "t": 1012.39,
   "title": "Three-phase connections",
   "sections": [
    "2.6"
   ]
  },
  {
-  "t": 664.29,
+  "t": 1051.44,
   "title": "Why a delta is wanted. Open delta",
   "sections": [
    "2.6"
   ]
  },
  {
-  "t": 723.31,
+  "t": 1110.46,
+  "title": "The idea: why the two sides are not in phase",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 1133.65,
   "title": "Phase shift in wye-delta transformers",
   "sections": [
    "2.7"
   ]
  },
  {
-  "t": 774.02,
+  "t": 1181.44,
   "title": "Example 2.7: voltage and current on both sides",
   "sections": [
    "2.7"
   ]
  },
  {
-  "t": 821.52,
+  "t": 1228.24,
+  "title": "Example 2.7: in kilovolts, amperes and degrees",
+  "sections": [
+   "2.7"
+  ]
+ },
+ {
+  "t": 1251.96,
+  "title": "The idea: share a part of the winding",
+  "sections": [
+   "2.8"
+  ]
+ },
+ {
+  "t": 1283.25,
   "title": "The autotransformer",
   "sections": [
    "2.8"
   ]
  },
  {
-  "t": 895.62,
+  "t": 1331.2,
+  "title": "What we gain, and what we pay",
+  "sections": [
+   "2.8"
+  ]
+ },
+ {
+  "t": 1377.87,
+  "title": "The idea: one core, three voltages",
+  "sections": [
+   "2.9"
+  ]
+ },
+ {
+  "t": 1402.17,
   "title": "Three-winding transformers",
   "sections": [
    "2.9"
   ]
  },
  {
-  "t": 942.14,
-  "title": "Example 2.9: a transmission transformer with a tertiary",
+  "t": 1447.3,
+  "title": "Example 2.9: to a common base",
   "sections": [
    "2.9"
   ]
  },
  {
-  "t": 983.57,
+  "t": 1481.2,
+  "title": "Example 2.9: the star",
+  "sections": [
+   "2.9"
+  ]
+ },
+ {
+  "t": 1503.22,
+  "title": "The idea: a transformer as a control device",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1537.07,
   "title": "Tap changers",
   "sections": [
    "2.10"
   ]
  },
  {
-  "t": 1046.05,
-  "title": "Two ways of regulating",
+  "t": 1562.58,
+  "title": "Example 2.10: find the tap",
   "sections": [
    "2.10"
   ]
  },
  {
-  "t": 1072.73,
-  "title": "Example 2.11: two transformers in parallel",
+  "t": 1617.12,
+  "title": "Regulating transformers: two ways",
   "sections": [
    "2.10"
   ]
  },
  {
-  "t": 1125.23,
-  "title": "Why per unit is worth the trouble",
+  "t": 1644.42,
+  "title": "Example 2.11: raise one of two transformers",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1695.38,
+  "title": "Example 2.11: turn one of two transformers",
+  "sections": [
+   "2.10"
+  ]
+ },
+ {
+  "t": 1743.63,
+  "title": "The idea: does the number make sense?",
   "sections": [
    "2.11"
   ]
  },
  {
-  "t": 1165.74,
+  "t": 1791.28,
   "title": "Summary",
   "sections": []
  }
